@@ -7,12 +7,19 @@ extends "res://engine/scenes/save_game_room/scripts/reset.gd"
 @onready var unlock: Label = get_node_or_null(^"VBoxContainer/Unlock")
 @onready var unlock2: Label = get_node_or_null(^"VBoxContainer/Unlock2")
 @onready var secrets: Label = get_node_or_null(^"VBoxContainer/Secrets")
+@onready var hold_delete: Label = get_node_or_null(^"VBoxContainer/Label")
 
 func _ready() -> void:
 	super()
 	move_down_by_px += 16
 	if _tweak && count_world_start_tweak:
 		unlock2.text = 'to select a level, disable the "always load first level" tweak'
+	
+	if not hold_delete: return
+	var delete_time_sec: String = "3"
+	if faster_deletion_tw:
+		delete_time_sec = "1"
+	hold_delete.text = hold_delete.text.format([delete_time_sec])
 
 
 func _physics_process(delta: float) -> void:

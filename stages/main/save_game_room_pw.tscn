@@ -282,7 +282,7 @@ theme_override_colors/font_outline_color = Color(0, 0, 0.368627, 1)
 theme_override_constants/outline_size = 8
 theme_override_fonts/font = ExtResource("22_dbn72")
 theme_override_font_sizes/font_size = 21
-text = "TO DELETE A SAVE, PRESS AND HOLD DEL BUTTON FOR 3 SEC."
+text = "TO DELETE A SAVE, PRESS AND HOLD DEL BUTTON FOR {0} SEC."
 horizontal_alignment = 1
 uppercase = true
 
@@ -1023,7 +1023,7 @@ theme_override_colors/font_outline_color = Color(0, 0, 0.368627, 1)
 theme_override_constants/outline_size = 8
 theme_override_fonts/font = ExtResource("22_dbn72")
 theme_override_font_sizes/font_size = 21
-text = "TO DELETE THIS SAVE, PRESS AND HOLD DEL BUTTON FOR 3 SEC."
+text = "TO DELETE THIS SAVE, PRESS AND HOLD DEL BUTTON FOR {0} SEC."
 horizontal_alignment = 1
 uppercase = true
 
@@ -1074,6 +1074,7 @@ set_data_to_profile = ""
 allow_selecting_worlds = false
 allow_selecting_completed_levels = false
 no_applicable_text = true
+warp_to_scene = "uid://cwd4tlvk6fa33"
 warping_sound = ExtResource("29_fo23o")
 use_circle_transition = true
 circle_closing_speed = 0.03
