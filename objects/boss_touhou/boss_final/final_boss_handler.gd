@@ -260,7 +260,7 @@ func boss_fight_camera() -> void:
 		cam.force_update_transform()
 		cam.reset_physics_interpolation()
 		cam.force_update_scroll()
-		cam.anchor_mode = Camera2D.ANCHOR_MODE_FIXED_TOP_LEFT
+		cam.process_mode = Node.PROCESS_MODE_DISABLED
 		cam.stop_blocking_edges = false
 
 func boss_fight_music() -> void:
