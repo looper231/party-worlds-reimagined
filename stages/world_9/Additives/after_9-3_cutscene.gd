@@ -43,8 +43,10 @@ func _ready() -> void:
 	use_hatate_for_cutscene = !CustomGlobals.check_for_hatate_boss()
 	disappear_label()
 	super()
-	await _set_timer(4.0, true)
-	# Cutscene actually starts here.
+	begin_cutscene()
+
+func begin_cutscene() -> void:
+	await _set_timer(4.0)
 	if !use_hatate_for_cutscene:
 		reporter_node = AYA_SPRITE.instantiate()
 		Scenes.current_scene.add_child(reporter_node)
