@@ -1,8 +1,5 @@
 extends "res://engine/objects/enemies/piranha_plants/piranha_head.gd"
 
-@export var custom_vars: Dictionary
-@export var custom_script: Script
-
 @export var attack_interval: float = 0.5
 @export var attack_thrower: InstanceNode2D
 @export var attack_amount: int = 1
