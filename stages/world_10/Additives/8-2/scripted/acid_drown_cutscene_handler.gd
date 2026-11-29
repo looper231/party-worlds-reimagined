@@ -105,7 +105,9 @@ func commence_tween(final_val: float, duration: float) -> void:
 func player_enters_cutscene() -> void:
 	var player = Thunder._current_player
 	if !player: return
-	if pause_player_movement: player.completed = true
+	if pause_player_movement:
+		player.completed = true
+		player.ignore_input = true
 	cutscene_in_progress = true
 	if trigger_sound_effect:
 		Audio.play_sound(trigger_sound_effect, player)
@@ -122,7 +124,9 @@ func set_camera_offset(new_x: float, reset_camera: bool = false) -> void:
 
 func player_exits_cutscene() -> void:
 	var player = Thunder._current_player
-	if player and pause_player_movement: player.completed = false
+	if player and pause_player_movement:
+		player.completed = false
+		player.ignore_input = false
 	var camera = Thunder._current_camera
 	set_camera_offset(0.0, true)
 	return
