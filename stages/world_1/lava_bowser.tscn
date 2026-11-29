@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://7d0goi1r8nf6"]
+
+[ext_resource type="PackedScene" uid="uid://cx0wdn3m2f25y" path="res://engine/objects/bosses/bowser/bowser_lava_template.tscn" id="1_i5sgy"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_mubo6"]
+noise_type = 5
+fractal_type = 0
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_sjij6"]
+width = 32
+height = 32
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_mubo6")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i5sgy"]
+size = Vector2(544, 32)
+
+[node name="LavaBowser" unique_id=725840439 instance=ExtResource("1_i5sgy")]
+
+[node name="Sprite2D16" type="Sprite2D" parent="." index="15" unique_id=1226573936]
+process_mode = 1
+use_parent_material = true
+position = Vector2(480, 0)
+texture = SubResource("NoiseTexture2D_sjij6")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="ColorRect" parent="Sprite2D16" index="0" unique_id=909893351]
+z_index = -1
+offset_left = -16.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 86.0
+size_flags_vertical = 3
+color = Color(0.482353, 0, 0, 1)
+
+[node name="Sprite2D17" type="Sprite2D" parent="." index="16" unique_id=1526333476]
+process_mode = 1
+use_parent_material = true
+position = Vector2(512, 0)
+texture = SubResource("NoiseTexture2D_sjij6")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="ColorRect" parent="Sprite2D17" index="0" unique_id=527261455]
+z_index = -1
+offset_left = -16.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 86.0
+size_flags_vertical = 3
+color = Color(0.482353, 0, 0, 1)
+
+[node name="CollisionShape2D" parent="Area2D" parent_id_path=PackedInt32Array(1809391066) index="0" unique_id=585387423]
+position = Vector2(256, 6)
+shape = SubResource("RectangleShape2D_i5sgy")
