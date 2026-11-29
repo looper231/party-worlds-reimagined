@@ -579,7 +579,7 @@ trigger_boss_HUD = NodePath("../BossHUD")
 boss_music = ExtResource("27_ijfgu")
 boss_music_fading = false
 boss_music_start_from_sec = 0.127
-boss_music_volume = -3.0
+boss_music_volume = 1.0
 metadata/_edit_lock_ = true
 
 [node name="BossBorders" parent="." unique_id=956961564 instance=ExtResource("21_5yyu5")]
