@@ -1,4 +1,4 @@
-class_name CreditsScene
+class_name PWRCreditsScene
 extends Control
 
 @onready var music_loader: Node = $MusicLoader
