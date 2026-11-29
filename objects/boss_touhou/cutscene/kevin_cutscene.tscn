@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=3 uid="uid://dgx5v2ohrnfs2"]
+[gd_scene format=3 uid="uid://dgx5v2ohrnfs2"]
 
 [ext_resource type="Script" uid="uid://cw1y0e38u1v3w" path="res://objects/boss_touhou/cutscene/kevin_cutscene.gd" id="1_02y13"]
 [ext_resource type="Script" uid="uid://dhaqb1incjw33" path="res://engine/objects/enemies/enemy_body_collision.gd" id="2_l5eu0"]
@@ -49,7 +49,7 @@ scale_max = 0.3
 scale_curve = SubResource("CurveTexture_7wgot")
 alpha_curve = SubResource("CurveTexture_ooec4")
 
-[node name="KevinCutscene" type="CharacterBody2D"]
+[node name="KevinCutscene" type="CharacterBody2D" unique_id=1941909782]
 collision_layer = 2
 collision_mask = 32
 floor_max_angle = 0.837758
@@ -61,27 +61,27 @@ visible_on_screen_notifier = NodePath("")
 speed = Vector2(190, -500)
 gravity_scale = 0.5
 
-[node name="Collision" type="CollisionShape2D" parent="."]
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=375853544]
 position = Vector2(0, 1)
 shape = SubResource("RectangleShape2D_5qxmc")
 
-[node name="Body" type="Area2D" parent="."]
+[node name="Body" type="Area2D" parent="." unique_id=1200361535]
 collision_layer = 2
 collision_mask = 7
 script = ExtResource("2_l5eu0")
 
-[node name="Collision" type="CollisionShape2D" parent="Body"]
+[node name="Collision" type="CollisionShape2D" parent="Body" unique_id=35904307]
 visible = false
 shape = SubResource("RectangleShape2D_spw6c")
 debug_color = Color(0, 0.643137, 0.309804, 0.419608)
 
-[node name="Sprite" type="AnimatedSprite2D" parent="."]
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=768085634]
 material = SubResource("ShaderMaterial_6cowv")
 position = Vector2(0, -16)
 sprite_frames = ExtResource("3_swy72")
 autoplay = "default"
 
-[node name="Stars" type="GPUParticles2D" parent="."]
+[node name="Stars" type="GPUParticles2D" parent="." unique_id=258042205]
 modulate = Color(0, 0, 0, 1)
 show_behind_parent = true
 amount = 24
@@ -89,7 +89,7 @@ texture = SubResource("CompressedTexture2D_swy72")
 lifetime = 0.5
 process_material = SubResource("ParticleProcessMaterial_dscx8")
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=1156673026]
 offset_left = -48.0
 offset_top = 4.0
 offset_right = 46.0

@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://v1d7jaq72wuu"]
+[gd_scene format=3 uid="uid://v1d7jaq72wuu"]
 
 [ext_resource type="Script" uid="uid://bd7oka65xq5iv" path="res://stages/world_10/Additives/8-2/scripted/gate_pair.gd" id="1_1h8lq"]
 [ext_resource type="PackedScene" uid="uid://dhy8uinww4ap5" path="res://stages/world_10/Additives/8-2/scripted/base_gate.tscn" id="2_qf7by"]
@@ -6,20 +6,20 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_13hbl"]
 size = Vector2(96, 193)
 
-[node name="GatePair" type="Node2D"]
+[node name="GatePair" type="Node2D" unique_id=1199863074]
 script = ExtResource("1_1h8lq")
 
-[node name="PlayerDetector" type="Area2D" parent="."]
+[node name="PlayerDetector" type="Area2D" parent="." unique_id=2040860862]
 visible = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerDetector"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerDetector" unique_id=1479344716]
 position = Vector2(48, 95.5)
 shape = SubResource("RectangleShape2D_13hbl")
 
-[node name="BaseGate" parent="." instance=ExtResource("2_qf7by")]
+[node name="BaseGate" parent="." unique_id=600116616 instance=ExtResource("2_qf7by")]
 position = Vector2(-64, -128)
 
-[node name="BaseGate2" parent="." instance=ExtResource("2_qf7by")]
+[node name="BaseGate2" parent="." unique_id=1993407015 instance=ExtResource("2_qf7by")]
 position = Vector2(96, 32)
 gate_type = 1
 

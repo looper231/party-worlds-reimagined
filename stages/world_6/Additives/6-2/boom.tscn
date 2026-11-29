@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://cxn6xu7nrb8sm"]
+[gd_scene format=3 uid="uid://cxn6xu7nrb8sm"]
 
 [ext_resource type="Texture2D" uid="uid://cuas51giljmrm" path="res://gfx/world6/6-2/neons/boomboom_bar.png" id="1_tug3s"]
 
@@ -19,11 +19,11 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_y4a3f")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 4.0
 }]
 
-[node name="1Up" type="AnimatedSprite2D"]
+[node name="1Up" type="AnimatedSprite2D" unique_id=225911108]
 sprite_frames = SubResource("SpriteFrames_52jww")
 autoplay = "default"

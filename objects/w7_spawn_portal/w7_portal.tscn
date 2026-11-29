@@ -1,4 +1,4 @@
-[gd_scene load_steps=20 format=3 uid="uid://n230pco8dn3g"]
+[gd_scene format=3 uid="uid://n230pco8dn3g"]
 
 [ext_resource type="Script" uid="uid://b3s0xrop3xxxb" path="res://objects/w7_spawn_portal/w7_portal.gd" id="1_b7s7m"]
 [ext_resource type="Texture2D" uid="uid://d10g4k5awd7fu" path="res://objects/w7_spawn_portal/texture/w7_portal.png" id="1_xung5"]
@@ -14,75 +14,27 @@
 script = ExtResource("2_fjxpk")
 creation_nodepack = ExtResource("3_fchmp")
 creation_force_sibling = true
-trans_offset = Vector2(0, 0)
-trans_inheritances = 0
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
 visi_z_index = 1
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 metadata/_custom_type_script = "uid://bm81fg3h4j8sj"
 
 [sub_resource type="Resource" id="Resource_fchmp"]
 script = ExtResource("2_fjxpk")
 creation_nodepack = ExtResource("2_ytpsa")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 0
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 metadata/_custom_type_script = "uid://bm81fg3h4j8sj"
 
 [sub_resource type="Resource" id="Resource_vsrn4"]
 script = ExtResource("2_fjxpk")
 creation_nodepack = ExtResource("3_fjxpk")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 0
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 metadata/_custom_type_script = "uid://bm81fg3h4j8sj"
 
 [sub_resource type="Resource" id="Resource_jmhni"]
 script = ExtResource("2_fjxpk")
 creation_nodepack = ExtResource("5_vsrn4")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 0
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 metadata/_custom_type_script = "uid://bm81fg3h4j8sj"
 
 [sub_resource type="Resource" id="Resource_tbir4"]
 script = ExtResource("2_fjxpk")
 creation_nodepack = ExtResource("4_fchmp")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 0
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 metadata/_custom_type_script = "uid://bm81fg3h4j8sj"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vsrn4"]
@@ -116,17 +68,17 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_10qdx")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 8.0
 }]
 
-[node name="W7Portal" type="Node2D"]
+[node name="W7Portal" type="Node2D" unique_id=1161070749]
 script = ExtResource("1_b7s7m")
 spawn_table = Array[ExtResource("2_fjxpk")]([SubResource("Resource_10qdx"), SubResource("Resource_fchmp"), SubResource("Resource_vsrn4"), SubResource("Resource_jmhni"), SubResource("Resource_tbir4")])
 sounds = ExtResource("8_vsrn4")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1276389134]
 sprite_frames = SubResource("SpriteFrames_fchmp")
 autoplay = "default"
 frame_progress = 0.78012

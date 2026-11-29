@@ -1,4 +1,4 @@
-[gd_scene load_steps=37 format=3 uid="uid://kiw6yxeov3fj"]
+[gd_scene format=3 uid="uid://kiw6yxeov3fj"]
 
 [ext_resource type="Script" uid="uid://cn67joohcklbn" path="res://engine/components/ui/generic/menu_items_controller.gd" id="1_e1b0h"]
 [ext_resource type="Script" uid="uid://cv1lqga2vn25" path="res://stages/main_menu/scripts/tweak_category_sel.gd" id="2_2sf4t"]
@@ -118,12 +118,12 @@ resource_local_to_scene = true
 atlas = ExtResource("5_fjyvq")
 region = Rect2(0, 0, 16, 16)
 
-[node name="Control" type="Control"]
+[node name="Control" type="Control" unique_id=1945206033]
 layout_mode = 3
 anchors_preset = 0
 mouse_filter = 2
 
-[node name="Tweaks" type="VBoxContainer" parent="."]
+[node name="Tweaks" type="VBoxContainer" parent="." unique_id=844146789]
 layout_mode = 0
 offset_left = 168.0
 offset_top = 24.0
@@ -134,19 +134,19 @@ script = ExtResource("1_e1b0h")
 focused = false
 prev_screen_node_path = NodePath("Exit2")
 
-[node name="HSeparator7" type="HSeparator" parent="Tweaks"]
+[node name="HSeparator7" type="HSeparator" parent="Tweaks" unique_id=40085633]
 layout_mode = 2
 theme_override_constants/separation = 3
 theme_override_styles/separator = SubResource("StyleBoxLine_4hroi")
 
-[node name="GameplayButton" type="HBoxContainer" parent="Tweaks"]
+[node name="GameplayButton" type="HBoxContainer" parent="Tweaks" unique_id=1499026079]
 layout_mode = 2
 script = ExtResource("2_2sf4t")
 move_to_path = NodePath("../../Gameplay")
 menu_selector_path = NodePath("../../Selector2")
 show_desc_bool = true
 
-[node name="Label" type="Label" parent="Tweaks/GameplayButton"]
+[node name="Label" type="Label" parent="Tweaks/GameplayButton" unique_id=1337744928]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.792157, 0.792157, 1, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
@@ -160,7 +160,7 @@ theme_override_font_sizes/font_size = 12
 text = "gameplay"
 uppercase = true
 
-[node name="Value" type="Label" parent="Tweaks/GameplayButton"]
+[node name="Value" type="Label" parent="Tweaks/GameplayButton" unique_id=920045811]
 layout_mode = 2
 size_flags_horizontal = 10
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
@@ -174,14 +174,14 @@ theme_override_font_sizes/font_size = 13
 text = "press enter"
 uppercase = true
 
-[node name="AestheticsButton" type="HBoxContainer" parent="Tweaks"]
+[node name="AestheticsButton" type="HBoxContainer" parent="Tweaks" unique_id=1558191837]
 layout_mode = 2
 script = ExtResource("2_2sf4t")
 move_to_path = NodePath("../../Aesthetic")
 menu_selector_path = NodePath("../../Selector3")
 reset_to = 1
 
-[node name="Label" type="Label" parent="Tweaks/AestheticsButton"]
+[node name="Label" type="Label" parent="Tweaks/AestheticsButton" unique_id=295120266]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.792157, 0.792157, 1, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
@@ -195,7 +195,7 @@ theme_override_font_sizes/font_size = 12
 text = "aesthetic"
 uppercase = true
 
-[node name="Value" type="Label" parent="Tweaks/AestheticsButton"]
+[node name="Value" type="Label" parent="Tweaks/AestheticsButton" unique_id=1956380069]
 layout_mode = 2
 size_flags_horizontal = 10
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
@@ -209,7 +209,7 @@ theme_override_font_sizes/font_size = 13
 text = "press enter"
 uppercase = true
 
-[node name="MiscaleneousButton" type="HBoxContainer" parent="Tweaks"]
+[node name="MiscaleneousButton" type="HBoxContainer" parent="Tweaks" unique_id=2016178543]
 layout_mode = 2
 script = ExtResource("2_2sf4t")
 move_to_path = NodePath("../../Presets")
@@ -217,7 +217,7 @@ menu_selector_path = NodePath("../../Selector4")
 reset_to = 2
 show_desc_bool = true
 
-[node name="Label" type="Label" parent="Tweaks/MiscaleneousButton"]
+[node name="Label" type="Label" parent="Tweaks/MiscaleneousButton" unique_id=1805735574]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.792157, 0.792157, 1, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
@@ -231,7 +231,7 @@ theme_override_font_sizes/font_size = 12
 text = "miscellaneous"
 uppercase = true
 
-[node name="Value" type="Label" parent="Tweaks/MiscaleneousButton"]
+[node name="Value" type="Label" parent="Tweaks/MiscaleneousButton" unique_id=1568189643]
 layout_mode = 2
 size_flags_horizontal = 10
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
@@ -245,12 +245,12 @@ theme_override_font_sizes/font_size = 13
 text = "press enter"
 uppercase = true
 
-[node name="HSeparator5" type="HSeparator" parent="Tweaks"]
+[node name="HSeparator5" type="HSeparator" parent="Tweaks" unique_id=1759902238]
 layout_mode = 2
 theme_override_constants/separation = 3
 theme_override_styles/separator = SubResource("StyleBoxLine_4hroi")
 
-[node name="Label" type="Label" parent="Tweaks/HSeparator5"]
+[node name="Label" type="Label" parent="Tweaks/HSeparator5" unique_id=1628091275]
 layout_mode = 0
 offset_top = 2.0
 offset_right = 456.0
@@ -269,16 +269,16 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="HSeparator6" type="HSeparator" parent="Tweaks"]
+[node name="HSeparator6" type="HSeparator" parent="Tweaks" unique_id=138116678]
 layout_mode = 2
 theme_override_constants/separation = 3
 theme_override_styles/separator = SubResource("StyleBoxLine_4hroi")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Tweaks"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Tweaks" unique_id=831742135]
 layout_mode = 2
 script = ExtResource("2_pysyt")
 
-[node name="Label" type="Label" parent="Tweaks/HBoxContainer"]
+[node name="Label" type="Label" parent="Tweaks/HBoxContainer" unique_id=1917180256]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -291,12 +291,12 @@ theme_override_font_sizes/font_size = 12
 text = "character"
 uppercase = true
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Tweaks/HBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Tweaks/HBoxContainer" unique_id=1623919226]
 layout_mode = 2
 size_flags_horizontal = 10
 theme_override_constants/separation = 8
 
-[node name="Value" type="Label" parent="Tweaks/HBoxContainer/HBoxContainer"]
+[node name="Value" type="Label" parent="Tweaks/HBoxContainer/HBoxContainer" unique_id=1707266992]
 layout_mode = 2
 size_flags_horizontal = 10
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
@@ -310,7 +310,7 @@ theme_override_font_sizes/font_size = 13
 text = "mario"
 uppercase = true
 
-[node name="arrow" type="Label" parent="Tweaks/HBoxContainer/HBoxContainer/Value"]
+[node name="arrow" type="Label" parent="Tweaks/HBoxContainer/HBoxContainer/Value" unique_id=208363367]
 layout_mode = 0
 offset_left = -32.0
 offset_right = -7.0
@@ -327,10 +327,10 @@ text = "<--"
 uppercase = true
 script = ExtResource("5_dhfy0")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Tweaks/HBoxContainer/HBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Tweaks/HBoxContainer/HBoxContainer" unique_id=2023746916]
 layout_mode = 2
 
-[node name="arrow" type="Label" parent="Tweaks/HBoxContainer/HBoxContainer/HBoxContainer"]
+[node name="arrow" type="Label" parent="Tweaks/HBoxContainer/HBoxContainer/HBoxContainer" unique_id=279749669]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -345,14 +345,14 @@ uppercase = true
 script = ExtResource("5_dhfy0")
 left_side = false
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="Tweaks"]
+[node name="HBoxContainer2" type="HBoxContainer" parent="Tweaks" unique_id=36918680]
 layout_mode = 2
 script = ExtResource("6_n68nh")
 tweak_description = "set a modern skin for mario or luigi, or make your own character! you can also download custom skins of other players or share yours in our discord server! a guide on how to make your own skins is located there too.
 
 this list is expanded automatically if skins are detected in a skins folder, and applied on exit from this menu."
 
-[node name="Label" type="Label" parent="Tweaks/HBoxContainer2"]
+[node name="Label" type="Label" parent="Tweaks/HBoxContainer2" unique_id=405189270]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -365,12 +365,12 @@ theme_override_font_sizes/font_size = 12
 text = "skin set"
 uppercase = true
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Tweaks/HBoxContainer2"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Tweaks/HBoxContainer2" unique_id=1372353133]
 layout_mode = 2
 size_flags_horizontal = 10
 theme_override_constants/separation = 8
 
-[node name="Value" type="Label" parent="Tweaks/HBoxContainer2/HBoxContainer"]
+[node name="Value" type="Label" parent="Tweaks/HBoxContainer2/HBoxContainer" unique_id=1584732621]
 layout_mode = 2
 size_flags_horizontal = 10
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
@@ -384,7 +384,7 @@ theme_override_font_sizes/font_size = 13
 text = "mario"
 uppercase = true
 
-[node name="arrow" type="Label" parent="Tweaks/HBoxContainer2/HBoxContainer/Value"]
+[node name="arrow" type="Label" parent="Tweaks/HBoxContainer2/HBoxContainer/Value" unique_id=957843007]
 layout_mode = 0
 offset_left = -32.0
 offset_right = -7.0
@@ -401,10 +401,10 @@ text = "<--"
 uppercase = true
 script = ExtResource("5_dhfy0")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Tweaks/HBoxContainer2/HBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Tweaks/HBoxContainer2/HBoxContainer" unique_id=1606751642]
 layout_mode = 2
 
-[node name="arrow" type="Label" parent="Tweaks/HBoxContainer2/HBoxContainer/HBoxContainer"]
+[node name="arrow" type="Label" parent="Tweaks/HBoxContainer2/HBoxContainer/HBoxContainer" unique_id=1920490403]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -419,7 +419,7 @@ uppercase = true
 script = ExtResource("5_dhfy0")
 left_side = false
 
-[node name="HBoxContainer25" type="HBoxContainer" parent="Tweaks"]
+[node name="HBoxContainer25" type="HBoxContainer" parent="Tweaks" unique_id=692100822]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "mouse_in_menus"
@@ -427,7 +427,7 @@ default_value = true
 tweak_description = "you will be able to select and interact with menu controls such as this one using your mouse cursor."
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Tweaks/HBoxContainer25"]
+[node name="Label" type="Label" parent="Tweaks/HBoxContainer25" unique_id=504338824]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -440,17 +440,17 @@ theme_override_font_sizes/font_size = 12
 text = "mouse input in menus"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Tweaks/HBoxContainer25"]
+[node name="Toggle" type="TextureRect" parent="Tweaks/HBoxContainer25" unique_id=481128210]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_ugvyo")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Tweaks/HBoxContainer25/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Tweaks/HBoxContainer25/Toggle" unique_id=625302980]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -459,12 +459,12 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="Exit2" type="HBoxContainer" parent="Tweaks"]
+[node name="Exit2" type="HBoxContainer" parent="Tweaks" unique_id=1001493429]
 layout_mode = 2
 size_flags_vertical = 10
 script = ExtResource("5_cvfb0")
 
-[node name="Label" type="Label" parent="Tweaks/Exit2"]
+[node name="Label" type="Label" parent="Tweaks/Exit2" unique_id=1294706292]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.792157, 0.792157, 1, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
@@ -478,8 +478,8 @@ theme_override_font_sizes/font_size = 12
 text = "save and go back"
 uppercase = true
 
-[node name="Gameplay" type="VBoxContainer" parent="."]
-layout_mode = 2
+[node name="Gameplay" type="VBoxContainer" parent="." unique_id=482744579]
+layout_mode = 0
 offset_left = 680.0
 offset_top = 24.0
 offset_right = 1136.0
@@ -489,12 +489,12 @@ script = ExtResource("1_e1b0h")
 focused = false
 prev_screen_node_path = NodePath("Exit")
 
-[node name="HSeparator" type="HSeparator" parent="Gameplay"]
+[node name="HSeparator" type="HSeparator" parent="Gameplay" unique_id=1980142455]
 layout_mode = 2
 theme_override_constants/separation = 3
 theme_override_styles/separator = SubResource("StyleBoxLine_4hroi")
 
-[node name="Label" type="Label" parent="Gameplay/HSeparator"]
+[node name="Label" type="Label" parent="Gameplay/HSeparator" unique_id=205856887]
 layout_mode = 0
 offset_top = 2.0
 offset_right = 456.0
@@ -513,12 +513,12 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="HSeparator4" type="HSeparator" parent="Gameplay"]
+[node name="HSeparator4" type="HSeparator" parent="Gameplay" unique_id=59233901]
 layout_mode = 2
 theme_override_constants/separation = 3
 theme_override_styles/separator = SubResource("StyleBoxLine_4hroi")
 
-[node name="HBoxContainer24" type="HBoxContainer" parent="Gameplay"]
+[node name="HBoxContainer24" type="HBoxContainer" parent="Gameplay" unique_id=1287283700]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "progress_continue"
@@ -528,7 +528,7 @@ tweak_description = "each time you complete a level, a one-time save is made wit
 "
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Gameplay/HBoxContainer24"]
+[node name="Label" type="Label" parent="Gameplay/HBoxContainer24" unique_id=677407812]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -542,17 +542,17 @@ text = "save suspended game on exit
 (aka progress continue)"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Gameplay/HBoxContainer24"]
+[node name="Toggle" type="TextureRect" parent="Gameplay/HBoxContainer24" unique_id=472801225]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_kc7pf")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Gameplay/HBoxContainer24/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Gameplay/HBoxContainer24/Toggle" unique_id=1775963606]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -561,7 +561,7 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="HBoxContainer4" type="HBoxContainer" parent="Gameplay"]
+[node name="HBoxContainer4" type="HBoxContainer" parent="Gameplay" unique_id=1222278526]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "bowser_stomping"
@@ -570,7 +570,7 @@ tweak_description = "mimics the behavior from the original, where the player rec
 disabling this tweak makes stomping on bowser identical to other enemies."
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Gameplay/HBoxContainer4"]
+[node name="Label" type="Label" parent="Gameplay/HBoxContainer4" unique_id=1019266142]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -584,17 +584,17 @@ text = "less bouncy bowser stomping
 (as in the original)"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Gameplay/HBoxContainer4"]
+[node name="Toggle" type="TextureRect" parent="Gameplay/HBoxContainer4" unique_id=851328184]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_cy860")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Gameplay/HBoxContainer4/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Gameplay/HBoxContainer4/Toggle" unique_id=1435710775]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -603,7 +603,7 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="HBoxContainer10" type="HBoxContainer" parent="Gameplay"]
+[node name="HBoxContainer10" type="HBoxContainer" parent="Gameplay" unique_id=352454481]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "checkpoints"
@@ -611,7 +611,7 @@ default_value = true
 tweak_description = "disabling this tweak removes all checkpoints, making the game more challenging."
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Gameplay/HBoxContainer10"]
+[node name="Label" type="Label" parent="Gameplay/HBoxContainer10" unique_id=1197793952]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -624,17 +624,17 @@ theme_override_font_sizes/font_size = 12
 text = "enable checkpoints"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Gameplay/HBoxContainer10"]
+[node name="Toggle" type="TextureRect" parent="Gameplay/HBoxContainer10" unique_id=1175030083]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_2v7r1")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Gameplay/HBoxContainer10/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Gameplay/HBoxContainer10/Toggle" unique_id=1954666316]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -643,7 +643,7 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="HBoxContainer12" type="HBoxContainer" parent="Gameplay"]
+[node name="HBoxContainer12" type="HBoxContainer" parent="Gameplay" unique_id=1432075539]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "stomping_combo"
@@ -652,7 +652,7 @@ tweak_description = "stomping combos were not a thing in the original mario fore
 100 > 200 > 400 > 500 > 800 > 1000 > 2000 > 4000 > 5000 > 8000 > 1up > back to 100."
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Gameplay/HBoxContainer12"]
+[node name="Label" type="Label" parent="Gameplay/HBoxContainer12" unique_id=1187982301]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -665,17 +665,17 @@ theme_override_font_sizes/font_size = 12
 text = "enable stomping combos"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Gameplay/HBoxContainer12"]
+[node name="Toggle" type="TextureRect" parent="Gameplay/HBoxContainer12" unique_id=1501513466]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_nfdnl")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Gameplay/HBoxContainer12/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Gameplay/HBoxContainer12/Toggle" unique_id=603155239]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -684,7 +684,7 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="HBoxContainer14" type="HBoxContainer" parent="Gameplay"]
+[node name="HBoxContainer14" type="HBoxContainer" parent="Gameplay" unique_id=2084827263]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "crouch_jumping"
@@ -695,7 +695,7 @@ if jumped while crouching, you wouldn't be able to accelerate more than the walk
 if disabled, bricks above your head will break automatically while crouching. if enabled, you will have to jump to break bricks or activate bonus blocks."
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Gameplay/HBoxContainer14"]
+[node name="Label" type="Label" parent="Gameplay/HBoxContainer14" unique_id=53266817]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -708,17 +708,17 @@ theme_override_font_sizes/font_size = 12
 text = "enable crouch jumping"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Gameplay/HBoxContainer14"]
+[node name="Toggle" type="TextureRect" parent="Gameplay/HBoxContainer14" unique_id=680257454]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_1xore")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Gameplay/HBoxContainer14/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Gameplay/HBoxContainer14/Toggle" unique_id=315329754]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -727,7 +727,7 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="HBoxContainer6" type="HBoxContainer" parent="Gameplay"]
+[node name="HBoxContainer6" type="HBoxContainer" parent="Gameplay" unique_id=1782802286]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "better_springboards"
@@ -736,7 +736,7 @@ tweak_description = "while disabled, springboards require the user to press the 
 enabling this tweak makes the player always jump at the maximum height as long as you hold the jump button, making springboards a little easier to control."
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Gameplay/HBoxContainer6"]
+[node name="Label" type="Label" parent="Gameplay/HBoxContainer6" unique_id=782851292]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -749,17 +749,17 @@ theme_override_font_sizes/font_size = 12
 text = "easier springboards (no timing required)"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Gameplay/HBoxContainer6"]
+[node name="Toggle" type="TextureRect" parent="Gameplay/HBoxContainer6" unique_id=105708676]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_jklo4")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Gameplay/HBoxContainer6/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Gameplay/HBoxContainer6/Toggle" unique_id=1042922295]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -768,14 +768,14 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="Exit" type="HBoxContainer" parent="Gameplay"]
+[node name="Exit" type="HBoxContainer" parent="Gameplay" unique_id=1560979687]
 layout_mode = 2
 size_flags_vertical = 10
 script = ExtResource("2_2sf4t")
 move_to_path = NodePath("../../Tweaks")
 menu_selector_path = NodePath("../../Selector")
 
-[node name="Label" type="Label" parent="Gameplay/Exit"]
+[node name="Label" type="Label" parent="Gameplay/Exit" unique_id=1689219475]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.792157, 0.792157, 1, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
@@ -789,8 +789,8 @@ theme_override_font_sizes/font_size = 12
 text = "go back"
 uppercase = true
 
-[node name="Aesthetic" type="VBoxContainer" parent="."]
-layout_mode = 2
+[node name="Aesthetic" type="VBoxContainer" parent="." unique_id=147276807]
+layout_mode = 0
 offset_left = 1176.0
 offset_top = 24.0
 offset_right = 1632.0
@@ -800,12 +800,12 @@ script = ExtResource("1_e1b0h")
 focused = false
 prev_screen_node_path = NodePath("Exit")
 
-[node name="HSeparator2" type="HSeparator" parent="Aesthetic"]
+[node name="HSeparator2" type="HSeparator" parent="Aesthetic" unique_id=97666086]
 layout_mode = 2
 theme_override_constants/separation = 3
 theme_override_styles/separator = SubResource("StyleBoxLine_4hroi")
 
-[node name="Label" type="Label" parent="Aesthetic/HSeparator2"]
+[node name="Label" type="Label" parent="Aesthetic/HSeparator2" unique_id=1616921697]
 layout_mode = 0
 offset_top = 2.0
 offset_right = 456.0
@@ -824,18 +824,18 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="HSeparator3" type="HSeparator" parent="Aesthetic"]
+[node name="HSeparator3" type="HSeparator" parent="Aesthetic" unique_id=771812672]
 layout_mode = 2
 theme_override_constants/separation = 3
 theme_override_styles/separator = SubResource("StyleBoxLine_4hroi")
 
-[node name="HBoxContainer27" type="HBoxContainer" parent="Aesthetic"]
+[node name="HBoxContainer27" type="HBoxContainer" parent="Aesthetic" unique_id=436632681]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "replace_circle_transitions_with_fades"
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Aesthetic/HBoxContainer27"]
+[node name="Label" type="Label" parent="Aesthetic/HBoxContainer27" unique_id=1120501239]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -849,17 +849,17 @@ text = "replace circle transitions with fades
 (from 5.0+)"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer27"]
+[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer27" unique_id=359107583]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_yh062")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer27/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer27/Toggle" unique_id=953172031]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -868,7 +868,7 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="HBoxContainer22" type="HBoxContainer" parent="Aesthetic"]
+[node name="HBoxContainer22" type="HBoxContainer" parent="Aesthetic" unique_id=2070639483]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "enable_smooth_cam_transitions"
@@ -876,7 +876,7 @@ default_value = true
 tweak_description = "smoothes out camera movement between certain areas, such as save game room."
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Aesthetic/HBoxContainer22"]
+[node name="Label" type="Label" parent="Aesthetic/HBoxContainer22" unique_id=1992911246]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -889,17 +889,17 @@ theme_override_font_sizes/font_size = 12
 text = "smooth camera transitions between areas"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer22"]
+[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer22" unique_id=1860034377]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_kmm66")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer22/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer22/Toggle" unique_id=602674645]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -908,7 +908,7 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="HBoxContainer23" type="HBoxContainer" parent="Aesthetic"]
+[node name="HBoxContainer23" type="HBoxContainer" parent="Aesthetic" unique_id=622742733]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "enable_blur_transitions"
@@ -916,7 +916,7 @@ default_value = true
 tweak_description = "adds a blur transition each time the player warps into a new area. disable this to make the new area load immediately."
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Aesthetic/HBoxContainer23"]
+[node name="Label" type="Label" parent="Aesthetic/HBoxContainer23" unique_id=123891083]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -929,17 +929,17 @@ theme_override_font_sizes/font_size = 12
 text = "blur transitions between pipe warp areas"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer23"]
+[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer23" unique_id=365050227]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_fgqfo")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer23/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer23/Toggle" unique_id=564048090]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -948,14 +948,14 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="HBoxContainer16" type="HBoxContainer" parent="Aesthetic"]
+[node name="HBoxContainer16" type="HBoxContainer" parent="Aesthetic" unique_id=40173283]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "pause_on_suit_change"
 tweak_description = "each time the player receives a damage or dies, the world around them halts for a second, giving more time for the user to react."
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Aesthetic/HBoxContainer16"]
+[node name="Label" type="Label" parent="Aesthetic/HBoxContainer16" unique_id=1673743302]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -968,17 +968,17 @@ theme_override_font_sizes/font_size = 12
 text = "pause on player suit change"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer16"]
+[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer16" unique_id=156319475]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_y0a7p")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer16/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer16/Toggle" unique_id=184390821]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -987,7 +987,7 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="HBoxContainer17" type="HBoxContainer" parent="Aesthetic"]
+[node name="HBoxContainer17" type="HBoxContainer" parent="Aesthetic" unique_id=847453538]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "player_skid_animation"
@@ -996,7 +996,7 @@ tweak_description = "enables the skidding animation and particles, similar to so
 note: this does not affect gameplay in any way!"
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Aesthetic/HBoxContainer17"]
+[node name="Label" type="Label" parent="Aesthetic/HBoxContainer17" unique_id=1861921336]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -1009,17 +1009,17 @@ theme_override_font_sizes/font_size = 12
 text = "enable player skidding effects"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer17"]
+[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer17" unique_id=1168635067]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_tt5wk")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer17/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer17/Toggle" unique_id=669388701]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -1028,14 +1028,14 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="HBoxContainer26" type="HBoxContainer" parent="Aesthetic"]
+[node name="HBoxContainer26" type="HBoxContainer" parent="Aesthetic" unique_id=1109915664]
 layout_mode = 2
 script = ExtResource("12_w1vvf")
 tweak_name = "custom_mouse_cursor"
 tweak_description = "sets a custom mouse cursor image."
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Aesthetic/HBoxContainer26"]
+[node name="Label" type="Label" parent="Aesthetic/HBoxContainer26" unique_id=1245167192]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -1048,17 +1048,17 @@ theme_override_font_sizes/font_size = 12
 text = "custom mouse cursor"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer26"]
+[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer26" unique_id=1536949517]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_84j8u")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer26/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer26/Toggle" unique_id=959024945]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -1067,7 +1067,7 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="HBoxContainer18" type="HBoxContainer" parent="Aesthetic"]
+[node name="HBoxContainer18" type="HBoxContainer" parent="Aesthetic" unique_id=1400088402]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "disable_danmaku_scoring"
@@ -1077,7 +1077,7 @@ tweak_description = "during certain battles in the game, score pop-up effects ma
 note: this does not affect gameplay in any way!"
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Aesthetic/HBoxContainer18"]
+[node name="Label" type="Label" parent="Aesthetic/HBoxContainer18" unique_id=1938648322]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -1090,17 +1090,17 @@ theme_override_font_sizes/font_size = 12
 text = "disable score pop-ups during certain battles"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer18"]
+[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer18" unique_id=851594487]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_yorwq")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer18/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer18/Toggle" unique_id=1400014456]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -1109,14 +1109,14 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="Exit" type="HBoxContainer" parent="Aesthetic"]
+[node name="Exit" type="HBoxContainer" parent="Aesthetic" unique_id=481924604]
 layout_mode = 2
 size_flags_vertical = 10
 script = ExtResource("2_2sf4t")
 move_to_path = NodePath("../../Tweaks")
 menu_selector_path = NodePath("../../Selector")
 
-[node name="Label" type="Label" parent="Aesthetic/Exit"]
+[node name="Label" type="Label" parent="Aesthetic/Exit" unique_id=353766406]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.792157, 0.792157, 1, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
@@ -1130,8 +1130,8 @@ theme_override_font_sizes/font_size = 12
 text = "go back"
 uppercase = true
 
-[node name="Presets" type="VBoxContainer" parent="."]
-layout_mode = 2
+[node name="Presets" type="VBoxContainer" parent="." unique_id=1611677798]
+layout_mode = 0
 offset_left = 1672.0
 offset_top = 24.0
 offset_right = 2128.0
@@ -1141,12 +1141,12 @@ script = ExtResource("1_e1b0h")
 focused = false
 prev_screen_node_path = NodePath("Exit")
 
-[node name="HSeparator2" type="HSeparator" parent="Presets"]
+[node name="HSeparator2" type="HSeparator" parent="Presets" unique_id=1429996956]
 layout_mode = 2
 theme_override_constants/separation = 3
 theme_override_styles/separator = SubResource("StyleBoxLine_4hroi")
 
-[node name="Label" type="Label" parent="Presets/HSeparator2"]
+[node name="Label" type="Label" parent="Presets/HSeparator2" unique_id=950624111]
 layout_mode = 0
 offset_top = 2.0
 offset_right = 456.0
@@ -1165,12 +1165,12 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="HSeparator3" type="HSeparator" parent="Presets"]
+[node name="HSeparator3" type="HSeparator" parent="Presets" unique_id=1285384780]
 layout_mode = 2
 theme_override_constants/separation = 3
 theme_override_styles/separator = SubResource("StyleBoxLine_4hroi")
 
-[node name="HBoxContainer20" type="HBoxContainer" parent="Presets"]
+[node name="HBoxContainer20" type="HBoxContainer" parent="Presets" unique_id=648754834]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "load_save_from_world_start"
@@ -1179,7 +1179,7 @@ tweak_description = "copies the behavior over from the original game, where save
 notice: enabling this tweak will not reset your save pipe until you enter it."
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Presets/HBoxContainer20"]
+[node name="Label" type="Label" parent="Presets/HBoxContainer20" unique_id=1170495509]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -1192,17 +1192,17 @@ theme_override_font_sizes/font_size = 12
 text = "save pipe: always first level of the world"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Presets/HBoxContainer20"]
+[node name="Toggle" type="TextureRect" parent="Presets/HBoxContainer20" unique_id=456637600]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_qkbaa")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Presets/HBoxContainer20/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Presets/HBoxContainer20/Toggle" unique_id=1237191607]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -1211,14 +1211,14 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="HBoxContainer16" type="HBoxContainer" parent="Presets"]
+[node name="HBoxContainer16" type="HBoxContainer" parent="Presets" unique_id=953369828]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "f3_keybind"
 tweak_description = "enables a quick shortcut to save game room using f3 key."
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Presets/HBoxContainer16"]
+[node name="Label" type="Label" parent="Presets/HBoxContainer16" unique_id=229166437]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -1231,17 +1231,17 @@ theme_override_font_sizes/font_size = 12
 text = "f3 keybind to save game room"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Presets/HBoxContainer16"]
+[node name="Toggle" type="TextureRect" parent="Presets/HBoxContainer16" unique_id=711975213]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_eqk6g")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Presets/HBoxContainer16/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Presets/HBoxContainer16/Toggle" unique_id=1963141759]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -1250,14 +1250,14 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="HBoxContainer17" type="HBoxContainer" parent="Presets"]
+[node name="HBoxContainer17" type="HBoxContainer" parent="Presets" unique_id=2081899662]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "f4_keybind"
 tweak_description = "enables a quick shortcut to main menu using f4 key."
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Presets/HBoxContainer17"]
+[node name="Label" type="Label" parent="Presets/HBoxContainer17" unique_id=1810815502]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -1270,17 +1270,17 @@ theme_override_font_sizes/font_size = 12
 text = "f4 keybind to main menu"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Presets/HBoxContainer17"]
+[node name="Toggle" type="TextureRect" parent="Presets/HBoxContainer17" unique_id=1260642128]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_td6w7")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Presets/HBoxContainer17/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Presets/HBoxContainer17/Toggle" unique_id=1526235243]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -1289,7 +1289,7 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="HBoxContainer21" type="HBoxContainer" parent="Presets"]
+[node name="HBoxContainer21" type="HBoxContainer" parent="Presets" unique_id=1245851042]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "revamp_item_shop"
@@ -1298,7 +1298,7 @@ tweak_description = "if disabled, touching a power-up in save room item shop wil
 if enabled, it also requires the player to press the moving up key in order to buy an item."
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Presets/HBoxContainer21"]
+[node name="Label" type="Label" parent="Presets/HBoxContainer21" unique_id=1589631585]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -1311,17 +1311,17 @@ theme_override_font_sizes/font_size = 12
 text = "require pressing up in item shop"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Presets/HBoxContainer21"]
+[node name="Toggle" type="TextureRect" parent="Presets/HBoxContainer21" unique_id=134105505]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_s7o5r")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Presets/HBoxContainer21/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Presets/HBoxContainer21/Toggle" unique_id=2059960653]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -1330,7 +1330,7 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="HBoxContainer22" type="HBoxContainer" parent="Presets"]
+[node name="HBoxContainer22" type="HBoxContainer" parent="Presets" unique_id=243038690]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "faster_save_deletion"
@@ -1339,7 +1339,7 @@ tweak_description = "if disabled, deleting saves in the save game room takes 3 s
 if enabled, the time is reduced to 0.6 seconds (0.5s in 1.2x game speed)."
 selected_sound = ExtResource("3_ltw82")
 
-[node name="Label" type="Label" parent="Presets/HBoxContainer22"]
+[node name="Label" type="Label" parent="Presets/HBoxContainer22" unique_id=1356666330]
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
 theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
@@ -1352,17 +1352,17 @@ theme_override_font_sizes/font_size = 12
 text = "Faster Save Deletion"
 uppercase = true
 
-[node name="Toggle" type="TextureRect" parent="Presets/HBoxContainer22"]
+[node name="Toggle" type="TextureRect" parent="Presets/HBoxContainer22" unique_id=1505396326]
 layout_mode = 2
 size_flags_horizontal = 10
 size_flags_vertical = 4
 texture = SubResource("AtlasTexture_p2vnn")
 stretch_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="Presets/HBoxContainer22/Toggle"]
+[node name="TextureRect2" type="TextureRect" parent="Presets/HBoxContainer22/Toggle" unique_id=597024113]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
-layout_mode = 2
+layout_mode = 0
 offset_left = 3.0
 offset_top = 3.0
 offset_right = 19.0
@@ -1371,14 +1371,14 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
-[node name="Exit" type="HBoxContainer" parent="Presets"]
+[node name="Exit" type="HBoxContainer" parent="Presets" unique_id=687453655]
 layout_mode = 2
 size_flags_vertical = 10
 script = ExtResource("2_2sf4t")
 move_to_path = NodePath("../../Tweaks")
 menu_selector_path = NodePath("../../Selector")
 
-[node name="Label" type="Label" parent="Presets/Exit"]
+[node name="Label" type="Label" parent="Presets/Exit" unique_id=394269562]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.792157, 0.792157, 1, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
@@ -1392,47 +1392,47 @@ theme_override_font_sizes/font_size = 12
 text = "go back"
 uppercase = true
 
-[node name="Selector" type="Node2D" parent="."]
+[node name="Selector" type="Node2D" parent="." unique_id=590015136]
 physics_interpolation_mode = 1
 script = ExtResource("15_lbl8e")
 smooth_speed = 0.4
 position_padding = 20
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Selector"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Selector" unique_id=623118496]
 sprite_frames = ExtResource("16_4e6sj")
 script = ExtResource("17_xjt7h")
 
-[node name="Selector2" type="Node2D" parent="."]
+[node name="Selector2" type="Node2D" parent="." unique_id=1555587969]
 physics_interpolation_mode = 1
 script = ExtResource("15_lbl8e")
 smooth_speed = 0.4
 position_padding = 20
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Selector2"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Selector2" unique_id=522179289]
 sprite_frames = ExtResource("16_4e6sj")
 script = ExtResource("17_xjt7h")
 
-[node name="Selector3" type="Node2D" parent="."]
+[node name="Selector3" type="Node2D" parent="." unique_id=1407151686]
 physics_interpolation_mode = 1
 script = ExtResource("15_lbl8e")
 smooth_speed = 0.4
 position_padding = 20
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Selector3"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Selector3" unique_id=1251873855]
 sprite_frames = ExtResource("16_4e6sj")
 script = ExtResource("17_xjt7h")
 
-[node name="Selector4" type="Node2D" parent="."]
+[node name="Selector4" type="Node2D" parent="." unique_id=814067428]
 physics_interpolation_mode = 1
 script = ExtResource("15_lbl8e")
 smooth_speed = 0.4
 position_padding = 20
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Selector4"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Selector4" unique_id=1417360996]
 sprite_frames = ExtResource("16_4e6sj")
 script = ExtResource("17_xjt7h")
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1402204891]
 physics_interpolation_mode = 1
 process_callback = 0
 limit_left = 0

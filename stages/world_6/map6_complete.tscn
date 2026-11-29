@@ -1,4 +1,4 @@
-[gd_scene load_steps=41 format=3 uid="uid://ct4ik4dplw4p7"]
+[gd_scene format=3 uid="uid://ct4ik4dplw4p7"]
 
 [ext_resource type="Script" uid="uid://cgmeyo2w81dhx" path="res://engine/scenes/map/scripts/map-complete.gd" id="1_didx8"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_6e720"]
@@ -132,7 +132,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_lhowb")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 25.0
 }]
@@ -171,9 +171,9 @@ fractal_weighted_strength = 0.47
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_abww3"]
 width = 640
 height = 480
+noise = SubResource("FastNoiseLite_0j31p")
 seamless = true
 seamless_blend_skirt = 0.25
-noise = SubResource("FastNoiseLite_0j31p")
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_jfqam"]
 shader = ExtResource("15_wf14p")
@@ -185,15 +185,15 @@ shader_parameter/freq = 1.0
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_f6ndl"]
 blend_mode = 3
 
-[node name="Map 6 Complete" type="Node2D"]
+[node name="Map 6 Complete" type="Node2D" unique_id=1273902053]
 script = ExtResource("1_didx8")
 goto_scene = "res://stages/world_7/map7.tscn"
 world_name = "6"
 
-[node name="MusicLoader" parent="." instance=ExtResource("2_6e720")]
+[node name="MusicLoader" parent="." unique_id=1128575518 instance=ExtResource("2_6e720")]
 music = Array[Resource]([ExtResource("3_xv67f")])
 
-[node name="Bg" type="Sprite2D" parent="."]
+[node name="Bg" type="Sprite2D" parent="." unique_id=1242197969]
 texture = ExtResource("4_tcm52")
 centered = false
 region_enabled = true
@@ -201,41 +201,41 @@ region_rect = Rect2(0, 0, 3333, 480)
 region_filter_clip_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="GUI" type="CanvasLayer" parent="."]
+[node name="GUI" type="CanvasLayer" parent="." unique_id=996615219]
 
-[node name="MarioIcon" type="Sprite2D" parent="GUI"]
+[node name="MarioIcon" type="Sprite2D" parent="GUI" unique_id=731872361]
 position = Vector2(581, 436)
 texture = ExtResource("5_4l4s5")
 script = ExtResource("6_otkry")
 metadata/_edit_lock_ = true
 
-[node name="WorldText" type="Sprite2D" parent="GUI"]
+[node name="WorldText" type="Sprite2D" parent="GUI" unique_id=981493814]
 position = Vector2(320, -64)
 texture = ExtResource("7_xv67f")
 script = ExtResource("8_8sp7h")
 
-[node name="BounceMarker" type="Marker2D" parent="GUI/WorldText"]
+[node name="BounceMarker" type="Marker2D" parent="GUI/WorldText" unique_id=600084973]
 position = Vector2(0, 146)
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="GUI/WorldText"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="GUI/WorldText" unique_id=1269758813]
 position = Vector2(0, 44)
 sprite_frames = SubResource("SpriteFrames_ypd1c")
 autoplay = "default"
 
-[node name="MusicOverlay" parent="." instance=ExtResource("10_xv67f")]
+[node name="MusicOverlay" parent="." unique_id=67099063 instance=ExtResource("10_xv67f")]
 text = Array[String](["wotw - intro number 102"])
 
-[node name="Pw65" type="Sprite2D" parent="."]
+[node name="Pw65" type="Sprite2D" parent="." unique_id=80337370]
 position = Vector2(256, 240)
 texture = ExtResource("11_hl2ai")
 metadata/_edit_group_ = true
 
-[node name="CanvasGroup2" type="CanvasGroup" parent="Pw65"]
+[node name="CanvasGroup2" type="CanvasGroup" parent="Pw65" unique_id=1717478556]
 position = Vector2(-1296, -240)
 fit_margin = 0.0
 clear_margin = 0.0
 
-[node name="GPUParticles2D" type="GPUParticles2D" parent="Pw65/CanvasGroup2"]
+[node name="GPUParticles2D" type="GPUParticles2D" parent="Pw65/CanvasGroup2" unique_id=1116970400]
 position = Vector2(1328, 256)
 amount = 50
 texture = ExtResource("12_41pg7")
@@ -243,13 +243,13 @@ lifetime = 10.0
 visibility_rect = Rect2(-488, -100, 976, 200)
 process_material = ExtResource("13_omu4d")
 
-[node name="Lava Particles" parent="Pw65/CanvasGroup2" instance=ExtResource("14_vy4qt")]
+[node name="Lava Particles" parent="Pw65/CanvasGroup2" unique_id=1590809161 instance=ExtResource("14_vy4qt")]
 position = Vector2(960, 142)
 amount = 50
 visibility_rect = Rect2(0, 0, 672, 200)
 process_material = SubResource("ParticleProcessMaterial_l2o1k")
 
-[node name="ColorRect" type="ColorRect" parent="Pw65/CanvasGroup2"]
+[node name="ColorRect" type="ColorRect" parent="Pw65/CanvasGroup2" unique_id=1856705730]
 material = SubResource("ShaderMaterial_jfqam")
 offset_left = 896.0
 offset_top = 94.0
@@ -257,7 +257,7 @@ offset_right = 1696.0
 offset_bottom = 398.0
 color = Color(0, 0, 0, 1)
 
-[node name="Mask-shape2" type="Sprite2D" parent="Pw65/CanvasGroup2"]
+[node name="Mask-shape2" type="Sprite2D" parent="Pw65/CanvasGroup2" unique_id=238755880]
 material = SubResource("CanvasItemMaterial_f6ndl")
 position = Vector2(1287.53, 246)
 scale = Vector2(0.937781, 0.76)

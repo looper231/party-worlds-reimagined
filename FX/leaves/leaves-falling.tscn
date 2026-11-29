@@ -1,6 +1,6 @@
-[gd_scene load_steps=12 format=3 uid="uid://et2504ye38n4"]
+[gd_scene format=3 uid="uid://et2504ye38n4"]
 
-[ext_resource type="Texture2D" uid="uid://41xfekiyt65a" path="res://FX/leaves/cherry1.png" id="1_6j266"]
+[ext_resource type="Texture2D" uid="uid://41xfekiyt65a" path="res://gfx/bg-elements/leaves/cherry1.png" id="1_6j266"]
 [ext_resource type="Script" uid="uid://dqc1v5upj35of" path="res://FX/viewport-attach.gd" id="2_trrvr"]
 
 [sub_resource type="Curve" id="Curve_c233m"]
@@ -55,14 +55,14 @@ collision_friction = 1.0
 collision_bounce = 0.0
 collision_use_scale = true
 
-[node name="Leaves-falling" type="GPUParticles2D"]
+[node name="Leaves-falling" type="GPUParticles2D" unique_id=737901488]
 z_index = 3
 amount = 45
-process_material = SubResource("ParticleProcessMaterial_g3vwe")
 texture = ExtResource("1_6j266")
 lifetime = 10.0
 preprocess = 2.0
 fixed_fps = 60
 collision_base_size = 0.17
 visibility_rect = Rect2(0, 0, 13000, 480)
+process_material = SubResource("ParticleProcessMaterial_g3vwe")
 script = ExtResource("2_trrvr")

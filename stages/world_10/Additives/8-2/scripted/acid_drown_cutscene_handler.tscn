@@ -1,4 +1,4 @@
-[gd_scene load_steps=18 format=3 uid="uid://tr1mssotvpux"]
+[gd_scene format=3 uid="uid://tr1mssotvpux"]
 
 [ext_resource type="PackedScene" uid="uid://v1d7jaq72wuu" path="res://stages/world_10/Additives/8-2/scripted/gate_pair.tscn" id="1_k2yxm"]
 [ext_resource type="Script" uid="uid://cgicycx2fq6c3" path="res://stages/world_10/Additives/8-2/scripted/acid_drown_cutscene_handler.gd" id="1_r4xyt"]
@@ -20,75 +20,75 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kxpq7"]
 size = Vector2(136, 72)
 
-[node name="AcidDrownCutsceneHandler" type="Node2D"]
+[node name="AcidDrownCutsceneHandler" type="Node2D" unique_id=826405279]
 script = ExtResource("1_r4xyt")
 acid_rise_distance = 352.0
 acid_rise_time = 1.0
 sound_effect = ExtResource("2_xmv6f")
 trigger_sound_effect = ExtResource("2_al2td")
 
-[node name="GatePair" parent="." instance=ExtResource("1_k2yxm")]
+[node name="GatePair" parent="." unique_id=1279832610 instance=ExtResource("1_k2yxm")]
 position = Vector2(64, 160)
 is_part_of_a_cutscene = true
 
-[node name="AcidCutscene" parent="." instance=ExtResource("3_s0qxy")]
+[node name="AcidCutscene" parent="." unique_id=1153084447 instance=ExtResource("3_s0qxy")]
 offset_left = 192.0
 offset_top = 416.0
 offset_right = 832.0
 offset_bottom = 896.0
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=465776307]
 
-[node name="IdiotPoint1" type="Node2D" parent="."]
+[node name="IdiotPoint1" type="Node2D" parent="." unique_id=374998865]
 position = Vector2(272, 224)
 
-[node name="IdiotPoint2" type="Node2D" parent="."]
+[node name="IdiotPoint2" type="Node2D" parent="." unique_id=1840314177]
 position = Vector2(464, 240)
 
-[node name="IdiotPoint3" type="Node2D" parent="."]
+[node name="IdiotPoint3" type="Node2D" parent="." unique_id=864690033]
 position = Vector2(656, 272)
 
-[node name="AcidKoopaParatroopaGreen" parent="." instance=ExtResource("7_usmdb")]
+[node name="AcidKoopaParatroopaGreen" parent="." unique_id=1878395250 instance=ExtResource("7_usmdb")]
 position = Vector2(-24, 1288)
 script = ExtResource("7_06af7")
 
-[node name="AcidSpinyRed" parent="." instance=ExtResource("7_7fbay")]
+[node name="AcidSpinyRed" parent="." unique_id=745399856 instance=ExtResource("7_7fbay")]
 position = Vector2(8, 1288)
 script = ExtResource("9_k7kx3")
 
-[node name="AcidKoopaRed" parent="." instance=ExtResource("8_06af7")]
+[node name="AcidKoopaRed" parent="." unique_id=2028738523 instance=ExtResource("8_06af7")]
 position = Vector2(48, 1288)
 script = ExtResource("10_kxpq7")
 
-[node name="StaticBody2D" type="StaticBody2D" parent="."]
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2028013640]
 position = Vector2(0, 1200)
 collision_layer = 112
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=2092815004]
 position = Vector2(8, 144)
 shape = SubResource("RectangleShape2D_kxpq7")
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=2126236276]
 position = Vector2(-112, 76)
 shape = SubResource("RectangleShape2D_kxpq7")
 
-[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D"]
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=78567784]
 position = Vector2(136, 80)
 shape = SubResource("RectangleShape2D_kxpq7")
 
-[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D"]
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D" unique_id=1042438653]
 position = Vector2(8, 8)
 shape = SubResource("RectangleShape2D_kxpq7")
 
-[node name="KoopaParatroopaGreen" parent="." instance=ExtResource("12_4w8dx")]
+[node name="KoopaParatroopaGreen" parent="." unique_id=1489621848 instance=ExtResource("12_4w8dx")]
 position = Vector2(272, 224)
 script = ExtResource("13_sr66b")
 
-[node name="KoopaRed" parent="." instance=ExtResource("13_ua3qt")]
+[node name="KoopaRed" parent="." unique_id=1663642692 instance=ExtResource("13_ua3qt")]
 position = Vector2(464, 240)
 script = ExtResource("15_ogdia")
 
-[node name="SpinyRed" parent="." instance=ExtResource("14_eox6e")]
+[node name="SpinyRed" parent="." unique_id=2034146335 instance=ExtResource("14_eox6e")]
 position = Vector2(656, 272)
 script = ExtResource("15_ogdia")
 

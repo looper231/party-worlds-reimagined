@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://b32bn4s8rs5ng"]
+[gd_scene format=3 uid="uid://b32bn4s8rs5ng"]
 
 [ext_resource type="Texture2D" uid="uid://b4470k0efdrmb" path="res://gfx/world6/6-2/neons/fire_snake.png" id="1_cdcjl"]
 
@@ -19,11 +19,11 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_a0dkk")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 4.0
 }]
 
-[node name="1Up" type="AnimatedSprite2D"]
+[node name="1Up" type="AnimatedSprite2D" unique_id=1800299323]
 sprite_frames = SubResource("SpriteFrames_pqbmr")
 autoplay = "default"

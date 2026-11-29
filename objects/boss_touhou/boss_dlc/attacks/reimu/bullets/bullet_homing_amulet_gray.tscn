@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://cwcw36t2x0k26"]
+[gd_scene format=3 uid="uid://cwcw36t2x0k26"]
 
 [ext_resource type="PackedScene" uid="uid://bck46pm8sso1g" path="res://objects/boss_touhou/common/bullet_base.tscn" id="1_dcj0g"]
 [ext_resource type="Script" uid="uid://b4jx1j7qmuwh4" path="res://objects/boss_touhou/boss_dlc/attacks/reimu/bullets/bullet_homing.gd" id="2_dcj0g"]
@@ -6,7 +6,7 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_thdoy"]
 radius = 2.0
 
-[node name="BulletAmuletGray" instance=ExtResource("1_dcj0g")]
+[node name="BulletAmuletGray" unique_id=927944574 instance=ExtResource("1_dcj0g")]
 script = ExtResource("2_dcj0g")
 homing_times = 1
 homing_interval = 2.0
@@ -33,5 +33,5 @@ scale = Vector2(1, 1)
 position = Vector2(-1.49012e-07, 0)
 scale = Vector2(1.1, 1)
 
-[node name="HomingTimer" type="Timer" parent="." index="3"]
+[node name="HomingTimer" type="Timer" parent="." index="3" unique_id=1281867341]
 one_shot = true

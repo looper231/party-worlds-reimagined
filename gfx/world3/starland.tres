@@ -1,4 +1,4 @@
-[gd_resource type="AnimatedTexture" load_steps=7 format=3 uid="uid://g1q7t4m65csi"]
+[gd_resource type="AnimatedTexture" format=3 uid="uid://g1q7t4m65csi"]
 
 [sub_resource type="Gradient" id="Gradient_kvylg"]
 offsets = PackedFloat32Array(0.1, 0.5, 1)

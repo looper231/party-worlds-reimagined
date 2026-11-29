@@ -1,4 +1,4 @@
-[gd_scene load_steps=18 format=3 uid="uid://5hrgihonj66u"]
+[gd_scene format=3 uid="uid://5hrgihonj66u"]
 
 [ext_resource type="Script" uid="uid://ummucqwii448" path="res://objects/w8_friendly_cloud/components/falling_fire_flower.gd" id="1_an67y"]
 [ext_resource type="PackedScene" uid="uid://t00btcl5ov0y" path="res://objects/w8_friendly_cloud/components/fire_flower.tscn" id="2_t3ysl"]
@@ -10,16 +10,6 @@
 [sub_resource type="Resource" id="Resource_t3ysl"]
 script = ExtResource("3_mjiuj")
 creation_nodepack = ExtResource("2_t3ysl")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 0
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 metadata/_custom_type_script = "uid://bm81fg3h4j8sj"
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8k5kp"]
@@ -59,7 +49,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_8fwtq")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 15.0
 }]
@@ -79,7 +69,7 @@ metadata/_snap_enabled = true
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j3cd5"]
 size = Vector2(32, 31)
 
-[node name="FallingFireFlower" type="CharacterBody2D"]
+[node name="FallingFireFlower" type="CharacterBody2D" unique_id=470352796]
 collision_layer = 2
 collision_mask = 256
 floor_constant_speed = true
@@ -93,49 +83,48 @@ appear_speed = 0.0
 appear_visible = 0.0
 appear_collectable = 0.0
 sprite = NodePath("Sprite")
-gravity_dir = Vector2(0, 4)
 gravity_scale = 0.2
 max_falling_speed = 500.0
 metadata/_edit_pinned_properties_ = [&"max_falling_speed", &"gravity_scale"]
 
-[node name="Collision" type="CollisionShape2D" parent="."]
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=1233063611]
 position = Vector2(0, 0.5)
 shape = SubResource("RectangleShape2D_8k5kp")
 debug_color = Color(0, 0.6, 0.701961, 0.419608)
 
-[node name="Body" type="Area2D" parent="."]
+[node name="Body" type="Area2D" parent="." unique_id=1278776167]
 visible = false
 collision_layer = 4
 
-[node name="Collision" type="CollisionShape2D" parent="Body"]
+[node name="Collision" type="CollisionShape2D" parent="Body" unique_id=2012508859]
 visible = false
 shape = SubResource("RectangleShape2D_17lvf")
 debug_color = Color(0, 0.643137, 0.309804, 0.419608)
 
-[node name="Sprite" type="AnimatedSprite2D" parent="."]
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1033758786]
 position = Vector2(-1, 0)
 sprite_frames = SubResource("SpriteFrames_q2l5l")
 autoplay = "default"
 
-[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=231540691]
 self_modulate = Color(1, 1, 1, 0.0196078)
 rect = Rect2(-128, -128, 256, 256)
 script = ExtResource("11_5f7wr")
 metadata/_edit_lock_ = true
 
-[node name="PointLight2D" type="PointLight2D" parent="."]
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=225175651]
 blend_mode = 2
 range_layer_min = -100
 texture = SubResource("GradientTexture2D_5a82b")
 script = ExtResource("6_t3ysl")
 duration = 0.3
 
-[node name="SolidChecker" type="Area2D" parent="."]
+[node name="SolidChecker" type="Area2D" parent="." unique_id=638698930]
 visible = false
 collision_layer = 32
 collision_mask = 32
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidChecker"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidChecker" unique_id=1343463885]
 shape = SubResource("RectangleShape2D_j3cd5")
 
 [connection signal="collided_wall" from="." to="." method="turn_x"]

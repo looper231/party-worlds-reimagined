@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://cqwqjckeyyhsf"]
+[gd_scene format=3 uid="uid://cqwqjckeyyhsf"]
 
 [ext_resource type="Texture2D" uid="uid://txkq44xcce4x" path="res://gfx/world6/6-2/neons/rexx.png" id="1_y1jju"]
 
@@ -19,11 +19,11 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_lsbbh")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 4.0
 }]
 
-[node name="1Up" type="AnimatedSprite2D"]
+[node name="1Up" type="AnimatedSprite2D" unique_id=1710968212]
 sprite_frames = SubResource("SpriteFrames_jnfd8")
 autoplay = "default"

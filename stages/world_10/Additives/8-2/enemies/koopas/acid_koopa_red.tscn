@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=3 uid="uid://5pxcqsxhh68s"]
+[gd_scene format=3 uid="uid://5pxcqsxhh68s"]
 
 [ext_resource type="PackedScene" uid="uid://b24hnsctae1a0" path="res://engine/objects/enemies/koopas/koopa_red.tscn" id="1_3rx07"]
 [ext_resource type="PackedScene" uid="uid://oe7i3cief0g" path="res://engine/objects/enemies/_dead/enemy_killed.tscn" id="2_iuily"]
@@ -11,30 +11,13 @@
 [sub_resource type="Resource" id="Resource_2pjsd"]
 script = ExtResource("4_q4wud")
 creation_nodepack = ExtResource("2_q4wud")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_4ci7v"]
+[sub_resource type="Resource" id="Resource_hfs3v"]
 resource_local_to_scene = true
 script = ExtResource("4_q4wud")
 creation_nodepack = ExtResource("2_iuily")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
 custom_vars = {
 "death": NodePath("../../Sprite/Dead"),
 "death_speed": Vector2(0, -250)
@@ -58,7 +41,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_q4wud")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -73,19 +56,19 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_4ci7v")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
 
-[node name="AcidKoopaRed" instance=ExtResource("1_3rx07")]
+[node name="AcidKoopaRed" unique_id=729995968 instance=ExtResource("1_3rx07")]
 
-[node name="EnemyAttacked" parent="Body" index="1"]
+[node name="EnemyAttacked" parent="Body" parent_id_path=PackedInt32Array(624006947) index="1" unique_id=107757371]
 stomping_creation = SubResource("Resource_2pjsd")
-killing_creation = SubResource("Resource_4ci7v")
+killing_creation = SubResource("Resource_hfs3v")
 
-[node name="Sprite" parent="." index="3"]
+[node name="Sprite" parent="." index="3" unique_id=611997468]
 sprite_frames = SubResource("SpriteFrames_4ci7v")
 
-[node name="Dead" parent="Sprite" index="0"]
+[node name="Dead" parent="Sprite" index="0" unique_id=49069282]
 sprite_frames = SubResource("SpriteFrames_2pjsd")

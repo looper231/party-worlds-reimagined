@@ -1,4 +1,4 @@
-[gd_resource type="ParticleProcessMaterial" load_steps=10 format=3 uid="uid://c1nmysma0hu3o"]
+[gd_resource type="ParticleProcessMaterial" format=3 uid="uid://c1nmysma0hu3o"]
 
 [sub_resource type="Curve" id="Curve_ngaf4"]
 _limits = [-5.0, 5.0, 0.0, 1.0]

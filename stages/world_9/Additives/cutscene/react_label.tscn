@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://bqh4bihm4smh1"]
+[gd_scene format=3 uid="uid://bqh4bihm4smh1"]
 
 [ext_resource type="FontFile" uid="uid://dod5x6pna7fub" path="res://engine/fonts/comix_heavy.ttf" id="1_nufte"]
 [ext_resource type="Script" uid="uid://gxwrq3tdcpla" path="res://stages/world_9/Additives/cutscene/react_label.gd" id="2_f1jkn"]
 
-[node name="ReactLabel" type="Label"]
+[node name="ReactLabel" type="Label" unique_id=936921015]
 offset_left = -16.0
 offset_top = -24.0
 offset_right = 24.0

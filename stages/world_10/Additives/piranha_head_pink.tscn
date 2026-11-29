@@ -1,4 +1,4 @@
-[gd_scene load_steps=23 format=3 uid="uid://bj8sgjq3mwkdx"]
+[gd_scene format=3 uid="uid://bj8sgjq3mwkdx"]
 
 [ext_resource type="Script" uid="uid://osg4agqk1rtv" path="res://stages/world_10/Additives/piranha_head_pink.gd" id="1_dh2lc"]
 [ext_resource type="Texture2D" uid="uid://cn66b21sja8vk" path="res://engine/objects/enemies/piranha_plants/textures/head_pink.png" id="2_anpx6"]
@@ -16,16 +16,8 @@
 [sub_resource type="Resource" id="Resource_67vhw"]
 script = ExtResource("6_67vhw")
 creation_nodepack = ExtResource("2_ogy7u")
-creation_force_sibling = false
 trans_offset = Vector2(0, -16)
 trans_inheritances = 6
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 metadata/_custom_type_script = "uid://bm81fg3h4j8sj"
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3w104"]
@@ -34,15 +26,8 @@ size = Vector2(30, 30)
 [sub_resource type="Resource" id="Resource_l87kq"]
 script = ExtResource("6_67vhw")
 creation_nodepack = ExtResource("4_4ny41")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
 visi_z_index = 1
-visi_z_as_relative = true
-visi_y_sort_enabled = false
 custom_vars = {
 "death": NodePath("../../Sprite"),
 "death_speed": Vector2(0, -250)
@@ -80,7 +65,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_4ny41")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 10.0
 }]
@@ -95,22 +80,22 @@ fill_from = Vector2(0.5, 0.5)
 fill_to = Vector2(0.8, 0.1)
 metadata/_snap_enabled = true
 
-[node name="PiranhaHeadPink" type="Node2D"]
+[node name="PiranhaHeadPink" type="Node2D" unique_id=921455045]
 script = ExtResource("1_dh2lc")
 attack_interval = 0.35
 attack_thrower = SubResource("Resource_67vhw")
 attack_sound = ExtResource("4_67vhw")
 
-[node name="Body" type="Area2D" parent="."]
+[node name="Body" type="Area2D" parent="." unique_id=1636310328]
 collision_layer = 2
 collision_mask = 7
 script = ExtResource("2_gb71d")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Body"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Body" unique_id=1006329663]
 visible = false
 shape = SubResource("RectangleShape2D_3w104")
 
-[node name="EnemyAttacked" type="Node" parent="Body"]
+[node name="EnemyAttacked" type="Node" parent="Body" unique_id=818972685]
 script = ExtResource("3_wml2n")
 stomping_standard = Vector2(0, 0)
 killing_immune = {
@@ -132,20 +117,20 @@ killing_sound_failed = ExtResource("8_5h5kc")
 ice_sprite = NodePath("../../Sprite")
 metadata/_edit_pinned_properties_ = [&"stomping_standard", &"killing_immune", &"killing_creation", &"killing_scores", &"killing_sound_succeeded"]
 
-[node name="Sprite" type="AnimatedSprite2D" parent="."]
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=304639296]
 sprite_frames = SubResource("SpriteFrames_ogy7u")
 autoplay = "default"
 
-[node name="Vision" type="VisibleOnScreenNotifier2D" parent="."]
+[node name="Vision" type="VisibleOnScreenNotifier2D" parent="." unique_id=668452891]
 modulate = Color(1, 1, 1, 0.0196078)
 position = Vector2(1.43051e-06, 1.43051e-06)
 scale = Vector2(1.6, 1.6)
 metadata/_edit_lock_ = true
 
-[node name="Fire" type="Timer" parent="."]
+[node name="Fire" type="Timer" parent="." unique_id=983971795]
 one_shot = true
 
-[node name="PointLight2D" type="PointLight2D" parent="."]
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=634111560]
 position = Vector2(-3.57628e-07, -3.57628e-07)
 scale = Vector2(0.5, 0.5)
 blend_mode = 2

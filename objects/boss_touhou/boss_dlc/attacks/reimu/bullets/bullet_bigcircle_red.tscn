@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://c0ovw8uxhhn5t"]
+[gd_scene format=3 uid="uid://c0ovw8uxhhn5t"]
 
 [ext_resource type="PackedScene" uid="uid://bck46pm8sso1g" path="res://objects/boss_touhou/common/bullet_base.tscn" id="1_boclm"]
 [ext_resource type="Script" uid="uid://dagygr7w7f5o4" path="res://objects/boss_touhou/boss_w9/attacks/bullets/bullet_arrow_red.gd" id="2_i32qp"]
@@ -7,7 +7,7 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_i32qp"]
 radius = 10.0499
 
-[node name="BulletBigCircleRed" instance=ExtResource("1_boclm")]
+[node name="BulletBigCircleRed" unique_id=130641667 instance=ExtResource("1_boclm")]
 script = ExtResource("2_i32qp")
 bullet_erase_color = Color(1, 0, 0, 1)
 bullet_erase_scale = 2.0

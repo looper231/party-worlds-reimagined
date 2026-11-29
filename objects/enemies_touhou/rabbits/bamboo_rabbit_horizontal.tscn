@@ -1,4 +1,4 @@
-[gd_scene load_steps=22 format=3 uid="uid://d2et5ej25bbw"]
+[gd_scene format=3 uid="uid://d2et5ej25bbw"]
 
 [ext_resource type="PackedScene" uid="uid://cfg1q1jdomjus" path="res://objects/enemies_touhou/fairies/blue_fairy.tscn" id="1_yceuy"]
 [ext_resource type="PackedScene" uid="uid://dj2b5g2smonyu" path="res://engine/objects/enemies/_dead/enemy_stomped.tscn" id="2_2mqrg"]
@@ -11,37 +11,22 @@
 [ext_resource type="Texture2D" uid="uid://h0gvkxohcj8s" path="res://objects/enemies_touhou/rabbits/textures/bamboo.png" id="9_2mqrg"]
 [ext_resource type="PackedScene" uid="uid://cqkffl3qe4n7b" path="res://objects/enemies_touhou/misc/bamboo_effect.tscn" id="9_jxaqi"]
 
-[sub_resource type="Resource" id="Resource_4tnm4"]
+[sub_resource type="Resource" id="Resource_jxaqi"]
 resource_local_to_scene = true
 script = ExtResource("4_e60kl")
 creation_nodepack = ExtResource("2_2mqrg")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
 custom_vars = {
 "death": NodePath("../../Sprite/Dead")
 }
 custom_script = ExtResource("3_jxaqi")
 
-[sub_resource type="Resource" id="Resource_fsguc"]
+[sub_resource type="Resource" id="Resource_e60kl"]
 resource_local_to_scene = true
 script = ExtResource("4_e60kl")
 creation_nodepack = ExtResource("5_mjrrc")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
 visi_z_index = 1
-visi_z_as_relative = true
-visi_y_sort_enabled = false
 custom_vars = {
 "death": NodePath("../../Sprite"),
 "death_speed": Vector2(0, -250)
@@ -93,7 +78,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_v4fmp")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 8.0
 }]
@@ -156,34 +141,34 @@ func spawn_bamboo_effect() -> void:
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2mqrg"]
 size = Vector2(128, 6)
 
-[node name="Bamboo Rabbit Horizontal" instance=ExtResource("1_yceuy")]
+[node name="Bamboo Rabbit Horizontal" unique_id=993246245 instance=ExtResource("1_yceuy")]
 
-[node name="EnemyAttacked" parent="Body" index="1"]
-stomping_creation = SubResource("Resource_4tnm4")
-killing_creation = SubResource("Resource_fsguc")
+[node name="EnemyAttacked" parent="Body" parent_id_path=PackedInt32Array(236003745) index="1" unique_id=1084172465]
+stomping_creation = SubResource("Resource_jxaqi")
+killing_creation = SubResource("Resource_e60kl")
 
-[node name="Sprite" parent="." index="2"]
+[node name="Sprite" parent="." index="2" unique_id=1503713437]
 position = Vector2(0, -5)
 sprite_frames = SubResource("SpriteFrames_qj8rv")
 
-[node name="Dead" parent="Sprite" index="0"]
+[node name="Dead" parent="Sprite" index="0" unique_id=1983431084]
 position = Vector2(0, 6)
 texture = ExtResource("8_u0jwk")
 
-[node name="VisibleOnScreenEnabler2D" parent="." index="3"]
+[node name="VisibleOnScreenEnabler2D" parent="." index="3" unique_id=318281874]
 scale = Vector2(5.5, 1)
 
-[node name="BambooArea" type="Area2D" parent="." index="4"]
+[node name="BambooArea" type="Area2D" parent="." index="4" unique_id=979593563]
 position = Vector2(-25, 6)
 collision_layer = 2
 script = SubResource("GDScript_2mqrg")
 bamboo_effect_node = ExtResource("9_jxaqi")
 metadata/_edit_group_ = true
 
-[node name="BambooSprite" type="Sprite2D" parent="BambooArea" index="0"]
+[node name="BambooSprite" type="Sprite2D" parent="BambooArea" index="0" unique_id=1467444561]
 texture = ExtResource("9_2mqrg")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="BambooArea" index="1"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BambooArea" index="1" unique_id=41245037]
 visible = false
 shape = SubResource("RectangleShape2D_2mqrg")
 

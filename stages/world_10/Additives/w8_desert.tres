@@ -1,9 +1,9 @@
-[gd_resource type="TileSet" load_steps=23 format=3 uid="uid://h3f7j20apwf0"]
+[gd_resource type="TileSet" format=3 uid="uid://h3f7j20apwf0"]
 
 [ext_resource type="Texture2D" uid="uid://lomx01s1ohnj" path="res://gfx/worldfinal/10-3pipe.png" id="1_7af2a"]
 [ext_resource type="Texture2D" uid="uid://b3ff50hsbwpdg" path="res://gfx/worldfinal/10-3ground.png" id="2_2x7fo"]
 [ext_resource type="Texture2D" uid="uid://b56g56p7yco58" path="res://gfx/worldfinal/sign1.png" id="3_j1b1w"]
-[ext_resource type="PackedScene" uid="uid://dvmhwh1khygq6" path="res://engine/objects/bumping_blocks/brick/brick_grey.tscn" id="4_x04ty"]
+[ext_resource type="PackedScene" uid="uid://dvmhwh1khygq6" path="res://engine/objects/bumping_blocks/brick/brick_gray.tscn" id="4_x04ty"]
 [ext_resource type="PackedScene" uid="uid://bqjnaf8ggec04" path="res://engine/objects/bumping_blocks/brick/templates/Coin Brick Gray.tscn" id="5_x71dr"]
 [ext_resource type="PackedScene" uid="uid://b8kgbn8f7lvf0" path="res://engine/objects/items/coin/coin.tscn" id="6_x71dr"]
 [ext_resource type="PackedScene" uid="uid://boprmwc4aw1lr" path="res://engine/objects/bumping_blocks/question_block/templates/gray/Gray Coin Question Block.tscn" id="7_x04ty"]

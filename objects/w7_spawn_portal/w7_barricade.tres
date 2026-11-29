@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" load_steps=3 format=3 uid="uid://cmeu3v437g56"]
+[gd_resource type="TileSet" format=3 uid="uid://cmeu3v437g56"]
 
 [ext_resource type="Texture2D" uid="uid://cfy6wkd8vy1ag" path="res://objects/w7_spawn_portal/texture/w7_spikedblockade.png" id="1_25pu3"]
 

@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://b7kapdwkrccd5"]
+[gd_scene format=3 uid="uid://b7kapdwkrccd5"]
 
 [ext_resource type="Texture2D" uid="uid://d3avt1sikhgsa" path="res://objects/boss_touhou/boss_w9/textures/aya_boss.png" id="1_x6613"]
 [ext_resource type="Script" uid="uid://2df2uhom7uml" path="res://stages/world_9/Additives/cutscene/aya_sprite.gd" id="2_76i84"]
@@ -13,12 +13,12 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_x6613")
 }],
-"loop": false,
+"loop": 0,
 "name": &"default",
 "speed": 5.0
 }]
 
-[node name="AyaSprite" type="AnimatedSprite2D"]
+[node name="AyaSprite" type="AnimatedSprite2D" unique_id=1138345537]
 scale = Vector2(1.3, 1.3)
 sprite_frames = SubResource("SpriteFrames_76i84")
 autoplay = "default"
@@ -26,6 +26,6 @@ flip_h = true
 script = ExtResource("2_76i84")
 use_trail = true
 
-[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=467850784]
 position = Vector2(-1.90735e-06, 9.53674e-07)
 scale = Vector2(4.92308, 3.07692)

@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=3 uid="uid://b0goi5vj5njki"]
+[gd_scene format=3 uid="uid://b0goi5vj5njki"]
 
 [ext_resource type="Script" uid="uid://cgicycx2fq6c3" path="res://stages/world_10/Additives/8-2/scripted/acid_drown_cutscene_handler.gd" id="1_w510u"]
 [ext_resource type="AudioStream" uid="uid://dswpnm2gg1l2x" path="res://stages/world_10/Additives/8-2/scripted/sounds/acid_rise.wav" id="2_mbish"]
@@ -19,7 +19,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kxpq7"]
 size = Vector2(170, 72)
 
-[node name="AcidDrownCutsceneHandler" type="Node2D"]
+[node name="AcidDrownCutsceneHandler" type="Node2D" unique_id=396194458]
 script = ExtResource("1_w510u")
 acid_rise_distance = 352.0
 acid_rise_time = 1.0
@@ -27,79 +27,79 @@ sound_effect = ExtResource("2_mbish")
 camera_scroll_to_x_coordinate = 9888.0
 trigger_sound_effect = ExtResource("3_0xexw")
 
-[node name="GatePair" parent="." instance=ExtResource("4_1aj86")]
+[node name="GatePair" parent="." unique_id=1048743063 instance=ExtResource("4_1aj86")]
 position = Vector2(64, 160)
 is_part_of_a_cutscene = true
 
-[node name="AcidCutscene" parent="." instance=ExtResource("5_vgub7")]
+[node name="AcidCutscene" parent="." unique_id=1176193881 instance=ExtResource("5_vgub7")]
 offset_left = 192.0
 offset_top = 416.0
 offset_right = 832.0
 offset_bottom = 896.0
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=1206262513]
 
-[node name="IdiotPoint1" type="Node2D" parent="."]
+[node name="IdiotPoint1" type="Node2D" parent="." unique_id=996763257]
 position = Vector2(272, 224)
 
-[node name="IdiotPoint2" type="Node2D" parent="."]
+[node name="IdiotPoint2" type="Node2D" parent="." unique_id=1826592824]
 position = Vector2(464, 272)
 
-[node name="IdiotPoint3" type="Node2D" parent="."]
+[node name="IdiotPoint3" type="Node2D" parent="." unique_id=476370098]
 position = Vector2(592, 272)
 
-[node name="IdiotPoint4" type="Node2D" parent="."]
+[node name="IdiotPoint4" type="Node2D" parent="." unique_id=1248321903]
 position = Vector2(784, 288)
 
-[node name="AcidKoopaParatroopaGreen" parent="." instance=ExtResource("6_dojkf")]
+[node name="AcidKoopaParatroopaGreen" parent="." unique_id=1197216141 instance=ExtResource("6_dojkf")]
 position = Vector2(-128, 1280)
 script = ExtResource("7_35bng")
 
-[node name="AcidKoopaParatroopaGreen2" parent="." instance=ExtResource("6_dojkf")]
+[node name="AcidKoopaParatroopaGreen2" parent="." unique_id=2140476105 instance=ExtResource("6_dojkf")]
 position = Vector2(-96, 1280)
 script = ExtResource("8_w5xr1")
 
-[node name="AcidKoopaRed" parent="." instance=ExtResource("10_7k8x0")]
+[node name="AcidKoopaRed" parent="." unique_id=484319153 instance=ExtResource("10_7k8x0")]
 position = Vector2(-32, 1280)
 script = ExtResource("11_ienks")
 
-[node name="AcidKoopaRed2" parent="." instance=ExtResource("10_7k8x0")]
+[node name="AcidKoopaRed2" parent="." unique_id=1773978518 instance=ExtResource("10_7k8x0")]
 position = Vector2(-64, 1280)
 script = ExtResource("11_w510u")
 
-[node name="StaticBody2D" type="StaticBody2D" parent="."]
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1984436158]
 position = Vector2(0, 1200)
 collision_layer = 112
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1447145850]
 position = Vector2(-88, 144)
 shape = SubResource("RectangleShape2D_kxpq7")
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1997840058]
 position = Vector2(-232, 72)
 shape = SubResource("RectangleShape2D_kxpq7")
 
-[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D"]
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=83047304]
 position = Vector2(72, 72)
 shape = SubResource("RectangleShape2D_kxpq7")
 
-[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D"]
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D" unique_id=1347249104]
 position = Vector2(-80, 0)
 shape = SubResource("RectangleShape2D_kxpq7")
 
-[node name="KoopaParatroopaGreen" parent="." instance=ExtResource("12_jt2y6")]
+[node name="KoopaParatroopaGreen" parent="." unique_id=2116215858 instance=ExtResource("12_jt2y6")]
 position = Vector2(272, 224)
 script = ExtResource("13_o7q82")
 
-[node name="KoopaParatroopaGreen2" parent="." instance=ExtResource("12_jt2y6")]
+[node name="KoopaParatroopaGreen2" parent="." unique_id=55791253 instance=ExtResource("12_jt2y6")]
 position = Vector2(784, 288)
 script = ExtResource("13_o7q82")
 
-[node name="KoopaRed" parent="." instance=ExtResource("14_dpw03")]
+[node name="KoopaRed" parent="." unique_id=1360062809 instance=ExtResource("14_dpw03")]
 position = Vector2(464, 272)
 script = ExtResource("15_yob0f")
 
-[node name="KoopaRed2" parent="." instance=ExtResource("14_dpw03")]
+[node name="KoopaRed2" parent="." unique_id=1492248229 instance=ExtResource("14_dpw03")]
 position = Vector2(592, 272)
 script = ExtResource("15_yob0f")
 

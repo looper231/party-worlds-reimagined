@@ -1,10 +1,10 @@
-[gd_scene load_steps=2 format=3 uid="uid://g3syu3u1ufg8"]
+[gd_scene format=3 uid="uid://g3syu3u1ufg8"]
 
 [ext_resource type="PackedScene" uid="uid://dt52xvrtre8h3" path="res://engine/objects/enemies/piranha_plants/piranha_head.tscn" id="1_75d4p"]
 
-[node name="PiranhaHeadShellImmune" instance=ExtResource("1_75d4p")]
+[node name="PiranhaHeadShellImmune" unique_id=1471248168 instance=ExtResource("1_75d4p")]
 
-[node name="EnemyAttacked" parent="Body" index="1"]
+[node name="EnemyAttacked" parent="Body" parent_id_path=PackedInt32Array(1817882490) index="1" unique_id=1400885768]
 killing_immune = {
 "beetroot": true,
 "boomerang": false,

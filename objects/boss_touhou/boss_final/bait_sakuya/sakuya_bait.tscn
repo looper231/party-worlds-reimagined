@@ -1,4 +1,4 @@
-[gd_scene load_steps=27 format=3 uid="uid://sjgkfkg51cmo"]
+[gd_scene format=3 uid="uid://sjgkfkg51cmo"]
 
 [ext_resource type="Script" uid="uid://j1r4aktqxyc4" path="res://objects/boss_touhou/boss_final/bait_sakuya/sakuya_boss.gd" id="1_ctxsj"]
 [ext_resource type="Texture2D" uid="uid://mstq3nlnm1jm" path="res://objects/boss_touhou/boss_final/textures/sakuya_boss.png" id="2_f8e7u"]
@@ -55,7 +55,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_hna3u")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }, {
@@ -72,7 +72,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_xj1i3")
 }],
-"loop": false,
+"loop": 0,
 "name": &"move",
 "speed": 15.0
 }, {
@@ -89,7 +89,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_qdkch")
 }],
-"loop": false,
+"loop": 0,
 "name": &"stop",
 "speed": 15.0
 }]
@@ -103,43 +103,28 @@ size = Vector2(22, 80)
 [sub_resource type="Resource" id="Resource_hok10"]
 script = ExtResource("7_bxek0")
 creation_nodepack = ExtResource("5_pdadj")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
 trans_scale = Vector2(3, 3)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 metadata/_custom_type_script = "uid://bm81fg3h4j8sj"
 
 [sub_resource type="Resource" id="Resource_iee3g"]
 resource_local_to_scene = true
 script = ExtResource("7_bxek0")
 creation_nodepack = ExtResource("9_mecf8")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
 visi_z_index = 1
-visi_z_as_relative = true
-visi_y_sort_enabled = false
 custom_vars = {
 "death": NodePath("../../Sprite"),
 "death_speed": Vector2(0, -250)
 }
 custom_script = ExtResource("10_7so82")
 
-[node name="SakuyaBait" type="CharacterBody2D"]
+[node name="SakuyaBait" type="CharacterBody2D" unique_id=1755615720]
 script = ExtResource("1_ctxsj")
 sprite = NodePath("Sprite")
 metadata/_custom_type_script = "uid://co5dvlw7m0osv"
 
-[node name="Sprite" type="AnimatedSprite2D" parent="."]
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1398696742]
 position = Vector2(0, 5.96046e-08)
 scale = Vector2(1.2, 1.2)
 sprite_frames = SubResource("SpriteFrames_1n5cv")
@@ -149,23 +134,23 @@ script = ExtResource("3_f8e7u")
 amplitude = Vector2(0, 5)
 frequency = 2.0
 
-[node name="Collision" type="CollisionShape2D" parent="."]
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=1267285658]
 visible = false
 position = Vector2(-2, 3.5)
 shape = SubResource("RectangleShape2D_f8e7u")
 
-[node name="Body" type="Area2D" parent="."]
+[node name="Body" type="Area2D" parent="." unique_id=549411240]
 collision_layer = 2
 collision_mask = 7
 script = ExtResource("3_iee3g")
 
-[node name="Collision" type="CollisionShape2D" parent="Body"]
+[node name="Collision" type="CollisionShape2D" parent="Body" unique_id=1206463595]
 visible = false
 position = Vector2(-2, 4)
 shape = SubResource("RectangleShape2D_bo3bm")
 debug_color = Color(0, 0.643137, 0.309804, 0.419608)
 
-[node name="EnemyAttacked" type="Node" parent="Body"]
+[node name="EnemyAttacked" type="Node" parent="Body" unique_id=681582929]
 script = ExtResource("4_l2bce")
 stomping_creation = SubResource("Resource_hok10")
 stomping_scores = 100

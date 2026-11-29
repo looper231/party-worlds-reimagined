@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://bqx4bpiglpwuq"]
+[gd_scene format=3 uid="uid://bqx4bpiglpwuq"]
 
 [ext_resource type="Script" uid="uid://b2cr77oau4h14" path="res://objects/boss_touhou/boss_final/attacks/marisa/sc7_1.gd" id="1_s3c6u"]
 
-[node name="Sc7_Start" type="Node"]
+[node name="Sc7_Start" type="Node" unique_id=1693984170]
 script = ExtResource("1_s3c6u")
 show_warning_line = true
 is_new_spell_card = true
@@ -12,18 +12,18 @@ player_should_get_pity_afterwards = true
 is_spell_card = true
 spellcard_name = "Comet \"Blazing Star\""
 
-[node name="BossRestTimer" type="Timer" parent="."]
+[node name="BossRestTimer" type="Timer" parent="." unique_id=388985467]
 process_mode = 1
 one_shot = true
 
-[node name="MasterSparkTimer" type="Timer" parent="."]
+[node name="MasterSparkTimer" type="Timer" parent="." unique_id=1951961400]
 process_mode = 1
 one_shot = true
 
-[node name="NoiseBulletTimer" type="Timer" parent="."]
+[node name="NoiseBulletTimer" type="Timer" parent="." unique_id=242644744]
 process_mode = 1
 one_shot = true
 
-[node name="MasterSparkInterval" type="Timer" parent="."]
+[node name="MasterSparkInterval" type="Timer" parent="." unique_id=574995060]
 process_mode = 1
 one_shot = true

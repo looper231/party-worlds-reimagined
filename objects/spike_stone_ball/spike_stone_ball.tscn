@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://dkadscsca78ph"]
+[gd_scene format=3 uid="uid://dkadscsca78ph"]
 
 [ext_resource type="Texture2D" uid="uid://d4m4bfhr5jj7l" path="res://objects/spike_stone_ball/spike_stone_ball.png" id="1_574j3"]
 [ext_resource type="Script" uid="uid://cway2863r5lkh" path="res://engine/objects/enemies/spikes/spike.gd" id="1_fvxls"]
@@ -10,7 +10,7 @@ radius = 40.0
 [sub_resource type="CircleShape2D" id="CircleShape2D_0kxng"]
 radius = 48.0
 
-[node name="SpikeStoneBall" type="RigidBody2D"]
+[node name="SpikeStoneBall" type="RigidBody2D" unique_id=425659373]
 collision_layer = 2
 collision_mask = 34
 gravity_scale = 0.75
@@ -18,23 +18,23 @@ continuous_cd = 1
 linear_damp = 0.07
 script = ExtResource("1_uwsp1")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1673237753]
 visible = false
 shape = SubResource("CircleShape2D_v3wks")
 
-[node name="Body" type="Area2D" parent="."]
+[node name="Body" type="Area2D" parent="." unique_id=1412549422]
 visible = false
 collision_layer = 2
 collision_mask = 39
 script = ExtResource("1_fvxls")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Body"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Body" unique_id=342030706]
 shape = SubResource("CircleShape2D_0kxng")
 
-[node name="Sprite" type="Sprite2D" parent="."]
+[node name="Sprite" type="Sprite2D" parent="." unique_id=220240052]
 texture = ExtResource("1_574j3")
 
-[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=259428495]
 modulate = Color(1, 1, 1, 0.0196078)
 position = Vector2(1.90735e-06, 1.90735e-06)
 scale = Vector2(3.2, 3.2)

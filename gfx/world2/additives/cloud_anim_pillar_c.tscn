@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://cnkp5capd86eo"]
+[gd_scene format=3 uid="uid://cnkp5capd86eo"]
 
 [ext_resource type="Texture2D" uid="uid://c8w5imnof07yb" path="res://gfx/world2/clouds2-1.png" id="1_co77h"]
 
@@ -32,18 +32,18 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_1onkp")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
 
-[node name="StaticBody2D" type="StaticBody2D"]
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1555125753]
 collision_layer = 112
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1500584501]
 visible = false
 shape = SubResource("RectangleShape2D_73d73")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=151385830]
 sprite_frames = SubResource("SpriteFrames_2b72h")
 autoplay = "default"

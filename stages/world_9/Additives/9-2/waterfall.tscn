@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://bevyddig02i1e"]
+[gd_scene format=3 uid="uid://bevyddig02i1e"]
 
 [ext_resource type="Shader" uid="uid://bwrvisfkvh5uc" path="res://stages/world_9/Additives/9-2/panning.gdshader" id="1_f15o0"]
 [ext_resource type="Texture2D" uid="uid://cdi62hbmuxfp4" path="res://gfx/world9/waterfall/waterfall.png" id="1_rqvo3"]
@@ -24,7 +24,7 @@ gravity = Vector3(0, 0, 0)
 scale_min = 0.5
 scale_curve = SubResource("CurveTexture_vavrs")
 
-[node name="Waterfall" type="Sprite2D"]
+[node name="Waterfall" type="Sprite2D" unique_id=2088874033]
 self_modulate = Color(1, 1, 1, 0.615686)
 z_index = -5
 texture_repeat = 2
@@ -33,14 +33,14 @@ texture = ExtResource("1_rqvo3")
 region_enabled = true
 region_rect = Rect2(0, 0, 32, 480)
 
-[node name="WaterfallStatic" type="Sprite2D" parent="."]
+[node name="WaterfallStatic" type="Sprite2D" parent="." unique_id=1084079469]
 self_modulate = Color(1, 1, 1, 0.513726)
 z_index = -1
 texture = ExtResource("1_rqvo3")
 region_enabled = true
 region_rect = Rect2(16, 0, 32, 480)
 
-[node name="GPUParticles2D" type="GPUParticles2D" parent="."]
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1476178498]
 amount = 5
 texture = ExtResource("3_1kf6r")
 lifetime = 0.3

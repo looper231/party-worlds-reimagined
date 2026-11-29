@@ -1,4 +1,4 @@
-[gd_scene load_steps=60 format=3 uid="uid://d0dlhw0r7qewd"]
+[gd_scene format=3 uid="uid://d0dlhw0r7qewd"]
 
 [ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_4bu8g"]
 [ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_i4dpw"]
@@ -65,312 +65,132 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_iypq6")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 11.0
 }]
 
-[sub_resource type="Resource" id="Resource_nj8hf"]
+[sub_resource type="Resource" id="Resource_i4dpw"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_fallback_node = ExtResource("14_ub52r")
 creation_nodepack = ExtResource("15_y7pud")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_fdw0b"]
+[sub_resource type="Resource" id="Resource_gpwy8"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_fallback_node = ExtResource("14_ub52r")
 creation_nodepack = ExtResource("15_y7pud")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_ikqam"]
+[sub_resource type="Resource" id="Resource_s7qr5"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_x56qw"]
+[sub_resource type="Resource" id="Resource_iypq6"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_m6fnq"]
+[sub_resource type="Resource" id="Resource_7s7n7"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_1u5ln"]
+[sub_resource type="Resource" id="Resource_sm4je"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_5v88j"]
+[sub_resource type="Resource" id="Resource_nfgyp"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_3xl5e"]
+[sub_resource type="Resource" id="Resource_ufous"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_787uo"]
+[sub_resource type="Resource" id="Resource_85ovj"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_home7"]
+[sub_resource type="Resource" id="Resource_pwcu5"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_c13q2"]
+[sub_resource type="Resource" id="Resource_ero1u"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_jhrqx"]
+[sub_resource type="Resource" id="Resource_tov3m"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_j3nvt"]
+[sub_resource type="Resource" id="Resource_vd2rv"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("18_efb4d")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_v5m3t"]
+[sub_resource type="Resource" id="Resource_rieth"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_g7w1t"]
+[sub_resource type="Resource" id="Resource_8p07c"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_ytmfr"]
+[sub_resource type="Resource" id="Resource_uxpfk"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_s7nop"]
+[sub_resource type="Resource" id="Resource_pcuhd"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_3mbhi"]
+[sub_resource type="Resource" id="Resource_2phb3"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_l4d3i"]
+[sub_resource type="Resource" id="Resource_ixkw8"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_14jiu"]
+[sub_resource type="Resource" id="Resource_4tu14"]
 resource_local_to_scene = true
 script = ExtResource("16_cq0h5")
 creation_nodepack = ExtResource("8_dn2kd")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
 [sub_resource type="Curve2D" id="Curve2D_qhv7j"]
 _data = {
@@ -378,32 +198,32 @@ _data = {
 }
 point_count = 5
 
-[node name="2-2" type="Node2D"]
+[node name="2-2" type="Node2D" unique_id=1310516095]
 script = ExtResource("1_4bu8g")
 time = 480
 completion_music = ExtResource("2_i4dpw")
 jump_to_scene = "res://stages/world_2/map_2.tscn"
 
-[node name="MusicLoader" parent="." instance=ExtResource("2_xs3jc")]
+[node name="MusicLoader" parent="." unique_id=211843739 instance=ExtResource("2_xs3jc")]
 music = Array[Resource]([ExtResource("3_fee4s")])
 volume_db = Array[float]([-6.0])
 
-[node name="Mario" parent="." instance=ExtResource("4_nftxi")]
+[node name="Mario" parent="." unique_id=1095922066 instance=ExtResource("4_nftxi")]
 position = Vector2(192, -16)
 
-[node name="PlayerCamera2D" type="Camera2D" parent="."]
+[node name="PlayerCamera2D" type="Camera2D" parent="." unique_id=850982551]
 limit_left = 0
 limit_top = 0
 editor_draw_screen = false
 script = ExtResource("6_371kh")
 metadata/_edit_lock_ = true
 
-[node name="CameraArea" parent="." instance=ExtResource("7_hfv83")]
+[node name="CameraArea" parent="." unique_id=283453980 instance=ExtResource("7_hfv83")]
 offset_right = 11008.0
 offset_bottom = 480.0
 metadata/_edit_lock_ = true
 
-[node name="TileMap" type="TileMap" parent="."]
+[node name="TileMap" type="TileMap" parent="." unique_id=1753090202]
 tile_set = ExtResource("6_s4y5w")
 format = 2
 layer_0/name = "Part1"
@@ -427,12 +247,12 @@ layer_5/tile_data = PackedInt32Array(524346, 262148, 0, 524347, 262148, 0, 52434
 script = ExtResource("7_rttw4")
 metadata/_edit_lock_ = true
 
-[node name="MusicOverlay" parent="." instance=ExtResource("9_662vq")]
+[node name="MusicOverlay" parent="." unique_id=1018636776 instance=ExtResource("9_662vq")]
 text = Array[String](["re:flex - radiovibe (party cut)"])
 
-[node name="HUD" parent="." instance=ExtResource("10_rr82p")]
+[node name="HUD" parent="." unique_id=1710233632 instance=ExtResource("10_rr82p")]
 
-[node name="Level Label" parent="HUD" instance=ExtResource("10_7ujmo")]
+[node name="Level Label" parent="HUD" unique_id=2045930713 instance=ExtResource("10_7ujmo")]
 offset_left = 304.0
 offset_top = 10.0
 offset_right = 528.0
@@ -440,615 +260,615 @@ offset_bottom = 74.0
 theme_override_constants/outline_size = 6
 text = "I forgot where am I going..."
 
-[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=799956003]
 
-[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1449337447]
 motion_mirroring = Vector2(1024, 0)
 metadata/_edit_lock_ = true
 metadata/_edit_group_ = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=2029271119]
 modulate = Color(0.55, 0.55, 0.55, 1)
 position = Vector2(512, 48)
 sprite_frames = SubResource("SpriteFrames_ing2k")
 autoplay = "default"
 
-[node name="Objects-part1" type="Node2D" parent="."]
+[node name="Objects-part1" type="Node2D" parent="." unique_id=555107771]
 
-[node name="Coin7" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin7" parent="Objects-part1" unique_id=791732482 instance=ExtResource("8_dn2kd")]
 position = Vector2(752, 304)
 
-[node name="Coin8" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin8" parent="Objects-part1" unique_id=1290136694 instance=ExtResource("8_dn2kd")]
 position = Vector2(720, 304)
 
-[node name="Coin9" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin9" parent="Objects-part1" unique_id=18756321 instance=ExtResource("8_dn2kd")]
 position = Vector2(688, 304)
 
-[node name="Coin10" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin10" parent="Objects-part1" unique_id=1571958591 instance=ExtResource("8_dn2kd")]
 position = Vector2(752, 272)
 
-[node name="Coin11" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin11" parent="Objects-part1" unique_id=848970359 instance=ExtResource("8_dn2kd")]
 position = Vector2(720, 272)
 
-[node name="Coin12" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin12" parent="Objects-part1" unique_id=1333077766 instance=ExtResource("8_dn2kd")]
 position = Vector2(688, 272)
 
-[node name="Coin21" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin21" parent="Objects-part1" unique_id=1882347648 instance=ExtResource("8_dn2kd")]
 position = Vector2(3216, 272)
 
-[node name="Coin22" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin22" parent="Objects-part1" unique_id=165698520 instance=ExtResource("8_dn2kd")]
 position = Vector2(3184, 272)
 
-[node name="Coin23" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin23" parent="Objects-part1" unique_id=1007973716 instance=ExtResource("8_dn2kd")]
 position = Vector2(3152, 272)
 
-[node name="QuestionBlockBeetroot" parent="Objects-part1" instance=ExtResource("13_pf43a")]
+[node name="QuestionBlockBeetroot" parent="Objects-part1" unique_id=602473207 instance=ExtResource("13_pf43a")]
 position = Vector2(1328, 208)
 disable_mode = 0
-result = SubResource("Resource_nj8hf")
+result = SubResource("Resource_i4dpw")
 
-[node name="QuestionBlockBeetroot2" parent="Objects-part1" instance=ExtResource("13_pf43a")]
+[node name="QuestionBlockBeetroot2" parent="Objects-part1" unique_id=1120050366 instance=ExtResource("13_pf43a")]
 position = Vector2(3312, 304)
 disable_mode = 0
-result = SubResource("Resource_fdw0b")
+result = SubResource("Resource_gpwy8")
 
-[node name="Coin" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin" parent="Objects-part1" unique_id=1285513630 instance=ExtResource("8_dn2kd")]
 z_index = -1
 position = Vector2(3728, 400)
 
-[node name="Coin2" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin2" parent="Objects-part1" unique_id=352198782 instance=ExtResource("8_dn2kd")]
 z_index = -1
 position = Vector2(3760, 400)
 
-[node name="Coin18" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin18" parent="Objects-part1" unique_id=809955751 instance=ExtResource("8_dn2kd")]
 z_index = -1
 position = Vector2(3760, 368)
 
-[node name="Coin19" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin19" parent="Objects-part1" unique_id=1711902677 instance=ExtResource("8_dn2kd")]
 z_index = -1
 position = Vector2(3760, 336)
 
-[node name="Coin20" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin20" parent="Objects-part1" unique_id=1792259752 instance=ExtResource("8_dn2kd")]
 z_index = -1
 position = Vector2(3760, 304)
 
-[node name="Coin3" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin3" parent="Objects-part1" unique_id=1917284174 instance=ExtResource("8_dn2kd")]
 z_index = -1
 position = Vector2(3760, 432)
 
-[node name="Coin4" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin4" parent="Objects-part1" unique_id=303068232 instance=ExtResource("8_dn2kd")]
 z_index = -1
 position = Vector2(3728, 432)
 
-[node name="Coin5" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin5" parent="Objects-part1" unique_id=1076384268 instance=ExtResource("8_dn2kd")]
 z_index = -1
 position = Vector2(3920, 400)
 
-[node name="Coin15" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin15" parent="Objects-part1" unique_id=1367723658 instance=ExtResource("8_dn2kd")]
 z_index = -1
 position = Vector2(3920, 368)
 
-[node name="Coin16" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin16" parent="Objects-part1" unique_id=1218225537 instance=ExtResource("8_dn2kd")]
 z_index = -1
 position = Vector2(3920, 336)
 
-[node name="Coin17" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin17" parent="Objects-part1" unique_id=699936119 instance=ExtResource("8_dn2kd")]
 z_index = -1
 position = Vector2(3920, 304)
 
-[node name="Coin6" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin6" parent="Objects-part1" unique_id=2028489770 instance=ExtResource("8_dn2kd")]
 z_index = -1
 position = Vector2(3952, 400)
 
-[node name="Coin13" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin13" parent="Objects-part1" unique_id=1532167494 instance=ExtResource("8_dn2kd")]
 z_index = -1
 position = Vector2(3952, 432)
 
-[node name="Coin14" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin14" parent="Objects-part1" unique_id=1291974527 instance=ExtResource("8_dn2kd")]
 z_index = -1
 position = Vector2(3920, 432)
 
-[node name="QuestionBlock" parent="Objects-part1" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock" parent="Objects-part1" unique_id=1678571857 instance=ExtResource("14_5wjo6")]
 position = Vector2(1872, 272)
 disable_mode = 0
-result = SubResource("Resource_ikqam")
+result = SubResource("Resource_s7qr5")
 
-[node name="QuestionBlock2" parent="Objects-part1" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock2" parent="Objects-part1" unique_id=1614323892 instance=ExtResource("14_5wjo6")]
 position = Vector2(1904, 272)
 disable_mode = 0
-result = SubResource("Resource_x56qw")
+result = SubResource("Resource_iypq6")
 
-[node name="QuestionBlock9" parent="Objects-part1" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock9" parent="Objects-part1" unique_id=1649589676 instance=ExtResource("14_5wjo6")]
 position = Vector2(400, 304)
 disable_mode = 0
-result = SubResource("Resource_m6fnq")
+result = SubResource("Resource_7s7n7")
 
-[node name="QuestionBlock10" parent="Objects-part1" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock10" parent="Objects-part1" unique_id=1636484243 instance=ExtResource("14_5wjo6")]
 position = Vector2(432, 304)
 disable_mode = 0
-result = SubResource("Resource_1u5ln")
+result = SubResource("Resource_sm4je")
 
-[node name="QuestionBlock3" parent="Objects-part1" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock3" parent="Objects-part1" unique_id=2004311348 instance=ExtResource("14_5wjo6")]
 position = Vector2(1936, 272)
 disable_mode = 0
-result = SubResource("Resource_5v88j")
+result = SubResource("Resource_nfgyp")
 
-[node name="QuestionBlock4" parent="Objects-part1" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock4" parent="Objects-part1" unique_id=1205813063 instance=ExtResource("14_5wjo6")]
 position = Vector2(1968, 272)
 disable_mode = 0
-result = SubResource("Resource_3xl5e")
+result = SubResource("Resource_ufous")
 
-[node name="QuestionBlock5" parent="Objects-part1" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock5" parent="Objects-part1" unique_id=801690298 instance=ExtResource("14_5wjo6")]
 position = Vector2(2928, 304)
 disable_mode = 0
-result = SubResource("Resource_787uo")
+result = SubResource("Resource_85ovj")
 
-[node name="QuestionBlock6" parent="Objects-part1" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock6" parent="Objects-part1" unique_id=1681524543 instance=ExtResource("14_5wjo6")]
 position = Vector2(3056, 304)
 disable_mode = 0
-result = SubResource("Resource_home7")
+result = SubResource("Resource_pwcu5")
 
-[node name="QuestionBlock7" parent="Objects-part1" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock7" parent="Objects-part1" unique_id=738816108 instance=ExtResource("14_5wjo6")]
 position = Vector2(5040, 304)
 disable_mode = 0
-result = SubResource("Resource_c13q2")
+result = SubResource("Resource_ero1u")
 
-[node name="QuestionBlock8" parent="Objects-part1" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock8" parent="Objects-part1" unique_id=604638731 instance=ExtResource("14_5wjo6")]
 position = Vector2(3440, 304)
 disable_mode = 0
-result = SubResource("Resource_jhrqx")
+result = SubResource("Resource_tov3m")
 
-[node name="Brick" parent="Objects-part1" instance=ExtResource("15_da1t2")]
+[node name="Brick" parent="Objects-part1" unique_id=1149991095 instance=ExtResource("15_da1t2")]
 position = Vector2(1744, 272)
 disable_mode = 0
 script = ExtResource("16_nj07x")
 DEBRIS_EFFECT = ExtResource("21_ejrf6")
 
-[node name="Brick7" parent="Objects-part1" instance=ExtResource("15_da1t2")]
+[node name="Brick7" parent="Objects-part1" unique_id=419305826 instance=ExtResource("15_da1t2")]
 position = Vector2(3024, 304)
 disable_mode = 0
 script = ExtResource("16_nj07x")
 DEBRIS_EFFECT = ExtResource("21_ejrf6")
 
-[node name="Brick8" parent="Objects-part1" instance=ExtResource("15_da1t2")]
+[node name="Brick8" parent="Objects-part1" unique_id=1161172165 instance=ExtResource("15_da1t2")]
 position = Vector2(3344, 304)
 disable_mode = 0
 script = ExtResource("16_nj07x")
 DEBRIS_EFFECT = ExtResource("21_ejrf6")
 
-[node name="Brick2" parent="Objects-part1" instance=ExtResource("15_da1t2")]
+[node name="Brick2" parent="Objects-part1" unique_id=1694679814 instance=ExtResource("15_da1t2")]
 position = Vector2(1712, 272)
 disable_mode = 0
 script = ExtResource("16_nj07x")
 DEBRIS_EFFECT = ExtResource("21_ejrf6")
 
-[node name="Brick9" parent="Objects-part1" instance=ExtResource("15_da1t2")]
+[node name="Brick9" parent="Objects-part1" unique_id=2048879402 instance=ExtResource("15_da1t2")]
 position = Vector2(464, 304)
 disable_mode = 0
 script = ExtResource("16_nj07x")
 DEBRIS_EFFECT = ExtResource("21_ejrf6")
 
-[node name="Brick10" parent="Objects-part1" instance=ExtResource("15_da1t2")]
+[node name="Brick10" parent="Objects-part1" unique_id=1125143093 instance=ExtResource("15_da1t2")]
 position = Vector2(496, 304)
 disable_mode = 0
 script = ExtResource("16_nj07x")
 DEBRIS_EFFECT = ExtResource("21_ejrf6")
 
-[node name="Brick3" parent="Objects-part1" instance=ExtResource("15_da1t2")]
+[node name="Brick3" parent="Objects-part1" unique_id=2130115076 instance=ExtResource("15_da1t2")]
 position = Vector2(1680, 272)
 disable_mode = 0
 script = ExtResource("16_nj07x")
 DEBRIS_EFFECT = ExtResource("21_ejrf6")
 
-[node name="Brick4" parent="Objects-part1" instance=ExtResource("15_da1t2")]
+[node name="Brick4" parent="Objects-part1" unique_id=1512198232 instance=ExtResource("15_da1t2")]
 position = Vector2(2096, 272)
 disable_mode = 0
 script = ExtResource("16_nj07x")
 DEBRIS_EFFECT = ExtResource("21_ejrf6")
 
-[node name="Brick5" parent="Objects-part1" instance=ExtResource("15_da1t2")]
+[node name="Brick5" parent="Objects-part1" unique_id=2026465549 instance=ExtResource("15_da1t2")]
 position = Vector2(2128, 272)
 disable_mode = 0
 script = ExtResource("16_nj07x")
 DEBRIS_EFFECT = ExtResource("21_ejrf6")
 
-[node name="Brick6" parent="Objects-part1" instance=ExtResource("15_da1t2")]
+[node name="Brick6" parent="Objects-part1" unique_id=495399010 instance=ExtResource("15_da1t2")]
 position = Vector2(2160, 272)
 disable_mode = 0
 script = ExtResource("16_nj07x")
 DEBRIS_EFFECT = ExtResource("21_ejrf6")
 
-[node name="QuestionBlockLife" parent="Objects-part1" instance=ExtResource("17_7dmgj")]
+[node name="QuestionBlockLife" parent="Objects-part1" unique_id=635737814 instance=ExtResource("17_7dmgj")]
 position = Vector2(5040, 144)
 disable_mode = 0
-result = SubResource("Resource_j3nvt")
+result = SubResource("Resource_vd2rv")
 
-[node name="PiranhaGreen" parent="Objects-part1" instance=ExtResource("19_u5x2d")]
+[node name="PiranhaGreen" parent="Objects-part1" unique_id=599666111 instance=ExtResource("19_u5x2d")]
 position = Vector2(1536, 288)
 
-[node name="PiranhaGreen2" parent="Objects-part1" instance=ExtResource("19_u5x2d")]
+[node name="PiranhaGreen2" parent="Objects-part1" unique_id=45242027 instance=ExtResource("19_u5x2d")]
 position = Vector2(6560, 352)
 
-[node name="PiranhaPink" parent="Objects-part1" instance=ExtResource("23_in2b7")]
+[node name="PiranhaPink" parent="Objects-part1" unique_id=1616950982 instance=ExtResource("23_in2b7")]
 position = Vector2(6496, 320)
 
-[node name="PiranhaPink2" parent="Objects-part1" instance=ExtResource("23_in2b7")]
+[node name="PiranhaPink2" parent="Objects-part1" unique_id=971639708 instance=ExtResource("23_in2b7")]
 position = Vector2(9536, 352)
 
-[node name="Goomba3" parent="Objects-part1" instance=ExtResource("21_7yjpy")]
+[node name="Goomba3" parent="Objects-part1" unique_id=1555249102 instance=ExtResource("21_7yjpy")]
 position = Vector2(1968, 400)
 
-[node name="RemoteTransform2D" parent="Objects-part1/Goomba3" instance=ExtResource("22_3ffq5")]
+[node name="RemoteTransform2D" parent="Objects-part1/Goomba3" unique_id=773953231 instance=ExtResource("22_3ffq5")]
 metadata/_edit_lock_ = true
 
-[node name="Goomba4" parent="Objects-part1" instance=ExtResource("21_7yjpy")]
+[node name="Goomba4" parent="Objects-part1" unique_id=559892362 instance=ExtResource("21_7yjpy")]
 position = Vector2(2832, 304)
 
-[node name="RemoteTransform2D" parent="Objects-part1/Goomba4" instance=ExtResource("22_3ffq5")]
+[node name="RemoteTransform2D" parent="Objects-part1/Goomba4" unique_id=1236027558 instance=ExtResource("22_3ffq5")]
 metadata/_edit_lock_ = true
 
-[node name="Goomba5" parent="Objects-part1" instance=ExtResource("21_7yjpy")]
+[node name="Goomba5" parent="Objects-part1" unique_id=929040728 instance=ExtResource("21_7yjpy")]
 position = Vector2(5008, 272)
 
-[node name="RemoteTransform2D" parent="Objects-part1/Goomba5" instance=ExtResource("22_3ffq5")]
+[node name="RemoteTransform2D" parent="Objects-part1/Goomba5" unique_id=423642119 instance=ExtResource("22_3ffq5")]
 metadata/_edit_lock_ = true
 
-[node name="Goomba6" parent="Objects-part1" instance=ExtResource("21_7yjpy")]
+[node name="Goomba6" parent="Objects-part1" unique_id=1947099493 instance=ExtResource("21_7yjpy")]
 position = Vector2(5264, 400)
 
-[node name="RemoteTransform2D" parent="Objects-part1/Goomba6" instance=ExtResource("22_3ffq5")]
+[node name="RemoteTransform2D" parent="Objects-part1/Goomba6" unique_id=878990916 instance=ExtResource("22_3ffq5")]
 metadata/_edit_lock_ = true
 
-[node name="Goomba7" parent="Objects-part1" instance=ExtResource("21_7yjpy")]
+[node name="Goomba7" parent="Objects-part1" unique_id=2136446218 instance=ExtResource("21_7yjpy")]
 position = Vector2(6896, 304)
 
-[node name="RemoteTransform2D" parent="Objects-part1/Goomba7" instance=ExtResource("22_3ffq5")]
+[node name="RemoteTransform2D" parent="Objects-part1/Goomba7" unique_id=450873571 instance=ExtResource("22_3ffq5")]
 metadata/_edit_lock_ = true
 
-[node name="Goomba8" parent="Objects-part1" instance=ExtResource("21_7yjpy")]
+[node name="Goomba8" parent="Objects-part1" unique_id=471407544 instance=ExtResource("21_7yjpy")]
 position = Vector2(7680, 400)
 
-[node name="RemoteTransform2D" parent="Objects-part1/Goomba8" instance=ExtResource("22_3ffq5")]
+[node name="RemoteTransform2D" parent="Objects-part1/Goomba8" unique_id=456016343 instance=ExtResource("22_3ffq5")]
 metadata/_edit_lock_ = true
 
-[node name="Goomba10" parent="Objects-part1" instance=ExtResource("21_7yjpy")]
+[node name="Goomba10" parent="Objects-part1" unique_id=104207231 instance=ExtResource("21_7yjpy")]
 position = Vector2(8800, 240)
 
-[node name="RemoteTransform2D" parent="Objects-part1/Goomba10" instance=ExtResource("22_3ffq5")]
+[node name="RemoteTransform2D" parent="Objects-part1/Goomba10" unique_id=639653774 instance=ExtResource("22_3ffq5")]
 metadata/_edit_lock_ = true
 
-[node name="Goomba11" parent="Objects-part1" instance=ExtResource("21_7yjpy")]
+[node name="Goomba11" parent="Objects-part1" unique_id=1073644637 instance=ExtResource("21_7yjpy")]
 position = Vector2(9264, 400)
 
-[node name="RemoteTransform2D" parent="Objects-part1/Goomba11" instance=ExtResource("22_3ffq5")]
+[node name="RemoteTransform2D" parent="Objects-part1/Goomba11" unique_id=312017198 instance=ExtResource("22_3ffq5")]
 metadata/_edit_lock_ = true
 
-[node name="Goomba9" parent="Objects-part1" instance=ExtResource("21_7yjpy")]
+[node name="Goomba9" parent="Objects-part1" unique_id=1508538635 instance=ExtResource("21_7yjpy")]
 position = Vector2(7552, 400)
 
-[node name="RemoteTransform2D" parent="Objects-part1/Goomba9" instance=ExtResource("22_3ffq5")]
+[node name="RemoteTransform2D" parent="Objects-part1/Goomba9" unique_id=1327699183 instance=ExtResource("22_3ffq5")]
 metadata/_edit_lock_ = true
 
-[node name="KoopaGreen" parent="Objects-part1" instance=ExtResource("23_xa5oh")]
+[node name="KoopaGreen" parent="Objects-part1" unique_id=591676587 instance=ExtResource("23_xa5oh")]
 position = Vector2(2096, 400)
 
-[node name="KoopaGreen2" parent="Objects-part1" instance=ExtResource("23_xa5oh")]
+[node name="KoopaGreen2" parent="Objects-part1" unique_id=622032716 instance=ExtResource("23_xa5oh")]
 position = Vector2(3008, 400)
 
-[node name="KoopaGreen3" parent="Objects-part1" instance=ExtResource("23_xa5oh")]
+[node name="KoopaGreen3" parent="Objects-part1" unique_id=534763225 instance=ExtResource("23_xa5oh")]
 position = Vector2(9376, 400)
 
-[node name="Coin24" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin24" parent="Objects-part1" unique_id=1305296968 instance=ExtResource("8_dn2kd")]
 position = Vector2(7376, 336)
 
-[node name="Coin25" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin25" parent="Objects-part1" unique_id=929429715 instance=ExtResource("8_dn2kd")]
 position = Vector2(7344, 336)
 
-[node name="Coin28" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin28" parent="Objects-part1" unique_id=896147560 instance=ExtResource("8_dn2kd")]
 position = Vector2(9296, 304)
 
-[node name="Coin29" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin29" parent="Objects-part1" unique_id=277107048 instance=ExtResource("8_dn2kd")]
 position = Vector2(9264, 304)
 
-[node name="Coin30" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin30" parent="Objects-part1" unique_id=350500355 instance=ExtResource("8_dn2kd")]
 position = Vector2(9360, 272)
 
-[node name="Coin31" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin31" parent="Objects-part1" unique_id=2133496221 instance=ExtResource("8_dn2kd")]
 position = Vector2(9328, 272)
 
-[node name="Coin26" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin26" parent="Objects-part1" unique_id=1233162492 instance=ExtResource("8_dn2kd")]
 position = Vector2(7760, 336)
 
-[node name="Coin27" parent="Objects-part1" instance=ExtResource("8_dn2kd")]
+[node name="Coin27" parent="Objects-part1" unique_id=59659814 instance=ExtResource("8_dn2kd")]
 position = Vector2(7664, 336)
 
-[node name="Objects-part2" type="Node2D" parent="."]
+[node name="Objects-part2" type="Node2D" parent="." unique_id=1454326456]
 modulate = Color(0.329412, 0.329412, 0.329412, 1)
 
-[node name="Coin" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin" parent="Objects-part2" unique_id=1022310250 instance=ExtResource("8_dn2kd")]
 position = Vector2(1104, 128)
 
-[node name="Coin7" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin7" parent="Objects-part2" unique_id=408918306 instance=ExtResource("8_dn2kd")]
 position = Vector2(5792, 240)
 
-[node name="Coin8" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin8" parent="Objects-part2" unique_id=479017526 instance=ExtResource("8_dn2kd")]
 position = Vector2(5824, 240)
 
-[node name="Coin9" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin9" parent="Objects-part2" unique_id=392480529 instance=ExtResource("8_dn2kd")]
 position = Vector2(5856, 240)
 
-[node name="Coin10" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin10" parent="Objects-part2" unique_id=1554928786 instance=ExtResource("8_dn2kd")]
 position = Vector2(5888, 240)
 
-[node name="Coin11" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin11" parent="Objects-part2" unique_id=1086598114 instance=ExtResource("8_dn2kd")]
 position = Vector2(5920, 240)
 
-[node name="Coin21" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin21" parent="Objects-part2" unique_id=657220426 instance=ExtResource("8_dn2kd")]
 position = Vector2(8656, 272)
 
-[node name="Coin22" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin22" parent="Objects-part2" unique_id=1730780948 instance=ExtResource("8_dn2kd")]
 position = Vector2(8688, 272)
 
-[node name="Coin23" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin23" parent="Objects-part2" unique_id=1608206093 instance=ExtResource("8_dn2kd")]
 position = Vector2(8720, 272)
 
-[node name="Coin24" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin24" parent="Objects-part2" unique_id=1307853428 instance=ExtResource("8_dn2kd")]
 position = Vector2(8848, 272)
 
-[node name="Coin25" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin25" parent="Objects-part2" unique_id=2083774167 instance=ExtResource("8_dn2kd")]
 position = Vector2(8880, 272)
 
-[node name="Coin26" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin26" parent="Objects-part2" unique_id=1985540078 instance=ExtResource("8_dn2kd")]
 position = Vector2(8912, 272)
 
-[node name="Coin27" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin27" parent="Objects-part2" unique_id=125934757 instance=ExtResource("8_dn2kd")]
 position = Vector2(10032, 400)
 
-[node name="Coin28" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin28" parent="Objects-part2" unique_id=667924593 instance=ExtResource("8_dn2kd")]
 position = Vector2(10064, 400)
 
-[node name="Coin29" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin29" parent="Objects-part2" unique_id=40536999 instance=ExtResource("8_dn2kd")]
 position = Vector2(10096, 400)
 
-[node name="Coin30" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin30" parent="Objects-part2" unique_id=210175704 instance=ExtResource("8_dn2kd")]
 position = Vector2(10256, 176)
 
-[node name="Coin31" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin31" parent="Objects-part2" unique_id=1989502527 instance=ExtResource("8_dn2kd")]
 position = Vector2(10288, 176)
 
-[node name="Coin2" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin2" parent="Objects-part2" unique_id=1232669627 instance=ExtResource("8_dn2kd")]
 position = Vector2(1072, 128)
 
-[node name="Coin3" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin3" parent="Objects-part2" unique_id=928757812 instance=ExtResource("8_dn2kd")]
 position = Vector2(1040, 128)
 
-[node name="Coin4" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin4" parent="Objects-part2" unique_id=1919213690 instance=ExtResource("8_dn2kd")]
 position = Vector2(1104, 96)
 
-[node name="Coin5" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin5" parent="Objects-part2" unique_id=839856274 instance=ExtResource("8_dn2kd")]
 position = Vector2(1072, 96)
 
-[node name="Coin6" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin6" parent="Objects-part2" unique_id=1890475260 instance=ExtResource("8_dn2kd")]
 position = Vector2(1040, 96)
 
-[node name="Coin12" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin12" parent="Objects-part2" unique_id=31571223 instance=ExtResource("8_dn2kd")]
 position = Vector2(3216, 112)
 
-[node name="Coin13" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin13" parent="Objects-part2" unique_id=1741252456 instance=ExtResource("8_dn2kd")]
 position = Vector2(3184, 112)
 
-[node name="Coin14" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin14" parent="Objects-part2" unique_id=1520501127 instance=ExtResource("8_dn2kd")]
 position = Vector2(3152, 112)
 
-[node name="Coin15" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin15" parent="Objects-part2" unique_id=244780570 instance=ExtResource("8_dn2kd")]
 position = Vector2(4352, 336)
 
-[node name="Coin16" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin16" parent="Objects-part2" unique_id=2025480759 instance=ExtResource("8_dn2kd")]
 position = Vector2(4240, 336)
 
-[node name="Coin18" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin18" parent="Objects-part2" unique_id=422914011 instance=ExtResource("8_dn2kd")]
 position = Vector2(4208, 336)
 
-[node name="Coin17" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin17" parent="Objects-part2" unique_id=1207633208 instance=ExtResource("8_dn2kd")]
 position = Vector2(4320, 336)
 
-[node name="Coin19" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin19" parent="Objects-part2" unique_id=738374570 instance=ExtResource("8_dn2kd")]
 position = Vector2(4720, 160)
 
-[node name="Coin20" parent="Objects-part2" instance=ExtResource("8_dn2kd")]
+[node name="Coin20" parent="Objects-part2" unique_id=957817241 instance=ExtResource("8_dn2kd")]
 position = Vector2(4688, 160)
 
-[node name="QuestionBlock5" parent="Objects-part2" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock5" parent="Objects-part2" unique_id=443004353 instance=ExtResource("14_5wjo6")]
 position = Vector2(1936, 144)
 disable_mode = 0
-result = SubResource("Resource_v5m3t")
+result = SubResource("Resource_rieth")
 
-[node name="QuestionBlock6" parent="Objects-part2" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock6" parent="Objects-part2" unique_id=1322937641 instance=ExtResource("14_5wjo6")]
 position = Vector2(1904, 144)
 disable_mode = 0
-result = SubResource("Resource_g7w1t")
+result = SubResource("Resource_8p07c")
 
-[node name="Brick9" parent="Objects-part2" instance=ExtResource("15_da1t2")]
+[node name="Brick9" parent="Objects-part2" unique_id=575423242 instance=ExtResource("15_da1t2")]
 position = Vector2(3088, 112)
 disable_mode = 0
 script = ExtResource("16_nj07x")
 DEBRIS_EFFECT = ExtResource("21_ejrf6")
 
-[node name="Brick10" parent="Objects-part2" instance=ExtResource("15_da1t2")]
+[node name="Brick10" parent="Objects-part2" unique_id=221670316 instance=ExtResource("15_da1t2")]
 position = Vector2(3120, 112)
 disable_mode = 0
 script = ExtResource("16_nj07x")
 DEBRIS_EFFECT = ExtResource("21_ejrf6")
 
-[node name="Brick11" parent="Objects-part2" instance=ExtResource("15_da1t2")]
+[node name="Brick11" parent="Objects-part2" unique_id=964376776 instance=ExtResource("15_da1t2")]
 position = Vector2(3248, 112)
 disable_mode = 0
 script = ExtResource("16_nj07x")
 DEBRIS_EFFECT = ExtResource("21_ejrf6")
 
-[node name="Brick12" parent="Objects-part2" instance=ExtResource("15_da1t2")]
+[node name="Brick12" parent="Objects-part2" unique_id=590201583 instance=ExtResource("15_da1t2")]
 position = Vector2(3280, 112)
 disable_mode = 0
 script = ExtResource("16_nj07x")
 DEBRIS_EFFECT = ExtResource("21_ejrf6")
 
-[node name="PiranhaPink" parent="Objects-part2" instance=ExtResource("23_in2b7")]
+[node name="PiranhaPink" parent="Objects-part2" unique_id=2040733412 instance=ExtResource("23_in2b7")]
 position = Vector2(10272, 288)
 
-[node name="PiranhaPink2" parent="Objects-part2" instance=ExtResource("23_in2b7")]
+[node name="PiranhaPink2" parent="Objects-part2" unique_id=682054477 instance=ExtResource("23_in2b7")]
 position = Vector2(8160, 320)
 
-[node name="PiranhaGreen" parent="Objects-part2" instance=ExtResource("19_u5x2d")]
+[node name="PiranhaGreen" parent="Objects-part2" unique_id=1160637726 instance=ExtResource("19_u5x2d")]
 position = Vector2(2368, 192)
 
-[node name="PiranhaGreen2" parent="Objects-part2" instance=ExtResource("19_u5x2d")]
+[node name="PiranhaGreen2" parent="Objects-part2" unique_id=1465120685 instance=ExtResource("19_u5x2d")]
 position = Vector2(8224, 288)
 
-[node name="Goomba" parent="Objects-part2" instance=ExtResource("21_7yjpy")]
+[node name="Goomba" parent="Objects-part2" unique_id=81007277 instance=ExtResource("21_7yjpy")]
 position = Vector2(1360, 272)
 
-[node name="RemoteTransform2D2" parent="Objects-part2/Goomba" instance=ExtResource("22_3ffq5")]
+[node name="RemoteTransform2D2" parent="Objects-part2/Goomba" unique_id=284351700 instance=ExtResource("22_3ffq5")]
 metadata/_edit_lock_ = true
 
-[node name="Goomba2" parent="Objects-part2" instance=ExtResource("21_7yjpy")]
+[node name="Goomba2" parent="Objects-part2" unique_id=1810984562 instance=ExtResource("21_7yjpy")]
 position = Vector2(2128, 176)
 
-[node name="RemoteTransform2D" parent="Objects-part2/Goomba2" instance=ExtResource("22_3ffq5")]
+[node name="RemoteTransform2D" parent="Objects-part2/Goomba2" unique_id=67050929 instance=ExtResource("22_3ffq5")]
 metadata/_edit_lock_ = true
 
-[node name="Goomba3" parent="Objects-part2" instance=ExtResource("21_7yjpy")]
+[node name="Goomba3" parent="Objects-part2" unique_id=997424058 instance=ExtResource("21_7yjpy")]
 position = Vector2(2976, 240)
 
-[node name="RemoteTransform2D" parent="Objects-part2/Goomba3" instance=ExtResource("22_3ffq5")]
+[node name="RemoteTransform2D" parent="Objects-part2/Goomba3" unique_id=781328976 instance=ExtResource("22_3ffq5")]
 metadata/_edit_lock_ = true
 
-[node name="Goomba4" parent="Objects-part2" instance=ExtResource("21_7yjpy")]
+[node name="Goomba4" parent="Objects-part2" unique_id=62228341 instance=ExtResource("21_7yjpy")]
 position = Vector2(7616, 304)
 
-[node name="RemoteTransform2D" parent="Objects-part2/Goomba4" instance=ExtResource("22_3ffq5")]
+[node name="RemoteTransform2D" parent="Objects-part2/Goomba4" unique_id=688829219 instance=ExtResource("22_3ffq5")]
 metadata/_edit_lock_ = true
 
-[node name="Goomba6" parent="Objects-part2" instance=ExtResource("21_7yjpy")]
+[node name="Goomba6" parent="Objects-part2" unique_id=1212753155 instance=ExtResource("21_7yjpy")]
 position = Vector2(9904, 272)
 
-[node name="RemoteTransform2D" parent="Objects-part2/Goomba6" instance=ExtResource("22_3ffq5")]
+[node name="RemoteTransform2D" parent="Objects-part2/Goomba6" unique_id=783373993 instance=ExtResource("22_3ffq5")]
 metadata/_edit_lock_ = true
 
-[node name="Goomba7" parent="Objects-part2" instance=ExtResource("21_7yjpy")]
+[node name="Goomba7" parent="Objects-part2" unique_id=1135472512 instance=ExtResource("21_7yjpy")]
 position = Vector2(9840, 272)
 
-[node name="RemoteTransform2D" parent="Objects-part2/Goomba7" instance=ExtResource("22_3ffq5")]
+[node name="RemoteTransform2D" parent="Objects-part2/Goomba7" unique_id=1381653943 instance=ExtResource("22_3ffq5")]
 metadata/_edit_lock_ = true
 
-[node name="Goomba5" parent="Objects-part2" instance=ExtResource("21_7yjpy")]
+[node name="Goomba5" parent="Objects-part2" unique_id=1088244390 instance=ExtResource("21_7yjpy")]
 position = Vector2(8000, 304)
 
-[node name="RemoteTransform2D" parent="Objects-part2/Goomba5" instance=ExtResource("22_3ffq5")]
+[node name="RemoteTransform2D" parent="Objects-part2/Goomba5" unique_id=722052842 instance=ExtResource("22_3ffq5")]
 metadata/_edit_lock_ = true
 
-[node name="KoopaGreen3" parent="Objects-part2" instance=ExtResource("23_xa5oh")]
+[node name="KoopaGreen3" parent="Objects-part2" unique_id=1708069844 instance=ExtResource("23_xa5oh")]
 position = Vector2(4432, 336)
 
-[node name="KoopaGreen5" parent="Objects-part2" instance=ExtResource("23_xa5oh")]
+[node name="KoopaGreen5" parent="Objects-part2" unique_id=802244982 instance=ExtResource("23_xa5oh")]
 position = Vector2(6896, 208)
 
-[node name="KoopaGreen7" parent="Objects-part2" instance=ExtResource("23_xa5oh")]
+[node name="KoopaGreen7" parent="Objects-part2" unique_id=950571969 instance=ExtResource("23_xa5oh")]
 position = Vector2(8624, 400)
 
-[node name="KoopaGreen8" parent="Objects-part2" instance=ExtResource("23_xa5oh")]
+[node name="KoopaGreen8" parent="Objects-part2" unique_id=327005859 instance=ExtResource("23_xa5oh")]
 position = Vector2(8880, 400)
 
-[node name="KoopaGreen6" parent="Objects-part2" instance=ExtResource("23_xa5oh")]
+[node name="KoopaGreen6" parent="Objects-part2" unique_id=881651480 instance=ExtResource("23_xa5oh")]
 position = Vector2(6704, 208)
 
-[node name="KoopaGreen9" parent="Objects-part2" instance=ExtResource("23_xa5oh")]
+[node name="KoopaGreen9" parent="Objects-part2" unique_id=1085105441 instance=ExtResource("23_xa5oh")]
 position = Vector2(10176, 400)
 
-[node name="KoopaGreen4" parent="Objects-part2" instance=ExtResource("23_xa5oh")]
+[node name="KoopaGreen4" parent="Objects-part2" unique_id=1523060413 instance=ExtResource("23_xa5oh")]
 position = Vector2(4496, 272)
 
-[node name="QuestionBlock11" parent="Objects-part2" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock11" parent="Objects-part2" unique_id=476512877 instance=ExtResource("14_5wjo6")]
 position = Vector2(6480, 80)
 disable_mode = 0
-result = SubResource("Resource_ytmfr")
+result = SubResource("Resource_uxpfk")
 
-[node name="QuestionBlock12" parent="Objects-part2" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock12" parent="Objects-part2" unique_id=1548527199 instance=ExtResource("14_5wjo6")]
 position = Vector2(6512, 80)
 disable_mode = 0
-result = SubResource("Resource_s7nop")
+result = SubResource("Resource_pcuhd")
 
-[node name="QuestionBlock13" parent="Objects-part2" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock13" parent="Objects-part2" unique_id=2099093132 instance=ExtResource("14_5wjo6")]
 position = Vector2(6544, 80)
 disable_mode = 0
-result = SubResource("Resource_3mbhi")
+result = SubResource("Resource_2phb3")
 
-[node name="QuestionBlock14" parent="Objects-part2" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock14" parent="Objects-part2" unique_id=1524410985 instance=ExtResource("14_5wjo6")]
 position = Vector2(7632, 176)
 disable_mode = 0
-result = SubResource("Resource_l4d3i")
+result = SubResource("Resource_ixkw8")
 
-[node name="QuestionBlock15" parent="Objects-part2" instance=ExtResource("14_5wjo6")]
+[node name="QuestionBlock15" parent="Objects-part2" unique_id=1126942418 instance=ExtResource("14_5wjo6")]
 position = Vector2(7600, 176)
 disable_mode = 0
-result = SubResource("Resource_14jiu")
+result = SubResource("Resource_4tu14")
 
-[node name="Switches" type="Node2D" parent="."]
+[node name="Switches" type="Node2D" parent="." unique_id=1402504225]
 
-[node name="SwitchBlockSwitcher" parent="Switches" instance=ExtResource("12_cohie")]
+[node name="SwitchBlockSwitcher" parent="Switches" unique_id=2008809393 instance=ExtResource("12_cohie")]
 position = Vector2(720, 240)
 
-[node name="SwitchBlockSwitcher2" parent="Switches" instance=ExtResource("12_cohie")]
+[node name="SwitchBlockSwitcher2" parent="Switches" unique_id=1501293223 instance=ExtResource("12_cohie")]
 position = Vector2(1808, 272)
 
-[node name="SwitchBlockSwitcher3" parent="Switches" instance=ExtResource("12_cohie")]
+[node name="SwitchBlockSwitcher3" parent="Switches" unique_id=1605427878 instance=ExtResource("12_cohie")]
 position = Vector2(2400, 80)
 
-[node name="SwitchBlockSwitcher4" parent="Switches" instance=ExtResource("12_cohie")]
+[node name="SwitchBlockSwitcher4" parent="Switches" unique_id=519548055 instance=ExtResource("12_cohie")]
 position = Vector2(4080, 144)
 
-[node name="SwitchBlockSwitcher6" parent="Switches" instance=ExtResource("12_cohie")]
+[node name="SwitchBlockSwitcher6" parent="Switches" unique_id=2033611659 instance=ExtResource("12_cohie")]
 position = Vector2(5856, 208)
 
-[node name="SwitchBlockSwitcher7" parent="Switches" instance=ExtResource("12_cohie")]
+[node name="SwitchBlockSwitcher7" parent="Switches" unique_id=529870995 instance=ExtResource("12_cohie")]
 position = Vector2(7472, 240)
 
-[node name="SwitchBlockSwitcher8" parent="Switches" instance=ExtResource("12_cohie")]
+[node name="SwitchBlockSwitcher8" parent="Switches" unique_id=1441823479 instance=ExtResource("12_cohie")]
 position = Vector2(8400, 80)
 
-[node name="SwitchBlockSwitcher9" parent="Switches" instance=ExtResource("12_cohie")]
+[node name="SwitchBlockSwitcher9" parent="Switches" unique_id=400351277 instance=ExtResource("12_cohie")]
 position = Vector2(9648, 208)
 
-[node name="SwitchBlockSwitcher5" parent="Switches" instance=ExtResource("12_cohie")]
+[node name="SwitchBlockSwitcher5" parent="Switches" unique_id=2088178505 instance=ExtResource("12_cohie")]
 position = Vector2(3184, 176)
 
-[node name="Path2D" type="Path2D" parent="."]
+[node name="Path2D" type="Path2D" parent="." unique_id=13413947]
 position = Vector2(64, 80)
 curve = SubResource("Curve2D_qhv7j")
 
-[node name="PlatformPath" parent="Path2D" instance=ExtResource("8_ta7tg")]
-position = Vector2(5603.57, 193.273)
+[node name="PlatformPath" parent="Path2D" unique_id=204352905 instance=ExtResource("8_ta7tg")]
+position = Vector2(5603.574, 193.2725)
 progress = 237.271
 speed = 230.0
 
-[node name="PlatformPath" parent="." instance=ExtResource("8_ta7tg")]
+[node name="PlatformPath" parent="." unique_id=274877936 instance=ExtResource("8_ta7tg")]
 position = Vector2(5200, 288)
 falling_enabled = true
 
-[node name="PlatformPath2" parent="." instance=ExtResource("8_ta7tg")]
+[node name="PlatformPath2" parent="." unique_id=1302864648 instance=ExtResource("8_ta7tg")]
 position = Vector2(4912, 272)
 falling_enabled = true
 
-[node name="FinishLine" parent="." instance=ExtResource("10_am8gh")]
+[node name="FinishLine" parent="." unique_id=371530370 instance=ExtResource("10_am8gh")]
 position = Vector2(10592, 416)
 
-[node name="Finishline" type="Sprite2D" parent="."]
+[node name="Finishline" type="Sprite2D" parent="." unique_id=150641358]
 z_index = -3
 position = Vector2(10608, 416)
 texture = ExtResource("30_ghho6")
 region_enabled = true
 region_rect = Rect2(224, 0, 31, 64)
 
-[node name="Finishline2" type="Sprite2D" parent="."]
+[node name="Finishline2" type="Sprite2D" parent="." unique_id=1906693231]
 z_index = -3
 position = Vector2(10800, 416)
 texture = ExtResource("30_ghho6")

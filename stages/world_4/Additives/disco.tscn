@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://b2scs4knqy1nj"]
+[gd_scene format=3 uid="uid://b2scs4knqy1nj"]
 
 [ext_resource type="Texture2D" uid="uid://bnfxdjduufvb0" path="res://gfx/world4/disco/2.png" id="1_7xjto"]
 [ext_resource type="Texture2D" uid="uid://bfl57lxow1fdl" path="res://gfx/world4/disco/1.png" id="2_3q7m3"]
@@ -14,16 +14,16 @@ func _process(delta):
 		position.x -= 5
 "
 
-[node name="Disco" type="Node2D"]
+[node name="Disco" type="Node2D" unique_id=2026047247]
 z_index = -1
 
-[node name="2" type="Sprite2D" parent="."]
+[node name="2" type="Sprite2D" parent="." unique_id=1657328180]
 clip_children = 2
 position = Vector2(0, 32)
 texture = ExtResource("1_7xjto")
 metadata/_edit_lock_ = true
 
-[node name="1" type="Sprite2D" parent="2"]
+[node name="1" type="Sprite2D" parent="2" unique_id=1192991245]
 texture_repeat = 2
 position = Vector2(0, 7)
 texture = ExtResource("2_3q7m3")
@@ -31,7 +31,7 @@ region_enabled = true
 region_rect = Rect2(0, 0, 128, 50)
 script = SubResource("GDScript_vuh2s")
 
-[node name="3" type="Sprite2D" parent="."]
+[node name="3" type="Sprite2D" parent="." unique_id=1215452996]
 modulate = Color(1, 1, 1, 0.670588)
 clip_children = 2
 position = Vector2(-1, 38)

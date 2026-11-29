@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://b8h8up5dokdv4"]
+[gd_scene format=3 uid="uid://b8h8up5dokdv4"]
 
 [ext_resource type="Script" uid="uid://cdjnovyxotms7" path="res://engine/scenes/credits/scripts/credits.gd" id="1_1fqlt"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_dmdoe"]
@@ -12,7 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://byvkxvvmxmcmn" path="res://stages/main/credits/textures/rm_w.png" id="9_f0t52"]
 [ext_resource type="Texture2D" uid="uid://b1oopgjbmg11a" path="res://stages/main/credits/textures/tails_w.png" id="10_bg184"]
 
-[node name="CreditsTemplate" type="Control"]
+[node name="CreditsTemplate" type="Control" unique_id=1472037769]
 physics_interpolation_mode = 0
 layout_mode = 3
 anchors_preset = 15
@@ -24,21 +24,21 @@ mouse_filter = 1
 script = ExtResource("1_1fqlt")
 metadata/_edit_lock_ = true
 
-[node name="MusicLoader" parent="." instance=ExtResource("2_dmdoe")]
+[node name="MusicLoader" parent="." unique_id=1963454466 instance=ExtResource("2_dmdoe")]
 music = Array[Resource]([ExtResource("3_td670")])
 channel_id = -7
 play_immediately = false
 stop_all_music_on_start = false
 play_globally = 2
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=645431809]
 texture = ExtResource("4_s27vk")
 centered = false
 metadata/_edit_lock_ = true
 
-[node name="Background" type="Node2D" parent="."]
+[node name="Background" type="Node2D" parent="." unique_id=336177995]
 
-[node name="Text" type="Control" parent="."]
+[node name="Text" type="Control" parent="." unique_id=1012641252]
 physics_interpolation_mode = 0
 anchors_preset = 0
 offset_top = 480.0
@@ -47,29 +47,29 @@ offset_bottom = 3096.0
 script = ExtResource("5_e2cam")
 speed = 35.0
 
-[node name="MeteoDream" type="Sprite2D" parent="Text"]
+[node name="MeteoDream" type="Sprite2D" parent="Text" unique_id=253088925]
 position = Vector2(320, 336)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("7_ns0hf")
 
-[node name="Title" type="Sprite2D" parent="Text"]
+[node name="Title" type="Sprite2D" parent="Text" unique_id=1867628098]
 position = Vector2(320, 148)
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("8_owpsj")
 
-[node name="MrsW" type="Sprite2D" parent="Text"]
+[node name="MrsW" type="Sprite2D" parent="Text" unique_id=980312903]
 position = Vector2(320, 1784)
 texture = ExtResource("8_td670")
 
-[node name="RmW" type="Sprite2D" parent="Text"]
+[node name="RmW" type="Sprite2D" parent="Text" unique_id=777659672]
 position = Vector2(320, 1974)
 texture = ExtResource("9_f0t52")
 
-[node name="TailsW" type="Sprite2D" parent="Text"]
+[node name="TailsW" type="Sprite2D" parent="Text" unique_id=1498703453]
 position = Vector2(320, 2164)
 texture = ExtResource("10_bg184")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="Text"]
+[node name="RichTextLabel" type="RichTextLabel" parent="Text" unique_id=794518908]
 physics_interpolation_mode = 0
 clip_contents = false
 layout_mode = 1

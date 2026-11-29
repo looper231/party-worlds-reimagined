@@ -1,4 +1,4 @@
-[gd_resource type="SpriteFrames" load_steps=15 format=3 uid="uid://c5tmi4fqnlpbi"]
+[gd_resource type="SpriteFrames" format=3 uid="uid://c5tmi4fqnlpbi"]
 
 [ext_resource type="Texture2D" uid="uid://dvpgviyp4xxlm" path="res://objects/boss_touhou/boss_w9/textures/hatate_boss.png" id="1_0f5do"]
 
@@ -69,7 +69,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_vagxq")
 }],
-"loop": false,
+"loop": 0,
 "name": &"attack",
 "speed": 5.0
 }, {
@@ -80,7 +80,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_84jgb")
 }],
-"loop": false,
+"loop": 0,
 "name": &"attack_prep",
 "speed": 5.0
 }, {
@@ -103,7 +103,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_iffhc")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 8.0
 }, {
@@ -120,7 +120,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_4vuk8")
 }],
-"loop": false,
+"loop": 0,
 "name": &"move",
 "speed": 13.0
 }, {
@@ -137,7 +137,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_1sl87")
 }],
-"loop": false,
+"loop": 0,
 "name": &"stop",
 "speed": 13.0
 }]

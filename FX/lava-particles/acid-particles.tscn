@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://cyh8itlx01dfq"]
+[gd_scene format=3 uid="uid://cyh8itlx01dfq"]
 
 [ext_resource type="Texture2D" uid="uid://ds4prbk43p3j6" path="res://FX/lava-particles/bubble_acid.png" id="1_k5tlg"]
 
@@ -23,7 +23,7 @@ initial_velocity_max = 102.19
 gravity = Vector3(0, -10, 0)
 scale_curve = SubResource("CurveTexture_y48cr")
 
-[node name="Acid Particles" type="GPUParticles2D"]
+[node name="Acid Particles" type="GPUParticles2D" unique_id=1487281124]
 amount = 1500
 texture = ExtResource("1_k5tlg")
 lifetime = 5.0

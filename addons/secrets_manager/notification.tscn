@@ -1,4 +1,4 @@
-[gd_scene load_steps=3 format=3 uid="uid://c3a4x8wqe8loq"]
+[gd_scene format=3 uid="uid://c3a4x8wqe8loq"]
 
 [ext_resource type="FontVariation" uid="uid://4h0cbbutybo2" path="res://engine/fonts/font_variations/mister_earl_variation.tres" id="1_fhtps"]
 
@@ -15,25 +15,25 @@ corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
 anti_aliasing_size = 2.0
 
-[node name="Notification" type="MarginContainer"]
+[node name="Notification" type="MarginContainer" unique_id=79921681]
 theme_override_constants/margin_left = 4
 theme_override_constants/margin_top = 4
 theme_override_constants/margin_right = 4
 theme_override_constants/margin_bottom = 4
 
-[node name="PanelContainer" type="PanelContainer" parent="."]
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1135426177]
 layout_mode = 2
 size_flags_horizontal = 8
 theme_override_styles/panel = SubResource("StyleBoxFlat_x2gf2")
 
-[node name="MarginContainer" type="MarginContainer" parent="PanelContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=833052273]
 layout_mode = 2
 theme_override_constants/margin_left = 4
 theme_override_constants/margin_top = 4
 theme_override_constants/margin_right = 4
 theme_override_constants/margin_bottom = 4
 
-[node name="Label" type="Label" parent="PanelContainer/MarginContainer"]
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer" unique_id=1825113904]
 custom_minimum_size = Vector2(140, 0)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_fhtps")

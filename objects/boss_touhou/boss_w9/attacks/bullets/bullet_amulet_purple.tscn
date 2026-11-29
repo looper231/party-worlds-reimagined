@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://qdrfrqhu6bqk"]
+[gd_scene format=3 uid="uid://qdrfrqhu6bqk"]
 
 [ext_resource type="PackedScene" uid="uid://bck46pm8sso1g" path="res://objects/boss_touhou/common/bullet_base.tscn" id="1_rwkuw"]
 [ext_resource type="Material" uid="uid://cwwy5x5gqv5mx" path="res://engine/shaders/add_effect.tres" id="2_vjsud"]
@@ -7,7 +7,7 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_28tpu"]
 radius = 4.0
 
-[node name="BulletAmuletPurple" instance=ExtResource("1_rwkuw")]
+[node name="BulletAmuletPurple" unique_id=129743838 instance=ExtResource("1_rwkuw")]
 script = ExtResource("2_wtfb5")
 bullet_erase_color = Color(0.918347, 0.000778563, 0.934117, 1)
 bullet_erase_sound = null

@@ -1,4 +1,4 @@
-[gd_resource type="SpriteFrames" load_steps=19 format=3 uid="uid://v5of08r6bo5f"]
+[gd_resource type="SpriteFrames" format=3 uid="uid://v5of08r6bo5f"]
 
 [ext_resource type="Texture2D" uid="uid://d1od52ns6h3an" path="res://objects/boss_touhou/boss_final/textures/marisa_boss.png" id="2_rhthw"]
 
@@ -82,7 +82,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_he0o2")
 }],
-"loop": true,
+"loop": 1,
 "name": &"attack",
 "speed": 10.0
 }, {
@@ -90,7 +90,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_sm5e4")
 }],
-"loop": true,
+"loop": 1,
 "name": &"attack_enter",
 "speed": 5.0
 }, {
@@ -104,7 +104,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_gqus5")
 }],
-"loop": true,
+"loop": 1,
 "name": &"attack_intro",
 "speed": 10.0
 }, {
@@ -121,7 +121,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_qw828")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 10.0
 }, {
@@ -135,7 +135,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_7kdqi")
 }],
-"loop": false,
+"loop": 0,
 "name": &"move_left",
 "speed": 8.0
 }, {
@@ -149,7 +149,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_pc7fq")
 }],
-"loop": false,
+"loop": 0,
 "name": &"move_right",
 "speed": 8.0
 }, {
@@ -163,7 +163,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_kh30r")
 }],
-"loop": false,
+"loop": 0,
 "name": &"stop_left",
 "speed": 8.0
 }, {
@@ -177,7 +177,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_tpveg")
 }],
-"loop": false,
+"loop": 0,
 "name": &"stop_right",
 "speed": 8.0
 }]

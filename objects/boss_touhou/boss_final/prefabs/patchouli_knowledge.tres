@@ -1,4 +1,4 @@
-[gd_resource type="SpriteFrames" load_steps=11 format=3 uid="uid://0iotktariwss"]
+[gd_resource type="SpriteFrames" format=3 uid="uid://0iotktariwss"]
 
 [ext_resource type="Texture2D" uid="uid://cy6lrnpvlbrio" path="res://objects/boss_touhou/boss_final/textures/patch_boss.png" id="1_dbtqk"]
 
@@ -44,7 +44,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_qaigc")
 }],
-"loop": false,
+"loop": 0,
 "name": &"attack",
 "speed": 5.0
 }, {
@@ -61,7 +61,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_wa03y")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 8.0
 }, {
@@ -78,7 +78,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_brlr5")
 }],
-"loop": false,
+"loop": 0,
 "name": &"move",
 "speed": 8.0
 }, {
@@ -95,7 +95,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_lddod")
 }],
-"loop": false,
+"loop": 0,
 "name": &"stop",
 "speed": 8.0
 }]

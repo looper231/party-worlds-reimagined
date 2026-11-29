@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://iumw7p10eqjf"]
+[gd_scene format=3 uid="uid://iumw7p10eqjf"]
 
 [ext_resource type="Texture2D" uid="uid://c56cpfcs1gnnb" path="res://gfx/world6/blucoin.png" id="1_hjc1e"]
 
@@ -40,12 +40,12 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_5hsr8")
 }],
-"loop": false,
+"loop": 0,
 "name": &"default",
 "speed": 10.0
 }]
 
-[node name="Blu-coin-effect" type="AnimatedSprite2D"]
+[node name="Blu-coin-effect" type="AnimatedSprite2D" unique_id=1277759807]
 sprite_frames = SubResource("SpriteFrames_1jy64")
 autoplay = "default"
 offset = Vector2(-2, 3)

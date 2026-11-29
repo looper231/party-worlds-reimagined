@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://bxhw4u8vc0wru"]
+[gd_scene format=3 uid="uid://bxhw4u8vc0wru"]
 
 [ext_resource type="Texture2D" uid="uid://274gg83ka183" path="res://gfx/worldfinal/wheel_right.png" id="1_mu565"]
 
@@ -29,18 +29,18 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_1ot64")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 30.0
 }]
 
-[node name="WheelRight" type="StaticBody2D"]
+[node name="WheelRight" type="StaticBody2D" unique_id=305035238]
 collision_layer = 112
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1224270567]
 visible = false
 shape = SubResource("RectangleShape2D_mu565")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1617942046]
 sprite_frames = SubResource("SpriteFrames_ink7r")
 autoplay = "default"

@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://cqqekw1m16ftr"]
+[gd_scene format=3 uid="uid://cqqekw1m16ftr"]
 
 [ext_resource type="Script" uid="uid://du8fhrjorqgkq" path="res://objects/boss_touhou/boss_w9/attacks/bullets/camera_viewfinder/hatate_camera.gd" id="1_p05dv"]
 [ext_resource type="AudioStream" uid="uid://byb1lt25iv5ei" path="res://objects/boss_touhou/common/sounds/se_focusin.wav" id="2_yjiqd"]
@@ -9,30 +9,30 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_clw7h"]
 size = Vector2(248, 120)
 
-[node name="HatateCamera" type="Area2D"]
+[node name="HatateCamera" type="Area2D" unique_id=1871558271]
 collision_layer = 8388609
 script = ExtResource("1_p05dv")
 player_in_camera = ExtResource("2_yjiqd")
 camera_shutter = ExtResource("3_krw22")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=264066246]
 material = ExtResource("4_kdb12")
 texture = ExtResource("5_cj1wm")
 hframes = 2
 
-[node name="FlashEffect" type="Sprite2D" parent="Sprite2D"]
+[node name="FlashEffect" type="Sprite2D" parent="Sprite2D" unique_id=49745234]
 self_modulate = Color(1, 1, 1, 0)
 material = ExtResource("4_kdb12")
 texture = ExtResource("5_cj1wm")
 hframes = 2
 frame = 1
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=571064803]
 shape = SubResource("RectangleShape2D_clw7h")
 
-[node name="LifeTime" type="Timer" parent="."]
+[node name="LifeTime" type="Timer" parent="." unique_id=1354392164]
 process_mode = 1
 one_shot = true
 
-[node name="AmuletSpawner" type="Node2D" parent="."]
+[node name="AmuletSpawner" type="Node2D" parent="." unique_id=235419574]
 position = Vector2(-124, -60)

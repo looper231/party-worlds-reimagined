@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://clibjtd1loe24"]
+[gd_scene format=3 uid="uid://clibjtd1loe24"]
 
 [ext_resource type="PackedScene" uid="uid://ck7ej4hvlg5fo" path="res://objects/boss_touhou/common/bullet_base_marisa.tscn" id="1_7gyem"]
 [ext_resource type="Material" uid="uid://cwwy5x5gqv5mx" path="res://engine/shaders/add_effect.tres" id="2_qdg2b"]
@@ -7,7 +7,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7gyem"]
 size = Vector2(10, 1027)
 
-[node name="BulletMarisaLaserThin" instance=ExtResource("1_7gyem")]
+[node name="BulletMarisaLaserThin" unique_id=1332107426 instance=ExtResource("1_7gyem")]
 script = ExtResource("2_ure1g")
 use_as_warning = false
 desired_scale = 1.0

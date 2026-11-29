@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://dc3sb64g14o8s"]
+[gd_scene format=3 uid="uid://dc3sb64g14o8s"]
 
 [ext_resource type="Shader" uid="uid://c1yibfdu766i8" path="res://engine/shaders/hsv_global.gdshader" id="1_d5biv"]
 [ext_resource type="Texture2D" uid="uid://bggmpt116re46" path="res://gfx/maps/w8-2_p2.png" id="2_aqgk0"]
@@ -36,29 +36,29 @@ gradient = SubResource("Gradient_8y18l")
 width = 640
 height = 480
 
-[node name="Map8-2" type="Node2D"]
+[node name="Map8-2" type="Node2D" unique_id=703170736]
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1392496262]
 layer = -1
 offset = Vector2(1480, 192)
 transform = Transform2D(1, 0, 0, 1, 1480, 192)
 follow_viewport_enabled = true
 
-[node name="W8-2Up1" type="Sprite2D" parent="CanvasLayer"]
+[node name="W8-2Up1" type="Sprite2D" parent="CanvasLayer" unique_id=873469775]
 material = SubResource("ShaderMaterial_e4tqw")
 position = Vector2(-1, -2)
 texture = ExtResource("3_aqgk0")
 
-[node name="W8-2Up2" type="Sprite2D" parent="CanvasLayer"]
+[node name="W8-2Up2" type="Sprite2D" parent="CanvasLayer" unique_id=477431801]
 z_index = -1
 position = Vector2(-1, -2)
 texture = ExtResource("3_e4tqw")
 
-[node name="W8-2Up3" type="Sprite2D" parent="CanvasLayer"]
+[node name="W8-2Up3" type="Sprite2D" parent="CanvasLayer" unique_id=358308773]
 position = Vector2(-1, -2)
 texture = ExtResource("4_87e2n")
 
-[node name="PointLight2D" type="PointLight2D" parent="CanvasLayer"]
+[node name="PointLight2D" type="PointLight2D" parent="CanvasLayer" unique_id=1953954722]
 position = Vector2(-447, 39)
 scale = Vector2(0.3, 0.3)
 color = Color(1, 0.710333, 0.21, 1)
@@ -66,7 +66,7 @@ range_layer_min = -100
 texture = SubResource("GradientTexture2D_aqgk0")
 metadata/_edit_lock_ = true
 
-[node name="PointLight2D2" type="PointLight2D" parent="CanvasLayer"]
+[node name="PointLight2D2" type="PointLight2D" parent="CanvasLayer" unique_id=1743769629]
 position = Vector2(-283, 1)
 scale = Vector2(0.3, 0.3)
 color = Color(1, 0.710333, 0.21, 1)
@@ -74,7 +74,7 @@ range_layer_min = -100
 texture = SubResource("GradientTexture2D_aqgk0")
 metadata/_edit_lock_ = true
 
-[node name="PointLight2D3" type="PointLight2D" parent="CanvasLayer"]
+[node name="PointLight2D3" type="PointLight2D" parent="CanvasLayer" unique_id=1367260224]
 position = Vector2(-117, 1)
 scale = Vector2(0.3, 0.3)
 color = Color(1, 0.710333, 0.21, 1)
@@ -82,7 +82,7 @@ range_layer_min = -100
 texture = SubResource("GradientTexture2D_aqgk0")
 metadata/_edit_lock_ = true
 
-[node name="PointLight2D4" type="PointLight2D" parent="CanvasLayer"]
+[node name="PointLight2D4" type="PointLight2D" parent="CanvasLayer" unique_id=537306746]
 position = Vector2(423, 40)
 scale = Vector2(0.3, 0.3)
 color = Color(1, 0.710333, 0.21, 1)
@@ -90,25 +90,25 @@ range_layer_min = -100
 texture = SubResource("GradientTexture2D_aqgk0")
 metadata/_edit_lock_ = true
 
-[node name="CanvasModulate" type="CanvasModulate" parent="CanvasLayer"]
+[node name="CanvasModulate" type="CanvasModulate" parent="CanvasLayer" unique_id=846062454]
 color = Color(0.278431, 0.278431, 0.278431, 1)
 metadata/_edit_lock_ = true
 
-[node name="ForeDarkness" type="ParallaxBackground" parent="CanvasLayer"]
+[node name="ForeDarkness" type="ParallaxBackground" parent="CanvasLayer" unique_id=2136090314]
 layer = 2
 
-[node name="ParallaxLayer2" type="ParallaxLayer" parent="CanvasLayer/ForeDarkness"]
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="CanvasLayer/ForeDarkness" unique_id=1738165977]
 position = Vector2(1480, 192)
 motion_scale = Vector2(0, 0)
 
-[node name="PointLight2D" type="PointLight2D" parent="CanvasLayer/ForeDarkness/ParallaxLayer2"]
+[node name="PointLight2D" type="PointLight2D" parent="CanvasLayer/ForeDarkness/ParallaxLayer2" unique_id=413095158]
 position = Vector2(-1.49963, 2.98023e-06)
 scale = Vector2(1.53906, 0.445833)
 energy = 0.18
 range_layer_min = -100
 texture = SubResource("GradientTexture2D_gudmx")
 
-[node name="W8-2P2" type="Sprite2D" parent="."]
+[node name="W8-2P2" type="Sprite2D" parent="." unique_id=574557265]
 position = Vector2(200, 174)
 texture = ExtResource("2_aqgk0")
 metadata/_edit_lock_ = true

@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://cbsofm0j0duch"]
+
+[ext_resource type="PackedScene" uid="uid://btsmfgkalyjsi" path="res://engine/objects/enemies/buzzle_bettle/buzzle_beetle_shell.tscn" id="1_m7rxp"]
+[ext_resource type="PackedScene" uid="uid://oe7i3cief0g" path="res://engine/objects/enemies/_dead/enemy_killed.tscn" id="2_t46xk"]
+[ext_resource type="Script" uid="uid://du32vchaulqj6" path="res://engine/objects/enemies/_dead/prefabs/do_killed.gd" id="3_au3ye"]
+[ext_resource type="Script" uid="uid://bm81fg3h4j8sj" path="res://engine/scripts/resources/instance_node2d/instance_node2d.gd" id="4_te2vc"]
+[ext_resource type="Texture2D" uid="uid://dohgmxtmoc2ud" path="res://stages/extra/d271/obj/red_buzzy_beetle/red_shell_buzzle.png" id="5_t46xk"]
+
+[sub_resource type="Resource" id="Resource_t46xk"]
+resource_local_to_scene = true
+script = ExtResource("4_te2vc")
+creation_nodepack = ExtResource("2_t46xk")
+trans_inheritances = 7
+visi_z_index = 1
+custom_vars = {
+"death": NodePath("../../Sprite"),
+"death_speed": Vector2(0, -250)
+}
+custom_script = ExtResource("3_au3ye")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_te2vc"]
+atlas = ExtResource("5_t46xk")
+region = Rect2(0, 84, 32, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lb51f"]
+atlas = ExtResource("5_t46xk")
+region = Rect2(0, 56, 32, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yssj3"]
+atlas = ExtResource("5_t46xk")
+region = Rect2(0, 28, 32, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kxit8"]
+atlas = ExtResource("5_t46xk")
+region = Rect2(0, 0, 32, 28)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6g6lu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_te2vc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lb51f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yssj3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kxit8")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 30.0
+}]
+
+[node name="BuzzleBettleShell" unique_id=51646883 instance=ExtResource("1_m7rxp")]
+
+[node name="EnemyAttacked" parent="Body" parent_id_path=PackedInt32Array(806096724) index="1" unique_id=1707585870]
+killing_creation = SubResource("Resource_t46xk")
+
+[node name="Sprite" parent="." index="3" unique_id=560746126]
+sprite_frames = SubResource("SpriteFrames_6g6lu")

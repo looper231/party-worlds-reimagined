@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://cfdo54hg6gjgj"]
+[gd_scene format=3 uid="uid://cfdo54hg6gjgj"]
 
 [ext_resource type="PackedScene" uid="uid://bck46pm8sso1g" path="res://objects/boss_touhou/common/bullet_base.tscn" id="1_71j5k"]
 [ext_resource type="Material" uid="uid://cwwy5x5gqv5mx" path="res://engine/shaders/add_effect.tres" id="2_4riyc"]
@@ -8,7 +8,7 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_71j5k"]
 radius = 21.095
 
-[node name="BulletBigBubbleRed" instance=ExtResource("1_71j5k")]
+[node name="BulletBigBubbleRed" unique_id=1407392253 instance=ExtResource("1_71j5k")]
 script = ExtResource("2_k1hmp")
 bouncy = false
 bounce_once = false

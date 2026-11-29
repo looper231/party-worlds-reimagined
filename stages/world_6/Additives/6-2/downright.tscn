@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://bu5xaxmgw2jlh"]
+[gd_scene format=3 uid="uid://bu5xaxmgw2jlh"]
 
 [ext_resource type="Texture2D" uid="uid://mndl1xe64r3a" path="res://gfx/world6/6-2/neons/downright.png" id="1_ych4b"]
 
@@ -19,11 +19,11 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_2qn8l")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 4.0
 }]
 
-[node name="1Up" type="AnimatedSprite2D"]
+[node name="1Up" type="AnimatedSprite2D" unique_id=481607322]
 sprite_frames = SubResource("SpriteFrames_4kluu")
 autoplay = "default"

@@ -1,4 +1,4 @@
-[gd_scene load_steps=21 format=3 uid="uid://n0m2haqojdlq"]
+[gd_scene format=3 uid="uid://n0m2haqojdlq"]
 
 [ext_resource type="Script" uid="uid://b2miajjwaop0p" path="res://engine/scenes/map/scripts/map.gd" id="1_ax0xy"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_8hj4e"]
@@ -21,15 +21,15 @@
 [ext_resource type="Texture2D" uid="uid://co2aqkfsljcf1" path="res://engine/scenes/map/textures/x.png" id="16_1jr54"]
 [ext_resource type="Script" uid="uid://bgm1hm3784ld7" path="res://engine/scenes/map/scripts/map_player_marker.gd" id="17_8su2h"]
 
-[node name="Map" type="Node2D"]
+[node name="Map" type="Node2D" unique_id=242844549]
 script = ExtResource("1_ax0xy")
 player = NodePath("Player")
 
-[node name="MusicLoader" parent="." instance=ExtResource("2_8hj4e")]
+[node name="MusicLoader" parent="." unique_id=545390825 instance=ExtResource("2_8hj4e")]
 music = Array[Resource]([ExtResource("3_mhm18")])
 volume_db = Array[float]([13.0])
 
-[node name="Bg" type="Sprite2D" parent="."]
+[node name="Bg" type="Sprite2D" parent="." unique_id=210359497]
 z_index = -1
 texture = ExtResource("4_c5by2")
 centered = false
@@ -38,7 +38,7 @@ region_rect = Rect2(0, 0, 3333, 480)
 region_filter_clip_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="Bg2" type="Sprite2D" parent="."]
+[node name="Bg2" type="Sprite2D" parent="." unique_id=887637112]
 position = Vector2(3333, 0)
 texture = ExtResource("4_c5by2")
 centered = false
@@ -47,7 +47,7 @@ region_rect = Rect2(0, 480, 3333, 480)
 region_filter_clip_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="Bg3" type="Sprite2D" parent="."]
+[node name="Bg3" type="Sprite2D" parent="." unique_id=1229314903]
 position = Vector2(6666, 0)
 texture = ExtResource("4_c5by2")
 centered = false
@@ -56,22 +56,22 @@ region_rect = Rect2(0, 960, 3333, 480)
 region_filter_clip_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="PwrWorld7Map1" type="Sprite2D" parent="."]
+[node name="PwrWorld7Map1" type="Sprite2D" parent="." unique_id=1650299909]
 position = Vector2(720, 233)
 texture = ExtResource("5_i66v2")
 
-[node name="PwrWorld7Map2" type="Sprite2D" parent="."]
+[node name="PwrWorld7Map2" type="Sprite2D" parent="." unique_id=2089817868]
 position = Vector2(1719, 232)
 texture = ExtResource("6_r8knl")
 
-[node name="Player" parent="." instance=ExtResource("5_fyvb7")]
+[node name="Player" parent="." unique_id=1119203718 instance=ExtResource("5_fyvb7")]
 z_index = 5
 z_as_relative = false
 position = Vector2(-16, 304)
 dots = ExtResource("6_jwqhl")
 metadata/_edit_group_ = true
 
-[node name="Camera2D" type="Camera2D" parent="Player"]
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=2139258211]
 limit_left = 0
 limit_top = 0
 limit_right = 2112
@@ -81,32 +81,32 @@ position_smoothing_speed = 10.0
 editor_draw_limits = true
 script = ExtResource("7_a3ig2")
 
-[node name="GUI" type="CanvasLayer" parent="."]
+[node name="GUI" type="CanvasLayer" parent="." unique_id=1053070444]
 
-[node name="WorldText" type="Sprite2D" parent="GUI"]
+[node name="WorldText" type="Sprite2D" parent="GUI" unique_id=1911926988]
 position = Vector2(320, -64)
 texture = ExtResource("8_28y2n")
 script = ExtResource("9_g1s8y")
 
-[node name="BounceMarker" type="Marker2D" parent="GUI/WorldText"]
+[node name="BounceMarker" type="Marker2D" parent="GUI/WorldText" unique_id=450628880]
 position = Vector2(0, 146)
 
-[node name="MarioIcon" type="Sprite2D" parent="GUI"]
+[node name="MarioIcon" type="Sprite2D" parent="GUI" unique_id=1461272829]
 position = Vector2(581, 436)
 texture = ExtResource("10_bxcx6")
 script = ExtResource("11_ajr22")
 metadata/_edit_lock_ = true
 
-[node name="PressStart" type="Sprite2D" parent="GUI"]
+[node name="PressStart" type="Sprite2D" parent="GUI" unique_id=362574500]
 position = Vector2(320, 443)
 texture = ExtResource("12_xjktn")
 script = ExtResource("13_4a18e")
 
-[node name="MusicOverlay" parent="GUI" instance=ExtResource("14_mhm18")]
+[node name="MusicOverlay" parent="GUI" unique_id=442867108 instance=ExtResource("14_mhm18")]
 displaying_mode = 1
 text = Array[String](["TJ TechnoiZ - Sunlight"])
 
-[node name="MarkerSpace" type="Node2D" parent="."]
+[node name="MarkerSpace" type="Node2D" parent="." unique_id=784372115]
 editor_description = "Use this as World"
 script = ExtResource("14_0dcie")
 space_name = 7
@@ -114,82 +114,82 @@ dot_texture = ExtResource("15_gq73r")
 x_texture = ExtResource("16_1jr54")
 draw_dots = true
 
-[node name="MapPlayerMarker9" type="Marker2D" parent="MarkerSpace"]
+[node name="MapPlayerMarker9" type="Marker2D" parent="MarkerSpace" unique_id=491559825]
 show_behind_parent = true
 z_as_relative = false
 position = Vector2(0, 304)
 script = ExtResource("17_8su2h")
 
-[node name="MapPlayerMarker4" type="Marker2D" parent="MarkerSpace"]
+[node name="MapPlayerMarker4" type="Marker2D" parent="MarkerSpace" unique_id=1470103648]
 show_behind_parent = true
 z_as_relative = false
 position = Vector2(80, 304)
 script = ExtResource("17_8su2h")
 level = "uid://bvm8u6q81iemk"
 
-[node name="MapPlayerMarker5" type="Marker2D" parent="MarkerSpace"]
+[node name="MapPlayerMarker5" type="Marker2D" parent="MarkerSpace" unique_id=992732824]
 show_behind_parent = true
 z_as_relative = false
 position = Vector2(224, 304)
 script = ExtResource("17_8su2h")
 
-[node name="MapPlayerMarker11" type="Marker2D" parent="MarkerSpace"]
+[node name="MapPlayerMarker11" type="Marker2D" parent="MarkerSpace" unique_id=134906416]
 show_behind_parent = true
 z_as_relative = false
 position = Vector2(224, 199)
 rotation = -1.57068
 script = ExtResource("17_8su2h")
 
-[node name="MapPlayerMarker18" type="Marker2D" parent="MarkerSpace"]
+[node name="MapPlayerMarker18" type="Marker2D" parent="MarkerSpace" unique_id=300192269]
 show_behind_parent = true
 z_as_relative = false
 position = Vector2(313, 199)
 rotation = -1.57068
 script = ExtResource("17_8su2h")
 
-[node name="MapPlayerMarker19" type="Marker2D" parent="MarkerSpace"]
+[node name="MapPlayerMarker19" type="Marker2D" parent="MarkerSpace" unique_id=798275134]
 show_behind_parent = true
 z_as_relative = false
 position = Vector2(313, 244)
 rotation = -1.57068
 script = ExtResource("17_8su2h")
 
-[node name="MapPlayerMarker20" type="Marker2D" parent="MarkerSpace"]
+[node name="MapPlayerMarker20" type="Marker2D" parent="MarkerSpace" unique_id=496220691]
 show_behind_parent = true
 z_as_relative = false
 position = Vector2(279, 244)
 rotation = -1.57068
 script = ExtResource("17_8su2h")
 
-[node name="MapPlayerMarker21" type="Marker2D" parent="MarkerSpace"]
+[node name="MapPlayerMarker21" type="Marker2D" parent="MarkerSpace" unique_id=624947006]
 show_behind_parent = true
 z_as_relative = false
 position = Vector2(279, 304)
 rotation = -1.57068
 script = ExtResource("17_8su2h")
 
-[node name="MapPlayerMarker22" type="Marker2D" parent="MarkerSpace"]
+[node name="MapPlayerMarker22" type="Marker2D" parent="MarkerSpace" unique_id=2004617400]
 show_behind_parent = true
 z_as_relative = false
 position = Vector2(352, 304)
 rotation = -1.57068
 script = ExtResource("17_8su2h")
 
-[node name="MapPlayerMarker23" type="Marker2D" parent="MarkerSpace"]
+[node name="MapPlayerMarker23" type="Marker2D" parent="MarkerSpace" unique_id=884364282]
 show_behind_parent = true
 z_as_relative = false
 position = Vector2(544, 257)
 rotation = -1.57068
 script = ExtResource("17_8su2h")
 
-[node name="MapPlayerMarker24" type="Marker2D" parent="MarkerSpace"]
+[node name="MapPlayerMarker24" type="Marker2D" parent="MarkerSpace" unique_id=1668681981]
 show_behind_parent = true
 z_as_relative = false
 position = Vector2(617, 257)
 rotation = -1.57068
 script = ExtResource("17_8su2h")
 
-[node name="MapPlayerMarker8" type="Marker2D" parent="MarkerSpace"]
+[node name="MapPlayerMarker8" type="Marker2D" parent="MarkerSpace" unique_id=551704484]
 show_behind_parent = true
 z_as_relative = false
 position = Vector2(736, 303)
@@ -197,7 +197,7 @@ rotation = -1.57068
 script = ExtResource("17_8su2h")
 level = "uid://brtxt7k26dn2f"
 
-[node name="MapPlayerMarker16" type="Marker2D" parent="MarkerSpace"]
+[node name="MapPlayerMarker16" type="Marker2D" parent="MarkerSpace" unique_id=1201104504]
 show_behind_parent = true
 z_as_relative = false
 position = Vector2(1424, 304)

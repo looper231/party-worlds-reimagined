@@ -1,14 +1,14 @@
-[gd_scene load_steps=5 format=3 uid="uid://c8vf0eiobdkfu"]
+[gd_scene format=3 uid="uid://c8vf0eiobdkfu"]
 
 [ext_resource type="PackedScene" uid="uid://p23jgidr27o5" path="res://stages/main/credits/sections/template/credits_section.tscn" id="1_53upt"]
 [ext_resource type="FontVariation" uid="uid://u83p423iwekg" path="res://addons/fonts/special_fonts/misterearlbt_variation.tres" id="2_53upt"]
 [ext_resource type="Texture2D" uid="uid://dey5eaopp8b8o" path="res://stages/main/credits/textures/looper_pfp.png" id="3_7cj6e"]
 [ext_resource type="FontFile" uid="uid://dam7p4rtnpfd7" path="res://addons/fonts/special_fonts/ComixHeavy_Telexified+Cyr.otf" id="3_71v0h"]
 
-[node name="SectionDev1" instance=ExtResource("1_53upt")]
+[node name="SectionDev1" unique_id=1529332908 instance=ExtResource("1_53upt")]
 life_time_sec = 35.0
 
-[node name="RichTextLabel" type="RichTextLabel" parent="." index="0"]
+[node name="RichTextLabel" type="RichTextLabel" parent="." index="0" unique_id=1169057841]
 z_index = 2
 offset_left = 32.0
 offset_top = 64.0
@@ -25,7 +25,7 @@ So, I hope you enjoyed this completely new touch on my world series! Once again,
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="DevCom" type="Label" parent="." index="1"]
+[node name="DevCom" type="Label" parent="." index="1" unique_id=1093358531]
 offset_top = 8.0
 offset_right = 640.0
 offset_bottom = 57.0
@@ -38,7 +38,7 @@ text = "Developer Commentary"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Loop" type="Label" parent="." index="2"]
+[node name="Loop" type="Label" parent="." index="2" unique_id=387862599]
 offset_top = 40.0
 offset_right = 640.0
 offset_bottom = 89.0
@@ -51,7 +51,7 @@ text = "LooPer231 (1/2)"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="LooperPfp" type="Sprite2D" parent="." index="3"]
+[node name="LooperPfp" type="Sprite2D" parent="." index="3" unique_id=835080936]
 self_modulate = Color(1, 1, 1, 0.368627)
 position = Vector2(184, 240)
 scale = Vector2(0.15, 0.15)

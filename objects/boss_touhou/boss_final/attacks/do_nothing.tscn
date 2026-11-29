@@ -1,4 +1,4 @@
-[gd_scene load_steps=2 format=3 uid="uid://cgkko1uwpvlil"]
+[gd_scene format=3 uid="uid://cgkko1uwpvlil"]
 
 [sub_resource type="GDScript" id="GDScript_snola"]
 script/source = "extends BossSpellcardFinal
@@ -7,5 +7,5 @@ func start_attack() -> void:
 	move_boss(boss.boss_handler.global_position + Vector2(-400, -400), 1.0)
 "
 
-[node name="DoNothing" type="Node"]
+[node name="DoNothing" type="Node" unique_id=2067743302]
 script = SubResource("GDScript_snola")

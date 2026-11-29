@@ -1,6 +1,6 @@
-[gd_scene load_steps=6 format=3 uid="uid://bw2m7gpgvhqyj"]
+[gd_scene format=3 uid="uid://bw2m7gpgvhqyj"]
 
-[ext_resource type="Texture2D" uid="uid://bhdvcmxlf3ejv" path="res://engine/tilesets/overworld/default_grass.png" id="1_fli8p"]
+[ext_resource type="Texture2D" uid="uid://bhdvcmxlf3ejv" path="res://engine/tilesets/overworld/gfx/default_grass.png" id="1_fli8p"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ubsil"]
 atlas = ExtResource("1_fli8p")
@@ -26,12 +26,12 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_xiotg")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=1277846607]
 z_index = -2
 position = Vector2(16, 0)
 sprite_frames = SubResource("SpriteFrames_bpflf")

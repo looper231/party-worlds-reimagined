@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://cakld0hhkn8we"]
+[gd_scene format=3 uid="uid://cakld0hhkn8we"]
 
 [ext_resource type="PackedScene" uid="uid://b02h6tufnrenr" path="res://objects/boss_touhou/boss_final/remilia/bullets/bullet_knife_red.tscn" id="1_km3b5"]
 
-[node name="BulletKnifeBlue" instance=ExtResource("1_km3b5")]
+[node name="BulletKnifeBlue" unique_id=1801547493 instance=ExtResource("1_km3b5")]
 bullet_erase_color = Color(0, 0, 1, 1)
 
 [node name="Sprite" parent="." index="1"]

@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://d2f4dva8eso6e"]
+[gd_scene format=3 uid="uid://d2f4dva8eso6e"]
 
 [ext_resource type="Texture2D" uid="uid://bihojoq546114" path="res://objects/boss_touhou/boss_w9/textures/cardbg_1.png" id="1_mrati"]
 [ext_resource type="Texture2D" uid="uid://cye4c4qntyyv1" path="res://objects/boss_touhou/boss_w9/textures/cardbg_2.png" id="2_81q48"]
@@ -33,20 +33,20 @@ func _physics_process(delta: float) -> void:
 			bg2_textures[i].position.y += 384 * 2
 "
 
-[node name="SpellcardBackground" type="ParallaxBackground"]
+[node name="SpellcardBackground" type="ParallaxBackground" unique_id=1302098295]
 script = SubResource("GDScript_81q48")
 scroll_speed = Vector2(-15, -60)
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=963835439]
 position = Vector2(320, 312)
 scale = Vector2(1.7, 1.7)
 texture = ExtResource("1_mrati")
 
-[node name="ParallaxLayer" type="ParallaxLayer" parent="."]
+[node name="ParallaxLayer" type="ParallaxLayer" parent="." unique_id=137872133]
 modulate = Color(0.259294, 0.259294, 0.259294, 1)
 motion_mirroring = Vector2(768, 768)
 
-[node name="TextureRect" type="TextureRect" parent="ParallaxLayer"]
+[node name="TextureRect" type="TextureRect" parent="ParallaxLayer" unique_id=1406630469]
 offset_right = 256.0
 offset_bottom = 256.0
 scale = Vector2(1.5, 1.5)
@@ -54,7 +54,7 @@ texture = ExtResource("2_81q48")
 stretch_mode = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="TextureRect2" type="TextureRect" parent="ParallaxLayer"]
+[node name="TextureRect2" type="TextureRect" parent="ParallaxLayer" unique_id=1363621430]
 offset_left = 384.0
 offset_right = 640.0
 offset_bottom = 256.0
@@ -63,7 +63,7 @@ texture = ExtResource("2_81q48")
 stretch_mode = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="TextureRect3" type="TextureRect" parent="ParallaxLayer"]
+[node name="TextureRect3" type="TextureRect" parent="ParallaxLayer" unique_id=1301937091]
 offset_top = 384.0
 offset_right = 256.0
 offset_bottom = 640.0
@@ -72,7 +72,7 @@ texture = ExtResource("2_81q48")
 stretch_mode = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="TextureRect4" type="TextureRect" parent="ParallaxLayer"]
+[node name="TextureRect4" type="TextureRect" parent="ParallaxLayer" unique_id=38027680]
 offset_left = 384.0
 offset_top = 384.0
 offset_right = 640.0

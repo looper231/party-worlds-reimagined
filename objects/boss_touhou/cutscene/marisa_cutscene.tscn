@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://d2o1pgkvc5ilg"]
+[gd_scene format=3 uid="uid://d2o1pgkvc5ilg"]
 
 [ext_resource type="Shader" uid="uid://dg38ndn8bx84j" path="res://stages/world_2/shaders/grayscale.gdshader" id="1_asfm4"]
 [ext_resource type="SpriteFrames" uid="uid://v5of08r6bo5f" path="res://objects/boss_touhou/boss_final/prefabs/marisa_kirisame.tres" id="1_t8fmq"]
@@ -41,13 +41,13 @@ scale_max = 0.3
 scale_curve = SubResource("CurveTexture_1iurn")
 alpha_curve = SubResource("CurveTexture_5t2j1")
 
-[node name="MarisaCutscene" type="AnimatedSprite2D"]
+[node name="MarisaCutscene" type="AnimatedSprite2D" unique_id=1738545807]
 material = SubResource("ShaderMaterial_bd0hx")
 sprite_frames = ExtResource("1_t8fmq")
 autoplay = "default"
 script = ExtResource("3_nmnql")
 
-[node name="Stars" type="GPUParticles2D" parent="."]
+[node name="Stars" type="GPUParticles2D" parent="." unique_id=670081551]
 modulate = Color(0, 0, 0, 1)
 show_behind_parent = true
 amount = 24

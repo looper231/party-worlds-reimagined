@@ -1,4 +1,4 @@
-[gd_resource type="SpriteFrames" load_steps=9 format=3 uid="uid://k8s22ro5nmhi"]
+[gd_resource type="SpriteFrames" format=3 uid="uid://k8s22ro5nmhi"]
 
 [ext_resource type="Texture2D" uid="uid://t6ga65kmc1at" path="res://objects/boss_touhou/boss_final/textures/remi_boss.png" id="1_s40gl"]
 
@@ -45,7 +45,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_pvoal")
 }],
-"loop": true,
+"loop": 1,
 "name": &"bat_form",
 "speed": 15.0
 }, {
@@ -53,7 +53,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_iuwwh")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }, {
@@ -64,7 +64,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_xn7xm")
 }],
-"loop": false,
+"loop": 0,
 "name": &"move",
 "speed": 10.0
 }, {
@@ -75,7 +75,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ses05")
 }],
-"loop": false,
+"loop": 0,
 "name": &"stop",
 "speed": 10.0
 }]

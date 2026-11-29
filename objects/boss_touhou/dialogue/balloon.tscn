@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://d3i0h87p05m3a"]
+[gd_scene format=3 uid="uid://d3i0h87p05m3a"]
 
 [ext_resource type="Script" uid="uid://bnshlaqjs8anv" path="res://objects/boss_touhou/dialogue/balloon.gd" id="1_36de5"]
 [ext_resource type="AudioStream" uid="uid://omormt6rns3v" path="res://objects/boss_touhou/dialogue/se_plst00.wav" id="2_4sdlf"]
@@ -76,12 +76,12 @@ colors = PackedColorArray(0, 0, 0, 0.776471, 0, 0, 0, 0)
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_4sdlf"]
 gradient = SubResource("Gradient_fdhoq")
 
-[node name="TouhouBalloon" type="CanvasLayer"]
+[node name="TouhouBalloon" type="CanvasLayer" unique_id=1203900750]
 layer = 100
 script = ExtResource("1_36de5")
 dialogue_action_sound = ExtResource("2_4sdlf")
 
-[node name="Balloon" type="Control" parent="."]
+[node name="Balloon" type="Control" parent="." unique_id=1441687928]
 unique_name_in_owner = true
 layout_mode = 3
 anchors_preset = 15
@@ -91,7 +91,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = SubResource("Theme_fdhoq")
 
-[node name="MarginContainer" type="MarginContainer" parent="Balloon"]
+[node name="MarginContainer" type="MarginContainer" parent="Balloon" unique_id=1565806904]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -102,19 +102,19 @@ offset_bottom = -25.0
 grow_horizontal = 2
 grow_vertical = 0
 
-[node name="PanelContainer" type="PanelContainer" parent="Balloon/MarginContainer"]
+[node name="PanelContainer" type="PanelContainer" parent="Balloon/MarginContainer" unique_id=1379428003]
 clip_children = 2
 layout_mode = 2
 mouse_filter = 1
 theme_override_styles/panel = SubResource("StyleBoxEmpty_fdhoq")
 
-[node name="MarginContainer" type="MarginContainer" parent="Balloon/MarginContainer/PanelContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="Balloon/MarginContainer/PanelContainer" unique_id=1737052479]
 layout_mode = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Balloon/MarginContainer/PanelContainer/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Balloon/MarginContainer/PanelContainer/MarginContainer" unique_id=988086300]
 layout_mode = 2
 
-[node name="CharacterLabel" type="RichTextLabel" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/VBoxContainer"]
+[node name="CharacterLabel" type="RichTextLabel" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=460588444]
 unique_name_in_owner = true
 layout_mode = 2
 mouse_filter = 1
@@ -125,7 +125,7 @@ text = "Character"
 fit_content = true
 scroll_active = false
 
-[node name="DialogueLabel" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/VBoxContainer" instance=ExtResource("2_a8ve6")]
+[node name="DialogueLabel" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1442468202 instance=ExtResource("2_a8ve6")]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
@@ -136,7 +136,7 @@ text = "Dialogue...
 Dialogue..."
 skip_pause_at_abbreviations = PackedStringArray("Mr", "Mrs", "Ms", "Dr", "etc", "eg", "ex", "...")
 
-[node name="ResponsesMenu" type="VBoxContainer" parent="Balloon" node_paths=PackedStringArray("response_template")]
+[node name="ResponsesMenu" type="VBoxContainer" parent="Balloon" unique_id=170200906 node_paths=PackedStringArray("response_template")]
 unique_name_in_owner = true
 visible = false
 layout_mode = 1
@@ -157,19 +157,19 @@ alignment = 1
 script = ExtResource("3_72ixx")
 response_template = NodePath("ResponseExample")
 
-[node name="ResponseExample" type="Button" parent="Balloon/ResponsesMenu"]
+[node name="ResponseExample" type="Button" parent="Balloon/ResponsesMenu" unique_id=2130281294]
 visible = false
 layout_mode = 2
 text = "Response example"
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1149410415]
 z_index = -1
 position = Vector2(319.294, 350.825)
 rotation = 1.5708
 scale = Vector2(1e-05, 8.478)
 texture = SubResource("GradientTexture2D_4sdlf")
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=715163013]
 anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0
@@ -187,13 +187,13 @@ horizontal_alignment = 2
 script = ExtResource("7_clxbd")
 action = "m_extra"
 
-[node name="RemiTitle" type="RichTextLabel" parent="."]
+[node name="RemiTitle" type="RichTextLabel" parent="." unique_id=1080557183]
 offset_top = 232.0
 offset_right = 640.0
 offset_bottom = 296.0
 theme_override_colors/font_outline_color = Color(0, 0, 0.352941, 1)
-theme_override_constants/outline_size = 11
 theme_override_constants/line_separation = -6
+theme_override_constants/outline_size = 11
 theme_override_fonts/normal_font = ExtResource("4_4sdlf")
 theme_override_font_sizes/normal_font_size = 39
 bbcode_enabled = true

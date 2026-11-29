@@ -1,19 +1,19 @@
-[gd_scene load_steps=3 format=3 uid="uid://bo4wq4jlq0a4g"]
+[gd_scene format=3 uid="uid://bo4wq4jlq0a4g"]
 
 [ext_resource type="Script" uid="uid://fwnelq7iuuf3" path="res://objects/area_titles/area_title.gd" id="1_ryqik"]
 [ext_resource type="FontFile" uid="uid://b1pi0t5byork2" path="res://engine/components/hud/hud_font.fnt" id="2_43o2k"]
 
-[node name="AreaTitle" type="Control"]
+[node name="AreaTitle" type="Control" unique_id=370751637]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 640.0
 offset_bottom = 480.0
 script = ExtResource("1_ryqik")
 
-[node name="HUD" type="CanvasLayer" parent="."]
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1527639639]
 layer = 2
 
-[node name="AreaName" type="Label" parent="HUD"]
+[node name="AreaName" type="Label" parent="HUD" unique_id=1345816922]
 modulate = Color(1, 1, 1, 0)
 anchors_preset = 5
 anchor_left = 0.5

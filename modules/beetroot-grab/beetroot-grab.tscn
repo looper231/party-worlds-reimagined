@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://dp5or7s0hii8l"]
+[gd_scene format=3 uid="uid://dp5or7s0hii8l"]
 
 [ext_resource type="Shader" uid="uid://c1yibfdu766i8" path="res://engine/shaders/hsv_global.gdshader" id="1_0nest"]
 [ext_resource type="Script" uid="uid://ca28vcrr33knu" path="res://modules/beetroot-grab/beetroot_grab.gd" id="1_crnnx"]
@@ -48,7 +48,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_jtjgc")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -56,22 +56,22 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_owugp"]
 size = Vector2(20, 32)
 
-[node name="beetroot-grab" type="CharacterBody2D"]
+[node name="beetroot-grab" type="CharacterBody2D" unique_id=2045542836]
 collision_layer = 112
 collision_mask = 64
 script = ExtResource("1_crnnx")
 gravity_scale = 0.5
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=555577641]
 visible = false
 shape = SubResource("RectangleShape2D_fd55a")
 
-[node name="texture" type="AnimatedSprite2D" parent="."]
+[node name="texture" type="AnimatedSprite2D" parent="." unique_id=38624311]
 material = SubResource("ShaderMaterial_g0k5f")
 sprite_frames = SubResource("SpriteFrames_62kps")
 autoplay = "default"
 
-[node name="Attack" type="ShapeCast2D" parent="."]
+[node name="Attack" type="ShapeCast2D" parent="." unique_id=336044759]
 visible = false
 shape = SubResource("RectangleShape2D_owugp")
 target_position = Vector2(0, 0)
@@ -82,10 +82,10 @@ script = ExtResource("4_u64po")
 killer_type = &"beetroot"
 metadata/_edit_pinned_properties_ = [&"killer_type"]
 
-[node name="GrabbableModifier" parent="." instance=ExtResource("3_kr5r7")]
+[node name="GrabbableModifier" parent="." unique_id=1529265812 instance=ExtResource("3_kr5r7")]
 script = ExtResource("5_5lmiv")
 
-[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=1481339]
 self_modulate = Color(1, 1, 1, 0.0196078)
 position = Vector2(1.43051e-06, 1.43051e-06)
 rect = Rect2(-16, -16, 32, 32)

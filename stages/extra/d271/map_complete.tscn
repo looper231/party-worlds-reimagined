@@ -1,4 +1,4 @@
-[gd_scene load_steps=28 format=3 uid="uid://dhu0lnlnayfku"]
+[gd_scene format=3 uid="uid://dhu0lnlnayfku"]
 
 [ext_resource type="Script" uid="uid://cgmeyo2w81dhx" path="res://engine/scenes/map/scripts/map-complete.gd" id="1_gelx2"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_bocsg"]
@@ -126,21 +126,21 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_lhowb")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 25.0
 }]
 
-[node name="Map-1-complete" type="Node2D"]
+[node name="Map-1-complete" type="Node2D" unique_id=1792229456]
 script = ExtResource("1_gelx2")
 goto_scene = "res://stages/world_2/map_2.tscn"
 world_name = "1"
 
-[node name="MusicLoader" parent="." instance=ExtResource("2_bocsg")]
+[node name="MusicLoader" parent="." unique_id=1642245819 instance=ExtResource("2_bocsg")]
 music = Array[Resource]([ExtResource("3_u1b2n")])
 volume_db = Array[float]([-6.0])
 
-[node name="Bg" type="Sprite2D" parent="."]
+[node name="Bg" type="Sprite2D" parent="." unique_id=63393724]
 texture = ExtResource("4_rhfgy")
 centered = false
 region_enabled = true
@@ -148,30 +148,30 @@ region_rect = Rect2(0, 0, 3333, 480)
 region_filter_clip_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="MusicOverlay" parent="." instance=ExtResource("5_mf7vy")]
+[node name="MusicOverlay" parent="." unique_id=519254348 instance=ExtResource("5_mf7vy")]
 text = Array[String](["wotw - intro number 102"])
 
-[node name="GUI" type="CanvasLayer" parent="."]
+[node name="GUI" type="CanvasLayer" parent="." unique_id=1062533956]
 
-[node name="MarioIcon" type="Sprite2D" parent="GUI"]
+[node name="MarioIcon" type="Sprite2D" parent="GUI" unique_id=382458025]
 position = Vector2(581, 436)
 texture = ExtResource("6_2wn5f")
 metadata/_edit_lock_ = true
 
-[node name="WorldText" type="Sprite2D" parent="GUI"]
+[node name="WorldText" type="Sprite2D" parent="GUI" unique_id=1479253287]
 position = Vector2(320, -64)
 texture = ExtResource("7_2jkvc")
 script = ExtResource("8_jcw3f")
 
-[node name="BounceMarker" type="Marker2D" parent="GUI/WorldText"]
+[node name="BounceMarker" type="Marker2D" parent="GUI/WorldText" unique_id=1833489847]
 position = Vector2(0, 160)
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="GUI/WorldText"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="GUI/WorldText" unique_id=625909090]
 position = Vector2(0, 80)
 sprite_frames = SubResource("SpriteFrames_ypd1c")
 autoplay = "default"
 offset = Vector2(0, -35)
 
-[node name="1-4" type="Sprite2D" parent="."]
+[node name="1-4" type="Sprite2D" parent="." unique_id=1285357031]
 position = Vector2(-16, 288)
 texture = ExtResource("10_rq27r")

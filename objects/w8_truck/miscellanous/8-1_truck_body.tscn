@@ -1,8 +1,8 @@
-[gd_scene load_steps=12 format=4 uid="uid://ctcfybo8itqdw"]
+[gd_scene format=4 uid="uid://ctcfybo8itqdw"]
 
 [ext_resource type="Script" uid="uid://bkiy2ucc3vcfi" path="res://objects/w8_truck/miscellanous/8_1_truck_body.gd" id="1_yv8jn"]
 [ext_resource type="Texture2D" uid="uid://crys68drv5de4" path="res://gfx/worldfinal/tank.png" id="2_j13xq"]
-[ext_resource type="Texture2D" uid="uid://nwyeqno7oote" path="res://engine/tilesets/castle/gray_platform_tile.png" id="3_3tbrg"]
+[ext_resource type="Texture2D" uid="uid://nwyeqno7oote" path="res://engine/tilesets/castle/gfx/gray_platform_tile.png" id="3_3tbrg"]
 [ext_resource type="PackedScene" uid="uid://bxhw4u8vc0wru" path="res://objects/w8_truck/miscellanous/wheel_right.tscn" id="3_j13xq"]
 [ext_resource type="Script" uid="uid://b2lf5drfe56a4" path="res://objects/w8_truck/miscellanous/tank_wheel.gd" id="4_3tbrg"]
 [ext_resource type="Texture2D" uid="uid://b3ff50hsbwpdg" path="res://gfx/worldfinal/10-3ground.png" id="4_y4r0x"]
@@ -60,27 +60,27 @@ sources/0 = SubResource("TileSetAtlasSource_80ah0")
 sources/2 = SubResource("TileSetAtlasSource_jwpgf")
 sources/9 = SubResource("TileSetAtlasSource_umxhn")
 
-[node name="8-1Truck" type="Node2D"]
+[node name="8-1Truck" type="Node2D" unique_id=1333249260]
 script = ExtResource("1_yv8jn")
 
-[node name="TileMapLayer" type="TileMapLayer" parent="."]
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=815048196]
 position = Vector2(-208, 0)
 tile_map_data = PackedByteArray("AAAAAAAAAgAAAAAAAAABAAAAAgAAAAAAAAACAAAAAAABAAEAAAADAAAAAAADAAEAAAAEAAAAAgAAAAAAAAAFAAAAAgAAAAAAAAAIAAAAAgAAAAAAAAAHAAAAAgAAAAAAAAALAAAAAgAAAAAAAAAMAAAAAgAAAAAAAAAJAAAAAAABAAEAAAAKAAAAAAADAAEAAAAGAAAACQAMAAIAAAA=")
 tile_set = SubResource("TileSet_lfmdh")
 collision_enabled = false
 
-[node name="WheelRight" parent="." instance=ExtResource("3_j13xq")]
+[node name="WheelRight" parent="." unique_id=770959002 instance=ExtResource("3_j13xq")]
 position = Vector2(128, 48)
 script = ExtResource("4_3tbrg")
 
-[node name="WheelLeft" parent="." instance=ExtResource("5_y4r0x")]
+[node name="WheelLeft" parent="." unique_id=601069959 instance=ExtResource("5_y4r0x")]
 position = Vector2(-128, 48)
 script = ExtResource("4_3tbrg")
 
-[node name="WheelLeft2" parent="." instance=ExtResource("5_y4r0x")]
+[node name="WheelLeft2" parent="." unique_id=591023791 instance=ExtResource("5_y4r0x")]
 position = Vector2(96, 48)
 script = ExtResource("4_3tbrg")
 
-[node name="WheelRight2" parent="." instance=ExtResource("3_j13xq")]
+[node name="WheelRight2" parent="." unique_id=2047629260 instance=ExtResource("3_j13xq")]
 position = Vector2(-96, 48)
 script = ExtResource("4_3tbrg")

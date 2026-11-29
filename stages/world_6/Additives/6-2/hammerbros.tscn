@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://ckqmrx22q84fh"]
+[gd_scene format=3 uid="uid://ckqmrx22q84fh"]
 
 [ext_resource type="Texture2D" uid="uid://en6cbsl5jcei" path="res://gfx/world6/6-2/neons/hammer_bros.png" id="1_v83xm"]
 
@@ -19,11 +19,11 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_p1s2y")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 4.0
 }]
 
-[node name="1Up" type="AnimatedSprite2D"]
+[node name="1Up" type="AnimatedSprite2D" unique_id=1645798200]
 sprite_frames = SubResource("SpriteFrames_jbq1l")
 autoplay = "default"

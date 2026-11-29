@@ -1,4 +1,4 @@
-[gd_scene load_steps=72 format=4 uid="uid://c50m5r3bc1x83"]
+[gd_scene format=4 uid="uid://c50m5r3bc1x83"]
 
 [ext_resource type="Script" uid="uid://bwpe24nufpj37" path="res://engine/scripts/classes/level_cutscene/level_cutscene.gd" id="1_ttxxt"]
 [ext_resource type="Script" uid="uid://dlkn3px085yet" path="res://engine/scripts/classes/level_cutscene/cutscenes/cave_cutscene.gd" id="2_cf4yk"]
@@ -549,7 +549,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_mtupd")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 10.0
 }]
@@ -572,30 +572,29 @@ gradient = SubResource("Gradient_7ieye")
 fill_from = Vector2(0, 1)
 fill_to = Vector2(0, 0)
 
-[node name="StartTo9-1" type="Node2D"]
+[node name="StartTo9-1" type="Node2D" unique_id=873998090]
 script = ExtResource("1_ttxxt")
 goto_path = "uid://p4jrhkp0ff31"
 intro_music = null
 lighting_force_hide_on_start = false
 metadata/_custom_type_script = "uid://bwpe24nufpj37"
 
-[node name="CutsceneLogic" type="Node" parent="."]
+[node name="CutsceneLogic" type="Node" parent="." unique_id=1066695611]
 script = ExtResource("2_cf4yk")
 
-[node name="TileMapLayer" type="TileMapLayer" parent="."]
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1199208569]
 tile_map_data = PackedByteArray("AAD//w0AAgABAAAAAAAAAA0AAgABAAAAAAABAA0AAgABAAAAAAACAA0AAgABAAAAAAADAA0AAgABAAAAAAAFAA0AAwACAAAAAAAJAAwAAwACAAAAAAAOAAoAAgABAAAAAAAPAAoAAgABAAAAAAAQAAoAAgABAAAAAAARAAoAAgABAAAAAAASAAkAAgAAAAEAAAASAAgAAgAAAAEAAAASAAcAAgAAAAEAAAASAAYAAgAAAAEAAAASAAUAAgAAAAEAAAASAAQAAgAAAAEAAAASAAMAAgAAAAEAAAASAAIAAgAAAAEAAAASAAEAAgAAAAEAAAASAAAAAgAAAAEAAAASAAoAAgABAAMAAAAPAAcAAgACAAIAAAAOAAYAAwAAAAIAAAAMAAUAAwAAAAIAAAALAAQAAwACAAIAAAAHAAMAAwACAAIAAAAEAAIAAwACAAIAAAACAAEAAwAAAAIAAAABAAAAAwAAAAIAAAAAAP//AwAAAAIAAAAFAAMAAgABAAIAAAAIAAQAAgABAAIAAAAJAAQAAgABAAIAAAANAAYAAgABAAIAAAAGAAwAAgABAAAAAAAHAAwAAgABAAAAAAAKAAsAAgABAAAAAAALAAsAAgABAAAAAAAPAAYAAgACAAEAAAAPAAUAAgACAAEAAAAPAAQAAgACAAEAAAAPAAMAAgACAAEAAAAPAAIAAgACAAEAAAAPAAEAAgACAAEAAAAPAAAAAgACAAEAAAAFAAAAAgABAAEAAAAFAAEAAgABAAEAAAAFAAIAAgABAAEAAAAGAAAAAgABAAEAAAAGAAEAAgABAAEAAAAGAAIAAgABAAEAAAAHAAAAAgABAAEAAAAHAAEAAgABAAEAAAAHAAIAAgABAAEAAAAIAAAAAgABAAEAAAAIAAEAAgABAAEAAAAIAAIAAgABAAEAAAAJAAAAAgABAAEAAAAJAAEAAgABAAEAAAAJAAIAAgABAAEAAAAKAAAAAgABAAEAAAAKAAEAAgABAAEAAAAKAAIAAgABAAEAAAALAAAAAgABAAEAAAALAAEAAgABAAEAAAALAAIAAgABAAEAAAAMAAAAAgABAAEAAAAMAAEAAgABAAEAAAAMAAIAAgABAAEAAAANAAAAAgABAAEAAAANAAEAAgABAAEAAAANAAIAAgABAAEAAAAOAAAAAgABAAEAAAAOAAEAAgABAAEAAAAOAAIAAgABAAEAAAAMAAMAAgABAAEAAAAMAAQAAgABAAEAAAANAAMAAgABAAEAAAANAAQAAgABAAEAAAAOAAMAAgABAAEAAAAOAAQAAgABAAEAAAAOAAsAAgABAAEAAAAOAAwAAgABAAEAAAAOAA0AAgABAAEAAAAOAA4AAgABAAEAAAAPAAsAAgABAAEAAAAPAAwAAgABAAEAAAAPAA0AAgABAAEAAAAPAA4AAgABAAEAAAAQAAsAAgABAAEAAAAQAAwAAgABAAEAAAAQAA0AAgABAAEAAAAQAA4AAgABAAEAAAARAAsAAgABAAEAAAARAAwAAgABAAEAAAARAA0AAgABAAEAAAARAA4AAgABAAEAAAASAAsAAgABAAEAAAASAAwAAgABAAEAAAASAA0AAgABAAEAAAASAA4AAgABAAEAAAATAAsAAgABAAEAAAATAAwAAgABAAEAAAATAA0AAgABAAEAAAATAA4AAgABAAEAAAAKAAwAAgABAAEAAAAKAA0AAgABAAEAAAAKAA4AAgABAAEAAAALAAwAAgABAAEAAAALAA0AAgABAAEAAAALAA4AAgABAAEAAAAMAAwAAgABAAEAAAAMAA0AAgABAAEAAAAMAA4AAgABAAEAAAANAAwAAgABAAEAAAANAA0AAgABAAEAAAANAA4AAgABAAEAAAAGAA0AAgABAAEAAAAGAA4AAgABAAEAAAAHAA0AAgABAAEAAAAHAA4AAgABAAEAAAAIAA0AAgABAAEAAAAIAA4AAgABAAEAAAAJAA0AAgABAAEAAAAJAA4AAgABAAEAAAAFAA4AAgABAAEAAAAEAA4AAgABAAEAAAADAA4AAgABAAEAAAACAA4AAgABAAEAAAABAA4AAgABAAEAAAAAAA4AAgABAAEAAAD//w4AAgABAAEAAAATAAEAAgABAAEAAAATAAIAAgABAAEAAAATAAMAAgABAAEAAAATAAQAAgABAAEAAAATAAUAAgABAAEAAAATAAYAAgABAAEAAAATAAcAAgABAAEAAAATAAgAAgABAAEAAAATAAkAAgABAAEAAAATAAoAAgABAAEAAAATAAAAAgABAAEAAAACAAAAAgABAAEAAAADAAAAAgABAAEAAAAEAAAAAgABAAEAAAAEAAEAAgABAAEAAAADAAEAAgABAAEAAAAIAAMAAgABAAEAAAAJAAMAAgABAAEAAAAKAAMAAgABAAEAAAALAAMAAgABAAEAAAANAAUAAgABAAEAAAAOAAUAAgABAAEAAAAOAAkABgACAAAAAAAMAAsAAwAAAAAAAAANAAoAAgABAAAAAAANAAsAAgABAAEAAAAPAAkABgADAAAAAAAQAAAABgAAAAEAAAAQAAEABgAAAAEAAAAQAAIABgAAAAEAAAAQAAMABgAAAAEAAAAQAAQABgAAAAEAAAAQAAUABgAAAAEAAAAQAAYABgAAAAEAAAAQAAcABgAAAAEAAAAQAAgABgAAAAEAAAAQAAkABgAAAAEAAAADAAkABwADAAIAAAAHAAkABwAEAAIAAAAGAAkABwAGAAAAAAAFAAkABwAGAAAAAAAEAAkABwACAAAAAAAEAAsAAAAEAAIAAAA=")
 tile_set = SubResource("TileSet_owvh3")
 
-[node name="BackMapLayer" type="TileMapLayer" parent="."]
+[node name="BackMapLayer" type="TileMapLayer" parent="." unique_id=307855975]
 z_index = -1
 tile_map_data = PackedByteArray("AAAQAAoABgAAAAEAAAAQAAkABgADAAAAAAAAAAQAAAADAAUAAAADAAYAAAADAAUAAAACAAkAAAADAAUAAAAFAAcAAAADAAUAAAAHAAgAAAADAAUAAAAIAAYAAAADAAUAAAAJAAkAAAADAAUAAAAMAAkAAAADAAUAAAALAAcAAAADAAUAAAANAAgAAAADAAUAAAANAAcAAAADAAQAAAANAAYAAAADAAQAAAAMAAgAAAADAAQAAAAMAAcAAAADAAQAAAAMAAYAAAADAAQAAAALAAUAAAADAAQAAAALAAYAAAADAAQAAAAJAAQAAAADAAQAAAAJAAUAAAADAAQAAAAJAAYAAAADAAQAAAAJAAcAAAADAAQAAAAJAAgAAAADAAQAAAAIAAUAAAADAAQAAAAIAAQAAAADAAQAAAAHAAQAAAADAAQAAAAHAAUAAAADAAQAAAAHAAYAAAADAAQAAAAHAAcAAAADAAQAAAAFAAMAAAADAAQAAAAFAAQAAAADAAQAAAAFAAUAAAADAAQAAAAFAAYAAAADAAQAAAADAAMAAAADAAQAAAADAAQAAAADAAQAAAADAAUAAAADAAQAAAACAAgAAAADAAQAAAACAAcAAAADAAQAAAACAAYAAAADAAQAAAACAAUAAAADAAQAAAACAAQAAAADAAQAAAACAAMAAAADAAQAAAACAAIAAAADAAQAAAAAAAMAAAADAAQAAAAAAAIAAAADAAQAAAAAAAEAAAADAAQAAAAAAAAAAAADAAQAAAAKAAoABAAFAAAAAAANAAkABAAIAAAAAAADAAoABwAGAAIAAAADAAsABwAGAAQAAAADAAwABwAGAAMAAAADAA0ABwAGAAIAAAAFAAwABwAGAAEAAAAFAAsABwAGAAIAAAAFAAoABwAEAAQAAAAGAAoABwAGAAEAAAAGAAsABwAGAAIAAAAHAAwABwAGAAIAAAAGAAwABwAGAAIAAAAHAAsABwAEAAQAAAAHAAoABwAGAAIAAAAEAAwAAAAEAAQAAAAIAAkAAAAEAAIAAAAIAAoAAAAEAAQAAAAIAAsAAAAEAAQAAAAJAAsAAAAEAAIAAAADAAgACAAAAAAACAALAAoACAAAAAAACAAEAAgABQAAAAAAAAAFAAgABQAAAAAAAAAGAAgABQAAAAAAAAABAAwABAAAAAEAAAA=")
 tile_set = ExtResource("3_32kbd")
 
-[node name="Player" parent="." instance=ExtResource("3_mh78i")]
+[node name="Player" parent="." unique_id=34936315 instance=ExtResource("3_mh78i")]
 position = Vector2(0, 400)
-gravity_dir = Vector2(0, 0.3)
 
-[node name="PointLight2D" type="PointLight2D" parent="Player" groups=["stage2d_ctrl_light"]]
+[node name="PointLight2D" type="PointLight2D" parent="Player" unique_id=726394993 groups=["stage2d_ctrl_light"]]
 position = Vector2(9.53674e-07, -4.76837e-07)
 scale = Vector2(1.25, 1.25)
 blend_mode = 2
@@ -605,22 +604,22 @@ texture_scale = 0.01
 script = ExtResource("5_nspta")
 duration = 0.1
 
-[node name="CanvasModulate" type="CanvasModulate" parent="."]
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=742382955]
 color = Color(0.321728, 0.321728, 0.321728, 1)
 script = ExtResource("13_nspta")
 
-[node name="PlayerCamera2D" type="Camera2D" parent="."]
+[node name="PlayerCamera2D" type="Camera2D" parent="." unique_id=1777075985]
 position = Vector2(320, 240)
 script = ExtResource("4_40pb4")
 metadata/_custom_type_script = "uid://cugmax5psc2oo"
 
-[node name="CameraArea" parent="." instance=ExtResource("5_4qwsa")]
+[node name="CameraArea" parent="." unique_id=1693035336 instance=ExtResource("5_4qwsa")]
 z_index = 100
 offset_right = 640.0
 offset_bottom = 480.0
 metadata/_edit_lock_ = true
 
-[node name="PipeIn" parent="." instance=ExtResource("7_ttxxt")]
+[node name="PipeIn" parent="." unique_id=139915683 instance=ExtResource("7_ttxxt")]
 position = Vector2(440, 288)
 rotation = -1.5708
 warp_direction = 1
@@ -629,11 +628,11 @@ warping_sound = ExtResource("8_7s84h")
 warp_disable_smooth_entry = true
 use_circle_transition = true
 
-[node name="HUD" parent="." instance=ExtResource("9_7s84h")]
+[node name="HUD" parent="." unique_id=567197468 instance=ExtResource("9_7s84h")]
 visible = false
 pause_timer_countdown = true
 
-[node name="Dust Particles" parent="." instance=ExtResource("10_40pb4")]
+[node name="Dust Particles" parent="." unique_id=1727944769 instance=ExtResource("10_40pb4")]
 z_index = 5
 position = Vector2(-272, 0)
 amount = 2000
@@ -643,30 +642,30 @@ preprocess = 10.0
 visibility_rect = Rect2(0, 0, 1280, 480)
 process_material = SubResource("ParticleProcessMaterial_5sttm")
 
-[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=232357973]
 
-[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=6063390]
 modulate = Color(0.43134, 0.43134, 0.43134, 1)
 z_index = -100
 motion_scale = Vector2(0.5, 1)
 motion_mirroring = Vector2(1024, 0)
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=1431295371]
 position = Vector2(288, 432)
 sprite_frames = SubResource("SpriteFrames_u1n82")
 autoplay = "default"
 
-[node name="ParallaxLayer2" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="ParallaxBackground" unique_id=96468574]
 z_index = -100
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=408664689]
 z_index = -100
 position = Vector2(-1088, -240)
 scale = Vector2(10, 7.5)
 texture = SubResource("GradientTexture2D_ae7s2")
 metadata/_edit_lock_ = true
 
-[node name="TextureRect" type="TextureRect" parent="ParallaxBackground/ParallaxLayer2"]
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground/ParallaxLayer2" unique_id=339697190]
 offset_left = -1544.0
 offset_top = -464.0
 offset_right = -704.0
@@ -675,15 +674,15 @@ texture = ExtResource("43_pl3nl")
 stretch_mode = 1
 metadata/_edit_lock_ = true
 
-[node name="CanvasModulate" type="CanvasModulate" parent="ParallaxBackground"]
+[node name="CanvasModulate" type="CanvasModulate" parent="ParallaxBackground" unique_id=2059957800]
 scale = Vector2(1.00649, 0.982982)
 color = Color(0.450648, 0.450648, 0.450648, 1)
 script = ExtResource("13_nspta")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=345983956]
 layer = 5
 
-[node name="DarknessBottom" type="Sprite2D" parent="CanvasLayer"]
+[node name="DarknessBottom" type="Sprite2D" parent="CanvasLayer" unique_id=934293303]
 z_index = 7
 material = SubResource("CanvasItemMaterial_pl3nl")
 position = Vector2(320, 432)
@@ -692,7 +691,7 @@ texture = SubResource("GradientTexture2D_u1n82")
 script = ExtResource("6_nspta")
 metadata/_edit_lock_ = true
 
-[node name="DarknessTop" type="Sprite2D" parent="CanvasLayer"]
+[node name="DarknessTop" type="Sprite2D" parent="CanvasLayer" unique_id=1587248656]
 z_index = 7
 material = SubResource("CanvasItemMaterial_pl3nl")
 position = Vector2(320, 48)
@@ -702,7 +701,7 @@ texture = SubResource("GradientTexture2D_u1n82")
 script = ExtResource("6_nspta")
 metadata/_edit_lock_ = true
 
-[node name="DarknessTop2" type="Sprite2D" parent="CanvasLayer"]
+[node name="DarknessTop2" type="Sprite2D" parent="CanvasLayer" unique_id=462327598]
 z_index = 7
 material = SubResource("CanvasItemMaterial_pl3nl")
 position = Vector2(592, 160)

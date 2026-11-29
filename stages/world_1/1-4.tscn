@@ -1,4 +1,4 @@
-[gd_scene load_steps=102 format=3 uid="uid://ca8ytr818ghx0"]
+[gd_scene format=3 uid="uid://ca8ytr818ghx0"]
 
 [ext_resource type="Script" uid="uid://x2tk4x7xdcru" path="res://stages/world_1/1_4.gd" id="1_okisk"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_r6ol8"]
@@ -26,7 +26,7 @@
 [ext_resource type="PackedScene" uid="uid://boprmwc4aw1lr" path="res://engine/objects/bumping_blocks/question_block/templates/gray/Gray Coin Question Block.tscn" id="18_qyowi"]
 [ext_resource type="PackedScene" uid="uid://b8kgbn8f7lvf0" path="res://engine/objects/items/coin/coin.tscn" id="19_43ryw"]
 [ext_resource type="Script" uid="uid://chvjy6okoognf" path="res://engine/objects/powerups/instance_powerup.gd" id="20_othjs"]
-[ext_resource type="PackedScene" uid="uid://dvmhwh1khygq6" path="res://engine/objects/bumping_blocks/brick/brick_grey.tscn" id="21_7a6mb"]
+[ext_resource type="PackedScene" uid="uid://dvmhwh1khygq6" path="res://engine/objects/bumping_blocks/brick/brick_gray.tscn" id="21_7a6mb"]
 [ext_resource type="PackedScene" uid="uid://bhkjyu70f8huu" path="res://objects/colored_bumping_blocks/gray/Gray Flower Question Block.tscn" id="22_gcrel"]
 [ext_resource type="PackedScene" uid="uid://b71msw28e37a" path="res://engine/objects/powerups/red_mushroom/red_mushroom.tscn" id="23_158ly"]
 [ext_resource type="PackedScene" uid="uid://bsdcxwngf5hru" path="res://engine/objects/powerups/fire_flower/fire_flower.tscn" id="24_eybwj"]
@@ -91,595 +91,244 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_388ku"]
-resource_local_to_scene = true
-script = ExtResource("20_othjs")
-creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
-
-[sub_resource type="Resource" id="Resource_lbgvx"]
-resource_local_to_scene = true
-script = ExtResource("20_othjs")
-creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
-
-[sub_resource type="Resource" id="Resource_n5j6t"]
-resource_local_to_scene = true
-script = ExtResource("20_othjs")
-creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
-
-[sub_resource type="Resource" id="Resource_0enpc"]
-resource_local_to_scene = true
-script = ExtResource("20_othjs")
-creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
-
-[sub_resource type="Resource" id="Resource_7ccc0"]
-resource_local_to_scene = true
-script = ExtResource("20_othjs")
-creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
-
-[sub_resource type="Resource" id="Resource_vqix0"]
-resource_local_to_scene = true
-script = ExtResource("20_othjs")
-creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
-
-[sub_resource type="Resource" id="Resource_rkxop"]
-resource_local_to_scene = true
-script = ExtResource("20_othjs")
-creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
-
-[sub_resource type="Resource" id="Resource_b2skc"]
-resource_local_to_scene = true
-script = ExtResource("20_othjs")
-creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
-
-[sub_resource type="Resource" id="Resource_5hy4l"]
-resource_local_to_scene = true
-script = ExtResource("20_othjs")
-creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
-
-[sub_resource type="Resource" id="Resource_3gxsk"]
-resource_local_to_scene = true
-script = ExtResource("20_othjs")
-creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
-
 [sub_resource type="Resource" id="Resource_bs1ak"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
 [sub_resource type="Resource" id="Resource_dks1l"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
+
+[sub_resource type="Resource" id="Resource_sx5tb"]
+resource_local_to_scene = true
+script = ExtResource("20_othjs")
+creation_nodepack = ExtResource("19_43ryw")
+trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_qd6gu"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
 [sub_resource type="Resource" id="Resource_sdchp"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
 [sub_resource type="Resource" id="Resource_yx7fo"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
 [sub_resource type="Resource" id="Resource_jc32h"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
 [sub_resource type="Resource" id="Resource_kdqay"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
 [sub_resource type="Resource" id="Resource_et4d6"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
 [sub_resource type="Resource" id="Resource_bbw4e"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
 [sub_resource type="Resource" id="Resource_djxr2"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
 [sub_resource type="Resource" id="Resource_5qang"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
 [sub_resource type="Resource" id="Resource_uylhy"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_hwfui"]
+[sub_resource type="Resource" id="Resource_y77ts"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_v64a5"]
+[sub_resource type="Resource" id="Resource_jixli"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_pas0o"]
+[sub_resource type="Resource" id="Resource_txxvj"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_1r5yh"]
+[sub_resource type="Resource" id="Resource_s51tr"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_dyt7b"]
+[sub_resource type="Resource" id="Resource_kwxe1"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_tao22"]
+[sub_resource type="Resource" id="Resource_pfxjp"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_5x5uv"]
+[sub_resource type="Resource" id="Resource_3187u"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_whfl4"]
+[sub_resource type="Resource" id="Resource_0id6o"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_nkcx4"]
+[sub_resource type="Resource" id="Resource_5p6hb"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_0qfip"]
+[sub_resource type="Resource" id="Resource_44vvo"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_ij2ip"]
+[sub_resource type="Resource" id="Resource_rlylh"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_5v7u8"]
+[sub_resource type="Resource" id="Resource_srgjo"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("19_43ryw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_27g0m"]
+[sub_resource type="Resource" id="Resource_1lq7h"]
+resource_local_to_scene = true
+script = ExtResource("20_othjs")
+creation_nodepack = ExtResource("19_43ryw")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_x0p7r"]
+resource_local_to_scene = true
+script = ExtResource("20_othjs")
+creation_nodepack = ExtResource("19_43ryw")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_q0tyk"]
+resource_local_to_scene = true
+script = ExtResource("20_othjs")
+creation_nodepack = ExtResource("19_43ryw")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_8ampl"]
+resource_local_to_scene = true
+script = ExtResource("20_othjs")
+creation_nodepack = ExtResource("19_43ryw")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_bioao"]
+resource_local_to_scene = true
+script = ExtResource("20_othjs")
+creation_nodepack = ExtResource("19_43ryw")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_trtcu"]
+resource_local_to_scene = true
+script = ExtResource("20_othjs")
+creation_nodepack = ExtResource("19_43ryw")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_8jdi0"]
+resource_local_to_scene = true
+script = ExtResource("20_othjs")
+creation_nodepack = ExtResource("19_43ryw")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_1fqo4"]
+resource_local_to_scene = true
+script = ExtResource("20_othjs")
+creation_nodepack = ExtResource("19_43ryw")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_lrh5x"]
+resource_local_to_scene = true
+script = ExtResource("20_othjs")
+creation_nodepack = ExtResource("19_43ryw")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_vfiff"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_fallback_node = ExtResource("23_158ly")
 creation_nodepack = ExtResource("24_eybwj")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_ng7jf"]
+[sub_resource type="Resource" id="Resource_b8qvf"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_fallback_node = ExtResource("23_158ly")
 creation_nodepack = ExtResource("24_eybwj")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_hyaiv"]
+[sub_resource type="Resource" id="Resource_8irhw"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_fallback_node = ExtResource("23_158ly")
 creation_nodepack = ExtResource("24_eybwj")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_mr7p6"]
+[sub_resource type="Resource" id="Resource_q4ql5"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_fallback_node = ExtResource("23_158ly")
 creation_nodepack = ExtResource("24_eybwj")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_qpn8t"]
+[sub_resource type="Resource" id="Resource_w8l18"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_fallback_node = ExtResource("23_158ly")
 creation_nodepack = ExtResource("26_356x8")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
 [sub_resource type="Curve2D" id="Curve2D_rgync"]
 _data = {
@@ -687,22 +336,13 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_sx5tb"]
+[sub_resource type="Resource" id="Resource_n7md2"]
 resource_local_to_scene = true
 script = ExtResource("20_othjs")
 creation_nodepack = ExtResource("52_dks1l")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[node name="1-4" type="Node2D"]
+[node name="1-4" type="Node2D" unique_id=2022724568]
 script = ExtResource("1_okisk")
 patchouli_start_position = Vector2(15040, 224)
 move_patchouli_to_position = Vector2(13776, 160)
@@ -710,27 +350,27 @@ total_cutscene_time_sec = 4.3
 time = 440
 jump_to_scene = "res://stages/world_1/map_1_complete.tscn"
 
-[node name="MusicLoader" parent="." instance=ExtResource("2_r6ol8")]
+[node name="MusicLoader" parent="." unique_id=1327283349 instance=ExtResource("2_r6ol8")]
 music = Array[Resource]([ExtResource("3_lho7f")])
 volume_db = Array[float]([-6.0])
 
-[node name="Secret Unlocker" type="Node" parent="."]
+[node name="Secret Unlocker" type="Node" parent="." unique_id=1924172645]
 script = ExtResource("4_271jr")
 secrets = Array[String](["bonus rooms"])
 toast_text_overrides = Array[String](["all 20 bonus rooms found"])
 progress_by_id = "1-4"
 progress_to = 20
 
-[node name="Mario" parent="." instance=ExtResource("4_mh12b")]
+[node name="Mario" parent="." unique_id=1307184409 instance=ExtResource("4_mh12b")]
 position = Vector2(128, 400)
 
-[node name="PlayerCamera2D" type="Camera2D" parent="."]
+[node name="PlayerCamera2D" type="Camera2D" parent="." unique_id=1577347213]
 limit_left = 0
 limit_top = 0
 limit_bottom = 480
 script = ExtResource("6_2pydk")
 
-[node name="TileMap" type="TileMap" parent="."]
+[node name="TileMap" type="TileMap" parent="." unique_id=1576814685]
 tile_set = ExtResource("7_e7jpe")
 format = 2
 layer_0/name = "Main"
@@ -740,81 +380,81 @@ layer_1/tile_data = PackedInt32Array(851991, 1, 1, 851992, 65537, 1, 917526, 1, 
 layer_2/name = "Back"
 layer_2/tile_data = PackedInt32Array(786444, 196608, 0, 786433, 0, 65540, 851971, 393216, 0, 786449, 393216, 268500992, 851994, 0, 65540, 851999, 393216, 268500992, 917541, 393216, 2, 786481, 196608, 0, 589856, 327680, 6, 589857, 393216, 6, 589858, 458752, 6, 786455, 393216, 2, 524328, 393216, 65536, 786486, 0, 65540, 786489, 0, 268500998, 655430, 327680, 6, 655431, 393216, 6, 655432, 458752, 6, 655448, 327680, 6, 655449, 393216, 6, 655450, 393216, 6, 655452, 393216, 6, 655453, 458752, 6, 655451, 393216, 6, 852033, 0, 268435460, 852037, 393216, 268500992, 852070, 0, 4, 852071, 393216, 65536, 852062, 0, 268435460, 852066, 393216, 65536, 786542, 0, 6, 786545, 0, 268435460, 786556, 0, 268500998, 786554, 393216, 268500992, 786544, 196608, 0, 524416, 327680, 6, 524417, 458752, 6, 786618, 327680, 6, 786619, 393216, 6, 786620, 458752, 6, 524514, 393216, 268435456, 458980, 0, 268500998, 786676, 393216, 0, 458792, 131072, 7, 131339, 131073, 65536, 196875, 1, 65536, 262411, 131073, 65536, 327947, 1, 65536, 393483, 131073, 65536, 459019, 1, 65536, 524555, 131073, 65536, 590091, 1, 65536, 655627, 131073, 65536, 721163, 1, 65536, 131340, 1, 65536, 196876, 65537, 65536, 262412, 1, 65536, 327948, 65537, 65536, 393484, 1, 65536, 459020, 65537, 65536, 524556, 1, 65536, 590092, 65537, 65536, 655628, 1, 65536, 721164, 65537, 65536, 131341, 65537, 65536, 196877, 1, 65536, 262413, 65537, 65536, 327949, 1, 65536, 393485, 65537, 65536, 459021, 1, 65536, 524557, 65537, 65536, 590093, 1, 65536, 655629, 65537, 65536, 721165, 1, 65536, 131342, 1, 65536, 196878, 65537, 65536, 262414, 1, 65536, 327950, 65537, 65536, 393486, 1, 65536, 459022, 65537, 65536, 524558, 1, 65536, 590094, 65537, 65536, 655630, 1, 65536, 721166, 65537, 65536, 131343, 65537, 65536, 196879, 1, 65536, 262415, 65537, 65536, 327951, 1, 65536, 393487, 65537, 65536, 459023, 1, 65536, 524559, 65537, 65536, 590095, 1, 65536, 655631, 65537, 65536, 721167, 1, 65536, 131344, 1, 65536, 196880, 65537, 65536, 262416, 1, 65536, 327952, 65537, 65536, 393488, 1, 65536, 459024, 65537, 65536, 524560, 1, 65536, 590096, 65537, 65536, 655632, 1, 65536, 721168, 65537, 65536, 131345, 65537, 65536, 196881, 1, 65536, 262417, 65537, 65536, 327953, 1, 65536, 393489, 65537, 65536, 459025, 1, 65536, 524561, 65537, 65536, 590097, 1, 65536, 655633, 65537, 65536, 721169, 1, 65536, 131346, 1, 65536, 196882, 65537, 65536, 262418, 1, 65536, 327954, 65537, 65536, 393490, 1, 65536, 459026, 65537, 65536, 524562, 1, 65536, 590098, 65537, 65536, 655634, 1, 65536, 721170, 65537, 65536, 131347, 65537, 65536, 196883, 1, 65536, 262419, 65537, 65536, 327955, 1, 65536, 393491, 65537, 65536, 459027, 1, 65536, 524563, 65537, 65536, 590099, 1, 65536, 655635, 65537, 65536, 721171, 1, 65536, 131348, 1, 65536, 196884, 65537, 65536, 262420, 1, 65536, 327956, 65537, 65536, 393492, 1, 65536, 459028, 65537, 65536, 524564, 1, 65536, 590100, 65537, 65536, 655636, 1, 65536, 721172, 65537, 65536, 131349, 65537, 65536, 196885, 1, 65536, 262421, 65537, 65536, 327957, 1, 65536, 393493, 65537, 65536, 459029, 1, 65536, 524565, 65537, 65536, 590101, 1, 65536, 655637, 65537, 65536, 721173, 1, 65536, 131350, 1, 65536, 196886, 65537, 65536, 262422, 1, 65536, 327958, 65537, 65536, 393494, 1, 65536, 459030, 65537, 65536, 524566, 1, 65536, 590102, 65537, 65536, 655638, 1, 65536, 721174, 65537, 65536, 131351, 65537, 65536, 196887, 1, 65536, 262423, 65537, 65536, 327959, 1, 65536, 393495, 65537, 65536, 459031, 1, 65536, 524567, 65537, 65536, 590103, 1, 65536, 655639, 65537, 65536, 721175, 1, 65536, 131352, 1, 65536, 196888, 65537, 65536, 262424, 1, 65536, 327960, 65537, 65536, 393496, 1, 65536, 459032, 65537, 65536, 524568, 1, 65536, 590104, 65537, 65536, 655640, 1, 65536, 721176, 65537, 65536, 131353, 65537, 65536, 196889, 1, 65536, 262425, 65537, 65536, 327961, 1, 65536, 393497, 65537, 65536, 459033, 1, 65536, 524569, 65537, 65536, 590105, 1, 65536, 655641, 65537, 65536, 721177, 1, 65536, 131354, 1, 65536, 196890, 65537, 65536, 262426, 1, 65536, 327962, 65537, 65536, 393498, 1, 65536, 459034, 65537, 65536, 524570, 1, 65536, 590106, 65537, 65536, 655642, 1, 65536, 721178, 65537, 65536, 131355, 65537, 65536, 196891, 1, 65536, 262427, 65537, 65536, 327963, 1, 65536, 393499, 65537, 65536, 459035, 1, 65536, 524571, 65537, 65536, 590107, 1, 65536, 655643, 65537, 65536, 721179, 1, 65536, 131356, 1, 65536, 196892, 65537, 65536, 262428, 1, 65536, 327964, 65537, 65536, 393500, 1, 65536, 459036, 65537, 65536, 524572, 1, 65536, 590108, 65537, 65536, 655644, 1, 65536, 721180, 65537, 65536, 131357, 65537, 65536, 196893, 1, 65536, 262429, 65537, 65536, 327965, 1, 65536, 393501, 65537, 65536, 459037, 1, 65536, 524573, 65537, 65536, 590109, 1, 65536, 655645, 65537, 65536, 721181, 1, 65536, 131358, 1, 65536, 196894, 65537, 65536, 262430, 1, 65536, 327966, 65537, 65536, 393502, 1, 65536, 459038, 65537, 65536, 524574, 1, 65536, 590110, 65537, 65536, 655646, 1, 65536, 721182, 65537, 65536, 131359, 65537, 65536, 196895, 1, 65536, 262431, 65537, 65536, 327967, 1, 65536, 393503, 65537, 65536, 459039, 1, 65536, 524575, 65537, 65536, 590111, 1, 65536, 655647, 65537, 65536, 721183, 1, 65536, 131360, 1, 65536, 196896, 65537, 65536, 262432, 1, 65536, 327968, 65537, 65536, 393504, 1, 65536, 459040, 65537, 65536, 524576, 1, 65536, 590112, 65537, 65536, 655648, 1, 65536, 721184, 65537, 65536, 131361, 65537, 65536, 196897, 1, 65536, 262433, 65537, 65536, 327969, 1, 65536, 393505, 65537, 65536, 459041, 1, 65536, 524577, 65537, 65536, 590113, 1, 65536, 655649, 65537, 65536, 721185, 1, 65536, 131362, 1, 65536, 196898, 65537, 65536, 262434, 1, 65536, 327970, 65537, 65536, 393506, 1, 65536, 459042, 65537, 65536, 524578, 1, 65536, 590114, 65537, 65536, 655650, 1, 65536, 721186, 65537, 65536, 131363, 65537, 65536, 196899, 1, 65536, 262435, 65537, 65536, 327971, 1, 65536, 393507, 65537, 65536, 459043, 1, 65536, 524579, 65537, 65536, 590115, 1, 65536, 655651, 65537, 65536, 721187, 1, 65536, 131364, 1, 65536, 196900, 65537, 65536, 262436, 1, 65536, 327972, 65537, 65536, 393508, 1, 65536, 459044, 65537, 65536, 524580, 1, 65536, 590116, 65537, 65536, 655652, 1, 65536, 721188, 65537, 65536, 131365, 65537, 65536, 196901, 1, 65536, 262437, 65537, 65536, 327973, 1, 65536, 393509, 65537, 65536, 459045, 1, 65536, 524581, 65537, 65536, 590117, 1, 65536, 655653, 65537, 65536, 721189, 1, 65536, 131366, 1, 65536, 196902, 65537, 65536, 262438, 1, 65536, 327974, 65537, 65536, 393510, 1, 65536, 459046, 65537, 65536, 524582, 1, 65536, 590118, 65537, 65536, 655654, 1, 65536, 721190, 65537, 65536, 131367, 65537, 65536, 196903, 1, 65536, 262439, 65537, 65536, 327975, 1, 65536, 393511, 65537, 65536, 459047, 1, 65536, 524583, 65537, 65536, 590119, 1, 65536, 655655, 65537, 65536, 721191, 1, 65536, 131368, 131073, 65536, 196904, 65537, 65536, 262440, 131073, 65536, 327976, 65537, 65536, 393512, 131073, 65536, 459048, 65537, 65536, 524584, 131073, 65536, 590120, 65537, 65536, 655656, 131073, 65536, 721192, 65537, 65536, 786699, 131073, 65536, 852235, 1, 65536, 786700, 1, 65536, 852236, 65537, 65536, 786701, 65537, 65536, 852237, 1, 65536, 786702, 1, 65536, 852238, 65537, 65536, 786703, 65537, 65536, 852239, 1, 65536, 786704, 1, 65536, 852240, 65537, 65536, 786705, 65537, 65536, 852241, 1, 65536, 786706, 1, 65536, 852242, 65537, 65536, 786707, 65537, 65536, 852243, 1, 65536, 786708, 1, 65536, 852244, 65537, 65536, 786709, 65537, 65536, 852245, 1, 65536, 786710, 1, 65536, 852246, 65537, 65536, 786711, 65537, 65536, 852247, 1, 65536, 786712, 1, 65536, 852248, 65537, 65536, 786713, 65537, 65536, 852249, 1, 65536, 786714, 1, 65536, 852250, 65537, 65536, 786715, 65537, 65536, 852251, 1, 65536, 786716, 1, 65536, 852252, 65537, 65536, 786717, 65537, 65536, 852253, 1, 65536, 786718, 1, 65536, 852254, 65537, 65536, 786719, 65537, 65536, 852255, 1, 65536, 786720, 1, 65536, 852256, 65537, 65536, 786721, 65537, 65536, 852257, 1, 65536, 786722, 1, 65536, 852258, 65537, 65536, 786723, 65537, 65536, 852259, 1, 65536, 786724, 1, 65536, 852260, 65537, 65536, 786725, 65537, 65536, 852261, 1, 65536, 786726, 1, 65536, 852262, 65537, 65536, 786727, 65537, 65536, 852263, 1, 65536, 786728, 131073, 65536, 852264, 65537, 65536, 852285, 1, 65536, 917821, 65537, 65536, 852286, 65537, 65536, 917822, 1, 65536, 721213, 1, 65536, 786749, 131073, 65536, 721214, 65537, 65536, 786750, 131073, 65536, 590141, 1, 65536, 655677, 131073, 65536, 590142, 65537, 65536, 655678, 131073, 65536, 459069, 1, 65536, 524605, 131073, 65536, 459070, 65537, 65536, 524606, 131073, 65536, -65167, 1, 65536, -65166, 65537, 65536, 368, 1, 0, 369, 65537, 0, 370, 1, 0, 371, 65537, 0, 131440, 1, 65536, 65905, 1, 0, 131441, 65537, 65536, 65906, 65537, 0, 131442, 1, 65536, 131443, 65537, 65536, 262512, 1, 65536, 196977, 1, 65536, 262513, 65537, 65536, 196978, 65537, 65536, 262514, 1, 65536, 262515, 65537, 65536, 393584, 1, 65536, 328049, 1, 65536, 393585, 65537, 65536, 328050, 65537, 65536, 393586, 1, 65536, 393587, 65537, 65536, 524656, 1, 65536, 459121, 1, 65536, 524657, 65537, 65536, 459122, 65537, 65536, 524658, 1, 65536, 524659, 65537, 65536, 655728, 1, 65536, 590193, 1, 65536, 655729, 65537, 65536, 590194, 65537, 65536, 655730, 1, 65536, 655731, 65537, 65536, 786800, 1, 65536, 721265, 1, 65536, 786801, 65537, 65536, 721266, 65537, 65536, 786802, 1, 65536, 786803, 65537, 65536, 917872, 1, 65536, 852337, 1, 65536, 917873, 65537, 65536, 852338, 65537, 65536, 917874, 1, 65536, 917875, 65537, 65536, 1048944, 1, 65536, 983409, 1, 65536, 1048945, 65537, 65536, 983410, 65537, 65536, 1048946, 1, 65536, 1048947, 65537, 65536, 379, 65537, 0, -65156, 1, 65536, 380, 1, 0, -65155, 65537, 65536, 381, 65537, 0, 382, 1, 0, 131451, 1, 65536, 65916, 65537, 0, 131452, 65537, 65536, 65917, 1, 0, 131453, 1, 65536, 131454, 65537, 65536, 262523, 1, 65536, 196988, 1, 65536, 262524, 65537, 65536, 196989, 65537, 65536, 262525, 1, 65536, 262526, 65537, 65536, 393595, 1, 65536, 328060, 1, 65536, 393596, 65537, 65536, 328061, 65537, 65536, 393597, 1, 65536, 393598, 65537, 65536, 524667, 1, 65536, 459132, 1, 65536, 524668, 65537, 65536, 459133, 65537, 65536, 524669, 1, 65536, 524670, 65537, 65536, 655739, 1, 65536, 590204, 1, 65536, 655740, 65537, 65536, 590205, 65537, 65536, 655741, 1, 65536, 655742, 65537, 65536, 786811, 1, 65536, 721276, 1, 65536, 786812, 65537, 65536, 721277, 65537, 65536, 786813, 1, 65536, 786814, 65537, 65536, 917883, 1, 65536, 852348, 1, 65536, 917884, 65537, 65536, 852349, 65537, 65536, 917885, 1, 65536, 917886, 65537, 65536, 1048955, 1, 65536, 983420, 1, 65536, 1048956, 65537, 65536, 983421, 65537, 65536, 1048957, 1, 65536, 1048958, 65537, 65536, 390, 1, 0, -65145, 1, 65536, 391, 65537, 0, -65144, 65537, 65536, 392, 1, 0, 393, 65537, 0, 131462, 1, 65536, 65927, 1, 0, 131463, 65537, 65536, 65928, 65537, 0, 131464, 1, 65536, 131465, 65537, 65536, 262534, 1, 65536, 196999, 1, 65536, 262535, 65537, 65536, 197000, 65537, 65536, 262536, 1, 65536, 262537, 65537, 65536, 393606, 1, 65536, 328071, 1, 65536, 393607, 65537, 65536, 328072, 65537, 65536, 393608, 1, 65536, 393609, 65537, 65536, 524678, 1, 65536, 459143, 1, 65536, 524679, 65537, 65536, 459144, 65537, 65536, 524680, 1, 65536, 524681, 65537, 65536, 655750, 1, 65536, 590215, 1, 65536, 655751, 65537, 65536, 590216, 65537, 65536, 655752, 1, 65536, 655753, 65537, 65536, 786822, 1, 65536, 721287, 1, 65536, 786823, 65537, 65536, 721288, 65537, 65536, 786824, 1, 65536, 786825, 65537, 65536, 917894, 1, 65536, 852359, 1, 65536, 917895, 65537, 65536, 852360, 65537, 65536, 917896, 1, 65536, 917897, 65537, 65536, 1048966, 1, 65536, 983431, 1, 65536, 1048967, 65537, 65536, 983432, 65537, 65536, 1048968, 1, 65536, 1048969, 65537, 65536, 401, 65537, 0, -65134, 1, 65536, 402, 1, 0, -65133, 65537, 65536, 403, 65537, 0, 404, 1, 0, 131473, 1, 65536, 65938, 65537, 0, 131474, 65537, 65536, 65939, 1, 0, 131475, 1, 65536, 131476, 65537, 65536, 262545, 1, 65536, 197010, 1, 65536, 262546, 65537, 65536, 197011, 65537, 65536, 262547, 1, 65536, 262548, 65537, 65536, 393617, 1, 65536, 328082, 1, 65536, 393618, 65537, 65536, 328083, 65537, 65536, 393619, 1, 65536, 393620, 65537, 65536, 524689, 1, 65536, 459154, 1, 65536, 524690, 65537, 65536, 459155, 65537, 65536, 524691, 1, 65536, 524692, 65537, 65536, 655761, 1, 65536, 590226, 1, 65536, 655762, 65537, 65536, 590227, 65537, 65536, 655763, 1, 65536, 655764, 65537, 65536, 786833, 1, 65536, 721298, 1, 65536, 786834, 65537, 65536, 721299, 65537, 65536, 786835, 1, 65536, 786836, 65537, 65536, 917905, 1, 65536, 852370, 1, 65536, 917906, 65537, 65536, 852371, 65537, 65536, 917907, 1, 65536, 917908, 65537, 65536, 1048977, 1, 65536, 983442, 1, 65536, 1048978, 65537, 65536, 983443, 65537, 65536, 1048979, 1, 65536, 1048980, 65537, 65536, 412, 1, 0, -65123, 1, 65536, 413, 65537, 0, -65122, 65537, 65536, 414, 1, 0, 415, 65537, 0, 131484, 1, 65536, 65949, 1, 0, 131485, 65537, 65536, 65950, 65537, 0, 131486, 1, 65536, 131487, 65537, 65536, 262556, 1, 65536, 197021, 1, 65536, 262557, 65537, 65536, 197022, 65537, 65536, 262558, 1, 65536, 262559, 65537, 65536, 393628, 1, 65536, 328093, 1, 65536, 393629, 65537, 65536, 328094, 65537, 65536, 393630, 1, 65536, 393631, 65537, 65536, 524700, 1, 65536, 459165, 1, 65536, 524701, 65537, 65536, 459166, 65537, 65536, 524702, 1, 65536, 524703, 65537, 65536, 655772, 1, 65536, 590237, 1, 65536, 655773, 65537, 65536, 590238, 65537, 65536, 655774, 1, 65536, 655775, 65537, 65536, 786844, 1, 65536, 721309, 1, 65536, 786845, 65537, 65536, 721310, 65537, 65536, 786846, 1, 65536, 786847, 65537, 65536, 917916, 1, 65536, 852381, 1, 65536, 917917, 65537, 65536, 852382, 65537, 65536, 917918, 1, 65536, 917919, 65537, 65536, 1048988, 1, 65536, 983453, 1, 65536, 1048989, 65537, 65536, 983454, 65537, 65536, 1048990, 1, 65536, 1048991, 65537, 65536, 423, 65537, 0, -65112, 1, 65536, 424, 1, 0, -65111, 65537, 65536, 425, 65537, 0, 426, 1, 0, 131495, 1, 65536, 65960, 65537, 0, 131496, 65537, 65536, 65961, 1, 0, 131497, 1, 65536, 131498, 65537, 65536, 262567, 1, 65536, 197032, 1, 65536, 262568, 65537, 65536, 197033, 65537, 65536, 262569, 1, 65536, 262570, 65537, 65536, 393639, 1, 65536, 328104, 1, 65536, 393640, 65537, 65536, 328105, 65537, 65536, 393641, 1, 65536, 393642, 65537, 65536, 524711, 1, 65536, 459176, 1, 65536, 524712, 65537, 65536, 459177, 65537, 65536, 524713, 1, 65536, 524714, 65537, 65536, 655783, 1, 65536, 590248, 1, 65536, 655784, 65537, 65536, 590249, 65537, 65536, 655785, 1, 65536, 655786, 65537, 65536, 786855, 1, 65536, 721320, 1, 65536, 786856, 65537, 65536, 721321, 65537, 65536, 786857, 1, 65536, 786858, 65537, 65536, 917927, 1, 65536, 852392, 1, 65536, 917928, 65537, 65536, 852393, 65537, 65536, 917929, 1, 65536, 917930, 65537, 65536, 1048999, 1, 65536, 983464, 1, 65536, 1049000, 65537, 65536, 983465, 65537, 65536, 1049001, 1, 65536, 1049002, 65537, 65536, 434, 1, 0, -65101, 1, 65536, 435, 65537, 0, -65100, 65537, 65536, 436, 1, 0, 437, 65537, 0, 131506, 1, 65536, 65971, 1, 0, 131507, 65537, 65536, 65972, 65537, 0, 131508, 1, 65536, 131509, 65537, 65536, 262578, 1, 65536, 197043, 1, 65536, 262579, 65537, 65536, 197044, 65537, 65536, 262580, 1, 65536, 262581, 65537, 65536, 393650, 1, 65536, 328115, 1, 65536, 393651, 65537, 65536, 328116, 65537, 65536, 393652, 1, 65536, 393653, 65537, 65536, 524722, 1, 65536, 459187, 1, 65536, 524723, 65537, 65536, 459188, 65537, 65536, 524724, 1, 65536, 524725, 65537, 65536, 655794, 1, 65536, 590259, 1, 65536, 655795, 65537, 65536, 590260, 65537, 65536, 655796, 1, 65536, 655797, 65537, 65536, 786866, 1, 65536, 721331, 1, 65536, 786867, 65537, 65536, 721332, 65537, 65536, 786868, 1, 65536, 786869, 65537, 65536, 917938, 1, 65536, 852403, 1, 65536, 917939, 65537, 65536, 852404, 65537, 65536, 917940, 1, 65536, 917941, 65537, 65536, 1049010, 1, 65536, 983475, 1, 65536, 1049011, 65537, 65536, 983476, 65537, 65536, 1049012, 1, 65536, 1049013, 65537, 65536, 65904, 65537, 0, 65907, 1, 0, 372, 1, 0, 65908, 65537, 0, 373, 65537, 0, 65909, 1, 0, 374, 1, 0, 65910, 65537, 0, 375, 65537, 0, 65911, 1, 0, 376, 1, 0, 65912, 65537, 0, 377, 65537, 0, 65913, 1, 0, 378, 1, 0, 65914, 65537, 0, 65915, 1, 0, 65918, 65537, 0, 383, 65537, 0, 65919, 1, 0, 384, 1, 0, 65920, 65537, 0, 385, 65537, 0, 65921, 1, 0, 386, 1, 0, 65922, 65537, 0, 387, 65537, 0, 65923, 1, 0, 388, 1, 0, 65924, 65537, 0, 389, 65537, 0, 65925, 1, 0, 65926, 65537, 0, 65929, 1, 0, 394, 1, 0, 65930, 65537, 0, 395, 65537, 0, 65931, 1, 0, 396, 1, 0, 65932, 65537, 0, 397, 65537, 0, 65933, 1, 0, 398, 1, 0, 65934, 65537, 0, 399, 65537, 0, 65935, 1, 0, 400, 1, 0, 65936, 65537, 0, 65937, 1, 0, 65940, 65537, 0, 405, 65537, 0, 65941, 1, 0, 406, 1, 0, 65942, 65537, 0, 407, 65537, 0, 65943, 1, 0, 408, 1, 0, 65944, 65537, 0, 409, 65537, 0, 65945, 1, 0, 410, 1, 0, 65946, 65537, 0, 411, 65537, 0, 65947, 1, 0, 65948, 65537, 0, 65951, 1, 0, 416, 1, 0, 65952, 65537, 0, 417, 65537, 0, 65953, 1, 0, 418, 1, 0, 65954, 65537, 0, 419, 65537, 0, 65955, 1, 0, 420, 1, 0, 65956, 65537, 0, 421, 65537, 0, 65957, 1, 0, 422, 1, 0, 65958, 65537, 0, 65959, 1, 0, 65962, 65537, 0, 427, 65537, 0, 65963, 1, 0, 428, 1, 0, 65964, 65537, 0, 429, 65537, 0, 65965, 1, 0, 430, 1, 0, 65966, 65537, 0, 431, 65537, 0, 65967, 1, 0, 432, 1, 0, 65968, 65537, 0, 433, 65537, 0, 65969, 1, 0, 65970, 65537, 0, 65973, 1, 0, 438, 1, 0, 65974, 65537, 0, 439, 65537, 0, 65975, 1, 0, 440, 1, 0, 65976, 65537, 0, 441, 65537, 0, 65977, 1, 0, 442, 1, 0, 65978, 65537, 0, 443, 65537, 0, 65979, 1, 0, 366, 1, 0, 367, 65537, 0, 65903, 1, 0, 786780, 2, 0, 721245, 2, 0, 721246, 2, 0, 655711, 2, 0, 786781, 2, 0, 786782, 2, 0, 721247, 2, 0, 786783, 2, 0, 721248, 3, 1, 786784, 3, 1, 721249, 65539, 1, 786785, 65539, 1, 655712, 3, 0, 655713, 65539, 0, 590173, 3, 0, 655709, 3, 1, 590174, 65539, 0, 655710, 65539, 1, 852267, 393216, 65536, 852274, 0, 4, 852287, 0, 268500996, 852306, 393216, 268500992, 852304, 0, 268500996, 852296, 393216, 65536, 852298, 0, 268500996, 786779, 0, 4, 786773, 327680, 6, 786774, 393216, 6, 786775, 458752, 6, 590182, 327680, 6, 590183, 393216, 6, 590184, 458752, 6, 590179, 327680, 6, 590180, 393216, 6, 590181, 458752, 6, 786798, 196608, 0, 786795, 0, 7, 786778, 0, 7, 983113, 65537, 65536, 983114, 1, 65536, 983112, 1, 65536, 983115, 65537, 65536, 983116, 1, 65536, 983117, 65537, 65536, 983118, 1, 65536, 983119, 65537, 65536, 983120, 1, 65536, 983121, 65537, 65536, 983122, 1, 65536, 983123, 65537, 65536, 983124, 1, 65536, 983125, 65537, 65536, 983126, 1, 65536, 983127, 65537, 65536, 983128, 1, 65536, 983129, 65537, 65536, 983130, 1, 65536, 983131, 65537, 65536, 1048647, 1, 65536, 1048648, 65537, 65536, 1048649, 1, 65536, 1048650, 65537, 65536, 1048651, 1, 65536, 1048652, 65537, 65536, 1048653, 1, 65536, 1048654, 65537, 65536, 1048655, 1, 65536, 1048656, 65537, 65536, 1048657, 1, 65536, 1048658, 65537, 65536, 1048659, 1, 65536, 1048660, 65537, 65536, 1048661, 1, 65536, 1048662, 65537, 65536, 1048663, 1, 65536, 1048664, 65537, 65536, 1048665, 1, 65536, 1048666, 65537, 65536, 1114184, 1, 65536, 1114185, 65537, 65536, 1114186, 1, 65536, 1114187, 65537, 65536, 1114188, 1, 65536, 1114189, 65537, 65536, 1114190, 1, 65536, 1114191, 65537, 65536, 1114192, 1, 65536, 1114193, 65537, 65536, 1114194, 1, 65536, 1114195, 65537, 65536, 1114196, 1, 65536, 1114197, 65537, 65536, 1114198, 1, 65536, 1114199, 65537, 65536, 1114200, 1, 65536, 1114201, 65537, 65536, 1114202, 1, 65536, 1114203, 65537, 65536, 1179719, 1, 65536, 1179720, 65537, 65536, 1179721, 1, 65536, 1179722, 65537, 65536, 1179723, 1, 65536, 1179724, 65537, 65536, 1179725, 1, 65536, 1179726, 65537, 65536, 1179727, 1, 65536, 1179728, 65537, 65536, 1179729, 1, 65536, 1179730, 65537, 65536, 1179731, 1, 65536, 1179732, 65537, 65536, 1179733, 1, 65536, 1179734, 65537, 65536, 1179735, 1, 65536, 1179736, 65537, 65536, 1179737, 1, 65536, 1179738, 65537, 65536, 1245256, 1, 65536, 1245257, 65537, 65536, 1245258, 1, 65536, 1245259, 65537, 65536, 1245260, 1, 65536, 1245261, 65537, 65536, 1245262, 1, 65536, 1245263, 65537, 65536, 1245264, 1, 65536, 1245265, 65537, 65536, 1245266, 1, 65536, 1245267, 65537, 65536, 1245268, 1, 65536, 1245269, 65537, 65536, 1245270, 1, 65536, 1245271, 65537, 65536, 1245272, 1, 65536, 1245273, 65537, 65536, 1245274, 1, 65536, 1245275, 65537, 65536, 1310791, 1, 65536, 1310792, 65537, 65536, 1310793, 1, 65536, 1310794, 65537, 65536, 1310795, 1, 65536, 1310796, 65537, 65536, 1310797, 1, 65536, 1310798, 65537, 65536, 1310799, 1, 65536, 1310800, 65537, 65536, 1310801, 1, 65536, 1310802, 65537, 65536, 1310803, 1, 65536, 1310804, 65537, 65536, 1310805, 1, 65536, 1310806, 65537, 65536, 1310807, 1, 65536, 1310808, 65537, 65536, 1310809, 1, 65536, 1310810, 65537, 65536, 1376328, 1, 65536, 1376329, 65537, 65536, 1376330, 1, 65536, 1376331, 65537, 65536, 1376332, 1, 65536, 1376333, 65537, 65536, 1376334, 1, 65536, 1376335, 65537, 65536, 1376336, 1, 65536, 1376337, 65537, 65536, 1376338, 1, 65536, 1376339, 65537, 65536, 1376340, 1, 65536, 1376341, 65537, 65536, 1376342, 1, 65536, 1376343, 65537, 65536, 1376344, 1, 65536, 1376345, 65537, 65536, 1376346, 1, 65536, 1376347, 65537, 65536, 1441863, 1, 65536, 1441864, 65537, 65536, 1441865, 1, 65536, 1441866, 65537, 65536, 1441867, 1, 65536, 1441868, 65537, 65536, 1441869, 1, 65536, 1441870, 65537, 65536, 1441871, 1, 65536, 1441872, 65537, 65536, 1441873, 1, 65536, 1441874, 65537, 65536, 1441875, 1, 65536, 1441876, 65537, 65536, 1441877, 1, 65536, 1441878, 65537, 65536, 1441879, 1, 65536, 1441880, 65537, 65536, 1441881, 1, 65536, 1441882, 65537, 65536, 1507400, 1, 65536, 1507401, 65537, 65536, 1507402, 1, 65536, 1507403, 65537, 65536, 1507404, 1, 65536, 1507405, 65537, 65536, 1507406, 1, 65536, 1507407, 65537, 65536, 1507408, 1, 65536, 1507409, 65537, 65536, 1507410, 1, 65536, 1507411, 65537, 65536, 1507412, 1, 65536, 1507413, 65537, 65536, 1507414, 1, 65536, 1507415, 65537, 65536, 1507416, 1, 65536, 1507417, 65537, 65536, 1507418, 1, 65536, 1507419, 65537, 65536, 1572935, 1, 65536, 1572936, 65537, 65536, 1572937, 1, 65536, 1572938, 65537, 65536, 1572939, 1, 65536, 1572940, 65537, 65536, 1572941, 1, 65536, 1572942, 65537, 65536, 1572943, 1, 65536, 1572944, 65537, 65536, 1572945, 1, 65536, 1572946, 65537, 65536, 1572947, 1, 65536, 1572948, 65537, 65536, 1572949, 1, 65536, 1572950, 65537, 65536, 1572951, 1, 65536, 1572952, 65537, 65536, 1572953, 1, 65536, 1572954, 65537, 65536, 1638472, 1, 65536, 1638473, 65537, 65536, 1638474, 1, 65536, 1638475, 65537, 65536, 1638476, 1, 65536, 1638477, 65537, 65536, 1638478, 1, 65536, 1638479, 65537, 65536, 1638480, 1, 65536, 1638481, 65537, 65536, 1638482, 1, 65536, 1638483, 65537, 65536, 1638484, 1, 65536, 1638485, 65537, 65536, 1638486, 1, 65536, 1638487, 65537, 65536, 1638488, 1, 65536, 1638489, 65537, 65536, 1638490, 1, 65536, 1638491, 65537, 65536, 1704007, 1, 65536, 1704008, 65537, 65536, 1704009, 1, 65536, 1704010, 65537, 65536, 1704011, 1, 65536, 1704012, 65537, 65536, 1704013, 1, 65536, 1704014, 65537, 65536, 1704015, 1, 65536, 1704016, 65537, 65536, 1704017, 1, 65536, 1704018, 65537, 65536, 1704019, 1, 65536, 1704020, 65537, 65536, 1704021, 1, 65536, 1704022, 65537, 65536, 1704023, 1, 65536, 1704024, 65537, 65536, 1704025, 1, 65536, 1704026, 65537, 65536, 1769544, 1, 65536, 1769545, 65537, 65536, 1769546, 1, 65536, 1769547, 65537, 65536, 1769548, 1, 65536, 1769549, 65537, 65536, 1769550, 1, 65536, 1769551, 65537, 65536, 1769552, 1, 65536, 1769553, 65537, 65536, 1769554, 1, 65536, 1769555, 65537, 65536, 1769556, 1, 65536, 1769557, 65537, 65536, 1769558, 1, 65536, 1769559, 65537, 65536, 1769560, 1, 65536, 1769561, 65537, 65536, 1769562, 1, 65536, 1769563, 65537, 65536)
 
-[node name="HUD" parent="." instance=ExtResource("8_ciu1h")]
+[node name="HUD" parent="." unique_id=757210773 instance=ExtResource("8_ciu1h")]
 layer = 2
 
-[node name="Level Label" parent="HUD" instance=ExtResource("8_nun4q")]
+[node name="Level Label" parent="HUD" unique_id=735785257 instance=ExtResource("8_nun4q")]
 text = "The Calling"
 
-[node name="MusicOverlay" parent="." instance=ExtResource("9_0u1w0")]
+[node name="MusicOverlay" parent="." unique_id=885828913 instance=ExtResource("9_0u1w0")]
 text = Array[String](["Clawz - a call today (looper231 cover)"])
 
-[node name="CamArea" parent="." instance=ExtResource("7_8hkis")]
+[node name="CamArea" parent="." unique_id=471658354 instance=ExtResource("7_8hkis")]
 offset_right = 14176.0
 offset_bottom = 480.0
 metadata/_edit_lock_ = true
 
-[node name="Snow" parent="." instance=ExtResource("10_4apxg")]
+[node name="Snow" parent="." unique_id=1859948060 instance=ExtResource("10_4apxg")]
 amount = 500
 
-[node name="Lava Particles" parent="." instance=ExtResource("11_20icv")]
+[node name="Lava Particles" parent="." unique_id=420270292 instance=ExtResource("11_20icv")]
 z_index = 6
 metadata/_edit_lock_ = true
 
-[node name="FG Glow" type="ParallaxBackground" parent="."]
+[node name="FG Glow" type="ParallaxBackground" parent="." unique_id=363138898]
 layer = 0
 
-[node name="ParallaxLayer" type="ParallaxLayer" parent="FG Glow"]
+[node name="ParallaxLayer" type="ParallaxLayer" parent="FG Glow" unique_id=2119240405]
 motion_scale = Vector2(0, 1)
 metadata/_edit_lock_ = true
 metadata/_edit_group_ = true
 
-[node name="Sprite2D" type="Sprite2D" parent="FG Glow/ParallaxLayer"]
+[node name="Sprite2D" type="Sprite2D" parent="FG Glow/ParallaxLayer" unique_id=549232661]
 material = SubResource("CanvasItemMaterial_vn8rt")
 position = Vector2(320, 224)
 scale = Vector2(10, 8)
 texture = SubResource("GradientTexture2D_v62js")
 
-[node name="BG" type="ParallaxBackground" parent="."]
+[node name="BG" type="ParallaxBackground" parent="." unique_id=352636665]
 
-[node name="ParallaxLayer" type="ParallaxLayer" parent="BG"]
+[node name="ParallaxLayer" type="ParallaxLayer" parent="BG" unique_id=1420253751]
 motion_scale = Vector2(0, 0)
 metadata/_edit_group_ = true
 metadata/_edit_lock_ = true
 
-[node name="Sprite2D" type="Sprite2D" parent="BG/ParallaxLayer"]
+[node name="Sprite2D" type="Sprite2D" parent="BG/ParallaxLayer" unique_id=1538071478]
 position = Vector2(320, 184)
 scale = Vector2(10, 5.75)
 texture = SubResource("GradientTexture2D_cn7lm")
 
-[node name="ParallaxLayer3" type="ParallaxLayer" parent="BG"]
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="BG" unique_id=48524041]
 motion_scale = Vector2(1, 0)
 motion_mirroring = Vector2(1024, 0)
 metadata/_edit_group_ = true
 metadata/_edit_lock_ = true
 
-[node name="Fg1" type="Sprite2D" parent="BG/ParallaxLayer3"]
+[node name="Fg1" type="Sprite2D" parent="BG/ParallaxLayer3" unique_id=2107161488]
 modulate = Color(1, 0.938, 0.88, 1)
 texture_repeat = 2
 position = Vector2(496, 144)
 texture = ExtResource("10_vcfih")
 
-[node name="ParallaxLayer2" type="ParallaxLayer" parent="BG"]
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="BG" unique_id=876203166]
 motion_scale = Vector2(1, 0)
 motion_mirroring = Vector2(1024, 0)
 metadata/_edit_group_ = true
 metadata/_edit_lock_ = true
 
-[node name="FgTrees1" type="Sprite2D" parent="BG/ParallaxLayer2"]
+[node name="FgTrees1" type="Sprite2D" parent="BG/ParallaxLayer2" unique_id=1480844208]
 modulate = Color(1, 0.938, 0.88, 1)
 texture_repeat = 2
 position = Vector2(496, 96)
 texture = ExtResource("11_hv01x")
 
-[node name="ParallaxLayer4" type="ParallaxLayer" parent="BG"]
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="BG" unique_id=604675156]
 motion_mirroring = Vector2(640, 0)
 
-[node name="Clouds" type="Sprite2D" parent="BG/ParallaxLayer4"]
+[node name="Clouds" type="Sprite2D" parent="BG/ParallaxLayer4" unique_id=1489700899]
 modulate = Color(0.37, 0.37, 0.37, 1)
 texture_repeat = 2
 position = Vector2(320, 14)
@@ -822,103 +462,103 @@ texture = ExtResource("12_48i8y")
 region_enabled = true
 region_rect = Rect2(0, 0, 640, 28)
 
-[node name="FG Fog" parent="." instance=ExtResource("13_fhrhh")]
+[node name="FG Fog" parent="." unique_id=279384082 instance=ExtResource("13_fhrhh")]
 
-[node name="Lavas" type="Node2D" parent="."]
+[node name="Lavas" type="Node2D" parent="." unique_id=841819403]
 
-[node name="Lava" parent="Lavas" instance=ExtResource("14_nms31")]
+[node name="Lava" parent="Lavas" unique_id=1419807006 instance=ExtResource("14_nms31")]
 offset_left = 800.0
 offset_top = 416.0
 offset_right = 1024.0
 offset_bottom = 480.0
 
-[node name="Lava2" parent="Lavas" instance=ExtResource("14_nms31")]
+[node name="Lava2" parent="Lavas" unique_id=741715641 instance=ExtResource("14_nms31")]
 offset_left = 1344.0
 offset_top = 416.0
 offset_right = 1504.0
 offset_bottom = 480.0
 
-[node name="Lava3" parent="Lavas" instance=ExtResource("14_nms31")]
+[node name="Lava3" parent="Lavas" unique_id=118443760 instance=ExtResource("14_nms31")]
 offset_left = 2080.0
 offset_top = 416.0
 offset_right = 2240.0
 offset_bottom = 480.0
 
-[node name="Lava4" parent="Lavas" instance=ExtResource("14_nms31")]
+[node name="Lava4" parent="Lavas" unique_id=1014447526 instance=ExtResource("14_nms31")]
 offset_left = 3008.0
 offset_top = 416.0
 offset_right = 3456.0
 offset_bottom = 480.0
 
-[node name="Lava5" parent="Lavas" instance=ExtResource("14_nms31")]
+[node name="Lava5" parent="Lavas" unique_id=447868271 instance=ExtResource("14_nms31")]
 offset_left = 4640.0
 offset_top = 416.0
 offset_right = 4896.0
 offset_bottom = 480.0
 
-[node name="Lava6" parent="Lavas" instance=ExtResource("14_nms31")]
+[node name="Lava6" parent="Lavas" unique_id=969945787 instance=ExtResource("14_nms31")]
 offset_left = 5408.0
 offset_top = 416.0
 offset_right = 5664.0
 offset_bottom = 480.0
 
-[node name="Lava7" parent="Lavas" instance=ExtResource("14_nms31")]
+[node name="Lava7" parent="Lavas" unique_id=357319820 instance=ExtResource("14_nms31")]
 offset_left = 6496.0
 offset_top = 416.0
 offset_right = 6912.0
 offset_bottom = 480.0
 
-[node name="Lava8" parent="Lavas" instance=ExtResource("14_nms31")]
+[node name="Lava8" parent="Lavas" unique_id=1650762658 instance=ExtResource("14_nms31")]
 offset_left = 6976.0
 offset_top = 416.0
 offset_right = 7168.0
 offset_bottom = 480.0
 
-[node name="Lava9" parent="Lavas" instance=ExtResource("14_nms31")]
+[node name="Lava9" parent="Lavas" unique_id=819059632 instance=ExtResource("14_nms31")]
 offset_left = 7520.0
 offset_top = 416.0
 offset_right = 7680.0
 offset_bottom = 480.0
 
-[node name="Lava10" parent="Lavas" instance=ExtResource("14_nms31")]
+[node name="Lava10" parent="Lavas" unique_id=2130872713 instance=ExtResource("14_nms31")]
 offset_left = 8320.0
 offset_top = 416.0
 offset_right = 8448.0
 offset_bottom = 480.0
 
-[node name="Lava11" parent="Lavas" instance=ExtResource("14_nms31")]
+[node name="Lava11" parent="Lavas" unique_id=1980843646 instance=ExtResource("14_nms31")]
 offset_left = 9536.0
 offset_top = 416.0
 offset_right = 10880.0
 offset_bottom = 480.0
 
-[node name="Lava12" parent="Lavas" instance=ExtResource("14_nms31")]
+[node name="Lava12" parent="Lavas" unique_id=942899963 instance=ExtResource("14_nms31")]
 offset_left = 13600.0
 offset_top = 416.0
 offset_right = 14144.0
 offset_bottom = 480.0
 
-[node name="Lava13" parent="Lavas" instance=ExtResource("14_nms31")]
+[node name="Lava13" parent="Lavas" unique_id=1579988857 instance=ExtResource("14_nms31")]
 offset_left = 12448.0
 offset_top = 416.0
 offset_right = 12544.0
 offset_bottom = 480.0
 
-[node name="Lava14" parent="Lavas" instance=ExtResource("14_nms31")]
+[node name="Lava14" parent="Lavas" unique_id=1073397995 instance=ExtResource("14_nms31")]
 offset_left = 13056.0
 offset_top = 416.0
 offset_right = 13152.0
 offset_bottom = 480.0
 
-[node name="Lava15" parent="Lavas" instance=ExtResource("14_nms31")]
+[node name="Lava15" parent="Lavas" unique_id=1083425420 instance=ExtResource("14_nms31")]
 offset_left = 12736.0
 offset_top = 416.0
 offset_right = 12864.0
 offset_bottom = 480.0
 
-[node name="PlatformBGs" type="Node2D" parent="."]
+[node name="PlatformBGs" type="Node2D" parent="." unique_id=826117830]
 
-[node name="PlatformBG" parent="PlatformBGs" instance=ExtResource("15_la3vj")]
+[node name="PlatformBG" parent="PlatformBGs" unique_id=1540473251 instance=ExtResource("15_la3vj")]
 offset_left = 4034.0
 offset_top = 293.0
 offset_right = 4177.0
@@ -926,7 +566,7 @@ offset_bottom = 309.0
 rotation = 0.785397
 texture = ExtResource("17_351bk")
 
-[node name="PlatformBG3" parent="PlatformBGs" instance=ExtResource("15_la3vj")]
+[node name="PlatformBG3" parent="PlatformBGs" unique_id=1870334388 instance=ExtResource("15_la3vj")]
 offset_left = 4184.0
 offset_top = 395.0
 offset_right = 4327.0
@@ -934,7 +574,7 @@ offset_bottom = 411.0
 rotation = -0.785397
 texture = ExtResource("17_351bk")
 
-[node name="PlatformBG4" parent="PlatformBGs" instance=ExtResource("15_la3vj")]
+[node name="PlatformBG4" parent="PlatformBGs" unique_id=338648767 instance=ExtResource("15_la3vj")]
 offset_left = 4600.0
 offset_top = 491.0
 offset_right = 4743.0
@@ -942,7 +582,7 @@ offset_bottom = 507.0
 rotation = -0.785397
 texture = ExtResource("17_351bk")
 
-[node name="PlatformBG6" parent="PlatformBGs" instance=ExtResource("15_la3vj")]
+[node name="PlatformBG6" parent="PlatformBGs" unique_id=1196771653 instance=ExtResource("15_la3vj")]
 offset_left = 5388.0
 offset_top = 376.0
 offset_right = 5460.0
@@ -950,7 +590,7 @@ offset_bottom = 392.0
 rotation = -0.785397
 texture = ExtResource("17_351bk")
 
-[node name="PlatformBG7" parent="PlatformBGs" instance=ExtResource("15_la3vj")]
+[node name="PlatformBG7" parent="PlatformBGs" unique_id=314357620 instance=ExtResource("15_la3vj")]
 offset_left = 7494.0
 offset_top = 254.0
 offset_right = 7620.0
@@ -958,7 +598,7 @@ offset_bottom = 270.0
 rotation = -0.785397
 texture = ExtResource("17_351bk")
 
-[node name="PlatformBG8" parent="PlatformBGs" instance=ExtResource("15_la3vj")]
+[node name="PlatformBG8" parent="PlatformBGs" unique_id=317728971 instance=ExtResource("15_la3vj")]
 offset_left = 10188.0
 offset_top = 240.0
 offset_right = 10298.0
@@ -966,7 +606,7 @@ offset_bottom = 256.0
 rotation = -0.434016
 texture = ExtResource("17_351bk")
 
-[node name="PlatformBG9" parent="PlatformBGs" instance=ExtResource("15_la3vj")]
+[node name="PlatformBG9" parent="PlatformBGs" unique_id=1240323060 instance=ExtResource("15_la3vj")]
 offset_left = 10167.0
 offset_top = 240.0
 offset_right = 10278.0
@@ -975,7 +615,7 @@ rotation = 0.434587
 scale = Vector2(-1, 1)
 texture = ExtResource("17_351bk")
 
-[node name="PlatformBG5" parent="PlatformBGs" instance=ExtResource("15_la3vj")]
+[node name="PlatformBG5" parent="PlatformBGs" unique_id=65092901 instance=ExtResource("15_la3vj")]
 offset_left = 4832.0
 offset_top = 389.0
 offset_right = 4975.0
@@ -983,7 +623,7 @@ offset_bottom = 405.0
 rotation = 0.785398
 texture = ExtResource("17_351bk")
 
-[node name="PlatformBG2" parent="PlatformBGs" instance=ExtResource("15_la3vj")]
+[node name="PlatformBG2" parent="PlatformBGs" unique_id=1177366007 instance=ExtResource("15_la3vj")]
 offset_left = 3202.0
 offset_top = 322.0
 offset_right = 3287.0
@@ -991,667 +631,667 @@ offset_bottom = 338.0
 rotation = -0.785397
 texture = ExtResource("17_351bk")
 
-[node name="Platforms" type="Node2D" parent="."]
+[node name="Platforms" type="Node2D" parent="." unique_id=611073705]
 
-[node name="Path2D" type="Path2D" parent="Platforms"]
+[node name="Path2D" type="Path2D" parent="Platforms" unique_id=1291364292]
 curve = SubResource("Curve2D_art0w")
 
-[node name="PlatformPath" parent="Platforms/Path2D" instance=ExtResource("16_37t1r")]
+[node name="PlatformPath" parent="Platforms/Path2D" unique_id=1110516072 instance=ExtResource("16_37t1r")]
 position = Vector2(6544, 400)
 
-[node name="Path2D2" type="Path2D" parent="Platforms"]
+[node name="Path2D2" type="Path2D" parent="Platforms" unique_id=1285195300]
 curve = SubResource("Curve2D_yk83x")
 
-[node name="PlatformPath" parent="Platforms/Path2D2" instance=ExtResource("16_37t1r")]
-position = Vector2(9727.03, 198.493)
+[node name="PlatformPath" parent="Platforms/Path2D2" unique_id=1487813326 instance=ExtResource("16_37t1r")]
+position = Vector2(9727.031, 198.49289)
 progress = 195.915
 
-[node name="Path2D3" type="Path2D" parent="Platforms"]
+[node name="Path2D3" type="Path2D" parent="Platforms" unique_id=2107755134]
 curve = SubResource("Curve2D_458cr")
 
-[node name="PlatformPath" parent="Platforms/Path2D3" instance=ExtResource("16_37t1r")]
-position = Vector2(10501.6, 192.258)
+[node name="PlatformPath" parent="Platforms/Path2D3" unique_id=462484637 instance=ExtResource("16_37t1r")]
+position = Vector2(10501.567, 192.25787)
 progress = 133.568
 
-[node name="Bonuses" type="Node2D" parent="."]
+[node name="Bonuses" type="Node2D" parent="." unique_id=1435791838]
 
-[node name="Brick11" parent="Bonuses" instance=ExtResource("17_par3g")]
+[node name="Brick11" parent="Bonuses" unique_id=1117947639 instance=ExtResource("17_par3g")]
 position = Vector2(3344, 144)
 
-[node name="Brick22" parent="Bonuses" instance=ExtResource("17_par3g")]
+[node name="Brick22" parent="Bonuses" unique_id=2078139838 instance=ExtResource("17_par3g")]
 position = Vector2(11456, 768)
 
-[node name="Brick26" parent="Bonuses" instance=ExtResource("17_par3g")]
+[node name="Brick26" parent="Bonuses" unique_id=1250305930 instance=ExtResource("17_par3g")]
 position = Vector2(9200, 304)
 
-[node name="QuestionBlock11" parent="Bonuses" instance=ExtResource("18_qyowi")]
+[node name="QuestionBlock11" parent="Bonuses" unique_id=1518983959 instance=ExtResource("18_qyowi")]
 position = Vector2(7312, 176)
-result = SubResource("Resource_388ku")
-
-[node name="QuestionBlock12" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(7600, 48)
-result = SubResource("Resource_lbgvx")
-
-[node name="QuestionBlock17" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(7632, 48)
-result = SubResource("Resource_n5j6t")
-
-[node name="QuestionBlock9" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(5168, 176)
-result = SubResource("Resource_0enpc")
-
-[node name="QuestionBlock10" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(5136, 176)
-result = SubResource("Resource_7ccc0")
-
-[node name="QuestionBlock7" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(3536, 272)
-result = SubResource("Resource_vqix0")
-
-[node name="QuestionBlock8" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(3888, 304)
-result = SubResource("Resource_rkxop")
-
-[node name="QuestionBlock6" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(2896, 240)
-result = SubResource("Resource_b2skc")
-
-[node name="QuestionBlock4" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(2320, 240)
-result = SubResource("Resource_5hy4l")
-
-[node name="QuestionBlock5" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(2352, 240)
-result = SubResource("Resource_3gxsk")
-
-[node name="QuestionBlock24" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(2352, 752)
 result = SubResource("Resource_bs1ak")
 
-[node name="QuestionBlock25" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(2384, 752)
+[node name="QuestionBlock12" parent="Bonuses" unique_id=1756175133 instance=ExtResource("18_qyowi")]
+position = Vector2(7600, 48)
 result = SubResource("Resource_dks1l")
 
-[node name="QuestionBlock32" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(2352, 592)
+[node name="QuestionBlock17" parent="Bonuses" unique_id=1818761638 instance=ExtResource("18_qyowi")]
+position = Vector2(7632, 48)
+result = SubResource("Resource_sx5tb")
+
+[node name="QuestionBlock9" parent="Bonuses" unique_id=1268258090 instance=ExtResource("18_qyowi")]
+position = Vector2(5168, 176)
 result = SubResource("Resource_qd6gu")
-initially_visible_and_solid = false
 
-[node name="QuestionBlock33" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(2384, 592)
+[node name="QuestionBlock10" parent="Bonuses" unique_id=1641130946 instance=ExtResource("18_qyowi")]
+position = Vector2(5136, 176)
 result = SubResource("Resource_sdchp")
-initially_visible_and_solid = false
 
-[node name="QuestionBlock34" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(2864, 592)
+[node name="QuestionBlock7" parent="Bonuses" unique_id=1034568081 instance=ExtResource("18_qyowi")]
+position = Vector2(3536, 272)
 result = SubResource("Resource_yx7fo")
-initially_visible_and_solid = false
 
-[node name="QuestionBlock35" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(2896, 592)
+[node name="QuestionBlock8" parent="Bonuses" unique_id=112234307 instance=ExtResource("18_qyowi")]
+position = Vector2(3888, 304)
 result = SubResource("Resource_jc32h")
-initially_visible_and_solid = false
 
-[node name="QuestionBlock26" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(2416, 752)
+[node name="QuestionBlock6" parent="Bonuses" unique_id=2029287757 instance=ExtResource("18_qyowi")]
+position = Vector2(2896, 240)
 result = SubResource("Resource_kdqay")
 
-[node name="QuestionBlock27" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(2448, 752)
+[node name="QuestionBlock4" parent="Bonuses" unique_id=804223312 instance=ExtResource("18_qyowi")]
+position = Vector2(2320, 240)
 result = SubResource("Resource_et4d6")
 
-[node name="QuestionBlock28" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(2800, 752)
+[node name="QuestionBlock5" parent="Bonuses" unique_id=146338401 instance=ExtResource("18_qyowi")]
+position = Vector2(2352, 240)
 result = SubResource("Resource_bbw4e")
 
-[node name="QuestionBlock29" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(2832, 752)
+[node name="QuestionBlock24" parent="Bonuses" unique_id=1638388957 instance=ExtResource("18_qyowi")]
+position = Vector2(2352, 752)
 result = SubResource("Resource_djxr2")
 
-[node name="QuestionBlock30" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(2864, 752)
+[node name="QuestionBlock25" parent="Bonuses" unique_id=1580103022 instance=ExtResource("18_qyowi")]
+position = Vector2(2384, 752)
 result = SubResource("Resource_5qang")
 
-[node name="QuestionBlock31" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(2896, 752)
+[node name="QuestionBlock32" parent="Bonuses" unique_id=941759090 instance=ExtResource("18_qyowi")]
+position = Vector2(2352, 592)
 result = SubResource("Resource_uylhy")
-
-[node name="QuestionBlock3" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(1104, 176)
-result = SubResource("Resource_hwfui")
-
-[node name="QuestionBlock2" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(688, 272)
-result = SubResource("Resource_v64a5")
-
-[node name="Coin20" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(6192, 160)
-
-[node name="Coin21" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(6224, 160)
-
-[node name="Coin24" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(5488, 208)
-
-[node name="Coin25" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(5520, 208)
-
-[node name="Coin26" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(5552, 208)
-
-[node name="Coin27" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(5584, 208)
-
-[node name="Coin22" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(6192, 128)
-
-[node name="Coin23" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(6224, 128)
-
-[node name="Coin28" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(11456, 800)
-
-[node name="Coin35" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(11472, 208)
-
-[node name="Coin36" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(11504, 208)
-
-[node name="Coin29" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(9056, 144)
-
-[node name="Coin30" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(9088, 144)
-
-[node name="Coin31" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(9120, 144)
-
-[node name="Coin32" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(8352, 272)
-
-[node name="Coin33" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(8384, 272)
-
-[node name="Coin34" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(8416, 272)
-
-[node name="Coin18" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(4432, 304)
-
-[node name="Coin19" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(4464, 304)
-
-[node name="Coin14" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(4112, 112)
-
-[node name="Coin15" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(4144, 112)
-
-[node name="Coin16" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(4176, 112)
-
-[node name="Coin17" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(4208, 112)
-
-[node name="Coin12" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(3280, 144)
-
-[node name="Coin13" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(3376, 144)
-
-[node name="Coin9" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(2928, 240)
-
-[node name="Coin10" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(2960, 240)
-
-[node name="Coin11" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(2992, 240)
-
-[node name="Coin37" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(2640, 672)
-
-[node name="Coin38" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(2672, 672)
-
-[node name="Coin39" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(2704, 672)
-
-[node name="Coin40" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(2544, 672)
-
-[node name="Coin41" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(2576, 672)
-
-[node name="Coin42" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(2608, 672)
-
-[node name="Coin6" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(1552, 304)
-
-[node name="Coin7" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(1584, 304)
-
-[node name="Coin8" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(1616, 304)
-
-[node name="Coin2" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(496, 176)
-
-[node name="Coin3" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(528, 176)
-
-[node name="Coin4" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(496, 144)
-
-[node name="Coin5" parent="Bonuses" instance=ExtResource("19_43ryw")]
-position = Vector2(528, 144)
-
-[node name="Brick13" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(7376, 176)
-
-[node name="Brick15" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(7952, 304)
-
-[node name="Brick21" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(7920, 304)
-
-[node name="Brick16" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(7984, 304)
-
-[node name="Brick17" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(8016, 304)
-
-[node name="Brick18" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(8048, 304)
-
-[node name="Brick19" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(8080, 304)
-
-[node name="Brick20" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(8112, 304)
-
-[node name="Brick14" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(7344, 176)
-
-[node name="QuestionBlock13" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(11392, 768)
-result = SubResource("Resource_pas0o")
-
-[node name="Brick23" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(11424, 768)
-
-[node name="QuestionBlock14" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(11392, 768)
-result = SubResource("Resource_1r5yh")
-
-[node name="QuestionBlock16" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(9296, 304)
-result = SubResource("Resource_dyt7b")
-
-[node name="QuestionBlock18" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(10128, 80)
-result = SubResource("Resource_tao22")
-
-[node name="QuestionBlock19" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(10224, 80)
-result = SubResource("Resource_5x5uv")
-
-[node name="QuestionBlock15" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(9136, 304)
-result = SubResource("Resource_whfl4")
-
-[node name="Brick24" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(11424, 768)
-
-[node name="QuestionBlock20" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(11344, 208)
-result = SubResource("Resource_nkcx4")
-
-[node name="Brick31" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(11376, 208)
-
-[node name="QuestionBlock21" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(11344, 208)
-result = SubResource("Resource_0qfip")
-
-[node name="QuestionBlock22" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(12096, 240)
-result = SubResource("Resource_ij2ip")
-
-[node name="QuestionBlock23" parent="Bonuses" instance=ExtResource("18_qyowi")]
-position = Vector2(12128, 240)
-result = SubResource("Resource_5v7u8")
-
-[node name="Brick32" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(11376, 208)
-
-[node name="Brick33" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(11440, 208)
-
-[node name="Brick25" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(9168, 304)
-
-[node name="Brick27" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(9232, 304)
-
-[node name="Brick28" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(9264, 304)
-
-[node name="Brick29" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(10160, 80)
-
-[node name="Brick30" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(10192, 80)
-
-[node name="Brick12" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(3312, 144)
-
-[node name="Brick9" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(2832, 240)
-
-[node name="Brick10" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(2864, 240)
-
-[node name="Brick6" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(1648, 304)
-
-[node name="Brick7" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(1680, 304)
-
-[node name="Brick8" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(1712, 304)
-
-[node name="Brick5" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(1072, 176)
-
-[node name="Brick3" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(592, 272)
-
-[node name="Brick4" parent="Bonuses" instance=ExtResource("21_7a6mb")]
-position = Vector2(624, 272)
-
-[node name="QuestionBlockFireFlower3" parent="Bonuses" instance=ExtResource("22_gcrel")]
-position = Vector2(5104, 176)
-result = SubResource("Resource_27g0m")
-
-[node name="QuestionBlockFireFlower4" parent="Bonuses" instance=ExtResource("22_gcrel")]
-position = Vector2(11488, 768)
-result = SubResource("Resource_ng7jf")
-
-[node name="QuestionBlockFireFlower5" parent="Bonuses" instance=ExtResource("22_gcrel")]
-position = Vector2(11408, 208)
-result = SubResource("Resource_hyaiv")
-
-[node name="QuestionBlockFireFlower2" parent="Bonuses" instance=ExtResource("22_gcrel")]
-position = Vector2(1136, 176)
-result = SubResource("Resource_mr7p6")
-
-[node name="QuestionBlockGreenLui2" parent="Bonuses" instance=ExtResource("25_4g6at")]
-position = Vector2(5840, 336)
-result = SubResource("Resource_qpn8t")
 initially_visible_and_solid = false
 
-[node name="Enemies" type="Node2D" parent="."]
+[node name="QuestionBlock33" parent="Bonuses" unique_id=1783532700 instance=ExtResource("18_qyowi")]
+position = Vector2(2384, 592)
+result = SubResource("Resource_y77ts")
+initially_visible_and_solid = false
 
-[node name="Podoboo" parent="Enemies" instance=ExtResource("17_2rqks")]
+[node name="QuestionBlock34" parent="Bonuses" unique_id=1866072552 instance=ExtResource("18_qyowi")]
+position = Vector2(2864, 592)
+result = SubResource("Resource_jixli")
+initially_visible_and_solid = false
+
+[node name="QuestionBlock35" parent="Bonuses" unique_id=1708361624 instance=ExtResource("18_qyowi")]
+position = Vector2(2896, 592)
+result = SubResource("Resource_txxvj")
+initially_visible_and_solid = false
+
+[node name="QuestionBlock26" parent="Bonuses" unique_id=1124036327 instance=ExtResource("18_qyowi")]
+position = Vector2(2416, 752)
+result = SubResource("Resource_s51tr")
+
+[node name="QuestionBlock27" parent="Bonuses" unique_id=146314008 instance=ExtResource("18_qyowi")]
+position = Vector2(2448, 752)
+result = SubResource("Resource_kwxe1")
+
+[node name="QuestionBlock28" parent="Bonuses" unique_id=315846895 instance=ExtResource("18_qyowi")]
+position = Vector2(2800, 752)
+result = SubResource("Resource_pfxjp")
+
+[node name="QuestionBlock29" parent="Bonuses" unique_id=1257929724 instance=ExtResource("18_qyowi")]
+position = Vector2(2832, 752)
+result = SubResource("Resource_3187u")
+
+[node name="QuestionBlock30" parent="Bonuses" unique_id=551696277 instance=ExtResource("18_qyowi")]
+position = Vector2(2864, 752)
+result = SubResource("Resource_0id6o")
+
+[node name="QuestionBlock31" parent="Bonuses" unique_id=1243776617 instance=ExtResource("18_qyowi")]
+position = Vector2(2896, 752)
+result = SubResource("Resource_5p6hb")
+
+[node name="QuestionBlock3" parent="Bonuses" unique_id=1031972137 instance=ExtResource("18_qyowi")]
+position = Vector2(1104, 176)
+result = SubResource("Resource_44vvo")
+
+[node name="QuestionBlock2" parent="Bonuses" unique_id=891848513 instance=ExtResource("18_qyowi")]
+position = Vector2(688, 272)
+result = SubResource("Resource_rlylh")
+
+[node name="Coin20" parent="Bonuses" unique_id=225108213 instance=ExtResource("19_43ryw")]
+position = Vector2(6192, 160)
+
+[node name="Coin21" parent="Bonuses" unique_id=381817872 instance=ExtResource("19_43ryw")]
+position = Vector2(6224, 160)
+
+[node name="Coin24" parent="Bonuses" unique_id=480123110 instance=ExtResource("19_43ryw")]
+position = Vector2(5488, 208)
+
+[node name="Coin25" parent="Bonuses" unique_id=211236753 instance=ExtResource("19_43ryw")]
+position = Vector2(5520, 208)
+
+[node name="Coin26" parent="Bonuses" unique_id=153556045 instance=ExtResource("19_43ryw")]
+position = Vector2(5552, 208)
+
+[node name="Coin27" parent="Bonuses" unique_id=715279534 instance=ExtResource("19_43ryw")]
+position = Vector2(5584, 208)
+
+[node name="Coin22" parent="Bonuses" unique_id=1867974388 instance=ExtResource("19_43ryw")]
+position = Vector2(6192, 128)
+
+[node name="Coin23" parent="Bonuses" unique_id=1493991093 instance=ExtResource("19_43ryw")]
+position = Vector2(6224, 128)
+
+[node name="Coin28" parent="Bonuses" unique_id=1598065362 instance=ExtResource("19_43ryw")]
+position = Vector2(11456, 800)
+
+[node name="Coin35" parent="Bonuses" unique_id=1823367553 instance=ExtResource("19_43ryw")]
+position = Vector2(11472, 208)
+
+[node name="Coin36" parent="Bonuses" unique_id=1380066235 instance=ExtResource("19_43ryw")]
+position = Vector2(11504, 208)
+
+[node name="Coin29" parent="Bonuses" unique_id=1714283255 instance=ExtResource("19_43ryw")]
+position = Vector2(9056, 144)
+
+[node name="Coin30" parent="Bonuses" unique_id=846178811 instance=ExtResource("19_43ryw")]
+position = Vector2(9088, 144)
+
+[node name="Coin31" parent="Bonuses" unique_id=2018958760 instance=ExtResource("19_43ryw")]
+position = Vector2(9120, 144)
+
+[node name="Coin32" parent="Bonuses" unique_id=1751952481 instance=ExtResource("19_43ryw")]
+position = Vector2(8352, 272)
+
+[node name="Coin33" parent="Bonuses" unique_id=1889582902 instance=ExtResource("19_43ryw")]
+position = Vector2(8384, 272)
+
+[node name="Coin34" parent="Bonuses" unique_id=11125895 instance=ExtResource("19_43ryw")]
+position = Vector2(8416, 272)
+
+[node name="Coin18" parent="Bonuses" unique_id=924798027 instance=ExtResource("19_43ryw")]
+position = Vector2(4432, 304)
+
+[node name="Coin19" parent="Bonuses" unique_id=1292998332 instance=ExtResource("19_43ryw")]
+position = Vector2(4464, 304)
+
+[node name="Coin14" parent="Bonuses" unique_id=854299589 instance=ExtResource("19_43ryw")]
+position = Vector2(4112, 112)
+
+[node name="Coin15" parent="Bonuses" unique_id=135241408 instance=ExtResource("19_43ryw")]
+position = Vector2(4144, 112)
+
+[node name="Coin16" parent="Bonuses" unique_id=1006397282 instance=ExtResource("19_43ryw")]
+position = Vector2(4176, 112)
+
+[node name="Coin17" parent="Bonuses" unique_id=2082762063 instance=ExtResource("19_43ryw")]
+position = Vector2(4208, 112)
+
+[node name="Coin12" parent="Bonuses" unique_id=99491240 instance=ExtResource("19_43ryw")]
+position = Vector2(3280, 144)
+
+[node name="Coin13" parent="Bonuses" unique_id=668204727 instance=ExtResource("19_43ryw")]
+position = Vector2(3376, 144)
+
+[node name="Coin9" parent="Bonuses" unique_id=1539437649 instance=ExtResource("19_43ryw")]
+position = Vector2(2928, 240)
+
+[node name="Coin10" parent="Bonuses" unique_id=683410409 instance=ExtResource("19_43ryw")]
+position = Vector2(2960, 240)
+
+[node name="Coin11" parent="Bonuses" unique_id=1640577747 instance=ExtResource("19_43ryw")]
+position = Vector2(2992, 240)
+
+[node name="Coin37" parent="Bonuses" unique_id=1843590396 instance=ExtResource("19_43ryw")]
+position = Vector2(2640, 672)
+
+[node name="Coin38" parent="Bonuses" unique_id=1163982618 instance=ExtResource("19_43ryw")]
+position = Vector2(2672, 672)
+
+[node name="Coin39" parent="Bonuses" unique_id=1146963552 instance=ExtResource("19_43ryw")]
+position = Vector2(2704, 672)
+
+[node name="Coin40" parent="Bonuses" unique_id=1978835806 instance=ExtResource("19_43ryw")]
+position = Vector2(2544, 672)
+
+[node name="Coin41" parent="Bonuses" unique_id=1807168532 instance=ExtResource("19_43ryw")]
+position = Vector2(2576, 672)
+
+[node name="Coin42" parent="Bonuses" unique_id=1236981237 instance=ExtResource("19_43ryw")]
+position = Vector2(2608, 672)
+
+[node name="Coin6" parent="Bonuses" unique_id=69422630 instance=ExtResource("19_43ryw")]
+position = Vector2(1552, 304)
+
+[node name="Coin7" parent="Bonuses" unique_id=630828566 instance=ExtResource("19_43ryw")]
+position = Vector2(1584, 304)
+
+[node name="Coin8" parent="Bonuses" unique_id=1870891100 instance=ExtResource("19_43ryw")]
+position = Vector2(1616, 304)
+
+[node name="Coin2" parent="Bonuses" unique_id=2049069414 instance=ExtResource("19_43ryw")]
+position = Vector2(496, 176)
+
+[node name="Coin3" parent="Bonuses" unique_id=1187209589 instance=ExtResource("19_43ryw")]
+position = Vector2(528, 176)
+
+[node name="Coin4" parent="Bonuses" unique_id=626002376 instance=ExtResource("19_43ryw")]
+position = Vector2(496, 144)
+
+[node name="Coin5" parent="Bonuses" unique_id=1467452493 instance=ExtResource("19_43ryw")]
+position = Vector2(528, 144)
+
+[node name="Brick13" parent="Bonuses" unique_id=1615277902 instance=ExtResource("21_7a6mb")]
+position = Vector2(7376, 176)
+
+[node name="Brick15" parent="Bonuses" unique_id=1113670001 instance=ExtResource("21_7a6mb")]
+position = Vector2(7952, 304)
+
+[node name="Brick21" parent="Bonuses" unique_id=193222085 instance=ExtResource("21_7a6mb")]
+position = Vector2(7920, 304)
+
+[node name="Brick16" parent="Bonuses" unique_id=2121447049 instance=ExtResource("21_7a6mb")]
+position = Vector2(7984, 304)
+
+[node name="Brick17" parent="Bonuses" unique_id=1314297510 instance=ExtResource("21_7a6mb")]
+position = Vector2(8016, 304)
+
+[node name="Brick18" parent="Bonuses" unique_id=567585374 instance=ExtResource("21_7a6mb")]
+position = Vector2(8048, 304)
+
+[node name="Brick19" parent="Bonuses" unique_id=1513468286 instance=ExtResource("21_7a6mb")]
+position = Vector2(8080, 304)
+
+[node name="Brick20" parent="Bonuses" unique_id=859428698 instance=ExtResource("21_7a6mb")]
+position = Vector2(8112, 304)
+
+[node name="Brick14" parent="Bonuses" unique_id=671539343 instance=ExtResource("21_7a6mb")]
+position = Vector2(7344, 176)
+
+[node name="QuestionBlock13" parent="Bonuses" unique_id=263052284 instance=ExtResource("18_qyowi")]
+position = Vector2(11392, 768)
+result = SubResource("Resource_srgjo")
+
+[node name="Brick23" parent="Bonuses" unique_id=1877186219 instance=ExtResource("21_7a6mb")]
+position = Vector2(11424, 768)
+
+[node name="QuestionBlock14" parent="Bonuses" unique_id=1406586517 instance=ExtResource("18_qyowi")]
+position = Vector2(11392, 768)
+result = SubResource("Resource_1lq7h")
+
+[node name="QuestionBlock16" parent="Bonuses" unique_id=2101671945 instance=ExtResource("18_qyowi")]
+position = Vector2(9296, 304)
+result = SubResource("Resource_x0p7r")
+
+[node name="QuestionBlock18" parent="Bonuses" unique_id=1063990618 instance=ExtResource("18_qyowi")]
+position = Vector2(10128, 80)
+result = SubResource("Resource_q0tyk")
+
+[node name="QuestionBlock19" parent="Bonuses" unique_id=1298506566 instance=ExtResource("18_qyowi")]
+position = Vector2(10224, 80)
+result = SubResource("Resource_8ampl")
+
+[node name="QuestionBlock15" parent="Bonuses" unique_id=851334733 instance=ExtResource("18_qyowi")]
+position = Vector2(9136, 304)
+result = SubResource("Resource_bioao")
+
+[node name="Brick24" parent="Bonuses" unique_id=2033526210 instance=ExtResource("21_7a6mb")]
+position = Vector2(11424, 768)
+
+[node name="QuestionBlock20" parent="Bonuses" unique_id=1344722875 instance=ExtResource("18_qyowi")]
+position = Vector2(11344, 208)
+result = SubResource("Resource_trtcu")
+
+[node name="Brick31" parent="Bonuses" unique_id=1277694260 instance=ExtResource("21_7a6mb")]
+position = Vector2(11376, 208)
+
+[node name="QuestionBlock21" parent="Bonuses" unique_id=614833078 instance=ExtResource("18_qyowi")]
+position = Vector2(11344, 208)
+result = SubResource("Resource_8jdi0")
+
+[node name="QuestionBlock22" parent="Bonuses" unique_id=432921856 instance=ExtResource("18_qyowi")]
+position = Vector2(12096, 240)
+result = SubResource("Resource_1fqo4")
+
+[node name="QuestionBlock23" parent="Bonuses" unique_id=534569673 instance=ExtResource("18_qyowi")]
+position = Vector2(12128, 240)
+result = SubResource("Resource_lrh5x")
+
+[node name="Brick32" parent="Bonuses" unique_id=785814245 instance=ExtResource("21_7a6mb")]
+position = Vector2(11376, 208)
+
+[node name="Brick33" parent="Bonuses" unique_id=752942649 instance=ExtResource("21_7a6mb")]
+position = Vector2(11440, 208)
+
+[node name="Brick25" parent="Bonuses" unique_id=46088117 instance=ExtResource("21_7a6mb")]
+position = Vector2(9168, 304)
+
+[node name="Brick27" parent="Bonuses" unique_id=924652751 instance=ExtResource("21_7a6mb")]
+position = Vector2(9232, 304)
+
+[node name="Brick28" parent="Bonuses" unique_id=1195751283 instance=ExtResource("21_7a6mb")]
+position = Vector2(9264, 304)
+
+[node name="Brick29" parent="Bonuses" unique_id=1437751055 instance=ExtResource("21_7a6mb")]
+position = Vector2(10160, 80)
+
+[node name="Brick30" parent="Bonuses" unique_id=334653753 instance=ExtResource("21_7a6mb")]
+position = Vector2(10192, 80)
+
+[node name="Brick12" parent="Bonuses" unique_id=1633264785 instance=ExtResource("21_7a6mb")]
+position = Vector2(3312, 144)
+
+[node name="Brick9" parent="Bonuses" unique_id=1022130529 instance=ExtResource("21_7a6mb")]
+position = Vector2(2832, 240)
+
+[node name="Brick10" parent="Bonuses" unique_id=1700738107 instance=ExtResource("21_7a6mb")]
+position = Vector2(2864, 240)
+
+[node name="Brick6" parent="Bonuses" unique_id=777642817 instance=ExtResource("21_7a6mb")]
+position = Vector2(1648, 304)
+
+[node name="Brick7" parent="Bonuses" unique_id=286734749 instance=ExtResource("21_7a6mb")]
+position = Vector2(1680, 304)
+
+[node name="Brick8" parent="Bonuses" unique_id=693562443 instance=ExtResource("21_7a6mb")]
+position = Vector2(1712, 304)
+
+[node name="Brick5" parent="Bonuses" unique_id=255341065 instance=ExtResource("21_7a6mb")]
+position = Vector2(1072, 176)
+
+[node name="Brick3" parent="Bonuses" unique_id=1756277627 instance=ExtResource("21_7a6mb")]
+position = Vector2(592, 272)
+
+[node name="Brick4" parent="Bonuses" unique_id=982612437 instance=ExtResource("21_7a6mb")]
+position = Vector2(624, 272)
+
+[node name="QuestionBlockFireFlower3" parent="Bonuses" unique_id=1587063816 instance=ExtResource("22_gcrel")]
+position = Vector2(5104, 176)
+result = SubResource("Resource_vfiff")
+
+[node name="QuestionBlockFireFlower4" parent="Bonuses" unique_id=1671815151 instance=ExtResource("22_gcrel")]
+position = Vector2(11488, 768)
+result = SubResource("Resource_b8qvf")
+
+[node name="QuestionBlockFireFlower5" parent="Bonuses" unique_id=607547369 instance=ExtResource("22_gcrel")]
+position = Vector2(11408, 208)
+result = SubResource("Resource_8irhw")
+
+[node name="QuestionBlockFireFlower2" parent="Bonuses" unique_id=280991098 instance=ExtResource("22_gcrel")]
+position = Vector2(1136, 176)
+result = SubResource("Resource_q4ql5")
+
+[node name="QuestionBlockGreenLui2" parent="Bonuses" unique_id=103972969 instance=ExtResource("25_4g6at")]
+position = Vector2(5840, 336)
+result = SubResource("Resource_w8l18")
+initially_visible_and_solid = false
+
+[node name="Enemies" type="Node2D" parent="." unique_id=2070264032]
+
+[node name="Podoboo" parent="Enemies" unique_id=300524808 instance=ExtResource("17_2rqks")]
 position = Vector2(5536, 432)
 jumping_height = 200.0
 
-[node name="Podoboo3" parent="Enemies" instance=ExtResource("17_2rqks")]
+[node name="Podoboo3" parent="Enemies" unique_id=125810394 instance=ExtResource("17_2rqks")]
 position = Vector2(6864, 432)
 
-[node name="Goomba" parent="Enemies" instance=ExtResource("28_g0sgt")]
+[node name="Goomba" parent="Enemies" unique_id=1980442854 instance=ExtResource("28_g0sgt")]
 position = Vector2(11088, 848)
 
-[node name="Goomba2" parent="Enemies" instance=ExtResource("28_g0sgt")]
+[node name="Goomba2" parent="Enemies" unique_id=1488131109 instance=ExtResource("28_g0sgt")]
 position = Vector2(3616, 400)
 
-[node name="SpinyRed" parent="Enemies" instance=ExtResource("29_xf65a")]
+[node name="SpinyRed" parent="Enemies" unique_id=1695892322 instance=ExtResource("29_xf65a")]
 position = Vector2(11120, 848)
 
-[node name="SpinyRed7" parent="Enemies" instance=ExtResource("29_xf65a")]
+[node name="SpinyRed7" parent="Enemies" unique_id=55565835 instance=ExtResource("29_xf65a")]
 position = Vector2(12240, 336)
 
-[node name="SpinyRed8" parent="Enemies" instance=ExtResource("29_xf65a")]
+[node name="SpinyRed8" parent="Enemies" unique_id=1341848521 instance=ExtResource("29_xf65a")]
 position = Vector2(12384, 336)
 
-[node name="SpinyRed6" parent="Enemies" instance=ExtResource("29_xf65a")]
+[node name="SpinyRed6" parent="Enemies" unique_id=1655666663 instance=ExtResource("29_xf65a")]
 position = Vector2(9376, 400)
 
-[node name="SpinyRed5" parent="Enemies" instance=ExtResource("29_xf65a")]
+[node name="SpinyRed5" parent="Enemies" unique_id=1440959880 instance=ExtResource("29_xf65a")]
 position = Vector2(7344, 240)
 
-[node name="SpinyRed4" parent="Enemies" instance=ExtResource("29_xf65a")]
+[node name="SpinyRed4" parent="Enemies" unique_id=796553733 instance=ExtResource("29_xf65a")]
 position = Vector2(5920, 400)
 
-[node name="SpinyRed3" parent="Enemies" instance=ExtResource("29_xf65a")]
+[node name="SpinyRed3" parent="Enemies" unique_id=318913701 instance=ExtResource("29_xf65a")]
 position = Vector2(5712, 304)
 
-[node name="SpinyRed2" parent="Enemies" instance=ExtResource("29_xf65a")]
+[node name="SpinyRed2" parent="Enemies" unique_id=156672229 instance=ExtResource("29_xf65a")]
 position = Vector2(2384, 336)
 
-[node name="HammerBro" parent="Enemies" instance=ExtResource("30_q17gp")]
+[node name="HammerBro" parent="Enemies" unique_id=2032168233 instance=ExtResource("30_q17gp")]
 position = Vector2(11040, 848)
 
-[node name="HammerBro3" parent="Enemies" instance=ExtResource("30_q17gp")]
+[node name="HammerBro3" parent="Enemies" unique_id=137540358 instance=ExtResource("30_q17gp")]
 position = Vector2(8016, 400)
 
-[node name="HammerBro2" parent="Enemies" instance=ExtResource("30_q17gp")]
+[node name="HammerBro2" parent="Enemies" unique_id=7553757 instance=ExtResource("30_q17gp")]
 position = Vector2(4160, 272)
 
-[node name="HammerBroJumpMarker" parent="Enemies" instance=ExtResource("31_uqt63")]
+[node name="HammerBroJumpMarker" parent="Enemies" unique_id=396417731 instance=ExtResource("31_uqt63")]
 position = Vector2(4048, 256)
 
-[node name="HammerBroJumpMarker2" parent="Enemies" instance=ExtResource("31_uqt63")]
+[node name="HammerBroJumpMarker2" parent="Enemies" unique_id=425609421 instance=ExtResource("31_uqt63")]
 position = Vector2(7904, 384)
 
-[node name="KoopaRed" parent="Enemies" instance=ExtResource("32_oe0bi")]
+[node name="KoopaRed" parent="Enemies" unique_id=2009564067 instance=ExtResource("32_oe0bi")]
 position = Vector2(11168, 848)
 
-[node name="KoopaRed2" parent="Enemies" instance=ExtResource("32_oe0bi")]
+[node name="KoopaRed2" parent="Enemies" unique_id=1154746281 instance=ExtResource("32_oe0bi")]
 position = Vector2(720, 400)
 
-[node name="KoopaGreen" parent="Enemies" instance=ExtResource("33_eaylx")]
+[node name="KoopaGreen" parent="Enemies" unique_id=1246855013 instance=ExtResource("33_eaylx")]
 position = Vector2(11216, 848)
 
-[node name="KoopaGreen6" parent="Enemies" instance=ExtResource("33_eaylx")]
+[node name="KoopaGreen6" parent="Enemies" unique_id=2127955005 instance=ExtResource("33_eaylx")]
 position = Vector2(11840, 400)
 
-[node name="KoopaGreen5" parent="Enemies" instance=ExtResource("33_eaylx")]
+[node name="KoopaGreen5" parent="Enemies" unique_id=1153785096 instance=ExtResource("33_eaylx")]
 position = Vector2(11056, 400)
 
-[node name="KoopaGreen4" parent="Enemies" instance=ExtResource("33_eaylx")]
+[node name="KoopaGreen4" parent="Enemies" unique_id=111433520 instance=ExtResource("33_eaylx")]
 position = Vector2(8992, 336)
 
-[node name="KoopaGreen2" parent="Enemies" instance=ExtResource("33_eaylx")]
+[node name="KoopaGreen2" parent="Enemies" unique_id=569001761 instance=ExtResource("33_eaylx")]
 position = Vector2(4640, 368)
 
-[node name="KoopaGreen3" parent="Enemies" instance=ExtResource("33_eaylx")]
+[node name="KoopaGreen3" parent="Enemies" unique_id=796077793 instance=ExtResource("33_eaylx")]
 position = Vector2(4832, 368)
 
-[node name="RotoCenter" parent="Enemies" instance=ExtResource("34_qx2lq")]
+[node name="RotoCenter" parent="Enemies" unique_id=813450389 instance=ExtResource("34_qx2lq")]
 position = Vector2(10880, 784)
 
-[node name="RotoRed" parent="Enemies/RotoCenter" instance=ExtResource("35_nu1kw")]
+[node name="RotoRed" parent="Enemies/RotoCenter" unique_id=349721078 instance=ExtResource("35_nu1kw")]
 position = Vector2(96, -112)
 
-[node name="RotoCenter6" parent="Enemies" instance=ExtResource("34_qx2lq")]
+[node name="RotoCenter6" parent="Enemies" unique_id=1642473652 instance=ExtResource("34_qx2lq")]
 position = Vector2(8880, 400)
 preview = true
 
-[node name="RotoRed" parent="Enemies/RotoCenter6" instance=ExtResource("35_nu1kw")]
-position = Vector2(84, -54)
+[node name="RotoRed" parent="Enemies/RotoCenter6" unique_id=1702183583 instance=ExtResource("35_nu1kw")]
+position = Vector2(22, -98)
 preview = true
 amplitude = Vector2(100, 100)
-phase = -35.0
+phase = -80.0
 frequency = -150.0
 
-[node name="RotoCenter5" parent="Enemies" instance=ExtResource("34_qx2lq")]
+[node name="RotoCenter5" parent="Enemies" unique_id=782389139 instance=ExtResource("34_qx2lq")]
 position = Vector2(7440, 272)
 preview = true
 
-[node name="RotoRed" parent="Enemies/RotoCenter5" instance=ExtResource("35_nu1kw")]
-position = Vector2(70, 2)
+[node name="RotoRed" parent="Enemies/RotoCenter5" unique_id=108158445 instance=ExtResource("35_nu1kw")]
+position = Vector2(85, 25)
 preview = true
 amplitude_enable = true
-amplitude = Vector2(68.6826, 68.6826)
+amplitude = Vector2(89.89583, 89.89583)
 amplitude_changing_speed = 100.0
 amplitude_max = Vector2(150, 150)
-phase = 2.50033
+phase = 17.50033
 
-[node name="RotoCenter4" parent="Enemies" instance=ExtResource("34_qx2lq")]
+[node name="RotoCenter4" parent="Enemies" unique_id=901748100 instance=ExtResource("34_qx2lq")]
 position = Vector2(2992, 368)
 preview = true
 
-[node name="RotoRed" parent="Enemies/RotoCenter4" instance=ExtResource("35_nu1kw")]
-position = Vector2(30, -40)
+[node name="RotoRed" parent="Enemies/RotoCenter4" unique_id=1728681759 instance=ExtResource("35_nu1kw")]
+position = Vector2(47, -17)
 preview = true
 amplitude = Vector2(50, 50)
-phase = -50.6657
+phase = -17.665699999999987
 frequency = 110.0
 
-[node name="RotoCenter3" parent="Enemies" instance=ExtResource("34_qx2lq")]
+[node name="RotoCenter3" parent="Enemies" unique_id=574706332 instance=ExtResource("34_qx2lq")]
 position = Vector2(1776, 432)
 preview = true
 
-[node name="RotoRed" parent="Enemies/RotoCenter3" instance=ExtResource("35_nu1kw")]
-position = Vector2(-150, 1)
+[node name="RotoRed" parent="Enemies/RotoCenter3" unique_id=336092274 instance=ExtResource("35_nu1kw")]
+position = Vector2(-137, 18)
 preview = true
 amplitude = Vector2(150, 45)
-phase = 177.46
+phase = 154.96
 frequency = -75.0
 
-[node name="RotoCenter2" parent="Enemies" instance=ExtResource("34_qx2lq")]
+[node name="RotoCenter2" parent="Enemies" unique_id=1537030731 instance=ExtResource("34_qx2lq")]
 position = Vector2(1168, 304)
 preview = true
 
-[node name="RotoRed" parent="Enemies/RotoCenter2" instance=ExtResource("35_nu1kw")]
-position = Vector2(37, 31)
+[node name="RotoRed" parent="Enemies/RotoCenter2" unique_id=674785932 instance=ExtResource("35_nu1kw")]
+position = Vector2(68, 12)
 preview = true
 amplitude_enable = true
-amplitude = Vector2(49.4975, 49.4975)
+amplitude = Vector2(70, 70)
 amplitude_changing_speed = 100.0
 amplitude_max = Vector2(70, 70)
-phase = 38.3333
+phase = 8.3333
 frequency = -100.0
 
-[node name="PiranhaGreen" parent="Enemies" instance=ExtResource("36_ug88a")]
+[node name="PiranhaGreen" parent="Enemies" unique_id=6711867 instance=ExtResource("36_ug88a")]
 position = Vector2(11264, 848)
 
-[node name="PiranhaGreen5" parent="Enemies" instance=ExtResource("36_ug88a")]
+[node name="PiranhaGreen5" parent="Enemies" unique_id=695581057 instance=ExtResource("36_ug88a")]
 position = Vector2(11296, 320)
 
-[node name="PiranhaGreen4" parent="Enemies" instance=ExtResource("36_ug88a")]
+[node name="PiranhaGreen4" parent="Enemies" unique_id=444040777 instance=ExtResource("36_ug88a")]
 position = Vector2(9088, 288)
 
-[node name="PiranhaGreen2" parent="Enemies" instance=ExtResource("36_ug88a")]
+[node name="PiranhaGreen2" parent="Enemies" unique_id=1523055555 instance=ExtResource("36_ug88a")]
 position = Vector2(2016, 320)
 
-[node name="PiranhaGreen3" parent="Enemies" instance=ExtResource("36_ug88a")]
+[node name="PiranhaGreen3" parent="Enemies" unique_id=1659408547 instance=ExtResource("36_ug88a")]
 position = Vector2(2784, 224)
 
-[node name="PiranhaPink" parent="Enemies" instance=ExtResource("37_p3c7v")]
+[node name="PiranhaPink" parent="Enemies" unique_id=1035560137 instance=ExtResource("37_p3c7v")]
 position = Vector2(11312, 832)
 
-[node name="PiranhaPink5" parent="Enemies" instance=ExtResource("37_p3c7v")]
+[node name="PiranhaPink5" parent="Enemies" unique_id=2132296866 instance=ExtResource("37_p3c7v")]
 position = Vector2(11200, 288)
 
-[node name="PiranhaPink4" parent="Enemies" instance=ExtResource("37_p3c7v")]
+[node name="PiranhaPink4" parent="Enemies" unique_id=45122780 instance=ExtResource("37_p3c7v")]
 position = Vector2(8576, 256)
 rotation = -3.14159
 
-[node name="PiranhaPink3" parent="Enemies" instance=ExtResource("37_p3c7v")]
+[node name="PiranhaPink3" parent="Enemies" unique_id=887931880 instance=ExtResource("37_p3c7v")]
 position = Vector2(6144, 352)
 
-[node name="PiranhaPink2" parent="Enemies" instance=ExtResource("37_p3c7v")]
+[node name="PiranhaPink2" parent="Enemies" unique_id=1148687434 instance=ExtResource("37_p3c7v")]
 position = Vector2(2624, 288)
 
-[node name="Podoboo2" parent="Enemies" instance=ExtResource("17_2rqks")]
+[node name="Podoboo2" parent="Enemies" unique_id=2112549287 instance=ExtResource("17_2rqks")]
 position = Vector2(3328, 432)
 
-[node name="Podoboo4" parent="Enemies" instance=ExtResource("17_2rqks")]
+[node name="Podoboo4" parent="Enemies" unique_id=125905363 instance=ExtResource("17_2rqks")]
 position = Vector2(10176, 432)
 jumping_height = 300.0
 
-[node name="Podoboo5" parent="Enemies" instance=ExtResource("17_2rqks")]
+[node name="Podoboo5" parent="Enemies" unique_id=1209330632 instance=ExtResource("17_2rqks")]
 position = Vector2(12800, 432)
 jumping_height = 300.0
 
-[node name="Podoboo6" parent="Enemies" instance=ExtResource("17_2rqks")]
+[node name="Podoboo6" parent="Enemies" unique_id=2114623085 instance=ExtResource("17_2rqks")]
 position = Vector2(12496, 432)
 jumping_height = 160.0
 
-[node name="Podoboo7" parent="Enemies" instance=ExtResource("17_2rqks")]
+[node name="Podoboo7" parent="Enemies" unique_id=1038915430 instance=ExtResource("17_2rqks")]
 position = Vector2(13104, 432)
 jumping_height = 160.0
 
-[node name="Checkpoint" parent="." instance=ExtResource("38_doqma")]
+[node name="Checkpoint" parent="." unique_id=201385633 instance=ExtResource("38_doqma")]
 position = Vector2(5264, 384)
 
-[node name="BowserTrigger" parent="." node_paths=PackedStringArray("trigger_bowser") instance=ExtResource("44_lpak8")]
+[node name="BowserTrigger" parent="." unique_id=215496894 node_paths=PackedStringArray("trigger_bowser") instance=ExtResource("44_lpak8")]
 position = Vector2(13392, 208)
 curve = SubResource("Curve2D_rgync")
 trigger_bowser = NodePath("../Bowser")
 
-[node name="Bowser" parent="." instance=ExtResource("41_00aoy")]
+[node name="Bowser" parent="." unique_id=316749140 instance=ExtResource("41_00aoy")]
 position = Vector2(13952, 320)
 status = Array[StringName]([&"flame"])
 
-[node name="BowserEdge" parent="." instance=ExtResource("42_4wo6q")]
+[node name="BowserEdge" parent="." unique_id=1857801988 instance=ExtResource("42_4wo6q")]
 position = Vector2(13584, 240)
 
-[node name="BowserEdge2" parent="." instance=ExtResource("42_4wo6q")]
+[node name="BowserEdge2" parent="." unique_id=888961719 instance=ExtResource("42_4wo6q")]
 position = Vector2(14160, 240)
 
-[node name="BowserHUD" parent="." instance=ExtResource("43_eyct4")]
+[node name="BowserHUD" parent="." unique_id=1944086685 instance=ExtResource("43_eyct4")]
 
-[node name="LavaBubbles" parent="." instance=ExtResource("48_k58pj")]
+[node name="LavaBubbles" parent="." unique_id=53364502 instance=ExtResource("48_k58pj")]
 position = Vector2(3328, 432)
 
-[node name="LavaBubbles2" parent="." instance=ExtResource("48_k58pj")]
+[node name="LavaBubbles2" parent="." unique_id=73188117 instance=ExtResource("48_k58pj")]
 position = Vector2(5536, 432)
 
-[node name="LavaBubbles3" parent="." instance=ExtResource("48_k58pj")]
+[node name="LavaBubbles3" parent="." unique_id=2075916715 instance=ExtResource("48_k58pj")]
 position = Vector2(6864, 432)
 
-[node name="LavaBubbles4" parent="." instance=ExtResource("48_k58pj")]
+[node name="LavaBubbles4" parent="." unique_id=568331621 instance=ExtResource("48_k58pj")]
 position = Vector2(10176, 432)
 
-[node name="LavaBubbles5" parent="." instance=ExtResource("48_k58pj")]
+[node name="LavaBubbles5" parent="." unique_id=383322922 instance=ExtResource("48_k58pj")]
 position = Vector2(12496, 432)
 
-[node name="LavaBubbles6" parent="." instance=ExtResource("48_k58pj")]
+[node name="LavaBubbles6" parent="." unique_id=879948038 instance=ExtResource("48_k58pj")]
 position = Vector2(12800, 432)
 
-[node name="LavaBubbles7" parent="." instance=ExtResource("48_k58pj")]
+[node name="LavaBubbles7" parent="." unique_id=608374491 instance=ExtResource("48_k58pj")]
 position = Vector2(13104, 432)
 
-[node name="CamArea2" parent="." instance=ExtResource("7_8hkis")]
+[node name="CamArea2" parent="." unique_id=360311329 instance=ExtResource("7_8hkis")]
 offset_left = 2304.0
 offset_top = 512.0
 offset_right = 2944.0
 offset_bottom = 992.0
 
-[node name="PipeIn" parent="." instance=ExtResource("48_271jr")]
+[node name="PipeIn" parent="." unique_id=477662751 instance=ExtResource("48_271jr")]
 position = Vector2(3488, 240)
 warp_to = NodePath("../PipeOut")
 use_blur_transition = true
 
-[node name="PipeOut" parent="." instance=ExtResource("49_0qtue")]
+[node name="PipeOut" parent="." unique_id=82298777 instance=ExtResource("49_0qtue")]
 position = Vector2(2624, 848)
 
-[node name="PipeIn2" parent="." instance=ExtResource("48_271jr")]
+[node name="PipeIn2" parent="." unique_id=1754591833 instance=ExtResource("48_271jr")]
 position = Vector2(2624, 816)
 warp_to = NodePath("../PipeOut2")
 use_blur_transition = true
 
-[node name="PipeOut2" parent="." instance=ExtResource("49_0qtue")]
+[node name="PipeOut2" parent="." unique_id=193558251 instance=ExtResource("49_0qtue")]
 position = Vector2(4960, 272)
 
-[node name="QuestionBlockLife" parent="." instance=ExtResource("51_bs1ak")]
+[node name="QuestionBlockLife" parent="." unique_id=1756547407 instance=ExtResource("51_bs1ak")]
 position = Vector2(2448, 592)
-result = SubResource("Resource_sx5tb")
+result = SubResource("Resource_n7md2")
 initially_visible_and_solid = false
 
 [connection signal="warp_ended" from="PipeOut" to="Secret Unlocker" method="progress_secret" binds= [0]]

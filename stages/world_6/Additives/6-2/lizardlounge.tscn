@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://b0305bmyyifk4"]
+[gd_scene format=3 uid="uid://b0305bmyyifk4"]
 
 [ext_resource type="Texture2D" uid="uid://chx6a10ku4dxo" path="res://gfx/world6/6-2/neons/lizard_lounge.png" id="1_v7r0f"]
 
@@ -61,11 +61,11 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_asw3i")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 16.0
 }]
 
-[node name="1Up" type="AnimatedSprite2D"]
+[node name="1Up" type="AnimatedSprite2D" unique_id=798365315]
 sprite_frames = SubResource("SpriteFrames_pkhoi")
 autoplay = "default"

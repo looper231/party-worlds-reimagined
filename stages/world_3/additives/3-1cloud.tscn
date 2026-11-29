@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://bcjwe54awkjxq"]
+[gd_scene format=3 uid="uid://bcjwe54awkjxq"]
 
 [ext_resource type="Texture2D" uid="uid://dh5ox7gb4u8fq" path="res://gfx/world3/3-1cloud.png" id="1_26bbx"]
 
@@ -26,12 +26,12 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_t7ena")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
 
-[node name="3-1Cloud" type="AnimatedSprite2D"]
+[node name="3-1Cloud" type="AnimatedSprite2D" unique_id=777236286]
 z_index = -100
 sprite_frames = SubResource("SpriteFrames_3s4fq")
 autoplay = "default"

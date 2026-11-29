@@ -1,4 +1,4 @@
-[gd_scene load_steps=36 format=3 uid="uid://d1o3urdupt2fm"]
+[gd_scene format=3 uid="uid://d1o3urdupt2fm"]
 
 [ext_resource type="Script" uid="uid://k4b2864lqx5d" path="res://objects/boss_touhou/boss_w9/boss_w9.gd" id="1_frd68"]
 [ext_resource type="AudioStream" uid="uid://0jqk1v6iikwf" path="res://objects/boss_touhou/common/sounds/se_fault.wav" id="2_rrxmq"]
@@ -38,7 +38,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_frd68"]
 size = Vector2(30, 51.5)
 
-[node name="BossW9" type="CharacterBody2D" groups=["#w9boss"]]
+[node name="BossW9" type="CharacterBody2D" unique_id=965402226 groups=["#w9boss"]]
 z_index = 1
 collision_layer = 8388609
 floor_stop_on_slope = false
@@ -67,10 +67,9 @@ max_number_of_pictures_allowed = 4
 max_number_of_pictures_allowed_alt = 5
 life_time = 300.0
 sprite = NodePath("BossSprite")
-visible_on_screen_notifier = NodePath("VisibleOnScreenNotifier2D")
 metadata/_custom_type_script = "uid://co5dvlw7m0osv"
 
-[node name="BossSprite" type="AnimatedSprite2D" parent="."]
+[node name="BossSprite" type="AnimatedSprite2D" parent="." unique_id=1690814700]
 position = Vector2(0, -6)
 scale = Vector2(1.3, 1.3)
 sprite_frames = ExtResource("2_uffhb")
@@ -79,22 +78,22 @@ script = ExtResource("17_y7od4")
 amplitude = Vector2(0, 5)
 frequency = 2.0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1535273743]
 z_index = -1
 position = Vector2(0, -9)
 shape = SubResource("RectangleShape2D_frd68")
 
-[node name="Body" type="Area2D" parent="."]
+[node name="Body" type="Area2D" parent="." unique_id=64399990]
 z_index = -1
 script = ExtResource("3_65p7h")
 turn_back = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Body"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Body" unique_id=1254870143]
 position = Vector2(0, -9)
 shape = SubResource("RectangleShape2D_frd68")
 debug_color = Color(0, 0.648751, 0.170092, 0.42)
 
-[node name="EnemyAttacked" type="Node" parent="Body"]
+[node name="EnemyAttacked" type="Node" parent="Body" unique_id=2088502597]
 script = ExtResource("4_frd68")
 stomping_enabled = false
 stomping_standard = Vector2(0, 0)
@@ -106,38 +105,38 @@ killing_creation = null
 frozen_enabled = false
 metadata/_edit_pinned_properties_ = [&"stomping_scores", &"stomping_creation", &"stomping_sound", &"killing_creation"]
 
-[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1689905998]
 position = Vector2(6, -3.5)
 scale = Vector2(2.8, 5.25)
 
-[node name="MagicCircleEff" type="Sprite2D" parent="."]
+[node name="MagicCircleEff" type="Sprite2D" parent="." unique_id=998194967]
 modulate = Color(1, 1, 1, 0.337255)
 z_index = -1
 material = ExtResource("5_q1vp6")
 texture = ExtResource("5_7jqwv")
 script = ExtResource("7_fdv6r")
 
-[node name="AttackTimer" type="Timer" parent="."]
+[node name="AttackTimer" type="Timer" parent="." unique_id=771442432]
 process_mode = 1
 one_shot = true
 
-[node name="sc_0" parent="." instance=ExtResource("23_c2mle")]
+[node name="sc_0" parent="." unique_id=1210476397 instance=ExtResource("23_c2mle")]
 spellcard_time = 13.4
 
-[node name="sc_1" parent="." instance=ExtResource("24_eanc5")]
+[node name="sc_1" parent="." unique_id=1420366616 instance=ExtResource("24_eanc5")]
 
-[node name="sc_2" parent="." instance=ExtResource("26_4otmo")]
+[node name="sc_2" parent="." unique_id=1338884526 instance=ExtResource("26_4otmo")]
 spellcard_time = 30.0
 
-[node name="sc_3" parent="." instance=ExtResource("27_c2mle")]
+[node name="sc_3" parent="." unique_id=891182664 instance=ExtResource("27_c2mle")]
 
-[node name="sc_0_alt" parent="." instance=ExtResource("28_uuu4c")]
+[node name="sc_0_alt" parent="." unique_id=1769463724 instance=ExtResource("28_uuu4c")]
 
-[node name="sc_1_alt" parent="." instance=ExtResource("29_ny752")]
+[node name="sc_1_alt" parent="." unique_id=747668870 instance=ExtResource("29_ny752")]
 spellcard_time = 26.0
 
-[node name="sc_2_alt" parent="." instance=ExtResource("30_4r6tp")]
+[node name="sc_2_alt" parent="." unique_id=575328456 instance=ExtResource("30_4r6tp")]
 
-[node name="sc_3_alt" parent="." instance=ExtResource("31_wj5cs")]
+[node name="sc_3_alt" parent="." unique_id=623943747 instance=ExtResource("31_wj5cs")]
 
 [connection signal="animation_finished" from="BossSprite" to="." method="_on_boss_sprite_animation_finished"]

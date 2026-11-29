@@ -1,4 +1,4 @@
-[gd_scene load_steps=3 format=3 uid="uid://1umrsve21bua"]
+[gd_scene format=3 uid="uid://1umrsve21bua"]
 
 [ext_resource type="PackedScene" uid="uid://c8ql6hro5f6gv" path="res://engine/components/game_over/game_over_continue.tscn" id="1_s7kxm"]
 
@@ -10,9 +10,9 @@ func add_shit_to_profile(data: String, value: bool = true) -> void:
 	ProfileManager.save_current_profile()
 "
 
-[node name="GameOverLayer" instance=ExtResource("1_s7kxm")]
+[node name="GameOverLayer" unique_id=1073864308 instance=ExtResource("1_s7kxm")]
 
-[node name="Secret Unlocker" type="Node" parent="." index="0"]
+[node name="Secret Unlocker" type="Node" parent="." index="0" unique_id=2042965647]
 script = SubResource("GDScript_s7kxm")
 
 [connection signal="screen_opened" from="GameOver" to="Secret Unlocker" method="add_shit_to_profile" binds= ["gameover"]]

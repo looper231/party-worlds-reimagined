@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://xik1wtr0img2"]
+[gd_scene format=3 uid="uid://xik1wtr0img2"]
 
 [ext_resource type="PackedScene" uid="uid://bevyddig02i1e" path="res://stages/world_9/Additives/9-2/waterfall.tscn" id="1_4kdvc"]
 
@@ -21,13 +21,13 @@ gravity = Vector3(0, 0, 0)
 scale_min = 0.5
 scale_curve = SubResource("CurveTexture_vavrs")
 
-[node name="Waterfall" instance=ExtResource("1_4kdvc")]
+[node name="Waterfall" unique_id=467751986 instance=ExtResource("1_4kdvc")]
 region_rect = Rect2(-16, -80, 32, 160)
 
-[node name="WaterfallStatic" parent="." index="0"]
+[node name="WaterfallStatic" parent="." index="0" unique_id=1084079469]
 texture = SubResource("CompressedTexture2D_4kdvc")
 region_rect = Rect2(16, 0, 32, 160)
 
-[node name="GPUParticles2D" parent="." index="1"]
+[node name="GPUParticles2D" parent="." index="1" unique_id=1476178498]
 visibility_rect = Rect2(-32, -80, 64, 160)
 process_material = SubResource("ParticleProcessMaterial_4kdvc")

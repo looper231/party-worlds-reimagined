@@ -1,14 +1,14 @@
-[gd_scene load_steps=5 format=3 uid="uid://c8b3j072sfcqe"]
+[gd_scene format=3 uid="uid://c8b3j072sfcqe"]
 
 [ext_resource type="PackedScene" uid="uid://p23jgidr27o5" path="res://stages/main/credits/sections/template/credits_section.tscn" id="1_vd4ob"]
 [ext_resource type="Texture2D" uid="uid://drq06a4v2rys7" path="res://stages/main/credits/textures/levelpng1.png" id="3_k3471"]
 [ext_resource type="FontFile" uid="uid://cl6pg5xvm17g4" path="res://addons/fonts/special_fonts/WhoopAssTelex.otf" id="4_dcagf"]
 [ext_resource type="FontFile" uid="uid://dam7p4rtnpfd7" path="res://addons/fonts/special_fonts/ComixHeavy_Telexified+Cyr.otf" id="4_txwt1"]
 
-[node name="Section2" instance=ExtResource("1_vd4ob")]
+[node name="Section2" unique_id=999386287 instance=ExtResource("1_vd4ob")]
 life_time_sec = 4.0
 
-[node name="RichTextLabel" type="RichTextLabel" parent="." index="0"]
+[node name="RichTextLabel" type="RichTextLabel" parent="." index="0" unique_id=1851702354]
 offset_left = 64.0
 offset_top = 16.0
 offset_right = 576.0
@@ -23,13 +23,13 @@ text = "Level design:[fill]
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Levelpng7" type="Sprite2D" parent="." index="1"]
+[node name="Levelpng7" type="Sprite2D" parent="." index="1" unique_id=976924086]
 z_index = -1
 position = Vector2(328, 240)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("3_k3471")
 
-[node name="Label" type="Label" parent="." index="2"]
+[node name="Label" type="Label" parent="." index="2" unique_id=37963339]
 offset_top = 376.0
 offset_right = 640.0
 offset_bottom = 407.0

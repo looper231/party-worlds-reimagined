@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=3 uid="uid://dwwoslihqtfgj"]
+[gd_scene format=3 uid="uid://dwwoslihqtfgj"]
 
 [ext_resource type="PackedScene" uid="uid://c58i0gaq0il4o" path="res://engine/objects/enemies/spinies/spiny_red.tscn" id="1_utgkx"]
 [ext_resource type="PackedScene" uid="uid://oe7i3cief0g" path="res://engine/objects/enemies/_dead/enemy_killed.tscn" id="2_6th0b"]
@@ -7,19 +7,12 @@
 [ext_resource type="Texture2D" uid="uid://dr0tm03ifrn1s" path="res://engine/objects/enemies/spinies/textures/spiny_red_appear.png" id="5_f7tae"]
 [ext_resource type="Texture2D" uid="uid://bo4icy6p2mjsd" path="res://gfx/worldfinal/10-2/acid_spiny.png" id="6_tv6h7"]
 
-[sub_resource type="Resource" id="Resource_xevp5"]
+[sub_resource type="Resource" id="Resource_b7awl"]
 resource_local_to_scene = true
 script = ExtResource("4_tv6h7")
 creation_nodepack = ExtResource("2_6th0b")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
 visi_z_index = 1
-visi_z_as_relative = true
-visi_y_sort_enabled = false
 custom_vars = {
 "death": NodePath("../../Sprite"),
 "death_speed": Vector2(0, -250)
@@ -79,7 +72,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_kvse4")
 }],
-"loop": false,
+"loop": 0,
 "name": &"appear",
 "speed": 25.0
 }, {
@@ -90,15 +83,15 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_7rr7i")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 6.0
 }]
 
-[node name="AcidSpinyRed" instance=ExtResource("1_utgkx")]
+[node name="AcidSpinyRed" unique_id=1062797587 instance=ExtResource("1_utgkx")]
 
-[node name="EnemyAttacked" parent="Body" index="1"]
-killing_creation = SubResource("Resource_xevp5")
+[node name="EnemyAttacked" parent="Body" parent_id_path=PackedInt32Array(677106046) index="1" unique_id=217506266]
+killing_creation = SubResource("Resource_b7awl")
 
-[node name="Sprite" parent="." index="2"]
+[node name="Sprite" parent="." index="2" unique_id=1150977877]
 sprite_frames = SubResource("SpriteFrames_tf6e6")

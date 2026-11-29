@@ -1,4 +1,4 @@
-[gd_scene load_steps=50 format=3 uid="uid://chwvwats4d2es"]
+[gd_scene format=3 uid="uid://chwvwats4d2es"]
 
 [ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_chck7"]
 [ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_7gdun"]
@@ -80,7 +80,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_0pwu2")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 9.0
 }]
@@ -108,30 +108,30 @@ _data = {
 }
 point_count = 5
 
-[node name="4-5" type="Node2D"]
+[node name="4-5" type="Node2D" unique_id=964064773]
 script = ExtResource("1_chck7")
 time = 520
 completion_music = ExtResource("2_7gdun")
 jump_to_scene = "res://stages/world_4/map_4_complete.tscn"
 
-[node name="MusicLoader" parent="." instance=ExtResource("2_207f3")]
+[node name="MusicLoader" parent="." unique_id=556472975 instance=ExtResource("2_207f3")]
 music = Array[Resource]([ExtResource("4_56vgv")])
 volume_db = Array[float]([-5.0])
 
-[node name="Mario" parent="." instance=ExtResource("4_7v2a2")]
+[node name="Mario" parent="." unique_id=1054183340 instance=ExtResource("4_7v2a2")]
 position = Vector2(160, 400)
 
-[node name="PlayerCamera2D" type="Camera2D" parent="."]
+[node name="PlayerCamera2D" type="Camera2D" parent="." unique_id=301813872]
 editor_draw_screen = false
 script = ExtResource("6_4qmxa")
 metadata/_edit_lock_ = true
 
-[node name="CameraArea" parent="." instance=ExtResource("7_gjih7")]
+[node name="CameraArea" parent="." unique_id=1081183038 instance=ExtResource("7_gjih7")]
 offset_right = 14500.0
 offset_bottom = 480.0
 metadata/_edit_lock_ = true
 
-[node name="TileMap" type="TileMap" parent="."]
+[node name="TileMap" type="TileMap" parent="." unique_id=1380575522]
 tile_set = ExtResource("7_wi380")
 format = 2
 layer_0/name = "Main"
@@ -142,279 +142,279 @@ layer_2/name = "Pipeline"
 layer_2/tile_data = PackedInt32Array(196621, 65537, 5, 262157, 65537, 6, 327693, 65537, 7, 458765, 65537, 7, 524301, 65537, 7, 589837, 65537, 7, 786434, 1, 8, 786435, 65537, 8, 786436, 131073, 8, 720899, 65537, 7, 655363, 65537, 7, 589827, 3, 393216, 524291, 65537, 7, 458755, 65537, 7, 327683, 65537, 7, 262147, 65537, 7, 196610, 131073, 6, 196611, 196609, 6, 196612, 262145, 6, 131074, 1, 8, 131075, 65537, 8, 131076, 131073, 8, 65539, 65537, 7, 3, 65537, 7, 393229, 65537, 7, 393219, 65537, 7, 327703, 131073, 6, 327704, 196609, 6, 327705, 262145, 6, 262167, 131073, 536870918, 262168, 196609, 536870918, 262169, 262145, 536870918, 393240, 65537, 7, 458776, 65537, 7, 524311, 1, 8, 524313, 131073, 8, 196632, 65537, 7, 131096, 65537, 7, 65560, 65537, 7, 24, 65537, 7, 983080, 196609, 268435465, 917544, 196609, 268435464, 852008, 196609, 268435463, 917543, 262145, 8, 917542, 262145, 8, 917541, 262145, 8, 917540, 262145, 8, 917539, 262145, 8, 917538, 262145, 8, 917537, 262145, 8, 917536, 262145, 8, 917534, 262145, 8, 917533, 262145, 8, 917532, 262145, 8, 917531, 262145, 8, 917530, 262145, 8, 917529, 262145, 8, 917528, 262145, 8, 917527, 262145, 8, 917535, 262145, 8, 589858, 1, 8, 458787, 65537, 7, 524323, 65537, 7, 589859, 65537, 8, 589860, 131073, 8, 393251, 65537, 7, 327715, 65537, 7, 262179, 65537, 7, 196643, 65537, 7, 131107, 65537, 7, 65571, 65537, 7, 35, 65537, 7, -65501, 65537, 7, -131037, 65537, 7, 393285, 1, 8, 393286, 65537, 8, 393287, 131073, 8, 524357, 131073, 6, 524358, 196609, 6, 524359, 262145, 6, 589894, 65537, 7, 655430, 65537, 7, 720966, 65537, 7, 786502, 65537, 7, 852038, 65537, 7, 917574, 65537, 7, 983110, 65537, 7, 1048646, 65537, 7, 327750, 65537, 7, 262214, 65537, 7, 196678, 65537, 7, 131142, 3, 131072, 65606, 65537, 7, 70, 65537, 7, 262207, 1, 8, 65600, 65537, 5, 131136, 65537, 6, 196672, 65537, 7, 262208, 65537, 8, 262209, 131073, 8, 786482, 1, 8, 786483, 65537, 8, 786484, 131073, 8, 655411, 65537, 5, 720947, 65537, 6, 262199, 65537, 5, 327735, 65537, 6, 393271, 65537, 7, 458806, 1, 8, 458808, 131073, 8, 589926, 131073, 6, 786534, 1, 8, 589927, 196609, 6, 655463, 65537, 7, 720999, 65537, 7, 786535, 65537, 8, 589928, 262145, 6, 786536, 131073, 8, 589915, 131073, 6, 786523, 1, 8, 589916, 196609, 6, 655452, 65537, 7, 720988, 65537, 7, 786524, 65537, 8, 589917, 262145, 6, 786525, 131073, 8, 393333, 1, 8, 196726, 65537, 5, 262262, 65537, 6, 327798, 65537, 7, 393335, 131073, 8, 589989, 1, 8, 393382, 65537, 5, 458918, 65537, 6, 524454, 65537, 7, 589990, 65537, 8, 589991, 131073, 8, 524444, 131073, 6, 524445, 196609, 6, 524446, 262145, 6, 589981, 65537, 7, 655517, 65537, 7, 721053, 65537, 7, 786589, 65537, 7, 852125, 65537, 7, 917661, 65537, 7, 983197, 65537, 7, 1048733, 65537, 7, 393374, 1, 8, 393375, 65537, 8, 393376, 131073, 8, 327839, 65537, 7, 262303, 65537, 7, 196767, 3, 327680, 131231, 65537, 7, 65695, 65537, 7, 159, 65537, 7, 524481, 1, 8, 327874, 65537, 5, 393410, 65537, 6, 458946, 65537, 7, 524482, 65537, 8, 524483, 131073, 8, 786610, 1, 8, 786611, 65537, 8, 786612, 131073, 8, 721075, 65537, 7, 655539, 65537, 7, 590003, 65537, 7, 524467, 65537, 7, 458930, 131073, 6, 458931, 196609, 6, 458932, 262145, 6, 393394, 1, 8, 393396, 131073, 8, 393395, 65537, 8, 327859, 65537, 7, 262323, 65537, 7, 196787, 65537, 7, 131251, 65537, 7, 65715, 65537, 7, 179, 65537, 7, 393431, 196609, 268435463, 458967, 196609, 268435464, 524503, 196609, 268435465, 458966, 262145, 8, 458965, 262145, 8, 458964, 262145, 8, 590054, 131073, 6, 590055, 196609, 6, 590056, 262145, 6, 721127, 65537, 7, 655591, 65537, 7, 786662, 1, 8, 786663, 65537, 8, 786664, 131073, 8, 852216, 1, 8, 852217, 65537, 8, 852218, 131073, 8, 786681, 65537, 7, 721145, 65537, 7, 655609, 65537, 7, 590073, 65537, 7, 524537, 65537, 7, 393471, 1, 8, 393472, 65537, 8, 393473, 131073, 8, 262400, 65537, 5, 327936, 65537, 6, 196909, 1, 8, 196910, 65537, 8, 196911, 131073, 8, 131374, 65537, 7, 65838, 65537, 7, 302, 65537, 7, 312, 65537, 7, 65848, 65537, 7, 131384, 65537, 7, 196920, 65537, 7, 262456, 65537, 7, 327992, 65537, 7, 393528, 65537, 8, 459064, 65537, 536870920, 524600, 65537, 7, 590136, 65537, 7, 655672, 65537, 7, 721208, 65537, 7, 786744, 65537, 7, 852280, 65537, 7, 917816, 65537, 7, 196928, 1, 8, 196929, 65537, 8, 196930, 131073, 8, 786752, 1, 8, 786753, 65537, 8, 786754, 131073, 8, 852288, 131073, 6, 852289, 196609, 6, 852290, 262145, 6, 262464, 131073, 6, 262465, 196609, 6, 262466, 262145, 6, 328001, 65537, 7, 393537, 65537, 7, 459073, 65537, 7, 524609, 65537, 7, 590145, 65537, 7, 655681, 65537, 7, 721217, 65537, 7, 917825, 65537, 7, 131393, 65537, 7, 65857, 65537, 7, 321, 65537, 7, 393527, 1, 8, 393529, 131073, 8, 459063, 1, 536870920, 459065, 131073, 536870920, 786765, 1, 8, 786766, 65537, 8, 786767, 131073, 8, 721230, 65537, 7, 655694, 65537, 7, 590158, 65537, 7, 524622, 65537, 7, 459086, 65537, 7, 393550, 65537, 7, 328014, 65537, 7, 262478, 65537, 7, 196942, 65537, 7, 131406, 65537, 7, 65870, 65537, 7, 334, 65537, 7, 524616, 1, 8, 524617, 65537, 8, 524618, 131073, 8, 393545, 65537, 5, 459081, 65537, 6, 655708, 196609, 7, 721244, 196609, 8, 786780, 196609, 9, 721245, 262145, 8, 721246, 262145, 8, 721247, 262145, 8, 721248, 262145, 8, 721249, 262145, 8, 721250, 262145, 8, 721251, 262145, 8, 721252, 262145, 8, 721253, 262145, 8, 721254, 262145, 8, 721255, 262145, 8, 721256, 262145, 8, 721257, 262145, 8, 721258, 262145, 8, 721259, 262145, 8, 721260, 262145, 8, 721261, 262145, 8, 721262, 262145, 8, 721263, 262145, 8, 721264, 262145, 8, 721265, 262145, 8, 721266, 262145, 8, 721267, 262145, 8, 721268, 262145, 8, 917866, 1, 8, 917867, 65537, 8, 917868, 131073, 8, 786795, 65537, 5, 852331, 65537, 6, 328046, 1, 8, 328047, 65537, 8, 328048, 131073, 8, 262511, 65537, 7, 196975, 65537, 7, 131439, 65537, 7, 65903, 65537, 7, 367, 65537, 7, 131430, 1, 8, 131431, 65537, 8, 131432, 131073, 8, 65895, 65537, 7, 359, 65537, 7, -65177, 65537, 7, 459129, 1, 8, 459130, 65537, 8, 459131, 131073, 8, 262522, 65537, 5, 328058, 65537, 6, 393594, 65537, 7, 393638, 131073, 6, 393639, 196609, 6, 393640, 262145, 6, 590247, 65537, 536870917, 524711, 65537, 536870918, 459175, 65537, 536870919, 721326, 1, 8, 721327, 65537, 8, 721328, 131073, 8, 524719, 65537, 5, 590255, 65537, 6, 655791, 65537, 7, 197010, 65537, 5, 262546, 65537, 6, 328082, 65537, 7, 393618, 65537, 7, 459154, 65537, 7, 524690, 65537, 7, 590226, 65537, 7, 655762, 65537, 7, 721298, 65537, 7, 786834, 65537, 7, 852370, 65537, 7, 917906, 65537, 7, 983442, 65537, 7, 1048978, 65537, 7, 1114514, 65537, 7, 418, 65537, 7, 65954, 65537, 7, 131490, 65537, 7, 197026, 65537, 7, 262562, 65537, 7, 328098, 65537, 7, 459171, 65537, 7, 524707, 65537, 7, 590243, 65537, 7, 655779, 65537, 7, 721315, 65537, 7, 589826, 3, 393216, 589828, 3, 393216, 589830, 3, 131072, 589831, 3, 131072, 589833, 3, 393216, 327685, 3, 393216, 7, 3, 65536, 8, 3, 65536, 9, 3, 65536, 10, 3, 65536, 327707, 3, 196608, 327706, 3, 393216, 327708, 3, 393216, 393253, 3, 393216, 393252, 3, 393216, 655408, 3, 65536, 655409, 3, 65536, 131146, 3, 65536, 131145, 3, 65536, 131144, 3, 65536, 131143, 3, 131072, 95, 3, 393216, 94, 3, 393216, 93, 3, 393216, 92, 3, 393216, 91, 3, 393216, -130973, 131073, 2, -196509, 131073, 1, -262045, 131073, 1, -327581, 131073, 1, -393117, 131073, 1, -458653, 131073, 1, -524189, 131073, 1, -589725, 131073, 1, -655261, 131073, 1, -720797, 131073, 1, -786333, 131073, 1, -851869, 131073, 1, -917405, 131073, 1, -982941, 131073, 1, -1048477, 131073, 0, -130974, 65537, 2, -196510, 65537, 1, -262046, 65537, 1, -327582, 65537, 1, -393118, 65537, 1, -458654, 65537, 1, -524190, 65537, 1, -589726, 65537, 1, -655262, 65537, 1, -720798, 65537, 1, -786334, 65537, 1, -851870, 65537, 1, -917406, 65537, 1, -982942, 65537, 1, -1048478, 65537, 0, -130975, 65537, 2, -196511, 65537, 1, -262047, 65537, 1, -327583, 65537, 1, -393119, 65537, 1, -458655, 65537, 1, -524191, 65537, 1, -589727, 65537, 1, -655263, 65537, 1, -720799, 65537, 1, -786335, 65537, 1, -851871, 65537, 1, -917407, 65537, 1, -982943, 65537, 1, -1048479, 65537, 0, -130976, 1, 2, -196512, 1, 1, -262048, 1, 1, -327584, 1, 1, -393120, 1, 1, -458656, 1, 1, -524192, 1, 1, -589728, 1, 1, -655264, 1, 1, -720800, 1, 1, -786336, 1, 1, -851872, 1, 1, -917408, 1, 1, -982944, 1, 1, -1048480, 1, 0, 196724, 3, 393216, 196725, 3, 393216, 196727, 3, 458752, 196728, 3, 393216, 393384, 3, 65536, 393385, 3, 65536, 393386, 3, 131072, 393387, 3, 131072, 196766, 3, 196608, 131292, 3, 65536, 131293, 3, 65536, 131294, 3, 65536, 131295, 3, 65536, 131296, 3, 65536, 524529, 3, 131072, 524528, 3, 393216, 262384, 3, 131072, 458995, 3, 196608, 524576, 3, 393216, 524577, 3, 393216, 524578, 3, 393216, 524579, 3, 393216, 262432, 3, 65536, 262433, 3, 65536, 262434, 3, 65536, 262435, 3, 65536, 590138, 3, 65536, 590139, 3, 65536, 590140, 3, 65536, 590141, 3, 65536, 590142, 3, 65536, 314, 3, 65536, 315, 3, 65536, 316, 3, 65536, 317, 3, 65536, 318, 3, 65536, 590173, 3, 131072, 262493, 3, 131072, 786786, 3, 65536, 786787, 3, 65536, 65890, 3, 65536, 65891, 3, 65536, 262524, 3, 65536, 262525, 3, 65536, 262526, 3, 65536, 262527, 3, 65536, 262521, 3, 131072, 262520, 3, 131072, 328090, 3, 393216, 328091, 3, 393216, 393628, 3, 393216, 393629, 3, 393216, 524315, 2, 262144, 589861, 2, 131072, 262210, 2, 131072, 786490, 2, 65536, 786487, 2, 65536, 786522, 2, 65536, 786526, 2, 65536, 393337, 2, 65536, 458886, 2, 327680, 393355, 2, 327680, 524431, 2, 327680, 589992, 2, 131072, 589996, 2, 131072, 786639, 2, 262144, 852219, 2, 65536, 786699, 2, 65536, 786704, 2, 65536, 786720, 2, 262144, 721181, 2, 262144, 393334, 65537, 8, 524312, 65537, 8, 721100, 2, 65536)
 metadata/_edit_lock_ = true
 
-[node name="MusicOverlay" parent="." instance=ExtResource("12_y4h5s")]
+[node name="MusicOverlay" parent="." unique_id=465250214 instance=ExtResource("12_y4h5s")]
 text = Array[String](["fuzion mixer - tribal instinct (nordlicht edit)"])
 
-[node name="HUD" parent="." instance=ExtResource("10_qeofs")]
+[node name="HUD" parent="." unique_id=1767695434 instance=ExtResource("10_qeofs")]
 
-[node name="Label" parent="HUD" instance=ExtResource("12_1en7d")]
+[node name="Label" parent="HUD" unique_id=1491057505 instance=ExtResource("12_1en7d")]
 text = "Raver instinct"
 metadata/_edit_use_anchors_ = true
 
-[node name="Objects" type="Node2D" parent="."]
+[node name="Objects" type="Node2D" parent="." unique_id=2136009096]
 
-[node name="AnimatedSprite2D2" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="AnimatedSprite2D2" parent="Objects" unique_id=824289025 instance=ExtResource("9_n4xc4")]
 position = Vector2(880, 288)
 rotation = -6.28318
 flip_h = true
 
-[node name="AnimatedSprite2D" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D" parent="Objects" unique_id=1414336634 instance=ExtResource("10_6cpny")]
 position = Vector2(64, 400)
 
-[node name="AnimatedSprite2D4" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D4" parent="Objects" unique_id=1560586237 instance=ExtResource("10_6cpny")]
 position = Vector2(1392, 352)
 rotation = -1.57079
 
-[node name="AnimatedSprite2D5" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D5" parent="Objects" unique_id=1911464428 instance=ExtResource("10_6cpny")]
 position = Vector2(1776, 400)
 flip_h = true
 
-[node name="AnimatedSprite2D6" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D6" parent="Objects" unique_id=1869885577 instance=ExtResource("10_6cpny")]
 position = Vector2(2096, 304)
 rotation = 1.57079
 flip_h = true
 
-[node name="AnimatedSprite2D7" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D7" parent="Objects" unique_id=1054928003 instance=ExtResource("10_6cpny")]
 position = Vector2(2928, 208)
 flip_h = true
 
-[node name="AnimatedSprite2D8" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D8" parent="Objects" unique_id=670115233 instance=ExtResource("10_6cpny")]
 position = Vector2(3648, 400)
 flip_h = true
 
-[node name="AnimatedSprite2D9" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D9" parent="Objects" unique_id=1821807007 instance=ExtResource("10_6cpny")]
 position = Vector2(3664, 208)
 
-[node name="AnimatedSprite2D10" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D10" parent="Objects" unique_id=669177484 instance=ExtResource("10_6cpny")]
 position = Vector2(4784, 416)
 rotation = -1.57079
 
-[node name="AnimatedSprite2D13" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D13" parent="Objects" unique_id=1392183128 instance=ExtResource("10_6cpny")]
 position = Vector2(5152, 208)
 
-[node name="AnimatedSprite2D14" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D14" parent="Objects" unique_id=1425783803 instance=ExtResource("10_6cpny")]
 position = Vector2(6064, 272)
 flip_h = true
 
-[node name="AnimatedSprite2D15" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D15" parent="Objects" unique_id=848014656 instance=ExtResource("10_6cpny")]
 position = Vector2(6640, 400)
 
-[node name="AnimatedSprite2D16" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D16" parent="Objects" unique_id=451552728 instance=ExtResource("10_6cpny")]
 position = Vector2(6992, 192)
 rotation = 1.57079
 
-[node name="AnimatedSprite2D17" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D17" parent="Objects" unique_id=2045095415 instance=ExtResource("10_6cpny")]
 position = Vector2(7392, 208)
 
-[node name="AnimatedSprite2D18" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D18" parent="Objects" unique_id=1213175392 instance=ExtResource("10_6cpny")]
 position = Vector2(8080, 432)
 flip_h = true
 
-[node name="AnimatedSprite2D19" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D19" parent="Objects" unique_id=1891929746 instance=ExtResource("10_6cpny")]
 position = Vector2(8432, 208)
 
-[node name="AnimatedSprite2D20" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D20" parent="Objects" unique_id=981248389 instance=ExtResource("10_6cpny")]
 position = Vector2(9360, 400)
 flip_h = true
 
-[node name="AnimatedSprite2D21" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D21" parent="Objects" unique_id=1777057339 instance=ExtResource("10_6cpny")]
 position = Vector2(10544, 176)
 rotation = -3.14159
 flip_h = true
 
-[node name="AnimatedSprite2D11" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D11" parent="Objects" unique_id=1799024159 instance=ExtResource("10_6cpny")]
 position = Vector2(4112, 352)
 rotation = 1.57079
 flip_h = true
 
-[node name="AnimatedSprite2D12" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D12" parent="Objects" unique_id=566174945 instance=ExtResource("10_6cpny")]
 position = Vector2(4112, 96)
 rotation = 1.57079
 
-[node name="AnimatedSprite2D3" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="AnimatedSprite2D3" parent="Objects" unique_id=1113269319 instance=ExtResource("10_6cpny")]
 position = Vector2(256, 400)
 
-[node name="KoopaParatroopaCircleGenerator" parent="Objects" instance=ExtResource("24_ha2bx")]
+[node name="KoopaParatroopaCircleGenerator" parent="Objects" unique_id=1539881544 instance=ExtResource("24_ha2bx")]
 position = Vector2(4448, 256)
 troopa = ExtResource("25_wiyrd")
 amount = 18
 amplitude = Vector2(170, 170)
 
-[node name="KoopaParatroopaCircleGenerator4" parent="Objects" instance=ExtResource("24_ha2bx")]
+[node name="KoopaParatroopaCircleGenerator4" parent="Objects" unique_id=1788772337 instance=ExtResource("24_ha2bx")]
 position = Vector2(3136, 352)
 troopa = ExtResource("25_wiyrd")
 amount = 8
 amplitude = Vector2(170, 50)
 
-[node name="KoopaParatroopaCircleGenerator2" parent="Objects" instance=ExtResource("24_ha2bx")]
+[node name="KoopaParatroopaCircleGenerator2" parent="Objects" unique_id=626030721 instance=ExtResource("24_ha2bx")]
 position = Vector2(6160, 304)
 troopa = ExtResource("25_wiyrd")
 amount = 4
 amplitude = Vector2(0, 100)
 
-[node name="KoopaParatroopaCircleGenerator3" parent="Objects" instance=ExtResource("24_ha2bx")]
+[node name="KoopaParatroopaCircleGenerator3" parent="Objects" unique_id=1524987589 instance=ExtResource("24_ha2bx")]
 position = Vector2(6288, 304)
 troopa = ExtResource("25_wiyrd")
 amount = 4
 amplitude = Vector2(0, 100)
 
-[node name="PipeIn" parent="Objects" instance=ExtResource("22_la8m8")]
+[node name="PipeIn" parent="Objects" unique_id=424341742 instance=ExtResource("22_la8m8")]
 position = Vector2(3952, 192)
 rotation = -1.57079
 warp_direction = 1
 warp_to = NodePath("../PipeOut")
 
-[node name="PipeOut" parent="Objects" instance=ExtResource("23_at508")]
+[node name="PipeOut" parent="Objects" unique_id=1337818905 instance=ExtResource("23_at508")]
 position = Vector2(4144, 208)
 rotation = 1.57079
 warp_direction = 1
 
-[node name="PipeIn2" parent="Objects" instance=ExtResource("22_la8m8")]
+[node name="PipeIn2" parent="Objects" unique_id=1078974300 instance=ExtResource("22_la8m8")]
 position = Vector2(4768, 208)
 warp_to = NodePath("../PipeOut2")
 
-[node name="PipeIn3" parent="Objects" instance=ExtResource("22_la8m8")]
+[node name="PipeIn3" parent="Objects" unique_id=252235479 instance=ExtResource("22_la8m8")]
 position = Vector2(4768, 16)
 warp_to = NodePath("../PipeOut3")
 
-[node name="PipeOut2" parent="Objects" instance=ExtResource("23_at508")]
+[node name="PipeOut2" parent="Objects" unique_id=1650447794 instance=ExtResource("23_at508")]
 position = Vector2(4912, 208)
 rotation = 1.57079
 warp_direction = 1
 
-[node name="PipeOut3" parent="Objects" instance=ExtResource("23_at508")]
+[node name="PipeOut3" parent="Objects" unique_id=252542748 instance=ExtResource("23_at508")]
 position = Vector2(3424, 144)
 
-[node name="Sign1" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign1" parent="Objects" unique_id=777193004 instance=ExtResource("9_n4xc4")]
 position = Vector2(11968, 208)
 
-[node name="Sign2" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="Sign2" parent="Objects" unique_id=1967255154 instance=ExtResource("10_6cpny")]
 position = Vector2(12560, 336)
 flip_h = true
 
-[node name="Sign3" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="Sign3" parent="Objects" unique_id=940103165 instance=ExtResource("10_6cpny")]
 position = Vector2(12848, 368)
 rotation = 1.57079
 flip_h = true
 
-[node name="Sign4" parent="Objects" instance=ExtResource("10_6cpny")]
+[node name="Sign4" parent="Objects" unique_id=468847463 instance=ExtResource("10_6cpny")]
 position = Vector2(14400, 368)
 flip_h = true
 
-[node name="Sign5" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign5" parent="Objects" unique_id=567592370 instance=ExtResource("9_n4xc4")]
 position = Vector2(1968, 368)
 rotation = -1.57079
 
-[node name="Sign6" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign6" parent="Objects" unique_id=1266472981 instance=ExtResource("9_n4xc4")]
 position = Vector2(2352, 208)
 flip_h = true
 
-[node name="Sign7" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign7" parent="Objects" unique_id=1262249258 instance=ExtResource("9_n4xc4")]
 position = Vector2(2576, 400)
 rotation = 1.57079
 flip_h = true
 
-[node name="Sign8" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign8" parent="Objects" unique_id=1356214208 instance=ExtResource("9_n4xc4")]
 position = Vector2(2864, 304)
 rotation = 3.14159
 flip_h = true
 
-[node name="Sign9" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign9" parent="Objects" unique_id=708373162 instance=ExtResource("9_n4xc4")]
 position = Vector2(3456, 400)
 
-[node name="Sign10" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign10" parent="Objects" unique_id=1975016175 instance=ExtResource("9_n4xc4")]
 position = Vector2(4768, 176)
 rotation = 3.14158
 
-[node name="Sign11" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign11" parent="Objects" unique_id=1930182667 instance=ExtResource("9_n4xc4")]
 position = Vector2(5472, 304)
 rotation = -1.77701e-05
 flip_h = true
 
-[node name="Sign12" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign12" parent="Objects" unique_id=1587790024 instance=ExtResource("9_n4xc4")]
 position = Vector2(6320, 400)
 rotation = -1.77701e-05
 flip_h = true
 
-[node name="Sign13" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign13" parent="Objects" unique_id=1212512578 instance=ExtResource("9_n4xc4")]
 position = Vector2(6768, 352)
 rotation = 1.57078
 flip_h = true
 
-[node name="Sign14" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign14" parent="Objects" unique_id=958972369 instance=ExtResource("9_n4xc4")]
 position = Vector2(7248, 192)
 rotation = -1.57081
 flip_h = true
 
-[node name="Sign15" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign15" parent="Objects" unique_id=448564898 instance=ExtResource("9_n4xc4")]
 position = Vector2(7568, 288)
 rotation = 1.57078
 flip_h = true
 
-[node name="Sign16" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign16" parent="Objects" unique_id=461182031 instance=ExtResource("9_n4xc4")]
 position = Vector2(8048, 272)
 rotation = 3.14157
 
-[node name="Sign17" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign17" parent="Objects" unique_id=2091668497 instance=ExtResource("9_n4xc4")]
 position = Vector2(8656, 304)
 rotation = 3.14157
 
-[node name="Sign18" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign18" parent="Objects" unique_id=945802632 instance=ExtResource("9_n4xc4")]
 position = Vector2(8736, 400)
 rotation = -1.77701e-05
 
-[node name="Sign20" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign20" parent="Objects" unique_id=1568868181 instance=ExtResource("9_n4xc4")]
 position = Vector2(10608, 352)
 rotation = 1.57078
 flip_h = true
 
-[node name="Sign21" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign21" parent="Objects" unique_id=637867586 instance=ExtResource("9_n4xc4")]
 position = Vector2(11152, 192)
 rotation = 1.57078
 flip_h = true
 
-[node name="Sign22" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign22" parent="Objects" unique_id=1948810423 instance=ExtResource("9_n4xc4")]
 position = Vector2(11216, 272)
 rotation = -1.57081
 flip_h = true
 
-[node name="Sign23" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign23" parent="Objects" unique_id=44822313 instance=ExtResource("9_n4xc4")]
 position = Vector2(12944, 304)
 rotation = -1.57081
 
-[node name="Sign24" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign24" parent="Objects" unique_id=1341290195 instance=ExtResource("9_n4xc4")]
 position = Vector2(13568, 368)
 rotation = -1.77701e-05
 
-[node name="Sign25" parent="Objects" instance=ExtResource("9_n4xc4")]
+[node name="Sign25" parent="Objects" unique_id=1250009685 instance=ExtResource("9_n4xc4")]
 position = Vector2(14144, 368)
 rotation = -1.77701e-05
 
-[node name="Checkpoint" parent="Objects" instance=ExtResource("30_j0utk")]
+[node name="Checkpoint" parent="Objects" unique_id=283250734 instance=ExtResource("30_j0utk")]
 position = Vector2(7632, 416)
 
-[node name="RotoCenter2" parent="Objects" instance=ExtResource("27_eohxk")]
+[node name="RotoCenter2" parent="Objects" unique_id=1974347887 instance=ExtResource("27_eohxk")]
 position = Vector2(13552, 176)
 
-[node name="RotoRed" parent="Objects/RotoCenter2" instance=ExtResource("28_4uvir")]
+[node name="RotoRed" parent="Objects/RotoCenter2" unique_id=586490165 instance=ExtResource("28_4uvir")]
 position = Vector2(0, -148)
 preview = true
 amplitude = Vector2(0, 150)
 phase = -79.999
 
-[node name="RotoCenter3" parent="Objects" instance=ExtResource("27_eohxk")]
+[node name="RotoCenter3" parent="Objects" unique_id=851943425 instance=ExtResource("27_eohxk")]
 position = Vector2(13584, 400)
 
-[node name="RotoRed" parent="Objects/RotoCenter3" instance=ExtResource("28_4uvir")]
+[node name="RotoRed" parent="Objects/RotoCenter3" unique_id=1798974790 instance=ExtResource("28_4uvir")]
 position = Vector2(0, 148)
 preview = true
 amplitude = Vector2(0, 150)
 phase = 100.0
 
-[node name="RotoCenter4" parent="Objects" instance=ExtResource("27_eohxk")]
+[node name="RotoCenter4" parent="Objects" unique_id=30230094 instance=ExtResource("27_eohxk")]
 position = Vector2(12752, 304)
 
-[node name="RotoRed" parent="Objects/RotoCenter4" instance=ExtResource("28_4uvir")]
+[node name="RotoRed" parent="Objects/RotoCenter4" unique_id=1857965096 instance=ExtResource("28_4uvir")]
 position = Vector2(116, -64)
 preview = true
 amplitude = Vector2(150, 70)
@@ -422,7 +422,7 @@ phase = 33.3333
 frequency = 100.0
 track_rot = -45.0
 
-[node name="RotoRed2" parent="Objects/RotoCenter4" instance=ExtResource("28_4uvir")]
+[node name="RotoRed2" parent="Objects/RotoCenter4" unique_id=1842307729 instance=ExtResource("28_4uvir")]
 position = Vector2(-116, 64)
 preview = true
 amplitude = Vector2(150, 70)
@@ -430,10 +430,10 @@ phase = -146.667
 frequency = 100.0
 track_rot = -45.0
 
-[node name="RotoCenter" parent="Objects" instance=ExtResource("27_eohxk")]
+[node name="RotoCenter" parent="Objects" unique_id=454714597 instance=ExtResource("27_eohxk")]
 position = Vector2(7120, 272)
 
-[node name="RotoRed2" parent="Objects/RotoCenter" instance=ExtResource("28_4uvir")]
+[node name="RotoRed2" parent="Objects/RotoCenter" unique_id=1078261668 instance=ExtResource("28_4uvir")]
 position = Vector2(-18, 83)
 preview = true
 amplitude_enable = true
@@ -443,7 +443,7 @@ amplitude_max = Vector2(120, 120)
 phase = 104.0
 frequency = 120.0
 
-[node name="RotoRed3" parent="Objects/RotoCenter" instance=ExtResource("28_4uvir")]
+[node name="RotoRed3" parent="Objects/RotoCenter" unique_id=1194722890 instance=ExtResource("28_4uvir")]
 position = Vector2(18, -83)
 preview = true
 amplitude_enable = true
@@ -453,14 +453,14 @@ amplitude_max = Vector2(120, 120)
 phase = -76.0
 frequency = 120.0
 
-[node name="RhythmSync" type="Node2D" parent="."]
+[node name="RhythmSync" type="Node2D" parent="." unique_id=2061462665]
 process_mode = 3
 script = ExtResource("21_3q35y")
 
-[node name="Disco" parent="RhythmSync" instance=ExtResource("20_xb1nw")]
+[node name="Disco" parent="RhythmSync" unique_id=2026176650 instance=ExtResource("20_xb1nw")]
 position = Vector2(1776, 320)
 
-[node name="PointLight2D2" type="PointLight2D" parent="RhythmSync/Disco" groups=["sync6"]]
+[node name="PointLight2D2" type="PointLight2D" parent="RhythmSync/Disco" unique_id=527668538 groups=["sync6"]]
 position = Vector2(0, 39)
 scale = Vector2(4, 3.66667)
 energy = 1.08
@@ -469,10 +469,10 @@ texture = SubResource("GradientTexture2D_le52i")
 script = ExtResource("14_1fgt5")
 metadata/_edit_lock_ = true
 
-[node name="Disco2" parent="RhythmSync" instance=ExtResource("20_xb1nw")]
+[node name="Disco2" parent="RhythmSync" unique_id=240899815 instance=ExtResource("20_xb1nw")]
 position = Vector2(288, 128)
 
-[node name="PointLight2D2" type="PointLight2D" parent="RhythmSync/Disco2" groups=["sync6"]]
+[node name="PointLight2D2" type="PointLight2D" parent="RhythmSync/Disco2" unique_id=1971540338 groups=["sync6"]]
 position = Vector2(0, 39)
 scale = Vector2(4, 3.66667)
 energy = 1.08
@@ -481,10 +481,10 @@ texture = SubResource("GradientTexture2D_le52i")
 script = ExtResource("14_1fgt5")
 metadata/_edit_lock_ = true
 
-[node name="Disco3" parent="RhythmSync" instance=ExtResource("20_xb1nw")]
+[node name="Disco3" parent="RhythmSync" unique_id=1368732416 instance=ExtResource("20_xb1nw")]
 position = Vector2(3024, 288)
 
-[node name="PointLight2D2" type="PointLight2D" parent="RhythmSync/Disco3" groups=["sync6"]]
+[node name="PointLight2D2" type="PointLight2D" parent="RhythmSync/Disco3" unique_id=755092111 groups=["sync6"]]
 position = Vector2(0, 39)
 scale = Vector2(4, 3.66667)
 energy = 1.08
@@ -493,10 +493,10 @@ texture = SubResource("GradientTexture2D_le52i")
 script = ExtResource("14_1fgt5")
 metadata/_edit_lock_ = true
 
-[node name="Disco4" parent="RhythmSync" instance=ExtResource("20_xb1nw")]
+[node name="Disco4" parent="RhythmSync" unique_id=2007828980 instance=ExtResource("20_xb1nw")]
 position = Vector2(3248, 288)
 
-[node name="PointLight2D2" type="PointLight2D" parent="RhythmSync/Disco4" groups=["sync6"]]
+[node name="PointLight2D2" type="PointLight2D" parent="RhythmSync/Disco4" unique_id=108246356 groups=["sync6"]]
 position = Vector2(0, 39)
 scale = Vector2(4, 3.66667)
 energy = 1.08
@@ -505,47 +505,47 @@ texture = SubResource("GradientTexture2D_le52i")
 script = ExtResource("14_1fgt5")
 metadata/_edit_lock_ = true
 
-[node name="Back" type="ParallaxBackground" parent="RhythmSync"]
+[node name="Back" type="ParallaxBackground" parent="RhythmSync" unique_id=1143743450]
 
-[node name="ParallaxLayer2" type="ParallaxLayer" parent="RhythmSync/Back"]
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="RhythmSync/Back" unique_id=2016983351]
 motion_mirroring = Vector2(894, 0)
 metadata/_edit_group_ = true
 metadata/_edit_lock_ = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="RhythmSync/Back/ParallaxLayer2"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="RhythmSync/Back/ParallaxLayer2" unique_id=390728870]
 material = ExtResource("17_6mle8")
 position = Vector2(447, 176)
 sprite_frames = SubResource("SpriteFrames_d7cxo")
 autoplay = "default"
 
-[node name="ParallaxLayer" type="ParallaxLayer" parent="RhythmSync/Back" groups=["sync2"]]
+[node name="ParallaxLayer" type="ParallaxLayer" parent="RhythmSync/Back" unique_id=1396395984 groups=["sync2"]]
 motion_mirroring = Vector2(894, 0)
 script = ExtResource("17_8a14i")
 metadata/_edit_group_ = true
 metadata/_edit_lock_ = true
 
-[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="RhythmSync/Back/ParallaxLayer"]
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="RhythmSync/Back/ParallaxLayer" unique_id=174175090]
 position = Vector2(447, 176)
 sprite_frames = SubResource("SpriteFrames_d7cxo")
 autoplay = "default"
 
-[node name="Front" type="ParallaxBackground" parent="RhythmSync"]
+[node name="Front" type="ParallaxBackground" parent="RhythmSync" unique_id=699588012]
 layer = 0
 
-[node name="Vignette" type="ParallaxLayer" parent="RhythmSync/Front"]
+[node name="Vignette" type="ParallaxLayer" parent="RhythmSync/Front" unique_id=1915494966]
 motion_scale = Vector2(0, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="RhythmSync/Front/Vignette" groups=["sync3"]]
+[node name="Sprite2D" type="Sprite2D" parent="RhythmSync/Front/Vignette" unique_id=1582568461 groups=["sync3"]]
 position = Vector2(320, 240)
 scale = Vector2(10, 7.5)
 texture = SubResource("GradientTexture2D_4ic3c")
 script = ExtResource("18_ssn77")
 metadata/_edit_lock_ = true
 
-[node name="PointedLights" type="ParallaxLayer" parent="RhythmSync/Front"]
+[node name="PointedLights" type="ParallaxLayer" parent="RhythmSync/Front" unique_id=580950505]
 motion_mirroring = Vector2(640, 0)
 
-[node name="Target" type="PointLight2D" parent="RhythmSync/Front/PointedLights" groups=["sync1"]]
+[node name="Target" type="PointLight2D" parent="RhythmSync/Front/PointedLights" unique_id=1206112981 groups=["sync1"]]
 position = Vector2(101, 0.5)
 energy = 2.15
 range_layer_min = -100
@@ -554,7 +554,7 @@ offset = Vector2(0, 231)
 script = ExtResource("14_1fgt5")
 rotate = true
 
-[node name="Target2" type="PointLight2D" parent="RhythmSync/Front/PointedLights" groups=["sync4"]]
+[node name="Target2" type="PointLight2D" parent="RhythmSync/Front/PointedLights" unique_id=723317639 groups=["sync4"]]
 position = Vector2(245, 0.5)
 energy = 2.15
 range_layer_min = -100
@@ -563,7 +563,7 @@ offset = Vector2(0, 231)
 script = ExtResource("14_1fgt5")
 rotate = true
 
-[node name="Target3" type="PointLight2D" parent="RhythmSync/Front/PointedLights" groups=["sync5"]]
+[node name="Target3" type="PointLight2D" parent="RhythmSync/Front/PointedLights" unique_id=1985088028 groups=["sync5"]]
 position = Vector2(389, 0.5)
 energy = 2.15
 range_layer_min = -100
@@ -572,7 +572,7 @@ offset = Vector2(0, 231)
 script = ExtResource("14_1fgt5")
 rotate = true
 
-[node name="Target4" type="PointLight2D" parent="RhythmSync/Front/PointedLights" groups=["sync1"]]
+[node name="Target4" type="PointLight2D" parent="RhythmSync/Front/PointedLights" unique_id=1482932367 groups=["sync1"]]
 position = Vector2(533, 0.5)
 energy = 2.15
 range_layer_min = -100
@@ -581,7 +581,7 @@ offset = Vector2(0, 231)
 script = ExtResource("14_1fgt5")
 rotate = true
 
-[node name="Copier" type="PointLight2D" parent="RhythmSync/Front/PointedLights" node_paths=PackedStringArray("target") groups=["sync1"]]
+[node name="Copier" type="PointLight2D" parent="RhythmSync/Front/PointedLights" unique_id=1403394379 node_paths=PackedStringArray("target") groups=["sync1"]]
 position = Vector2(-539, 0.5)
 energy = 2.15
 range_layer_min = -100
@@ -590,7 +590,7 @@ offset = Vector2(0, 231)
 script = ExtResource("28_pdkn6")
 target = NodePath("../Target")
 
-[node name="Copier2" type="PointLight2D" parent="RhythmSync/Front/PointedLights" node_paths=PackedStringArray("target") groups=["sync4"]]
+[node name="Copier2" type="PointLight2D" parent="RhythmSync/Front/PointedLights" unique_id=728990428 node_paths=PackedStringArray("target") groups=["sync4"]]
 position = Vector2(-395, 0.5)
 energy = 2.15
 range_layer_min = -100
@@ -599,7 +599,7 @@ offset = Vector2(0, 231)
 script = ExtResource("28_pdkn6")
 target = NodePath("../Target2")
 
-[node name="Copier3" type="PointLight2D" parent="RhythmSync/Front/PointedLights" node_paths=PackedStringArray("target") groups=["sync5"]]
+[node name="Copier3" type="PointLight2D" parent="RhythmSync/Front/PointedLights" unique_id=108692054 node_paths=PackedStringArray("target") groups=["sync5"]]
 position = Vector2(-251, 0.5)
 energy = 2.15
 range_layer_min = -100
@@ -608,7 +608,7 @@ offset = Vector2(0, 231)
 script = ExtResource("28_pdkn6")
 target = NodePath("../Target3")
 
-[node name="Copier4" type="PointLight2D" parent="RhythmSync/Front/PointedLights" node_paths=PackedStringArray("target") groups=["sync1"]]
+[node name="Copier4" type="PointLight2D" parent="RhythmSync/Front/PointedLights" unique_id=1495895380 node_paths=PackedStringArray("target") groups=["sync1"]]
 position = Vector2(-107, 0.5)
 energy = 2.15
 range_layer_min = -100
@@ -617,7 +617,7 @@ offset = Vector2(0, 231)
 script = ExtResource("28_pdkn6")
 target = NodePath("../Target4")
 
-[node name="Copier_1" type="PointLight2D" parent="RhythmSync/Front/PointedLights" node_paths=PackedStringArray("target") groups=["sync1"]]
+[node name="Copier_1" type="PointLight2D" parent="RhythmSync/Front/PointedLights" unique_id=1355382264 node_paths=PackedStringArray("target") groups=["sync1"]]
 position = Vector2(1173, 0.5)
 energy = 2.15
 range_layer_min = -100
@@ -626,7 +626,7 @@ offset = Vector2(0, 231)
 script = ExtResource("28_pdkn6")
 target = NodePath("../Target4")
 
-[node name="Copier_2" type="PointLight2D" parent="RhythmSync/Front/PointedLights" node_paths=PackedStringArray("target") groups=["sync4"]]
+[node name="Copier_2" type="PointLight2D" parent="RhythmSync/Front/PointedLights" unique_id=2012356251 node_paths=PackedStringArray("target") groups=["sync4"]]
 position = Vector2(885, 0.5)
 energy = 2.15
 range_layer_min = -100
@@ -635,7 +635,7 @@ offset = Vector2(0, 231)
 script = ExtResource("28_pdkn6")
 target = NodePath("../Target2")
 
-[node name="Copier_3" type="PointLight2D" parent="RhythmSync/Front/PointedLights" node_paths=PackedStringArray("target") groups=["sync5"]]
+[node name="Copier_3" type="PointLight2D" parent="RhythmSync/Front/PointedLights" unique_id=600639622 node_paths=PackedStringArray("target") groups=["sync5"]]
 position = Vector2(1029, 0.5)
 energy = 2.15
 range_layer_min = -100
@@ -644,7 +644,7 @@ offset = Vector2(0, 231)
 script = ExtResource("28_pdkn6")
 target = NodePath("../Target3")
 
-[node name="Copier_4" type="PointLight2D" parent="RhythmSync/Front/PointedLights" node_paths=PackedStringArray("target") groups=["sync1"]]
+[node name="Copier_4" type="PointLight2D" parent="RhythmSync/Front/PointedLights" unique_id=1105147824 node_paths=PackedStringArray("target") groups=["sync1"]]
 position = Vector2(741, 0.5)
 energy = 2.15
 range_layer_min = -100
@@ -653,17 +653,17 @@ offset = Vector2(0, 231)
 script = ExtResource("28_pdkn6")
 target = NodePath("../Target")
 
-[node name="Path2D" type="Path2D" parent="RhythmSync"]
+[node name="Path2D" type="Path2D" parent="RhythmSync" unique_id=940935363]
 curve = SubResource("Curve2D_x3a37")
 
-[node name="PlatformPath" parent="RhythmSync/Path2D" instance=ExtResource("13_ouhbr")]
+[node name="PlatformPath" parent="RhythmSync/Path2D" unique_id=1097591465 instance=ExtResource("13_ouhbr")]
 process_mode = 1
 position = Vector2(4304, 64)
 
-[node name="Disco5" parent="RhythmSync/Path2D/PlatformPath" instance=ExtResource("20_xb1nw")]
+[node name="Disco5" parent="RhythmSync/Path2D/PlatformPath" unique_id=349733179 instance=ExtResource("20_xb1nw")]
 position = Vector2(0, 32)
 
-[node name="PointLight2D2" type="PointLight2D" parent="RhythmSync/Path2D/PlatformPath/Disco5" groups=["sync6"]]
+[node name="PointLight2D2" type="PointLight2D" parent="RhythmSync/Path2D/PlatformPath/Disco5" unique_id=1804542073 groups=["sync6"]]
 position = Vector2(0, 39)
 scale = Vector2(4, 3.66667)
 energy = 1.08
@@ -672,19 +672,19 @@ texture = SubResource("GradientTexture2D_le52i")
 script = ExtResource("14_1fgt5")
 metadata/_edit_lock_ = true
 
-[node name="Path2D2" type="Path2D" parent="RhythmSync"]
+[node name="Path2D2" type="Path2D" parent="RhythmSync" unique_id=1712253859]
 position = Vector2(288, 0)
 curve = SubResource("Curve2D_x3a37")
 
-[node name="PlatformPath" parent="RhythmSync/Path2D2" instance=ExtResource("13_ouhbr")]
+[node name="PlatformPath" parent="RhythmSync/Path2D2" unique_id=1277378749 instance=ExtResource("13_ouhbr")]
 process_mode = 1
 position = Vector2(4304, 432)
 progress = 368.0
 
-[node name="Disco6" parent="RhythmSync/Path2D2/PlatformPath" instance=ExtResource("20_xb1nw")]
+[node name="Disco6" parent="RhythmSync/Path2D2/PlatformPath" unique_id=1523369864 instance=ExtResource("20_xb1nw")]
 position = Vector2(0, 32)
 
-[node name="PointLight2D2" type="PointLight2D" parent="RhythmSync/Path2D2/PlatformPath/Disco6" groups=["sync6"]]
+[node name="PointLight2D2" type="PointLight2D" parent="RhythmSync/Path2D2/PlatformPath/Disco6" unique_id=537300023 groups=["sync6"]]
 position = Vector2(0, 39)
 scale = Vector2(4, 3.66667)
 energy = 1.08
@@ -693,19 +693,19 @@ texture = SubResource("GradientTexture2D_le52i")
 script = ExtResource("14_1fgt5")
 metadata/_edit_lock_ = true
 
-[node name="Path2D4" type="Path2D" parent="RhythmSync"]
+[node name="Path2D4" type="Path2D" parent="RhythmSync" unique_id=1586096543]
 position = Vector2(6704, -16)
 curve = SubResource("Curve2D_x3a37")
 
-[node name="PlatformPath" parent="RhythmSync/Path2D4" instance=ExtResource("13_ouhbr")]
+[node name="PlatformPath" parent="RhythmSync/Path2D4" unique_id=1703761875 instance=ExtResource("13_ouhbr")]
 process_mode = 1
 position = Vector2(4304, 432)
 progress = 368.0
 
-[node name="Disco6" parent="RhythmSync/Path2D4/PlatformPath" instance=ExtResource("20_xb1nw")]
+[node name="Disco6" parent="RhythmSync/Path2D4/PlatformPath" unique_id=982184696 instance=ExtResource("20_xb1nw")]
 position = Vector2(0, 32)
 
-[node name="PointLight2D2" type="PointLight2D" parent="RhythmSync/Path2D4/PlatformPath/Disco6" groups=["sync6"]]
+[node name="PointLight2D2" type="PointLight2D" parent="RhythmSync/Path2D4/PlatformPath/Disco6" unique_id=1383658337 groups=["sync6"]]
 position = Vector2(0, 39)
 scale = Vector2(4, 3.66667)
 energy = 1.08
@@ -714,18 +714,18 @@ texture = SubResource("GradientTexture2D_le52i")
 script = ExtResource("14_1fgt5")
 metadata/_edit_lock_ = true
 
-[node name="Path2D5" type="Path2D" parent="RhythmSync"]
+[node name="Path2D5" type="Path2D" parent="RhythmSync" unique_id=1890954293]
 position = Vector2(7056, -16)
 curve = SubResource("Curve2D_x3a37")
 
-[node name="PlatformPath" parent="RhythmSync/Path2D5" instance=ExtResource("13_ouhbr")]
+[node name="PlatformPath" parent="RhythmSync/Path2D5" unique_id=786833089 instance=ExtResource("13_ouhbr")]
 process_mode = 1
 position = Vector2(4304, 64)
 
-[node name="Disco6" parent="RhythmSync/Path2D5/PlatformPath" instance=ExtResource("20_xb1nw")]
+[node name="Disco6" parent="RhythmSync/Path2D5/PlatformPath" unique_id=1664754778 instance=ExtResource("20_xb1nw")]
 position = Vector2(0, 32)
 
-[node name="PointLight2D2" type="PointLight2D" parent="RhythmSync/Path2D5/PlatformPath/Disco6" groups=["sync6"]]
+[node name="PointLight2D2" type="PointLight2D" parent="RhythmSync/Path2D5/PlatformPath/Disco6" unique_id=2012102858 groups=["sync6"]]
 position = Vector2(0, 39)
 scale = Vector2(4, 3.66667)
 energy = 1.08
@@ -734,95 +734,95 @@ texture = SubResource("GradientTexture2D_le52i")
 script = ExtResource("14_1fgt5")
 metadata/_edit_lock_ = true
 
-[node name="Path2D3" type="Path2D" parent="RhythmSync"]
+[node name="Path2D3" type="Path2D" parent="RhythmSync" unique_id=1812442431]
 position = Vector2(-128, -16)
 curve = SubResource("Curve2D_3rykq")
 
-[node name="PlatformPath" parent="RhythmSync/Path2D3" instance=ExtResource("13_ouhbr")]
+[node name="PlatformPath" parent="RhythmSync/Path2D3" unique_id=1642587592 instance=ExtResource("13_ouhbr")]
 process_mode = 1
 position = Vector2(10256, 64)
 loop = true
 speed = 100.0
 
-[node name="Sign2" parent="RhythmSync/Path2D3/PlatformPath" instance=ExtResource("10_6cpny")]
+[node name="Sign2" parent="RhythmSync/Path2D3/PlatformPath" unique_id=1727684388 instance=ExtResource("10_6cpny")]
 position = Vector2(0, -16)
 
-[node name="PlatformPath2" parent="RhythmSync/Path2D3" instance=ExtResource("13_ouhbr")]
+[node name="PlatformPath2" parent="RhythmSync/Path2D3" unique_id=1538689864 instance=ExtResource("13_ouhbr")]
 process_mode = 1
-position = Vector2(10000, 254.923)
+position = Vector2(10000.003, 254.9226)
 progress = 355.706
 loop = true
 speed = 100.0
 
-[node name="PointLight2D3" parent="RhythmSync/Path2D3/PlatformPath2" instance=ExtResource("29_8esd7")]
+[node name="PointLight2D3" parent="RhythmSync/Path2D3/PlatformPath2" unique_id=631784538 instance=ExtResource("29_8esd7")]
 
-[node name="Disco" parent="RhythmSync/Path2D3/PlatformPath2" instance=ExtResource("20_xb1nw")]
+[node name="Disco" parent="RhythmSync/Path2D3/PlatformPath2" unique_id=1016138688 instance=ExtResource("20_xb1nw")]
 position = Vector2(-0.00292969, 32.0771)
 
-[node name="PlatformPath3" parent="RhythmSync/Path2D3" instance=ExtResource("13_ouhbr")]
+[node name="PlatformPath3" parent="RhythmSync/Path2D3" unique_id=298000594 instance=ExtResource("13_ouhbr")]
 process_mode = 1
-position = Vector2(10253.6, 447.992)
+position = Vector2(10253.594, 447.9924)
 progress = 711.413
 loop = true
 speed = 100.0
 
-[node name="Sign1" parent="RhythmSync/Path2D3/PlatformPath3" instance=ExtResource("9_n4xc4")]
+[node name="Sign1" parent="RhythmSync/Path2D3/PlatformPath3" unique_id=1877855550 instance=ExtResource("9_n4xc4")]
 position = Vector2(0, -16)
 flip_h = true
 
-[node name="PlatformPath4" parent="RhythmSync/Path2D3" instance=ExtResource("13_ouhbr")]
+[node name="PlatformPath4" parent="RhythmSync/Path2D3" unique_id=230816057 instance=ExtResource("13_ouhbr")]
 process_mode = 1
-position = Vector2(10496, 256.945)
+position = Vector2(10495.998, 256.94473)
 progress = 1067.12
 loop = true
 speed = 100.0
 
-[node name="Disco" parent="RhythmSync/Path2D3/PlatformPath4" instance=ExtResource("20_xb1nw")]
+[node name="Disco" parent="RhythmSync/Path2D3/PlatformPath4" unique_id=1549766251 instance=ExtResource("20_xb1nw")]
 position = Vector2(0.00195313, 31.0544)
 
-[node name="PointLight2D3" parent="RhythmSync/Path2D3/PlatformPath4/Disco" instance=ExtResource("29_8esd7")]
+[node name="PointLight2D3" parent="RhythmSync/Path2D3/PlatformPath4/Disco" unique_id=1911170964 instance=ExtResource("29_8esd7")]
 
-[node name="Disco5" parent="RhythmSync" instance=ExtResource("20_xb1nw")]
+[node name="Disco5" parent="RhythmSync" unique_id=1000263174 instance=ExtResource("20_xb1nw")]
 position = Vector2(6128, 128)
 
-[node name="PointLight2D3" parent="RhythmSync/Disco5" instance=ExtResource("29_8esd7")]
+[node name="PointLight2D3" parent="RhythmSync/Disco5" unique_id=1040465559 instance=ExtResource("29_8esd7")]
 
-[node name="Disco6" parent="RhythmSync" instance=ExtResource("20_xb1nw")]
+[node name="Disco6" parent="RhythmSync" unique_id=1585668344 instance=ExtResource("20_xb1nw")]
 position = Vector2(6320, 128)
 
-[node name="PointLight2D3" parent="RhythmSync/Disco6" instance=ExtResource("29_8esd7")]
+[node name="PointLight2D3" parent="RhythmSync/Disco6" unique_id=1541297601 instance=ExtResource("29_8esd7")]
 
-[node name="Disco7" parent="RhythmSync" instance=ExtResource("20_xb1nw")]
+[node name="Disco7" parent="RhythmSync" unique_id=1106582480 instance=ExtResource("20_xb1nw")]
 position = Vector2(7120, 128)
 
-[node name="PointLight2D3" parent="RhythmSync/Disco7" instance=ExtResource("29_8esd7")]
+[node name="PointLight2D3" parent="RhythmSync/Disco7" unique_id=1660460537 instance=ExtResource("29_8esd7")]
 
-[node name="Disco8" parent="RhythmSync" instance=ExtResource("20_xb1nw")]
+[node name="Disco8" parent="RhythmSync" unique_id=1841444363 instance=ExtResource("20_xb1nw")]
 position = Vector2(8176, 256)
 
-[node name="PointLight2D3" parent="RhythmSync/Disco8" instance=ExtResource("29_8esd7")]
+[node name="PointLight2D3" parent="RhythmSync/Disco8" unique_id=2020976401 instance=ExtResource("29_8esd7")]
 
-[node name="Disco9" parent="RhythmSync" instance=ExtResource("20_xb1nw")]
+[node name="Disco9" parent="RhythmSync" unique_id=1119509205 instance=ExtResource("20_xb1nw")]
 position = Vector2(9707, 160)
 
-[node name="PointLight2D3" parent="RhythmSync/Disco9" instance=ExtResource("29_8esd7")]
+[node name="PointLight2D3" parent="RhythmSync/Disco9" unique_id=42933855 instance=ExtResource("29_8esd7")]
 
-[node name="Disco10" parent="RhythmSync" instance=ExtResource("20_xb1nw")]
+[node name="Disco10" parent="RhythmSync" unique_id=602066698 instance=ExtResource("20_xb1nw")]
 position = Vector2(12064, 288)
 
-[node name="PointLight2D3" parent="RhythmSync/Disco10" instance=ExtResource("29_8esd7")]
+[node name="PointLight2D3" parent="RhythmSync/Disco10" unique_id=1735651355 instance=ExtResource("29_8esd7")]
 
-[node name="Disco11" parent="RhythmSync" instance=ExtResource("20_xb1nw")]
+[node name="Disco11" parent="RhythmSync" unique_id=1889283540 instance=ExtResource("20_xb1nw")]
 position = Vector2(13408, 224)
 
-[node name="PointLight2D3" parent="RhythmSync/Disco11" instance=ExtResource("29_8esd7")]
+[node name="PointLight2D3" parent="RhythmSync/Disco11" unique_id=789618297 instance=ExtResource("29_8esd7")]
 
-[node name="Disco12" parent="RhythmSync" instance=ExtResource("20_xb1nw")]
+[node name="Disco12" parent="RhythmSync" unique_id=850132543 instance=ExtResource("20_xb1nw")]
 position = Vector2(13728, 224)
 
-[node name="PointLight2D3" parent="RhythmSync/Disco12" instance=ExtResource("29_8esd7")]
+[node name="PointLight2D3" parent="RhythmSync/Disco12" unique_id=299873150 instance=ExtResource("29_8esd7")]
 
-[node name="ne_udalyai_slomaesh" parent="." instance=ExtResource("25_b80ew")]
+[node name="ne_udalyai_slomaesh" parent="." unique_id=1158417301 instance=ExtResource("25_b80ew")]
 offset_left = 2160.0
 offset_top = -528.0
 offset_right = 3040.0
@@ -830,102 +830,102 @@ offset_bottom = -400.0
 theme_override_font_sizes/font_size = 100
 text = "welcome to mexico"
 
-[node name="PipeIn" parent="." instance=ExtResource("22_la8m8")]
+[node name="PipeIn" parent="." unique_id=1090852916 instance=ExtResource("22_la8m8")]
 position = Vector2(7200, 336)
 warp_to = NodePath("../PipeOut")
 
-[node name="PipeOut" parent="." instance=ExtResource("23_at508")]
+[node name="PipeOut" parent="." unique_id=1344868434 instance=ExtResource("23_at508")]
 position = Vector2(6752, 176)
 
-[node name="PipeIn2" parent="." instance=ExtResource("22_la8m8")]
+[node name="PipeIn2" parent="." unique_id=533333126 instance=ExtResource("22_la8m8")]
 position = Vector2(7040, 336)
 warp_to = NodePath("../PipeOut2")
 
-[node name="PipeOut2" parent="." instance=ExtResource("23_at508")]
+[node name="PipeOut2" parent="." unique_id=241003243 instance=ExtResource("23_at508")]
 position = Vector2(7008, 48)
 
-[node name="PipeOut3" parent="." instance=ExtResource("23_at508")]
+[node name="PipeOut3" parent="." unique_id=307208053 instance=ExtResource("23_at508")]
 position = Vector2(7488, 176)
 
-[node name="PipeIn3" parent="." instance=ExtResource("22_la8m8")]
+[node name="PipeIn3" parent="." unique_id=1218337802 instance=ExtResource("22_la8m8")]
 position = Vector2(7232, 16)
 warp_to = NodePath("../PipeOut3")
 
-[node name="PipeIn4" parent="." instance=ExtResource("22_la8m8")]
+[node name="PipeIn4" parent="." unique_id=878611686 instance=ExtResource("22_la8m8")]
 position = Vector2(9280, 400)
 warp_to = NodePath("../PipeOut4")
 
-[node name="PipeOut4" parent="." instance=ExtResource("23_at508")]
+[node name="PipeOut4" parent="." unique_id=940953787 instance=ExtResource("23_at508")]
 position = Vector2(9568, 80)
 
-[node name="FinishLine" parent="." instance=ExtResource("29_yoljv")]
+[node name="FinishLine" parent="." unique_id=168368667 instance=ExtResource("29_yoljv")]
 position = Vector2(14048, 384)
 
-[node name="FireBro" parent="." instance=ExtResource("31_0uxjr")]
+[node name="FireBro" parent="." unique_id=593167315 instance=ExtResource("31_0uxjr")]
 position = Vector2(2848, 208)
 jumping_strength_upward = 200.0
 
-[node name="HammerBroJumpMarker" parent="." instance=ExtResource("32_i11is")]
+[node name="HammerBroJumpMarker" parent="." unique_id=1566355129 instance=ExtResource("32_i11is")]
 position = Vector2(2736, 192)
 
-[node name="HammerBro" parent="." instance=ExtResource("33_yd1hf")]
+[node name="HammerBro" parent="." unique_id=441865289 instance=ExtResource("33_yd1hf")]
 position = Vector2(5776, 400)
 
-[node name="HammerBroJumpMarker2" parent="." instance=ExtResource("32_i11is")]
+[node name="HammerBroJumpMarker2" parent="." unique_id=1972752304 instance=ExtResource("32_i11is")]
 position = Vector2(5648, 384)
 
-[node name="HammerBroJumpMarker3" parent="." instance=ExtResource("32_i11is")]
+[node name="HammerBroJumpMarker3" parent="." unique_id=1461815486 instance=ExtResource("32_i11is")]
 position = Vector2(8112, 192)
 
-[node name="FireBro2" parent="." instance=ExtResource("31_0uxjr")]
+[node name="FireBro2" parent="." unique_id=1751192894 instance=ExtResource("31_0uxjr")]
 position = Vector2(8224, 208)
 jumping_strength_upward = 250.0
 
-[node name="HammerBroJumpMarker4" parent="." instance=ExtResource("32_i11is")]
+[node name="HammerBroJumpMarker4" parent="." unique_id=1603716616 instance=ExtResource("32_i11is")]
 position = Vector2(10592, 384)
 
-[node name="HammerBro2" parent="." instance=ExtResource("33_yd1hf")]
+[node name="HammerBro2" parent="." unique_id=1401910178 instance=ExtResource("33_yd1hf")]
 position = Vector2(10704, 400)
 
-[node name="PiranhaPink" parent="." instance=ExtResource("34_uwi1v")]
+[node name="PiranhaPink" parent="." unique_id=248766359 instance=ExtResource("34_uwi1v")]
 position = Vector2(1504, 320)
 
-[node name="PiranhaGreen" parent="." instance=ExtResource("35_rntnh")]
+[node name="PiranhaGreen" parent="." unique_id=1657797576 instance=ExtResource("35_rntnh")]
 position = Vector2(3488, 96)
 
-[node name="PiranhaGreen2" parent="." instance=ExtResource("35_rntnh")]
+[node name="PiranhaGreen2" parent="." unique_id=441232080 instance=ExtResource("35_rntnh")]
 position = Vector2(7904, 64)
 
-[node name="PiranhaGreen3" parent="." instance=ExtResource("35_rntnh")]
+[node name="PiranhaGreen3" parent="." unique_id=2011858750 instance=ExtResource("35_rntnh")]
 position = Vector2(7968, 128)
 
-[node name="PiranhaPink2" parent="." instance=ExtResource("34_uwi1v")]
+[node name="PiranhaPink2" parent="." unique_id=1697710453 instance=ExtResource("34_uwi1v")]
 position = Vector2(8864, 352)
 
 [connection signal="collided_wall" from="TileMap/SpinyRed" to="TileMap/SpinyRed" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120572" to="TileMap/@CharacterBody2D@120572" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29332" to="TileMap/@CharacterBody2D@29332" method="turn_x"]
 [connection signal="collided_wall" from="TileMap/KoopaGreen" to="TileMap/KoopaGreen" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120573" to="TileMap/@CharacterBody2D@120573" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120574" to="TileMap/@CharacterBody2D@120574" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120575" to="TileMap/@CharacterBody2D@120575" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120576" to="TileMap/@CharacterBody2D@120576" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120577" to="TileMap/@CharacterBody2D@120577" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120580" to="TileMap/@CharacterBody2D@120580" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120581" to="TileMap/@CharacterBody2D@120581" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120659" to="TileMap/@CharacterBody2D@120659" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29333" to="TileMap/@CharacterBody2D@29333" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29334" to="TileMap/@CharacterBody2D@29334" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29335" to="TileMap/@CharacterBody2D@29335" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29336" to="TileMap/@CharacterBody2D@29336" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29337" to="TileMap/@CharacterBody2D@29337" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29340" to="TileMap/@CharacterBody2D@29340" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29341" to="TileMap/@CharacterBody2D@29341" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29419" to="TileMap/@CharacterBody2D@29419" method="turn_x"]
 [connection signal="collided_wall" from="TileMap/KoopaRed" to="TileMap/KoopaRed" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120660" to="TileMap/@CharacterBody2D@120660" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29420" to="TileMap/@CharacterBody2D@29420" method="turn_x"]
 [connection signal="collided_wall" from="TileMap/Goomba" to="TileMap/Goomba" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120661" to="TileMap/@CharacterBody2D@120661" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120662" to="TileMap/@CharacterBody2D@120662" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120663" to="TileMap/@CharacterBody2D@120663" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120664" to="TileMap/@CharacterBody2D@120664" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120667" to="TileMap/@CharacterBody2D@120667" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120668" to="TileMap/@CharacterBody2D@120668" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120669" to="TileMap/@CharacterBody2D@120669" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120670" to="TileMap/@CharacterBody2D@120670" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120671" to="TileMap/@CharacterBody2D@120671" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120672" to="TileMap/@CharacterBody2D@120672" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120673" to="TileMap/@CharacterBody2D@120673" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120674" to="TileMap/@CharacterBody2D@120674" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@120675" to="TileMap/@CharacterBody2D@120675" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29421" to="TileMap/@CharacterBody2D@29421" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29422" to="TileMap/@CharacterBody2D@29422" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29423" to="TileMap/@CharacterBody2D@29423" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29424" to="TileMap/@CharacterBody2D@29424" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29427" to="TileMap/@CharacterBody2D@29427" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29428" to="TileMap/@CharacterBody2D@29428" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29429" to="TileMap/@CharacterBody2D@29429" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29430" to="TileMap/@CharacterBody2D@29430" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29431" to="TileMap/@CharacterBody2D@29431" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29432" to="TileMap/@CharacterBody2D@29432" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29433" to="TileMap/@CharacterBody2D@29433" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29434" to="TileMap/@CharacterBody2D@29434" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@29435" to="TileMap/@CharacterBody2D@29435" method="turn_x"]

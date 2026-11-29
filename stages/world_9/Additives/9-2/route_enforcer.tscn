@@ -1,16 +1,16 @@
-[gd_scene load_steps=3 format=3 uid="uid://dw3teq0s0f3a0"]
+[gd_scene format=3 uid="uid://dw3teq0s0f3a0"]
 
 [ext_resource type="Script" uid="uid://gnm55eh5q7ot" path="res://stages/world_9/Additives/9-2/scripts/route_detector.gd" id="1_rip02"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_te5h4"]
 size = Vector2(64, 26)
 
-[node name="RouteEnforcer" type="Node2D"]
+[node name="RouteEnforcer" type="Node2D" unique_id=1413529906]
 script = ExtResource("1_rip02")
 
-[node name="PlayerDetector" type="Area2D" parent="."]
+[node name="PlayerDetector" type="Area2D" parent="." unique_id=2011074346]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerDetector"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerDetector" unique_id=228051605]
 visible = false
 shape = SubResource("RectangleShape2D_te5h4")
 

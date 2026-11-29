@@ -1,12 +1,12 @@
-[gd_scene load_steps=4 format=3 uid="uid://cdx3w1fqaokwx"]
+[gd_scene format=3 uid="uid://cdx3w1fqaokwx"]
 
 [ext_resource type="PackedScene" uid="uid://p23jgidr27o5" path="res://stages/main/credits/sections/template/credits_section.tscn" id="1_ydqsg"]
 [ext_resource type="FontFile" uid="uid://dam7p4rtnpfd7" path="res://addons/fonts/special_fonts/ComixHeavy_Telexified+Cyr.otf" id="2_kie0u"]
 [ext_resource type="Texture2D" uid="uid://b1oopgjbmg11a" path="res://stages/main/credits/textures/tails_w.png" id="3_bcuq6"]
 
-[node name="SectionSkinTails" instance=ExtResource("1_ydqsg")]
+[node name="SectionSkinTails" unique_id=2061225535 instance=ExtResource("1_ydqsg")]
 
-[node name="RichTextLabel" type="RichTextLabel" parent="." index="0"]
+[node name="RichTextLabel" type="RichTextLabel" parent="." index="0" unique_id=704234704]
 offset_top = 128.0
 offset_right = 640.0
 offset_bottom = 376.0
@@ -27,6 +27,6 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="TailsW" type="Sprite2D" parent="." index="1"]
+[node name="TailsW" type="Sprite2D" parent="." index="1" unique_id=272118871]
 position = Vector2(320, 96)
 texture = ExtResource("3_bcuq6")

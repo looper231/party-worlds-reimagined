@@ -1,4 +1,4 @@
-[gd_scene load_steps=80 format=3 uid="uid://bk3l0dtaiqn2n"]
+[gd_scene format=3 uid="uid://bk3l0dtaiqn2n"]
 
 [ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_sh1nc"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_klknx"]
@@ -11,7 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://et2504ye38n4" path="res://FX/leaves/leaves-falling.tscn" id="8_50450"]
 [ext_resource type="Texture2D" uid="uid://1nqgpacgkquq" path="res://gfx/bg-elements/leaves/cherry1_g.png" id="9_atkpn"]
 [ext_resource type="Texture2D" uid="uid://b80e8r8hqkd2l" path="res://gfx/world4/grass_dark.png" id="10_1igf7"]
-[ext_resource type="Texture2D" uid="uid://ui2dh42qqyem" path="res://gfx/bg-elements/leaves/cherry2_g.png" id="10_81nt2"]
+[ext_resource type="Texture2D" uid="uid://ui2dh42qqyem" path="res://FX/leaves/cherry2_g.png" id="10_81nt2"]
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="10_jfo3k"]
 [ext_resource type="Texture2D" uid="uid://gj624exni85w" path="res://gfx/world4/dark_green_pipe.png" id="10_lx5pe"]
 [ext_resource type="Texture2D" uid="uid://ha8qmxtef7c5" path="res://gfx/world4/dark_grassland_scenery.png" id="11_80xm6"]
@@ -643,50 +643,23 @@ gradient = SubResource("Gradient_a3tqt")
 fill_from = Vector2(0, 1)
 fill_to = Vector2(0, 0)
 
-[sub_resource type="Resource" id="Resource_b1uwi"]
+[sub_resource type="Resource" id="Resource_0wnrm"]
 resource_local_to_scene = true
 script = ExtResource("52_76dx3")
 creation_nodepack = ExtResource("51_6lnyb")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_g6vls"]
+[sub_resource type="Resource" id="Resource_c3868"]
 resource_local_to_scene = true
 script = ExtResource("52_76dx3")
 creation_nodepack = ExtResource("51_6lnyb")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_7j28e"]
+[sub_resource type="Resource" id="Resource_lpi88"]
 resource_local_to_scene = true
 script = ExtResource("52_76dx3")
 creation_nodepack = ExtResource("51_6lnyb")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
 [sub_resource type="Curve2D" id="Curve2D_earch"]
 _data = {
@@ -712,47 +685,47 @@ _data = {
 }
 point_count = 8
 
-[node name="4-3" type="Node2D"]
+[node name="4-3" type="Node2D" unique_id=1534543378]
 script = ExtResource("1_sh1nc")
 time = 430
 completion_music = ExtResource("2_qowhr")
 jump_to_scene = "res://stages/world_4/map_4.tscn"
 
-[node name="Secret Unlocker" type="Node" parent="."]
+[node name="Secret Unlocker" type="Node" parent="." unique_id=1544703583]
 script = ExtResource("3_bcpyd")
 secrets = Array[String](["bonus rooms"])
 toast_text_overrides = Array[String](["all 20 bonus rooms found"])
 progress_by_id = "4-3"
 progress_to = 20
 
-[node name="MusicLoader" parent="." instance=ExtResource("2_klknx")]
+[node name="MusicLoader" parent="." unique_id=1253975841 instance=ExtResource("2_klknx")]
 music = Array[Resource]([ExtResource("4_1qowm")])
 volume_db = Array[float]([-4.0])
 
-[node name="Mario" parent="." instance=ExtResource("4_ceu2u")]
+[node name="Mario" parent="." unique_id=629073097 instance=ExtResource("4_ceu2u")]
 position = Vector2(80, 16)
 
-[node name="PlayerCamera2D" type="Camera2D" parent="."]
+[node name="PlayerCamera2D" type="Camera2D" parent="." unique_id=1686204039]
 editor_draw_screen = false
 script = ExtResource("6_cbsxg")
 metadata/_edit_lock_ = true
 
-[node name="CameraArea" parent="." instance=ExtResource("7_fy6um")]
+[node name="CameraArea" parent="." unique_id=1337274432 instance=ExtResource("7_fy6um")]
 offset_right = 16512.0
 offset_bottom = 480.0
 metadata/_edit_lock_ = true
 
-[node name="Leaves-falling" parent="." instance=ExtResource("8_50450")]
+[node name="Leaves-falling" parent="." unique_id=397396665 instance=ExtResource("8_50450")]
 amount = 135
 texture = ExtResource("9_atkpn")
 script = null
 
-[node name="Leaves-falling2" parent="." instance=ExtResource("8_50450")]
+[node name="Leaves-falling2" parent="." unique_id=235411 instance=ExtResource("8_50450")]
 amount = 135
 texture = ExtResource("10_81nt2")
 script = null
 
-[node name="TileMap" type="TileMap" parent="."]
+[node name="TileMap" type="TileMap" parent="." unique_id=961543841]
 tile_set = SubResource("TileSet_ht035")
 format = 2
 layer_0/name = "main"
@@ -761,46 +734,46 @@ layer_1/name = "back"
 layer_1/tile_data = PackedInt32Array(917792, 65540, 0, 852256, 65540, 0, 852257, 65540, 0, 786721, 65540, 0, 721185, 65540, 0, 655649, 65540, 0, 590113, 65540, 0, 917791, 65540, 0, 983327, 65540, 0, 262392, 65540, 0, 327928, 65540, 0, 393464, 65540, 0, 459000, 65540, 0, 459001, 65540, 0, 524537, 65540, 0, 852126, 65540, 0, 917661, 65540, 0, 917660, 65540, 0, 983195, 65540, 0, 983148, 65540, 0, 917612, 65540, 0, 917613, 65540, 0, 917614, 65540, 0, 852078, 65540, 0, 852066, 65540, 0, 917601, 65540, 0, 983136, 65540, 0, 720967, 65540, 0, 786504, 65540, 0, 852014, 65540, 0, 917550, 65540, 0, 917551, 65540, 0, 852015, 65540, 0, 852013, 65540, 0, 852016, 65540, 0, 852119, 65540, 0, 852120, 65540, 0, 852221, 65540, 0, 786686, 65540, 0, 721150, 65540, 0, 655615, 65540, 0, 655643, 65540, 0, 655644, 65540, 0, 655645, 65540, 0, 590110, 65540, 0, 590111, 65540, 0, 590112, 65540, 0, 655648, 65540, 0, 655647, 65540, 0, 852276, 65540, 0, 852275, 65540, 0, 917810, 65540, 0, 917809, 65540, 0, 917803, 65540, 0, 917804, 65540, 0, 852268, 65540, 0, 852247, 65540, 0, 917782, 65540, 0, 721174, 65540, 0, 655637, 65540, 0, 852314, 65540, 0, 852315, 65540, 0, 917852, 65540, 0, 917853, 65540, 0, 589959, 65540, 0, 589960, 65540, 0, 589961, 65540, 0, 524426, 65540, 0, 524427, 65540, 0, 917730, 65540, 0, 917729, 65540, 0, 131394, 65540, 0, 196930, 65540, 0, 262466, 65540, 0, 328003, 65540, 0, 393539, 65540, 0, 459075, 65540, 0, 524611, 65540, 0, 590148, 65540, 0, 655684, 65540, 0, 328001, 65540, 0, 917830, 65540, 0, 917831, 65540, 0, 852307, 65540, 0, 917842, 65540, 0, 393573, 65540, 0, 393574, 65540, 0, 459111, 65540, 0, 917895, 65540, 0, 852359, 65540, 0, 786824, 65540, 0, 852388, 65540, 0, 852387, 65540, 0, 917921, 65540, 0, 917920, 65540, 0, 917939, 65540, 0, 852404, 65540, 0, 852435, 65540, 0, 917972, 65540, 0, 852439, 65540, 0, 655844, 65540, 0, 721380, 65540, 0, 721383, 65540, 0, 786919, 65540, 0, 721384, 131076, 0, 786922, 65540, 0, 852458, 65540, 0, 786923, 131076, 0, 852459, 131076, 1342177280, 786916, 65540, 0, 786917, 65540, 0, 852455, 65540, 0, 786920, 4, 805306368, 917994, 65540, 0, 917995, 131076, 0, 852483, 65540, 0, 852482, 65540, 0, 918017, 65540, 0, 918016, 65540, 0, 918009, 65540, 0, 852472, 65540, 0, 918006, 65540, 0, 852468, 65540, 0, 918003, 65540, 0, 720935, 65538, 4, 524321, 2, 7, 524320, 2, 7, 524319, 2, 7, 786485, 3, 65536, 786472, 3, 65536, 589880, 2, 4, 196670, 2, 4, 262212, 2, 7, 262210, 2, 7, 458824, 65538, 4, 786511, 2, 7, 786512, 2, 7, 786513, 2, 7, 786517, 2, 7, 786528, 3, 65536, 262246, 65538, 4, 327777, 2, 7, 262254, 2, 4, 524407, 2, 7, 655483, 2, 7, 655482, 2, 7, 589952, 65538, 4, 393346, 2, 4, 458887, 2, 7, 458888, 2, 7, 458893, 3, 65536, 786538, 3, 65536, 786539, 3, 65536, 721009, 65538, 4, 327846, 65538, 4, 393381, 2, 7, 393380, 2, 7, 393379, 2, 7, 393392, 2, 7, 393395, 2, 7, 786657, 3, 65536, 459005, 65538, 4, 655609, 2, 4, 459030, 2, 4, 524572, 3, 65536, 524571, 3, 65536, 590116, 65538, 4, 721202, 2, 4, 327997, 2, 4, 65865, 2, 7, 65864, 2, 7, 786785, 2, 7, 786784, 2, 7, 786780, 2, 7, 721241, 65538, 4, 262498, 2, 4, 721223, 3, 65536, 786734, 3, 65536, 328043, 3, 65536, 328040, 2, 7, 328038, 2, 7, 524685, 2, 7, 590225, 2, 7, 590231, 65538, 4, 590230, 2, 4, 786849, 2, 7, 786848, 2, 7, 786847, 2, 7, 721331, 65538, 4, 262585, 2, 4, 655823, 2, 4, 721367, 3, 65536, 393703, 3, 65536, 590316, 65538, 4, 262629, 2, 7, 786927, 2, 7, 786928, 2, 7, 786929, 2, 7, 786946, 2, 7, 786945, 2, 7, 721407, 65538, 4)
 metadata/_edit_lock_ = true
 
-[node name="MusicOverlay" parent="." instance=ExtResource("34_e55go")]
+[node name="MusicOverlay" parent="." unique_id=176995595 instance=ExtResource("34_e55go")]
 text = Array[String](["darkman007 - sad song"])
 
-[node name="HUD" parent="." instance=ExtResource("10_jfo3k")]
+[node name="HUD" parent="." unique_id=810369804 instance=ExtResource("10_jfo3k")]
 
-[node name="Label" parent="HUD" instance=ExtResource("34_sc8wf")]
+[node name="Label" parent="HUD" unique_id=1442859678 instance=ExtResource("34_sc8wf")]
 text = "mellow forest"
 
-[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=90639095]
 
-[node name="gradient" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="gradient" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1170516997]
 motion_scale = Vector2(0, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/gradient"]
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/gradient" unique_id=245608801]
 position = Vector2(320, 240)
 scale = Vector2(10, 7.5)
 texture = SubResource("GradientTexture2D_x4njp")
 metadata/_edit_lock_ = true
 
-[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1712330669]
 motion_scale = Vector2(0.5, 0)
 motion_mirroring = Vector2(1888, 0)
 
-[node name="CloudsSeaDark" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+[node name="CloudsSeaDark" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=1771957181]
 modulate = Color(0.760784, 0.760784, 0.760784, 0.678431)
 position = Vector2(944, 305)
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("15_4vd0s")
 metadata/_edit_lock_ = true
 
-[node name="ParallaxLayer2" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="ParallaxBackground" unique_id=495054912]
 motion_scale = Vector2(0.8, 0)
 motion_mirroring = Vector2(817, 0)
 
-[node name="DarkMounts" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+[node name="DarkMounts" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=1146188930]
 position = Vector2(409, 384)
 texture = ExtResource("16_8pmp0")
 metadata/_edit_lock_ = true
 
-[node name="4-3Leaves" type="Sprite2D" parent="."]
+[node name="4-3Leaves" type="Sprite2D" parent="." unique_id=171820643]
 z_index = 3
 texture_repeat = 2
 position = Vector2(8320, 16)
@@ -809,12 +782,12 @@ region_enabled = true
 region_rect = Rect2(0, 0, 16640, 34)
 metadata/_edit_lock_ = true
 
-[node name="ParallaxBackground2" type="ParallaxBackground" parent="."]
+[node name="ParallaxBackground2" type="ParallaxBackground" parent="." unique_id=1870431585]
 layer = -1
 
-[node name="scenery" type="ParallaxLayer" parent="ParallaxBackground2"]
+[node name="scenery" type="ParallaxLayer" parent="ParallaxBackground2" unique_id=438837869]
 
-[node name="TileMap2" type="TileMap" parent="ParallaxBackground2/scenery"]
+[node name="TileMap2" type="TileMap" parent="ParallaxBackground2/scenery" unique_id=1105252177]
 tile_set = SubResource("TileSet_ht035")
 format = 2
 layer_0/name = "main"
@@ -823,10 +796,10 @@ layer_1/name = "back"
 layer_1/tile_data = PackedInt32Array(-1048391, 3, 65536, -1048377, 3, 65536, -1048378, 3, 65536)
 metadata/_edit_lock_ = true
 
-[node name="trunks" type="ParallaxLayer" parent="ParallaxBackground2"]
+[node name="trunks" type="ParallaxLayer" parent="ParallaxBackground2" unique_id=691740392]
 motion_mirroring = Vector2(1200, 0)
 
-[node name="3-1Tree" type="Sprite2D" parent="ParallaxBackground2/trunks"]
+[node name="3-1Tree" type="Sprite2D" parent="ParallaxBackground2/trunks" unique_id=1965227647]
 texture_repeat = 2
 position = Vector2(80, 240)
 texture = ExtResource("18_41jxc")
@@ -834,7 +807,7 @@ region_enabled = true
 region_rect = Rect2(0, 0, 32, 480)
 metadata/_edit_lock_ = true
 
-[node name="3-1Tree2" type="Sprite2D" parent="ParallaxBackground2/trunks"]
+[node name="3-1Tree2" type="Sprite2D" parent="ParallaxBackground2/trunks" unique_id=953539604]
 texture_repeat = 2
 position = Vector2(528, 240)
 texture = ExtResource("18_41jxc")
@@ -842,7 +815,7 @@ region_enabled = true
 region_rect = Rect2(0, 0, 32, 480)
 metadata/_edit_lock_ = true
 
-[node name="3-1Tree3" type="Sprite2D" parent="ParallaxBackground2/trunks"]
+[node name="3-1Tree3" type="Sprite2D" parent="ParallaxBackground2/trunks" unique_id=1698399612]
 texture_repeat = 2
 position = Vector2(320, 240)
 texture = ExtResource("18_41jxc")
@@ -850,7 +823,7 @@ region_enabled = true
 region_rect = Rect2(0, 0, 32, 480)
 metadata/_edit_lock_ = true
 
-[node name="3-1Tree4" type="Sprite2D" parent="ParallaxBackground2/trunks"]
+[node name="3-1Tree4" type="Sprite2D" parent="ParallaxBackground2/trunks" unique_id=1354715219]
 texture_repeat = 2
 position = Vector2(752, 240)
 texture = ExtResource("18_41jxc")
@@ -858,7 +831,7 @@ region_enabled = true
 region_rect = Rect2(0, 0, 32, 480)
 metadata/_edit_lock_ = true
 
-[node name="3-1Tree5" type="Sprite2D" parent="ParallaxBackground2/trunks"]
+[node name="3-1Tree5" type="Sprite2D" parent="ParallaxBackground2/trunks" unique_id=1371534012]
 texture_repeat = 2
 position = Vector2(1104, 240)
 texture = ExtResource("18_41jxc")
@@ -866,7 +839,7 @@ region_enabled = true
 region_rect = Rect2(0, 0, 32, 480)
 metadata/_edit_lock_ = true
 
-[node name="3-1Tree6" type="Sprite2D" parent="ParallaxBackground2/trunks"]
+[node name="3-1Tree6" type="Sprite2D" parent="ParallaxBackground2/trunks" unique_id=1043858557]
 texture_repeat = 2
 position = Vector2(816, 240)
 texture = ExtResource("18_41jxc")
@@ -874,16 +847,16 @@ region_enabled = true
 region_rect = Rect2(0, 0, 32, 480)
 metadata/_edit_lock_ = true
 
-[node name="Checkpoint" parent="." instance=ExtResource("47_lpth0")]
+[node name="Checkpoint" parent="." unique_id=1017496140 instance=ExtResource("47_lpth0")]
 position = Vector2(10816, 416)
 
-[node name="Objects" type="Node2D" parent="."]
+[node name="Objects" type="Node2D" parent="." unique_id=1666302485]
 
-[node name="Sign2" type="Sprite2D" parent="Objects"]
+[node name="Sign2" type="Sprite2D" parent="Objects" unique_id=327754369]
 position = Vector2(704, 361)
 texture = ExtResource("44_rrxxx")
 
-[node name="LabelMisterEarl" parent="Objects/Sign2" instance=ExtResource("45_a4asv")]
+[node name="LabelMisterEarl" parent="Objects/Sign2" unique_id=1131179912 instance=ExtResource("45_a4asv")]
 offset_left = -48.0
 offset_top = -50.0
 offset_right = 50.0
@@ -891,7 +864,7 @@ offset_bottom = -34.0
 theme_override_colors/font_color = Color(1, 0.619608, 0.619608, 1)
 text = "warning"
 
-[node name="LabelMisterEarl2" parent="Objects/Sign2" instance=ExtResource("45_a4asv")]
+[node name="LabelMisterEarl2" parent="Objects/Sign2" unique_id=51174952 instance=ExtResource("45_a4asv")]
 offset_left = -48.0
 offset_top = -33.0
 offset_right = 50.0
@@ -900,40 +873,40 @@ theme_override_font_sizes/font_size = 17
 text = "chaotic rotodiscs
 ahead"
 
-[node name="QuestionBlockLife" parent="Objects" instance=ExtResource("50_ll05c")]
+[node name="QuestionBlockLife" parent="Objects" unique_id=1778748726 instance=ExtResource("50_ll05c")]
 position = Vector2(3664, 16)
-result = SubResource("Resource_b1uwi")
+result = SubResource("Resource_0wnrm")
 initially_visible_and_solid = false
 exists_once = true
 
-[node name="QuestionBlockLife2" parent="Objects" instance=ExtResource("50_ll05c")]
+[node name="QuestionBlockLife2" parent="Objects" unique_id=1223196766 instance=ExtResource("50_ll05c")]
 position = Vector2(3696, 16)
-result = SubResource("Resource_g6vls")
+result = SubResource("Resource_c3868")
 initially_visible_and_solid = false
 exists_once = true
 
-[node name="QuestionBlockLife3" parent="Objects" instance=ExtResource("50_ll05c")]
+[node name="QuestionBlockLife3" parent="Objects" unique_id=1918688778 instance=ExtResource("50_ll05c")]
 position = Vector2(3632, 16)
-result = SubResource("Resource_7j28e")
+result = SubResource("Resource_lpi88")
 initially_visible_and_solid = false
 exists_once = true
 
-[node name="Platforms" type="Node2D" parent="."]
+[node name="Platforms" type="Node2D" parent="." unique_id=752671088]
 
-[node name="Path2D" type="Path2D" parent="Platforms"]
+[node name="Path2D" type="Path2D" parent="Platforms" unique_id=2132838491]
 position = Vector2(48, 16)
 curve = SubResource("Curve2D_earch")
 
-[node name="PlatformPath" parent="Platforms/Path2D" instance=ExtResource("43_ewbun")]
+[node name="PlatformPath" parent="Platforms/Path2D" unique_id=355042904 instance=ExtResource("43_ewbun")]
 position = Vector2(6272, 352)
 
-[node name="RotoCenter5" parent="Platforms/Path2D/PlatformPath" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter5" parent="Platforms/Path2D/PlatformPath" unique_id=550077054 instance=ExtResource("38_8mkdg")]
 position = Vector2(0, 16)
 
-[node name="Sprite" parent="Platforms/Path2D/PlatformPath/RotoCenter5" index="0"]
+[node name="Sprite" parent="Platforms/Path2D/PlatformPath/RotoCenter5" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Platforms/Path2D/PlatformPath/RotoCenter5" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Platforms/Path2D/PlatformPath/RotoCenter5" unique_id=567645937 instance=ExtResource("39_w6t4y")]
 z_index = 1
 position = Vector2(-43, 71)
 preview = true
@@ -944,21 +917,21 @@ amplitude_max = Vector2(150, 170)
 phase = 130.001
 frequency = 100.0
 
-[node name="Path2D2" type="Path2D" parent="Platforms"]
+[node name="Path2D2" type="Path2D" parent="Platforms" unique_id=799544722]
 position = Vector2(400, 48)
 curve = SubResource("Curve2D_5n73d")
 
-[node name="PlatformPath2" parent="Platforms/Path2D2" instance=ExtResource("43_ewbun")]
+[node name="PlatformPath2" parent="Platforms/Path2D2" unique_id=229941476 instance=ExtResource("43_ewbun")]
 position = Vector2(6528, 160)
 progress = 330.636
 
-[node name="RotoCenter6" parent="Platforms/Path2D2/PlatformPath2" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter6" parent="Platforms/Path2D2/PlatformPath2" unique_id=421374150 instance=ExtResource("38_8mkdg")]
 position = Vector2(-0.000976563, 16)
 
-[node name="Sprite" parent="Platforms/Path2D2/PlatformPath2/RotoCenter6" index="0"]
+[node name="Sprite" parent="Platforms/Path2D2/PlatformPath2/RotoCenter6" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Platforms/Path2D2/PlatformPath2/RotoCenter6" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Platforms/Path2D2/PlatformPath2/RotoCenter6" unique_id=278042756 instance=ExtResource("39_w6t4y")]
 z_index = 1
 position = Vector2(-69, -13)
 preview = true
@@ -969,17 +942,17 @@ amplitude_max = Vector2(150, 170)
 phase = -173.333
 frequency = -100.0
 
-[node name="PlatformPath3" parent="Platforms" instance=ExtResource("43_ewbun")]
+[node name="PlatformPath3" parent="Platforms" unique_id=1119604180 instance=ExtResource("43_ewbun")]
 position = Vector2(7424, 336)
 falling_enabled = true
 
-[node name="RotoCenter6" parent="Platforms/PlatformPath3" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter6" parent="Platforms/PlatformPath3" unique_id=792481277 instance=ExtResource("38_8mkdg")]
 position = Vector2(-0.000976563, 7)
 
-[node name="Sprite" parent="Platforms/PlatformPath3/RotoCenter6" index="0"]
+[node name="Sprite" parent="Platforms/PlatformPath3/RotoCenter6" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Platforms/PlatformPath3/RotoCenter6" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Platforms/PlatformPath3/RotoCenter6" unique_id=532650601 instance=ExtResource("39_w6t4y")]
 z_index = 1
 position = Vector2(46, 0)
 preview = true
@@ -987,17 +960,17 @@ amplitude = Vector2(50, 0)
 phase = -23.3327
 frequency = -100.0
 
-[node name="PlatformPath4" parent="Platforms" instance=ExtResource("43_ewbun")]
+[node name="PlatformPath4" parent="Platforms" unique_id=689407326 instance=ExtResource("43_ewbun")]
 position = Vector2(7680, 384)
 falling_enabled = true
 
-[node name="RotoCenter6" parent="Platforms/PlatformPath4" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter6" parent="Platforms/PlatformPath4" unique_id=1286836110 instance=ExtResource("38_8mkdg")]
 position = Vector2(-0.000976563, 7)
 
-[node name="Sprite" parent="Platforms/PlatformPath4/RotoCenter6" index="0"]
+[node name="Sprite" parent="Platforms/PlatformPath4/RotoCenter6" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Platforms/PlatformPath4/RotoCenter6" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Platforms/PlatformPath4/RotoCenter6" unique_id=773555526 instance=ExtResource("39_w6t4y")]
 z_index = 1
 position = Vector2(-13, 0)
 preview = true
@@ -1005,18 +978,18 @@ amplitude = Vector2(50, 0)
 phase = 106.667
 frequency = 100.0
 
-[node name="PlatformPath5" parent="Platforms" instance=ExtResource("43_ewbun")]
+[node name="PlatformPath5" parent="Platforms" unique_id=1124798254 instance=ExtResource("43_ewbun")]
 position = Vector2(14384, 256)
 falling_enabled = true
 
-[node name="RotoCenter6" parent="Platforms/PlatformPath5" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter6" parent="Platforms/PlatformPath5" unique_id=149923439 instance=ExtResource("38_8mkdg")]
 position = Vector2(-0.000976563, 7)
 metadata/_edit_lock_ = true
 
-[node name="Sprite" parent="Platforms/PlatformPath5/RotoCenter6" index="0"]
+[node name="Sprite" parent="Platforms/PlatformPath5/RotoCenter6" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Platforms/PlatformPath5/RotoCenter6" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Platforms/PlatformPath5/RotoCenter6" unique_id=1030046865 instance=ExtResource("39_w6t4y")]
 z_index = 1
 position = Vector2(-13, 0)
 preview = true
@@ -1025,21 +998,21 @@ phase = 106.667
 frequency = 100.0
 metadata/_edit_lock_ = true
 
-[node name="Path2D3" type="Path2D" parent="Platforms"]
+[node name="Path2D3" type="Path2D" parent="Platforms" unique_id=575338256]
 curve = SubResource("Curve2D_qslnr")
 
-[node name="PlatformPath3" parent="Platforms/Path2D3" instance=ExtResource("43_ewbun")]
-position = Vector2(8240.31, 245.941)
+[node name="PlatformPath3" parent="Platforms/Path2D3" unique_id=145634300 instance=ExtResource("43_ewbun")]
+position = Vector2(8240.306, 245.94066)
 progress = 237.934
 loop = true
 
-[node name="RotoCenter6" parent="Platforms/Path2D3/PlatformPath3" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter6" parent="Platforms/Path2D3/PlatformPath3" unique_id=1699233289 instance=ExtResource("38_8mkdg")]
 position = Vector2(-0.000976563, 16)
 
-[node name="Sprite" parent="Platforms/Path2D3/PlatformPath3/RotoCenter6" index="0"]
+[node name="Sprite" parent="Platforms/Path2D3/PlatformPath3/RotoCenter6" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Platforms/Path2D3/PlatformPath3/RotoCenter6" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Platforms/Path2D3/PlatformPath3/RotoCenter6" unique_id=681786128 instance=ExtResource("39_w6t4y")]
 z_index = 1
 position = Vector2(-77, -16)
 preview = true
@@ -1050,18 +1023,18 @@ amplitude_max = Vector2(150, 170)
 phase = -146.667
 frequency = 100.0
 
-[node name="PlatformPath4" parent="Platforms/Path2D3" instance=ExtResource("43_ewbun")]
-position = Vector2(8656.07, 244.645)
+[node name="PlatformPath4" parent="Platforms/Path2D3" unique_id=699752943 instance=ExtResource("43_ewbun")]
+position = Vector2(8656.073, 244.64531)
 progress = 886.74
 loop = true
 
-[node name="RotoCenter6" parent="Platforms/Path2D3/PlatformPath4" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter6" parent="Platforms/Path2D3/PlatformPath4" unique_id=1652701778 instance=ExtResource("38_8mkdg")]
 position = Vector2(-0.000976563, 16)
 
-[node name="Sprite" parent="Platforms/Path2D3/PlatformPath4/RotoCenter6" index="0"]
+[node name="Sprite" parent="Platforms/Path2D3/PlatformPath4/RotoCenter6" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Platforms/Path2D3/PlatformPath4/RotoCenter6" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Platforms/Path2D3/PlatformPath4/RotoCenter6" unique_id=2140063373 instance=ExtResource("39_w6t4y")]
 z_index = 1
 position = Vector2(-89, -4)
 preview = true
@@ -1072,125 +1045,125 @@ amplitude_max = Vector2(150, 170)
 phase = -173.333
 frequency = -100.0
 
-[node name="Path2D4" type="Path2D" parent="Platforms"]
+[node name="Path2D4" type="Path2D" parent="Platforms" unique_id=575981713]
 curve = SubResource("Curve2D_5bu7r")
 
-[node name="PlatformPath" parent="Platforms/Path2D4" instance=ExtResource("43_ewbun")]
+[node name="PlatformPath" parent="Platforms/Path2D4" unique_id=1298943431 instance=ExtResource("43_ewbun")]
 position = Vector2(11408, 416)
 touching_player_touched_movement = true
 speed = 100.0
 loop_backwards = false
 
-[node name="RotoCenter" parent="Platforms/Path2D4/PlatformPath" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter" parent="Platforms/Path2D4/PlatformPath" unique_id=815351349 instance=ExtResource("38_8mkdg")]
 
-[node name="Sprite" parent="Platforms/Path2D4/PlatformPath/RotoCenter" index="0"]
+[node name="Sprite" parent="Platforms/Path2D4/PlatformPath/RotoCenter" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Platforms/Path2D4/PlatformPath/RotoCenter" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Platforms/Path2D4/PlatformPath/RotoCenter" unique_id=1708577713 instance=ExtResource("39_w6t4y")]
 position = Vector2(64, 0)
 amplitude = Vector2(64, 0)
 
-[node name="Rotos" type="Node2D" parent="."]
+[node name="Rotos" type="Node2D" parent="." unique_id=593925361]
 
-[node name="RotoCenter" type="Sprite2D" parent="Rotos"]
+[node name="RotoCenter" type="Sprite2D" parent="Rotos" unique_id=968403204]
 position = Vector2(2064, 176)
 texture = ExtResource("44_y4rkx")
 
-[node name="RotoRed" parent="Rotos/RotoCenter" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter" unique_id=63558105 instance=ExtResource("39_w6t4y")]
 position = Vector2(0, 63)
 preview = true
 amplitude = Vector2(0, 64)
 phase = 81.7607
 frequency = 100.0
 
-[node name="RotoCenter2" type="Sprite2D" parent="Rotos"]
+[node name="RotoCenter2" type="Sprite2D" parent="Rotos" unique_id=1550369162]
 position = Vector2(2032, 176)
 texture = ExtResource("44_y4rkx")
 
-[node name="RotoRed" parent="Rotos/RotoCenter2" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter2" unique_id=1124118074 instance=ExtResource("39_w6t4y")]
 position = Vector2(0, 64)
 preview = true
 amplitude = Vector2(0, 64)
 phase = 90.8807
 frequency = 100.0
 
-[node name="RotoCenter3" type="Sprite2D" parent="Rotos"]
+[node name="RotoCenter3" type="Sprite2D" parent="Rotos" unique_id=1522130120]
 position = Vector2(2096, 176)
 texture = ExtResource("44_y4rkx")
 
-[node name="RotoRed" parent="Rotos/RotoCenter3" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter3" unique_id=1274025477 instance=ExtResource("39_w6t4y")]
 position = Vector2(0, 61)
 preview = true
 amplitude = Vector2(0, 64)
 phase = 72.6407
 frequency = 100.0
 
-[node name="RotoCenter4" type="Sprite2D" parent="Rotos"]
+[node name="RotoCenter4" type="Sprite2D" parent="Rotos" unique_id=1382493718]
 position = Vector2(2128, 176)
 texture = ExtResource("44_y4rkx")
 
-[node name="RotoRed" parent="Rotos/RotoCenter4" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter4" unique_id=2054194190 instance=ExtResource("39_w6t4y")]
 position = Vector2(0, 56)
 preview = true
 amplitude = Vector2(0, 64)
 phase = 63.5207
 frequency = 100.0
 
-[node name="RotoCenter5" type="Sprite2D" parent="Rotos"]
+[node name="RotoCenter5" type="Sprite2D" parent="Rotos" unique_id=68082561]
 position = Vector2(2160, 176)
 texture = ExtResource("44_y4rkx")
 
-[node name="RotoRed" parent="Rotos/RotoCenter5" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter5" unique_id=1897603753 instance=ExtResource("39_w6t4y")]
 position = Vector2(0, 51)
 preview = true
 amplitude = Vector2(0, 64)
 phase = 54.4007
 frequency = 100.0
 
-[node name="RotoCenter6" type="Sprite2D" parent="Rotos"]
+[node name="RotoCenter6" type="Sprite2D" parent="Rotos" unique_id=355186840]
 position = Vector2(2192, 176)
 texture = ExtResource("44_y4rkx")
 
-[node name="RotoRed" parent="Rotos/RotoCenter6" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter6" unique_id=1018164612 instance=ExtResource("39_w6t4y")]
 position = Vector2(0, 44)
 preview = true
 amplitude = Vector2(0, 64)
 phase = 45.2807
 frequency = 100.0
 
-[node name="RotoCenter7" type="Sprite2D" parent="Rotos"]
+[node name="RotoCenter7" type="Sprite2D" parent="Rotos" unique_id=1973311718]
 position = Vector2(2224, 176)
 texture = ExtResource("44_y4rkx")
 
-[node name="RotoRed" parent="Rotos/RotoCenter7" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter7" unique_id=1939072919 instance=ExtResource("39_w6t4y")]
 position = Vector2(0, 36)
 preview = true
 amplitude = Vector2(0, 64)
 phase = 36.1607
 frequency = 100.0
 
-[node name="RotoCenter8" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter8" parent="Rotos" unique_id=2022946662 instance=ExtResource("38_8mkdg")]
 position = Vector2(4656, 336)
 preview = true
 
-[node name="RotoRed" parent="Rotos/RotoCenter8" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter8" unique_id=1118777910 instance=ExtResource("39_w6t4y")]
 position = Vector2(-21, 62)
 preview = true
 amplitude = Vector2(150, 64)
 phase = 85.0003
 track_rot = 32.0
 
-[node name="RotoRed2" parent="Rotos/RotoCenter8" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed2" parent="Rotos/RotoCenter8" unique_id=639709538 instance=ExtResource("39_w6t4y")]
 position = Vector2(21, -62)
 preview = true
 amplitude = Vector2(150, 64)
 phase = -94.9997
 track_rot = 32.0
 
-[node name="RotoCenter9" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter9" parent="Rotos" unique_id=1499960055 instance=ExtResource("38_8mkdg")]
 position = Vector2(1264, 304)
 
-[node name="RotoRed" parent="Rotos/RotoCenter9" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter9" unique_id=8595987 instance=ExtResource("39_w6t4y")]
 z_index = 1
 position = Vector2(-12, 7)
 preview = true
@@ -1201,10 +1174,10 @@ amplitude_max = Vector2(100, 100)
 phase = 155.0
 frequency = 200.0
 
-[node name="RotoCenter10" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter10" parent="Rotos" unique_id=202144937 instance=ExtResource("38_8mkdg")]
 position = Vector2(2672, 272)
 
-[node name="RotoRed" parent="Rotos/RotoCenter10" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter10" unique_id=1018245244 instance=ExtResource("39_w6t4y")]
 z_index = 1
 position = Vector2(-11, 47)
 preview = true
@@ -1213,10 +1186,10 @@ amplitude_max = Vector2(100, 100)
 phase = 113.333
 frequency = 200.0
 
-[node name="RotoCenter11" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter11" parent="Rotos" unique_id=1084936511 instance=ExtResource("38_8mkdg")]
 position = Vector2(2672, 368)
 
-[node name="RotoRed" parent="Rotos/RotoCenter11" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter11" unique_id=1289764732 instance=ExtResource("39_w6t4y")]
 z_index = 1
 position = Vector2(-11, -47)
 preview = true
@@ -1225,10 +1198,10 @@ amplitude_max = Vector2(100, 100)
 phase = -113.333
 frequency = -200.0
 
-[node name="RotoCenter12" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter12" parent="Rotos" unique_id=2046017294 instance=ExtResource("38_8mkdg")]
 position = Vector2(3728, 144)
 
-[node name="RotoRed" parent="Rotos/RotoCenter12" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter12" unique_id=1202537909 instance=ExtResource("39_w6t4y")]
 z_index = 1
 position = Vector2(-35, -86)
 preview = true
@@ -1240,131 +1213,131 @@ amplitude_max = Vector2(150, 170)
 phase = -106.666
 frequency = -200.0
 
-[node name="RotoCenter13" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter13" parent="Rotos" unique_id=979312985 instance=ExtResource("38_8mkdg")]
 position = Vector2(9680, 336)
 
-[node name="Sprite" parent="Rotos/RotoCenter13" index="0"]
+[node name="Sprite" parent="Rotos/RotoCenter13" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Rotos/RotoCenter13" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter13" unique_id=938340014 instance=ExtResource("39_w6t4y")]
 position = Vector2(-120, 0)
 amplitude = Vector2(120, 0)
 phase = 180.0
 
-[node name="RotoCenter14" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter14" parent="Rotos" unique_id=453993988 instance=ExtResource("38_8mkdg")]
 position = Vector2(9680, 304)
 
-[node name="Sprite" parent="Rotos/RotoCenter14" index="0"]
+[node name="Sprite" parent="Rotos/RotoCenter14" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Rotos/RotoCenter14" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter14" unique_id=557633095 instance=ExtResource("39_w6t4y")]
 position = Vector2(-119, 0)
 amplitude = Vector2(120, 0)
 phase = 171.0
 
-[node name="RotoCenter15" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter15" parent="Rotos" unique_id=830951941 instance=ExtResource("38_8mkdg")]
 position = Vector2(9680, 272)
 
-[node name="Sprite" parent="Rotos/RotoCenter15" index="0"]
+[node name="Sprite" parent="Rotos/RotoCenter15" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Rotos/RotoCenter15" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter15" unique_id=1958485666 instance=ExtResource("39_w6t4y")]
 position = Vector2(-114, 0)
 amplitude = Vector2(120, 0)
 phase = 162.0
 
-[node name="RotoCenter16" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter16" parent="Rotos" unique_id=958375852 instance=ExtResource("38_8mkdg")]
 position = Vector2(9680, 240)
 
-[node name="Sprite" parent="Rotos/RotoCenter16" index="0"]
+[node name="Sprite" parent="Rotos/RotoCenter16" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Rotos/RotoCenter16" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter16" unique_id=1747104871 instance=ExtResource("39_w6t4y")]
 position = Vector2(-107, 0)
 amplitude = Vector2(120, 0)
 phase = 153.0
 
-[node name="RotoCenter17" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter17" parent="Rotos" unique_id=1630275894 instance=ExtResource("38_8mkdg")]
 position = Vector2(9680, 208)
 
-[node name="Sprite" parent="Rotos/RotoCenter17" index="0"]
+[node name="Sprite" parent="Rotos/RotoCenter17" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Rotos/RotoCenter17" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter17" unique_id=2124130361 instance=ExtResource("39_w6t4y")]
 position = Vector2(107, 0)
 amplitude = Vector2(120, 0)
 phase = 27.0
 
-[node name="RotoCenter18" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter18" parent="Rotos" unique_id=1447016630 instance=ExtResource("38_8mkdg")]
 position = Vector2(9680, 176)
 
-[node name="Sprite" parent="Rotos/RotoCenter18" index="0"]
+[node name="Sprite" parent="Rotos/RotoCenter18" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Rotos/RotoCenter18" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter18" unique_id=452214246 instance=ExtResource("39_w6t4y")]
 position = Vector2(114, 0)
 amplitude = Vector2(120, 0)
 phase = 18.0
 
-[node name="RotoCenter19" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter19" parent="Rotos" unique_id=1310046086 instance=ExtResource("38_8mkdg")]
 position = Vector2(9680, 144)
 
-[node name="Sprite" parent="Rotos/RotoCenter19" index="0"]
+[node name="Sprite" parent="Rotos/RotoCenter19" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Rotos/RotoCenter19" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter19" unique_id=725021809 instance=ExtResource("39_w6t4y")]
 position = Vector2(119, 0)
 amplitude = Vector2(120, 0)
 phase = 9.0
 
-[node name="RotoCenter20" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter20" parent="Rotos" unique_id=457322386 instance=ExtResource("38_8mkdg")]
 position = Vector2(9680, 112)
 
-[node name="Sprite" parent="Rotos/RotoCenter20" index="0"]
+[node name="Sprite" parent="Rotos/RotoCenter20" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Rotos/RotoCenter20" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter20" unique_id=1291221543 instance=ExtResource("39_w6t4y")]
 position = Vector2(120, 0)
 amplitude = Vector2(120, 0)
 
-[node name="RotoCenter21" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter21" parent="Rotos" unique_id=815201294 instance=ExtResource("38_8mkdg")]
 position = Vector2(10448, 144)
 
-[node name="RotoRed" parent="Rotos/RotoCenter21" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter21" unique_id=1137251130 instance=ExtResource("39_w6t4y")]
 position = Vector2(-21, 0)
 preview = true
 amplitude = Vector2(32, 0)
 phase = 131.667
 frequency = 100.0
 
-[node name="RotoCenter22" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter22" parent="Rotos" unique_id=1783143471 instance=ExtResource("38_8mkdg")]
 position = Vector2(10448, 272)
 
-[node name="RotoRed" parent="Rotos/RotoCenter22" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter22" unique_id=1618914997 instance=ExtResource("39_w6t4y")]
 position = Vector2(21, 0)
 preview = true
 amplitude = Vector2(32, 0)
 phase = -48.3323
 frequency = 100.0
 
-[node name="RotoCenter23" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter23" parent="Rotos" unique_id=1179794260 instance=ExtResource("38_8mkdg")]
 position = Vector2(10192, 368)
 
-[node name="RotoRed" parent="Rotos/RotoCenter23" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter23" unique_id=255516047 instance=ExtResource("39_w6t4y")]
 amplitude = Vector2(0, 0)
 frequency = 0.0
 
-[node name="RotoCenter24" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter24" parent="Rotos" unique_id=1214376015 instance=ExtResource("38_8mkdg")]
 position = Vector2(10224, 368)
 
-[node name="RotoRed2" parent="Rotos/RotoCenter24" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed2" parent="Rotos/RotoCenter24" unique_id=1746886801 instance=ExtResource("39_w6t4y")]
 amplitude = Vector2(0, 0)
 frequency = 0.0
 
-[node name="RotoCenter25" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter25" parent="Rotos" unique_id=721558364 instance=ExtResource("38_8mkdg")]
 position = Vector2(12848, 400)
 
-[node name="RotoRed" parent="Rotos/RotoCenter25" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter25" unique_id=1192526334 instance=ExtResource("39_w6t4y")]
 position = Vector2(17, -99)
 preview = true
 amplitude = Vector2(300, 100)
@@ -1372,23 +1345,23 @@ phase = -89.1663
 frequency = -50.0
 track_rot = 5.0
 
-[node name="RotoCenter26" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter26" parent="Rotos" unique_id=1430441523 instance=ExtResource("38_8mkdg")]
 position = Vector2(12720, 368)
 
-[node name="RotoRed" parent="Rotos/RotoCenter26" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter26" unique_id=325300401 instance=ExtResource("39_w6t4y")]
 position = Vector2(0, 100)
 preview = true
 amplitude = Vector2(300, 100)
 phase = 89.1663
 track_rot = 5.0
 
-[node name="RotoCenter27" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter27" parent="Rotos" unique_id=699198771 instance=ExtResource("38_8mkdg")]
 position = Vector2(13520, 304)
 
-[node name="Sprite" parent="Rotos/RotoCenter27" index="0"]
+[node name="Sprite" parent="Rotos/RotoCenter27" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Rotos/RotoCenter27" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter27" unique_id=933848005 instance=ExtResource("39_w6t4y")]
 position = Vector2(0, 77)
 preview = true
 amplitude = Vector2(0, 150)
@@ -1396,13 +1369,13 @@ phase = 150.167
 frequency = 70.0
 metadata/_edit_lock_ = true
 
-[node name="RotoCenter28" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter28" parent="Rotos" unique_id=721810012 instance=ExtResource("38_8mkdg")]
 position = Vector2(13552, 304)
 
-[node name="Sprite" parent="Rotos/RotoCenter28" index="0"]
+[node name="Sprite" parent="Rotos/RotoCenter28" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Rotos/RotoCenter28" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter28" unique_id=1236674267 instance=ExtResource("39_w6t4y")]
 position = Vector2(0, 98)
 preview = true
 amplitude = Vector2(0, 150)
@@ -1410,13 +1383,13 @@ phase = 140.168
 frequency = 70.0
 metadata/_edit_lock_ = true
 
-[node name="RotoCenter29" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter29" parent="Rotos" unique_id=1724419063 instance=ExtResource("38_8mkdg")]
 position = Vector2(13584, 304)
 
-[node name="Sprite" parent="Rotos/RotoCenter29" index="0"]
+[node name="Sprite" parent="Rotos/RotoCenter29" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Rotos/RotoCenter29" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter29" unique_id=133753607 instance=ExtResource("39_w6t4y")]
 position = Vector2(0, 117)
 preview = true
 amplitude = Vector2(0, 150)
@@ -1424,13 +1397,13 @@ phase = 130.168
 frequency = 70.0
 metadata/_edit_lock_ = true
 
-[node name="RotoCenter30" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter30" parent="Rotos" unique_id=1155452975 instance=ExtResource("38_8mkdg")]
 position = Vector2(13616, 304)
 
-[node name="Sprite" parent="Rotos/RotoCenter30" index="0"]
+[node name="Sprite" parent="Rotos/RotoCenter30" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Rotos/RotoCenter30" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter30" unique_id=1156841249 instance=ExtResource("39_w6t4y")]
 position = Vector2(0, 131)
 preview = true
 amplitude = Vector2(0, 150)
@@ -1438,13 +1411,13 @@ phase = 120.168
 frequency = 70.0
 metadata/_edit_lock_ = true
 
-[node name="RotoCenter31" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter31" parent="Rotos" unique_id=646164860 instance=ExtResource("38_8mkdg")]
 position = Vector2(13648, 304)
 
-[node name="Sprite" parent="Rotos/RotoCenter31" index="0"]
+[node name="Sprite" parent="Rotos/RotoCenter31" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Rotos/RotoCenter31" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter31" unique_id=579145974 instance=ExtResource("39_w6t4y")]
 position = Vector2(0, 142)
 preview = true
 amplitude = Vector2(0, 150)
@@ -1452,26 +1425,26 @@ phase = 110.168
 frequency = 70.0
 metadata/_edit_lock_ = true
 
-[node name="RotoCenter32" parent="Rotos" instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter32" parent="Rotos" unique_id=316056059 instance=ExtResource("38_8mkdg")]
 position = Vector2(14384, 112)
 
-[node name="Sprite" parent="Rotos/RotoCenter32" index="0"]
+[node name="Sprite" parent="Rotos/RotoCenter32" index="0" unique_id=965852369]
 visible = false
 
-[node name="RotoRed" parent="Rotos/RotoCenter32" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="Rotos/RotoCenter32" unique_id=217159742 instance=ExtResource("39_w6t4y")]
 position = Vector2(45, 0)
 preview = true
 amplitude = Vector2(150, 0)
 phase = -71.6667
 
-[node name="Sign" type="Sprite2D" parent="."]
+[node name="Sign" type="Sprite2D" parent="." unique_id=790689794]
 z_index = -1
 position = Vector2(11328, 304)
 rotation = -9.16296
 scale = Vector2(-1, 1)
 texture = ExtResource("48_tkrvk")
 
-[node name="LabelMisterEarl" parent="Sign" instance=ExtResource("45_a4asv")]
+[node name="LabelMisterEarl" parent="Sign" unique_id=2028306853 instance=ExtResource("45_a4asv")]
 offset_left = -54.8698
 offset_top = -21.533
 offset_right = 43.1302
@@ -1480,50 +1453,50 @@ rotation = -3.14159
 scale = Vector2(-1, 1)
 text = "wall ahead"
 
-[node name="FinishLine" parent="." instance=ExtResource("49_b3aad")]
+[node name="FinishLine" parent="." unique_id=536546631 instance=ExtResource("49_b3aad")]
 position = Vector2(16064, 416)
 
-[node name="RotoCenter" parent="." instance=ExtResource("38_8mkdg")]
+[node name="RotoCenter" parent="." unique_id=1391427293 instance=ExtResource("38_8mkdg")]
 position = Vector2(15344, 176)
 
-[node name="RotoRed" parent="RotoCenter" instance=ExtResource("39_w6t4y")]
+[node name="RotoRed" parent="RotoCenter" unique_id=1890254813 instance=ExtResource("39_w6t4y")]
 position = Vector2(113, -26)
 preview = true
 amplitude = Vector2(150, 40)
 phase = -39.6663
 frequency = 70.0
 
-[node name="CamArea" parent="." instance=ExtResource("7_fy6um")]
+[node name="CamArea" parent="." unique_id=907095106 instance=ExtResource("7_fy6um")]
 offset_left = 5760.0
 offset_top = -896.0
 offset_right = 6400.0
 offset_bottom = -416.0
 metadata/_edit_lock_ = true
 
-[node name="Springboard" parent="." instance=ExtResource("55_t2goh")]
+[node name="Springboard" parent="." unique_id=1758753674 instance=ExtResource("55_t2goh")]
 position = Vector2(5824, -496)
 
-[node name="Springboard2" parent="." instance=ExtResource("55_t2goh")]
+[node name="Springboard2" parent="." unique_id=1359808890 instance=ExtResource("55_t2goh")]
 position = Vector2(6304, -496)
 
-[node name="PipeIn" parent="." instance=ExtResource("56_0wnrm")]
+[node name="PipeIn" parent="." unique_id=1796282399 instance=ExtResource("56_0wnrm")]
 position = Vector2(5824, 208)
 warp_to = NodePath("../PipeOut")
 use_blur_transition = true
 
-[node name="PipeOut" parent="." instance=ExtResource("57_c3868")]
+[node name="PipeOut" parent="." unique_id=1995321378 instance=ExtResource("57_c3868")]
 position = Vector2(6080, -656)
 rotation = -3.14159
 warp_direction = 3
 
-[node name="PipeIn2" parent="." instance=ExtResource("56_0wnrm")]
+[node name="PipeIn2" parent="." unique_id=1961765703 instance=ExtResource("56_0wnrm")]
 position = Vector2(6080, -624)
 rotation = -3.14159
 warp_direction = 2
 warp_to = NodePath("../PipeOut2")
 use_blur_transition = true
 
-[node name="PipeOut2" parent="." instance=ExtResource("57_c3868")]
+[node name="PipeOut2" parent="." unique_id=79802893 instance=ExtResource("57_c3868")]
 position = Vector2(9248, 240)
 
 [connection signal="warp_ended" from="PipeOut" to="Secret Unlocker" method="progress_secret" binds= [0]]

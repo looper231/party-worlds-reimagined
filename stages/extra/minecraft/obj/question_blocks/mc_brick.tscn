@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://xcmuy1cy2iae"]
+[gd_scene format=3 uid="uid://xcmuy1cy2iae"]
 
 [ext_resource type="PackedScene" uid="uid://2yepdgrhpmj3" path="res://engine/objects/bumping_blocks/brick/brick.tscn" id="1_bxs2f"]
 [ext_resource type="Texture2D" uid="uid://by6022t0w675a" path="res://stages/extra/minecraft/gfx/terrain.png" id="2_avbhj"]
@@ -14,7 +14,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ueb54")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }, {
@@ -22,12 +22,12 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("3_kutvk")
 }],
-"loop": true,
+"loop": 1,
 "name": &"empty",
 "speed": 5.0
 }]
 
-[node name="Brick" instance=ExtResource("1_bxs2f")]
+[node name="Brick" unique_id=1846693418 instance=ExtResource("1_bxs2f")]
 
-[node name="AnimatedSprite2D" parent="Sprites" index="1"]
+[node name="AnimatedSprite2D" parent="Sprites" parent_id_path=PackedInt32Array(71549024) index="1" unique_id=1077893406]
 sprite_frames = SubResource("SpriteFrames_mg541")

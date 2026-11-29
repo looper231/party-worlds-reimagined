@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://dj7bf70l7cheb"]
+[gd_scene format=3 uid="uid://dj7bf70l7cheb"]
 
 [ext_resource type="Texture2D" uid="uid://b1steq3elkspu" path="res://gfx/world1/platformtile.png" id="1_sxs0w"]
 
-[node name="PlatformBG" type="TextureRect"]
+[node name="PlatformBG" type="TextureRect" unique_id=1244099757]
 modulate = Color(0.368627, 0.368627, 0.368627, 1)
 z_index = -1
 offset_right = 32.0

@@ -1,4 +1,4 @@
-[gd_scene load_steps=29 format=4 uid="uid://bpwmprd4n6rrg"]
+[gd_scene format=4 uid="uid://bpwmprd4n6rrg"]
 
 [ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_n162v"]
 [ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_gjsoe"]
@@ -18,7 +18,12 @@
 [ext_resource type="PackedScene" uid="uid://c1tnw67dn7dmw" path="res://engine/objects/bumping_blocks/brick/templates/Coin Brick Blue.tscn" id="13_i1g0y"]
 [ext_resource type="PackedScene" uid="uid://bvf7eu5tf645m" path="res://engine/objects/bumping_blocks/question_block/templates/blue/Blue Coin Question Block.tscn" id="14_qby6n"]
 [ext_resource type="PackedScene" uid="uid://40dpoujnw4lw" path="res://stages/extra/d271/obj/blue_question_blocks/invisible_coin_block.tscn" id="15_vdgqc"]
+[ext_resource type="PackedScene" uid="uid://djq81hkvdxf8a" path="res://engine/objects/enemies/piranha_plants/piranha_head_pink.tscn" id="16_8v53q"]
+[ext_resource type="PackedScene" uid="uid://d3m02oqhag6kk" path="res://engine/objects/enemies/piranha_plants/piranha_head_blue.tscn" id="17_p5p74"]
+[ext_resource type="PackedScene" uid="uid://vqn6y17pt5mx" path="res://engine/objects/enemies/goombas/goomba.tscn" id="18_4p85j"]
+[ext_resource type="PackedScene" uid="uid://c58i0gaq0il4o" path="res://engine/objects/enemies/spinies/spiny_red.tscn" id="19_0ihkr"]
 [ext_resource type="PackedScene" uid="uid://k7ukgpg00asn" path="res://objects/colored_bumping_blocks/blue/Blue Poison Question Block.tscn" id="19_i1g0y"]
+[ext_resource type="PackedScene" uid="uid://dufrhv4r1vqhv" path="res://stages/extra/d271/obj/red_buzzy_beetle/red_buzzle_bettle.tscn" id="20_p5p74"]
 [ext_resource type="PackedScene" uid="uid://d3x5itop6w8qu" path="res://engine/objects/powerups/poisonous_mushroom/poisonous_mushroom.tscn" id="20_qby6n"]
 [ext_resource type="Script" uid="uid://chvjy6okoognf" path="res://engine/objects/powerups/instance_powerup.gd" id="21_vdgqc"]
 
@@ -380,6 +385,11 @@ scenes/6/scene = ExtResource("15_vdgqc")
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_gjsoe"]
 resource_name = "Enemies"
+scenes/1/scene = ExtResource("16_8v53q")
+scenes/2/scene = ExtResource("17_p5p74")
+scenes/3/scene = ExtResource("18_4p85j")
+scenes/4/scene = ExtResource("19_0ihkr")
+scenes/5/scene = ExtResource("20_p5p74")
 
 [sub_resource type="TileSet" id="TileSet_sosnx"]
 tile_size = Vector2i(32, 32)
@@ -394,49 +404,40 @@ sources/4 = SubResource("TileSetScenesCollectionSource_gjsoe")
 sources/3 = SubResource("TileSetScenesCollectionSource_n162v")
 sources/2 = SubResource("TileSetAtlasSource_1ergg")
 
-[sub_resource type="Resource" id="Resource_xnhfm"]
+[sub_resource type="Resource" id="Resource_p5p74"]
 resource_local_to_scene = true
 script = ExtResource("21_vdgqc")
 creation_nodepack = ExtResource("20_qby6n")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[node name="D271-2" type="Node2D"]
+[node name="D271-2" type="Node2D" unique_id=953086520]
 script = ExtResource("1_n162v")
 completion_music = ExtResource("2_gjsoe")
 metadata/_custom_type_script = "uid://dh7ob1sbo8lx7"
 
-[node name="MusicLoader" parent="." instance=ExtResource("3_l45qs")]
+[node name="MusicLoader" parent="." unique_id=1875910777 instance=ExtResource("3_l45qs")]
 
-[node name="Player" parent="." instance=ExtResource("5_1ergg")]
+[node name="Player" parent="." unique_id=1995408884 instance=ExtResource("5_1ergg")]
 position = Vector2(112, -16)
 
-[node name="PlayerCamera2D" type="Camera2D" parent="."]
+[node name="PlayerCamera2D" type="Camera2D" parent="." unique_id=1597766462]
 editor_draw_screen = false
 script = ExtResource("7_ehl3o")
 metadata/_edit_lock_ = true
 
-[node name="CameraArea" parent="." instance=ExtResource("8_4j5cy")]
+[node name="CameraArea" parent="." unique_id=623020204 instance=ExtResource("8_4j5cy")]
 offset_right = 11008.0
 offset_bottom = 480.0
 metadata/_edit_lock_ = true
 
-[node name="TileMapLayer" type="TileMapLayer" parent="."]
-tile_map_data = PackedByteArray("AAACAA0AAQABAAAAAAAAAA0AAQABAAAAAAABAA0AAQABAAAAAAADAA0AAQABAAAAAAAEAA0AAQABAAAAAAAFAA0AAQABAAAAAAAGAA0AAQACAAAAAAAGAA4AAQACAAEAAAAFAA4AAQABAAEAAAAEAA4AAQABAAEAAAADAA4AAQABAAEAAAACAA4AAQABAAEAAAABAA4AAQABAAEAAAAAAA4AAQABAAEAAAAAAA8AAQABAAIAAAABAA8AAQABAAIAAAACAA8AAQABAAIAAAADAA8AAQABAAIAAAAEAA8AAQABAAIAAAAFAA8AAQABAAIAAAAGAA8AAQACAAIAAAD//w0AAQAAAAAAAAD//w4AAQAAAAEAAAD//w8AAQAAAAIAAAAKAA0AAQAAAAAAAAALAA0AAQABAAAAAAAKAA4AAQAAAAEAAAAKAA8AAQAAAAIAAAALAA8AAQABAAIAAAAMAA8AAQABAAIAAAANAA8AAQABAAIAAAAOAA8AAQABAAIAAAAPAA8AAQABAAIAAAAQAA8AAQABAAIAAAARAA8AAQABAAIAAAASAA8AAQABAAIAAAATAA8AAQABAAIAAAATAA4AAQABAAEAAAATAA0AAQABAAAAAAASAA0AAQABAAAAAAARAA0AAQABAAAAAAAQAA0AAQABAAAAAAAPAA0AAQABAAAAAAAOAA0AAQABAAAAAAANAA0AAQABAAAAAAAMAA0AAQABAAAAAAAMAA4AAQABAAEAAAALAA4AAQABAAEAAAANAA4AAQABAAEAAAAOAA4AAQABAAEAAAAPAA4AAQABAAEAAAAQAA4AAQABAAEAAAARAA4AAQABAAEAAAASAA4AAQABAAEAAAAUAA0AAQABAAAAAAAUAA4AAQABAAEAAAAUAA8AAQABAAIAAAAVAAkAAAAAAAAAAAAVAA0AAQACAAAAAAAVAA4AAQACAAEAAAAVAA8AAQACAAIAAAAVAAQAAAAAAAAAAAAVAAUAAAAAAAAAAAAVAAYAAAAAAAAAAAAVAAcAAAAAAAAAAAAVAAgAAAAAAAAAAAAVAAoAAAAAAAAAAAAVAAsAAAAAAAAAAAAVAAwAAAAAAAAAAAAVAAMAAAAAAAAAAAAWAAMAAAAAAAAAAAAUAAMAAwAAAAAABQAUAAIAAwAAAAAAAQAVAAIAAwAAAAAAAQAWAAIAAwAAAAAAAQA=")
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=384093801]
+tile_map_data = PackedByteArray("AAACAA0AAQABAAAAAAAAAA0AAQABAAAAAAABAA0AAQABAAAAAAADAA0AAQABAAAAAAAEAA0AAQABAAAAAAAFAA0AAQABAAAAAAAGAA0AAQACAAAAAAAGAA4AAQACAAEAAAAFAA4AAQABAAEAAAAEAA4AAQABAAEAAAADAA4AAQABAAEAAAACAA4AAQABAAEAAAABAA4AAQABAAEAAAAAAA4AAQABAAEAAAAAAA8AAQABAAIAAAABAA8AAQABAAIAAAACAA8AAQABAAIAAAADAA8AAQABAAIAAAAEAA8AAQABAAIAAAAFAA8AAQABAAIAAAAGAA8AAQACAAIAAAD//w0AAQAAAAAAAAD//w4AAQAAAAEAAAD//w8AAQAAAAIAAAAKAA0AAQAAAAAAAAALAA0AAQABAAAAAAAKAA4AAQAAAAEAAAAKAA8AAQAAAAIAAAALAA8AAQABAAIAAAAMAA8AAQABAAIAAAANAA8AAQABAAIAAAAOAA8AAQABAAIAAAAPAA8AAQABAAIAAAAQAA8AAQABAAIAAAARAA8AAQABAAIAAAASAA8AAQABAAIAAAATAA8AAQABAAIAAAATAA4AAQABAAEAAAATAA0AAQABAAAAAAASAA0AAQABAAAAAAARAA0AAQABAAAAAAAQAA0AAQABAAAAAAAPAA0AAQABAAAAAAAOAA0AAQABAAAAAAANAA0AAQABAAAAAAAMAA0AAQABAAAAAAAMAA4AAQABAAEAAAALAA4AAQABAAEAAAANAA4AAQABAAEAAAAOAA4AAQABAAEAAAAPAA4AAQABAAEAAAAQAA4AAQABAAEAAAARAA4AAQABAAEAAAASAA4AAQABAAEAAAAUAA0AAQABAAAAAAAUAA4AAQABAAEAAAAUAA8AAQABAAIAAAAVAAkAAAAAAAAAAAAVAA0AAQACAAAAAAAVAA4AAQACAAEAAAAVAA8AAQACAAIAAAAVAAQAAAAAAAAAAAAVAAUAAAAAAAAAAAAVAAYAAAAAAAAAAAAVAAcAAAAAAAAAAAAVAAgAAAAAAAAAAAAVAAoAAAAAAAAAAAAVAAsAAAAAAAAAAAAVAAwAAAAAAAAAAAAVAAMAAAAAAAAAAAAWAAMAAAAAAAAAAAAUAAMAAwAAAAAABQAUAAIAAwAAAAAAAQAVAAIAAwAAAAAAAQAWAAIAAwAAAAAAAQASAAwABAAAAAAABAAQAAwABAAAAAAABQA=")
 tile_set = SubResource("TileSet_sosnx")
 navigation_enabled = false
 
-[node name="HUD" parent="." instance=ExtResource("11_qby6n")]
+[node name="HUD" parent="." unique_id=917825221 instance=ExtResource("11_qby6n")]
 
-[node name="Label" type="Label" parent="HUD"]
+[node name="Label" type="Label" parent="HUD" unique_id=669959266]
 offset_left = 370.0
 offset_top = 16.0
 offset_right = 445.0
@@ -448,29 +449,32 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=665257400]
 
-[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1036388172]
 motion_mirroring = Vector2(1024, 0)
 metadata/_edit_lock_ = true
 metadata/_edit_group_ = true
 
-[node name="TextureRect" type="TextureRect" parent="ParallaxBackground/ParallaxLayer"]
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground/ParallaxLayer" unique_id=1166029111]
 z_index = -100
 offset_right = 1024.0
 offset_bottom = 512.0
 texture = ExtResource("12_n162v")
 stretch_mode = 1
 
-[node name="Parallax2D" type="Parallax2D" parent="."]
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1598033802]
 z_index = -100
 metadata/_edit_lock_ = true
 
-[node name="Objects" type="Node2D" parent="."]
+[node name="Objects" type="Node2D" parent="." unique_id=1553600226]
 
-[node name="QuestionBlockPoisonous" parent="Objects" instance=ExtResource("19_i1g0y")]
+[node name="QuestionBlockPoisonous" parent="Objects" unique_id=288528068 instance=ExtResource("19_i1g0y")]
 position = Vector2(656, 272)
-result = SubResource("Resource_xnhfm")
+result = SubResource("Resource_p5p74")
 initially_visible_and_solid = false
 
-[node name="Enemies" type="Node2D" parent="."]
+[node name="Enemies" type="Node2D" parent="." unique_id=67763720]
+
+[connection signal="collided_wall" from="TileMapLayer/SpinyRed" to="TileMapLayer/SpinyRed" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/RedBuzzleBeetle" to="TileMapLayer/RedBuzzleBeetle" method="turn_x"]

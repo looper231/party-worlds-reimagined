@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://cjqkmviw0ngb3"]
+[gd_scene format=3 uid="uid://cjqkmviw0ngb3"]
 
 [ext_resource type="PackedScene" uid="uid://bck46pm8sso1g" path="res://objects/boss_touhou/common/bullet_base.tscn" id="1_oa4vs"]
 [ext_resource type="Script" uid="uid://dagygr7w7f5o4" path="res://objects/boss_touhou/boss_w9/attacks/bullets/bullet_arrow_red.gd" id="2_oo72m"]
 
-[node name="BulletArrowRed" instance=ExtResource("1_oa4vs")]
+[node name="BulletArrowRed" unique_id=1717600107 instance=ExtResource("1_oa4vs")]
 script = ExtResource("2_oo72m")
 bullet_erase_color = Color(1, 0, 0, 1)
 bullet_erase_sound = null

@@ -1,6 +1,6 @@
-[gd_resource type="TileSet" load_steps=29 format=3 uid="uid://co61k86k5y2qh"]
+[gd_resource type="TileSet" format=3 uid="uid://co61k86k5y2qh"]
 
-[ext_resource type="Texture2D" uid="uid://nwyeqno7oote" path="res://engine/tilesets/castle/gray_platform_tile.png" id="1_annwn"]
+[ext_resource type="Texture2D" uid="uid://nwyeqno7oote" path="res://engine/tilesets/castle/gfx/gray_platform_tile.png" id="1_annwn"]
 [ext_resource type="PackedScene" uid="uid://vqn6y17pt5mx" path="res://engine/objects/enemies/goombas/goomba.tscn" id="1_r6p30"]
 [ext_resource type="PackedScene" uid="uid://dy8kscj6u2dvf" path="res://stages/world_7/Additives/gray_spike.tscn" id="2_5vdas"]
 [ext_resource type="PackedScene" uid="uid://cno8qn60lpnvv" path="res://engine/objects/enemies/koopas/koopa_green.tscn" id="2_ta1n3"]
@@ -14,7 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://5dfxi5s8o2ta" path="res://stages/world_7/Additives/spiny_iron_edge_turn.tscn" id="11_vgy2a"]
 [ext_resource type="PackedScene" uid="uid://b8kgbn8f7lvf0" path="res://engine/objects/items/coin/coin.tscn" id="12_85mka"]
 [ext_resource type="PackedScene" uid="uid://boprmwc4aw1lr" path="res://engine/objects/bumping_blocks/question_block/templates/gray/Gray Coin Question Block.tscn" id="13_5vdas"]
-[ext_resource type="PackedScene" uid="uid://dvmhwh1khygq6" path="res://engine/objects/bumping_blocks/brick/brick_grey.tscn" id="14_r6p30"]
+[ext_resource type="PackedScene" uid="uid://dvmhwh1khygq6" path="res://engine/objects/bumping_blocks/brick/brick_gray.tscn" id="14_r6p30"]
 [ext_resource type="PackedScene" uid="uid://r6cjy42kbtru" path="res://stages/world_7/Additives/gray_coin_brick.tscn" id="15_5nrwj"]
 [ext_resource type="PackedScene" uid="uid://bhkjyu70f8huu" path="res://objects/colored_bumping_blocks/gray/Gray Flower Question Block.tscn" id="16_annwn"]
 [ext_resource type="PackedScene" uid="uid://c8ytrqlv48a0c" path="res://objects/colored_bumping_blocks/gray/Gray Beetroot Question Block.tscn" id="17_r3d7n"]

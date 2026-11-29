@@ -1,4 +1,4 @@
-[gd_scene load_steps=36 format=3 uid="uid://cg00g0uhlk3b0"]
+[gd_scene format=3 uid="uid://cg00g0uhlk3b0"]
 
 [ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_wy8ev"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_17pcj"]
@@ -71,7 +71,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ssoif")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 25.0
 }]
@@ -88,30 +88,30 @@ _data = {
 }
 point_count = 4
 
-[node name="3-2" type="Node2D"]
+[node name="3-2" type="Node2D" unique_id=1551084783]
 script = ExtResource("1_wy8ev")
 time = 330
 completion_music = ExtResource("2_ey86m")
 jump_to_scene = "res://stages/world_3/map_3.tscn"
 
-[node name="MusicLoader" parent="." instance=ExtResource("2_17pcj")]
+[node name="MusicLoader" parent="." unique_id=762720590 instance=ExtResource("2_17pcj")]
 music = Array[Resource]([ExtResource("3_o8upm")])
 volume_db = Array[float]([-6.0])
 
-[node name="Mario" parent="." instance=ExtResource("4_ysumh")]
+[node name="Mario" parent="." unique_id=261335957 instance=ExtResource("4_ysumh")]
 position = Vector2(80, 400)
 
-[node name="PlayerCamera2D" type="Camera2D" parent="."]
+[node name="PlayerCamera2D" type="Camera2D" parent="." unique_id=541942434]
 editor_draw_screen = false
 script = ExtResource("6_gdbjm")
 metadata/_edit_lock_ = true
 
-[node name="CameraArea" parent="." instance=ExtResource("7_md70y")]
+[node name="CameraArea" parent="." unique_id=2123753142 instance=ExtResource("7_md70y")]
 offset_right = 13500.0
 offset_bottom = 480.0
 metadata/_edit_lock_ = true
 
-[node name="TileMap" type="TileMap" parent="."]
+[node name="TileMap" type="TileMap" parent="." unique_id=796966591]
 tile_set = ExtResource("7_skjri")
 format = 2
 layer_0/name = "Main"
@@ -120,146 +120,146 @@ layer_1/name = "Second"
 layer_1/tile_data = PackedInt32Array(786457, 4, 0, 852005, 4, 0, 786444, 5, 65536, 262182, 5, 65536, 786532, 5, 65536, 852089, 4, 0, 852125, 4, 0, 786604, 4, 0, 721090, 4, 0, 917720, 4, 0, 786656, 4, 0, 721153, 4, 0, 852258, 4, 0, 852054, 4, 0, 917572, 4, 0, 655527, 5, 65536, 786667, 5, 65536, 786710, 5, 65536, 983348, 4, 0, 917827, 4, 0, 917847, 4, 0, 852331, 4, 0, 917882, 4, 0, 852369, 4, 0, 786852, 4, 0, 786797, 5, 65536, 786821, 5, 65536)
 metadata/_edit_lock_ = true
 
-[node name="MusicOverlay" parent="." instance=ExtResource("8_6sdl7")]
+[node name="MusicOverlay" parent="." unique_id=1394576629 instance=ExtResource("8_6sdl7")]
 text = Array[String](["malmen - the self portrait"])
 
-[node name="HUD" parent="." instance=ExtResource("10_qcfd4")]
+[node name="HUD" parent="." unique_id=624524581 instance=ExtResource("10_qcfd4")]
 layer = 2
 
-[node name="Level Label" parent="HUD" instance=ExtResource("12_tovxf")]
+[node name="Level Label" parent="HUD" unique_id=985105393 instance=ExtResource("12_tovxf")]
 text = ""
 
-[node name="Label" parent="HUD" instance=ExtResource("12_tovxf")]
+[node name="Label" parent="HUD" unique_id=380979247 instance=ExtResource("12_tovxf")]
 offset_left = 339.0
 offset_top = 19.0
 offset_right = 515.0
 offset_bottom = 67.0
 text = "Sentiment"
 
-[node name="FG Fog" parent="." instance=ExtResource("27_ibpu4")]
+[node name="FG Fog" parent="." unique_id=1349871748 instance=ExtResource("27_ibpu4")]
 
-[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=242727376]
 
-[node name="Gradients" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="Gradients" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1203166525]
 motion_scale = Vector2(0, 0)
 metadata/_edit_lock_ = true
 
-[node name="Gradient" type="Sprite2D" parent="ParallaxBackground/Gradients"]
+[node name="Gradient" type="Sprite2D" parent="ParallaxBackground/Gradients" unique_id=129912834]
 position = Vector2(320, 240)
 scale = Vector2(10, 7.5)
 texture = SubResource("GradientTexture2D_csf8k")
 metadata/_edit_lock_ = true
 
-[node name="Gradient2" type="Sprite2D" parent="ParallaxBackground/Gradients"]
+[node name="Gradient2" type="Sprite2D" parent="ParallaxBackground/Gradients" unique_id=1780682248]
 position = Vector2(320, 240)
 scale = Vector2(10, 7.5)
 texture = SubResource("GradientTexture2D_xjke4")
 metadata/_edit_lock_ = true
 
-[node name="Hills" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="Hills" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1245210626]
 motion_scale = Vector2(0.7, 0)
 motion_mirroring = Vector2(1280, 0)
 
-[node name="Gorka-night" type="Sprite2D" parent="ParallaxBackground/Hills"]
+[node name="Gorka-night" type="Sprite2D" parent="ParallaxBackground/Hills" unique_id=738616901]
 modulate = Color(0.65, 0.65, 0.65, 1)
 position = Vector2(160, 320)
 texture = ExtResource("8_xfa5y")
 metadata/_edit_lock_ = true
 
-[node name="Gorka-night2" type="Sprite2D" parent="ParallaxBackground/Hills"]
+[node name="Gorka-night2" type="Sprite2D" parent="ParallaxBackground/Hills" unique_id=1578982497]
 modulate = Color(0.65, 0.65, 0.65, 1)
 position = Vector2(544, 288)
 texture = ExtResource("8_xfa5y")
 metadata/_edit_lock_ = true
 
-[node name="Gorka-night3" type="Sprite2D" parent="ParallaxBackground/Hills"]
+[node name="Gorka-night3" type="Sprite2D" parent="ParallaxBackground/Hills" unique_id=1556184963]
 modulate = Color(0.65, 0.65, 0.65, 1)
 position = Vector2(832, 336)
 texture = ExtResource("8_xfa5y")
 metadata/_edit_lock_ = true
 
-[node name="Gorka-night4" type="Sprite2D" parent="ParallaxBackground/Hills"]
+[node name="Gorka-night4" type="Sprite2D" parent="ParallaxBackground/Hills" unique_id=455292958]
 modulate = Color(0.65, 0.65, 0.65, 1)
 position = Vector2(1120, 272)
 texture = ExtResource("8_xfa5y")
 metadata/_edit_lock_ = true
 
-[node name="Stars" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="Stars" type="ParallaxLayer" parent="ParallaxBackground" unique_id=204069038]
 motion_scale = Vector2(0.3, 1)
 motion_mirroring = Vector2(640, 0)
 script = ExtResource("13_srbj3")
 
-[node name="star" type="AnimatedSprite2D" parent="ParallaxBackground/Stars"]
+[node name="star" type="AnimatedSprite2D" parent="ParallaxBackground/Stars" unique_id=1414079856]
 position = Vector2(48, 32)
 sprite_frames = SubResource("SpriteFrames_dr5sv")
 autoplay = "default"
 script = ExtResource("30_amneg")
 
-[node name="star2" type="AnimatedSprite2D" parent="ParallaxBackground/Stars"]
+[node name="star2" type="AnimatedSprite2D" parent="ParallaxBackground/Stars" unique_id=1632127157]
 position = Vector2(112, 63)
 sprite_frames = SubResource("SpriteFrames_dr5sv")
 autoplay = "default"
 script = ExtResource("30_amneg")
 
-[node name="star3" type="AnimatedSprite2D" parent="ParallaxBackground/Stars"]
+[node name="star3" type="AnimatedSprite2D" parent="ParallaxBackground/Stars" unique_id=2045640436]
 position = Vector2(206, 20)
 sprite_frames = SubResource("SpriteFrames_dr5sv")
 autoplay = "default"
 script = ExtResource("30_amneg")
 
-[node name="star4" type="AnimatedSprite2D" parent="ParallaxBackground/Stars"]
+[node name="star4" type="AnimatedSprite2D" parent="ParallaxBackground/Stars" unique_id=1724507899]
 position = Vector2(318, 81)
 sprite_frames = SubResource("SpriteFrames_dr5sv")
 autoplay = "default"
 script = ExtResource("30_amneg")
 
-[node name="star5" type="AnimatedSprite2D" parent="ParallaxBackground/Stars"]
+[node name="star5" type="AnimatedSprite2D" parent="ParallaxBackground/Stars" unique_id=633551360]
 position = Vector2(409, 47)
 sprite_frames = SubResource("SpriteFrames_dr5sv")
 autoplay = "default"
 script = ExtResource("30_amneg")
 
-[node name="star6" type="AnimatedSprite2D" parent="ParallaxBackground/Stars"]
+[node name="star6" type="AnimatedSprite2D" parent="ParallaxBackground/Stars" unique_id=246187042]
 position = Vector2(282, 33)
 sprite_frames = SubResource("SpriteFrames_dr5sv")
 autoplay = "default"
 script = ExtResource("30_amneg")
 
-[node name="star7" type="AnimatedSprite2D" parent="ParallaxBackground/Stars"]
+[node name="star7" type="AnimatedSprite2D" parent="ParallaxBackground/Stars" unique_id=1483974174]
 position = Vector2(437, 110)
 sprite_frames = SubResource("SpriteFrames_dr5sv")
 autoplay = "default"
 script = ExtResource("30_amneg")
 
-[node name="star8" type="AnimatedSprite2D" parent="ParallaxBackground/Stars"]
+[node name="star8" type="AnimatedSprite2D" parent="ParallaxBackground/Stars" unique_id=1787969418]
 position = Vector2(502, 49)
 sprite_frames = SubResource("SpriteFrames_dr5sv")
 autoplay = "default"
 script = ExtResource("30_amneg")
 
-[node name="star11" type="AnimatedSprite2D" parent="ParallaxBackground/Stars"]
+[node name="star11" type="AnimatedSprite2D" parent="ParallaxBackground/Stars" unique_id=322841414]
 position = Vector2(201, 104)
 sprite_frames = SubResource("SpriteFrames_dr5sv")
 autoplay = "default"
 script = ExtResource("30_amneg")
 
-[node name="star9" type="AnimatedSprite2D" parent="ParallaxBackground/Stars"]
+[node name="star9" type="AnimatedSprite2D" parent="ParallaxBackground/Stars" unique_id=1088959412]
 position = Vector2(500, 160)
 sprite_frames = SubResource("SpriteFrames_dr5sv")
 autoplay = "default"
 script = ExtResource("30_amneg")
 
-[node name="star10" type="AnimatedSprite2D" parent="ParallaxBackground/Stars"]
+[node name="star10" type="AnimatedSprite2D" parent="ParallaxBackground/Stars" unique_id=2067113890]
 position = Vector2(603, 58)
 sprite_frames = SubResource("SpriteFrames_dr5sv")
 autoplay = "default"
 script = ExtResource("30_amneg")
 
-[node name="BG" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="BG" type="ParallaxLayer" parent="ParallaxBackground" unique_id=434297766]
 motion_scale = Vector2(0.8, 0)
 motion_mirroring = Vector2(771, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/BG"]
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/BG" unique_id=927096320]
 texture_repeat = 2
 position = Vector2(384, 400)
 texture = ExtResource("12_03epe")
@@ -267,77 +267,77 @@ region_enabled = true
 region_rect = Rect2(0, 0, 771, 200)
 metadata/_edit_lock_ = true
 
-[node name="Objects" type="Node2D" parent="."]
+[node name="Objects" type="Node2D" parent="." unique_id=150703059]
 
-[node name="Path2D" type="Path2D" parent="Objects"]
+[node name="Path2D" type="Path2D" parent="Objects" unique_id=2008743596]
 curve = SubResource("Curve2D_a8oun")
 
-[node name="PlatformPath" parent="Objects/Path2D" instance=ExtResource("28_3w6xp")]
+[node name="PlatformPath" parent="Objects/Path2D" unique_id=1591591439 instance=ExtResource("28_3w6xp")]
 position = Vector2(2176, 416)
 
-[node name="Path2D2" type="Path2D" parent="Objects"]
+[node name="Path2D2" type="Path2D" parent="Objects" unique_id=24719456]
 position = Vector2(272, -96)
 curve = SubResource("Curve2D_a8oun")
 
-[node name="PlatformPath" parent="Objects/Path2D2" instance=ExtResource("28_3w6xp")]
+[node name="PlatformPath" parent="Objects/Path2D2" unique_id=1841822081 instance=ExtResource("28_3w6xp")]
 position = Vector2(2640, 416)
 progress = 480.0
 
-[node name="Path2D3" type="Path2D" parent="Objects"]
+[node name="Path2D3" type="Path2D" parent="Objects" unique_id=1108245921]
 position = Vector2(-16, 0)
 curve = SubResource("Curve2D_2vlmo")
 
-[node name="PlatformPath" parent="Objects/Path2D3" instance=ExtResource("28_3w6xp")]
+[node name="PlatformPath" parent="Objects/Path2D3" unique_id=1919700501 instance=ExtResource("28_3w6xp")]
 position = Vector2(6624, 160)
 
-[node name="PlatformPath" parent="Objects" instance=ExtResource("28_3w6xp")]
+[node name="PlatformPath" parent="Objects" unique_id=86075070 instance=ExtResource("28_3w6xp")]
 position = Vector2(10112, 176)
 falling_enabled = true
 
-[node name="Springboard" parent="Objects" instance=ExtResource("29_vll8l")]
+[node name="Springboard" parent="Objects" unique_id=129776490 instance=ExtResource("29_vll8l")]
 position = Vector2(6416, 400)
 
-[node name="PiranhaPink" parent="Objects" instance=ExtResource("24_pbe67")]
+[node name="PiranhaPink" parent="Objects" unique_id=1241592542 instance=ExtResource("24_pbe67")]
 position = Vector2(3520, 288)
 
-[node name="PiranhaGreen" parent="Objects" instance=ExtResource("23_lpgpf")]
+[node name="PiranhaGreen" parent="Objects" unique_id=217453077 instance=ExtResource("23_lpgpf")]
 position = Vector2(5472, 352)
 
-[node name="PiranhaPink2" parent="Objects" instance=ExtResource("24_pbe67")]
+[node name="PiranhaPink2" parent="Objects" unique_id=939707483 instance=ExtResource("24_pbe67")]
 position = Vector2(6272, 192)
 rotation = 3.14159
 
-[node name="PiranhaGreen2" parent="Objects" instance=ExtResource("23_lpgpf")]
+[node name="PiranhaGreen2" parent="Objects" unique_id=1989519668 instance=ExtResource("23_lpgpf")]
 position = Vector2(7744, 320)
 
-[node name="PiranhaGreen3" parent="Objects" instance=ExtResource("23_lpgpf")]
+[node name="PiranhaGreen3" parent="Objects" unique_id=45568915 instance=ExtResource("23_lpgpf")]
 position = Vector2(10592, 192)
 
-[node name="PiranhaPink3" parent="Objects" instance=ExtResource("24_pbe67")]
+[node name="PiranhaPink3" parent="Objects" unique_id=1751708660 instance=ExtResource("24_pbe67")]
 position = Vector2(11904, 256)
 
-[node name="FinishLine" parent="Objects" instance=ExtResource("34_1c7c5")]
+[node name="FinishLine" parent="Objects" unique_id=176435683 instance=ExtResource("34_1c7c5")]
 position = Vector2(13056, 416)
 
-[node name="Checkpoint" parent="." instance=ExtResource("20_nf475")]
+[node name="Checkpoint" parent="." unique_id=2057861394 instance=ExtResource("20_nf475")]
 position = Vector2(8432, 320)
 
-[node name="Rain" parent="." instance=ExtResource("21_ea1b5")]
+[node name="Rain" parent="." unique_id=1434343368 instance=ExtResource("21_ea1b5")]
 amount = 200
 
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@38746" to="TileMap/@CharacterBody2D@38746" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@38747" to="TileMap/@CharacterBody2D@38747" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@38748" to="TileMap/@CharacterBody2D@38748" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@38754" to="TileMap/@CharacterBody2D@38754" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@38786" to="TileMap/@CharacterBody2D@38786" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@38787" to="TileMap/@CharacterBody2D@38787" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@38805" to="TileMap/@CharacterBody2D@38805" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@38806" to="TileMap/@CharacterBody2D@38806" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@38807" to="TileMap/@CharacterBody2D@38807" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@38808" to="TileMap/@CharacterBody2D@38808" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@38809" to="TileMap/@CharacterBody2D@38809" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@38810" to="TileMap/@CharacterBody2D@38810" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@38813" to="TileMap/@CharacterBody2D@38813" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@38814" to="TileMap/@CharacterBody2D@38814" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@38815" to="TileMap/@CharacterBody2D@38815" method="turn_x"]
-[connection signal="collided_wall" from="TileMap/@CharacterBody2D@38816" to="TileMap/@CharacterBody2D@38816" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/Goomba" to="TileMap/Goomba" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@27665" to="TileMap/@CharacterBody2D@27665" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/KoopaGreen" to="TileMap/KoopaGreen" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@27669" to="TileMap/@CharacterBody2D@27669" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/SpinyRed" to="TileMap/SpinyRed" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@27701" to="TileMap/@CharacterBody2D@27701" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@27718" to="TileMap/@CharacterBody2D@27718" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@27719" to="TileMap/@CharacterBody2D@27719" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@27720" to="TileMap/@CharacterBody2D@27720" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@27721" to="TileMap/@CharacterBody2D@27721" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@27722" to="TileMap/@CharacterBody2D@27722" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@27723" to="TileMap/@CharacterBody2D@27723" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@27725" to="TileMap/@CharacterBody2D@27725" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@27726" to="TileMap/@CharacterBody2D@27726" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/KoopaRed" to="TileMap/KoopaRed" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@27727" to="TileMap/@CharacterBody2D@27727" method="turn_x"]

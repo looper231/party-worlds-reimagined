@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://cobpaovc5ty3m"]
+[gd_scene format=3 uid="uid://cobpaovc5ty3m"]
 
 [ext_resource type="PackedScene" uid="uid://5pmwnbbklcjj" path="res://engine/objects/enemies/spikes/spike.tscn" id="1_qmcxn"]
 [ext_resource type="Shader" uid="uid://c1yibfdu766i8" path="res://engine/shaders/hsv_global.gdshader" id="2_qojfc"]
@@ -10,13 +10,13 @@ shader_parameter/hue = 0.0
 shader_parameter/saturation = -1.0
 shader_parameter/value = -0.36
 
-[node name="BarricadeSpike" instance=ExtResource("1_qmcxn")]
+[node name="BarricadeSpike" unique_id=1772133494 instance=ExtResource("1_qmcxn")]
 rotation = 3.14159
 
-[node name="CollisionPolygon2D" parent="." index="0"]
+[node name="CollisionPolygon2D" parent="." index="0" unique_id=1223536454]
 position = Vector2(-4.05629e-05, 16)
 
-[node name="Sprite" parent="." index="1"]
+[node name="Sprite" parent="." index="1" unique_id=841909151]
 material = SubResource("ShaderMaterial_yjhit")
 position = Vector2(0, 0)
 texture = ExtResource("3_1mrsx")

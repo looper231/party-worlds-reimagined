@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=4 uid="uid://dt8fsykp4f2eq"]
+[gd_scene format=4 uid="uid://dt8fsykp4f2eq"]
 
 [ext_resource type="Script" uid="uid://bwpe24nufpj37" path="res://engine/scripts/classes/level_cutscene/level_cutscene.gd" id="1_mgmgr"]
 [ext_resource type="Script" uid="uid://c5qa4cufyf8pm" path="res://stages/world_10/Additives/10-1_cutscene_logic.gd" id="2_wyip6"]
@@ -16,54 +16,54 @@ colors = PackedColorArray(0.227451, 0.345098, 0.470588, 1, 0, 0, 0, 1)
 gradient = SubResource("Gradient_ul62k")
 fill_to = Vector2(0, 1)
 
-[node name="StartTo10-1" type="Node2D"]
+[node name="StartTo10-1" type="Node2D" unique_id=548025563]
 script = ExtResource("1_mgmgr")
 goto_path = "uid://3lj443kh0yv"
 intro_music = null
 metadata/_custom_type_script = "uid://bwpe24nufpj37"
 
-[node name="CutsceneLogic" type="Node" parent="."]
+[node name="CutsceneLogic" type="Node" parent="." unique_id=1901505153]
 script = ExtResource("2_wyip6")
 
-[node name="JumpMarker" type="Marker2D" parent="CutsceneLogic"]
+[node name="JumpMarker" type="Marker2D" parent="CutsceneLogic" unique_id=1776571148]
 position = Vector2(328, 416)
 
-[node name="TileMapLayer" type="TileMapLayer" parent="."]
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=600976783]
 tile_map_data = PackedByteArray("AAAUAA8AAQACAAIAAAAUAA4AAQACAAEAAAAUAA0AAQACAAAAAAATAA8AAQABAAIAAAATAA4AAQABAAEAAAATAA0AAQABAAAAAAASAA8AAQABAAIAAAASAA4AAQABAAEAAAASAA0AAQABAAAAAAARAA8AAQABAAIAAAARAA4AAQABAAEAAAARAA0AAQABAAAAAAAQAA8AAQABAAIAAAAQAA4AAQABAAEAAAAQAA0AAQABAAAAAAAPAA8AAQABAAIAAAAPAA4AAQABAAEAAAAPAA0AAQABAAAAAAAOAA8AAQABAAIAAAAOAA4AAQABAAEAAAAOAA0AAQABAAAAAAANAA8AAQABAAIAAAANAA4AAQABAAEAAAANAA0AAQABAAAAAAAMAA8AAQABAAIAAAAMAA4AAQABAAEAAAAMAA0AAQABAAAAAAALAA8AAQABAAIAAAALAA4AAQABAAEAAAALAA0AAQABAAAAAAAKAA8AAQABAAIAAAAKAA4AAQABAAEAAAAKAA0AAQABAAAAAAAJAA8AAQABAAIAAAAJAA4AAQABAAEAAAAJAA0AAQABAAAAAAAIAA8AAQABAAIAAAAIAA4AAQABAAEAAAAIAA0AAQABAAAAAAAHAA8AAQABAAIAAAAHAA4AAQABAAEAAAAHAA0AAQABAAAAAAAGAA8AAQABAAIAAAAGAA4AAQABAAEAAAAGAA0AAQABAAAAAAAFAA8AAQABAAIAAAAFAA4AAQABAAEAAAAFAA0AAQABAAAAAAAEAA8AAQABAAIAAAAEAA4AAQABAAEAAAAEAA0AAQABAAAAAAADAA8AAQABAAIAAAADAA4AAQABAAEAAAADAA0AAQABAAAAAAACAA8AAQABAAIAAAACAA4AAQABAAEAAAACAA0AAQABAAAAAAABAA8AAQABAAIAAAABAA4AAQABAAEAAAABAA0AAQABAAAAAAAAAA8AAQABAAIAAAAAAA4AAQABAAEAAAAAAA0AAQABAAAAAAD//w8AAQAAAAIAAAD//w4AAQAAAAEAAAD//w0AAQAAAAAAAAAZAAsAAQAMAAIAAAAaAAsAAQAMAAIAAAAbAAsAAQAMAAIAAAAcAAsAAQAMAAIAAAAcAAoAAQAMAAIAAAAcAAkAAQAMAAIAAAAcAAgAAQAMAAIAAAAcAAcAAQAMAAIAAAAcAAYAAQAMAAIAAAAcAAUAAQAMAAIAAAAcAAQAAQAMAAIAAAAcAAMAAQAMAAIAAAAcAAIAAQAMAAIAAAAcAAEAAQAMAAIAAAAcAAAAAQAMAAIAAAANAAwAAQAEAAQAAAAOAAwAAQAFAAQAAAAPAAwAAQAFAAQAAAAQAAwAAQAGAAQAAAAJAAwAAQAJAAQAAAAIAAwAAQAJAAQAAAAHAAwAAQAJAAQAAAAGAAwAAQAJAAQAAAASAAwAAQAMAAMAAAALAAwAAQAMAAMAAAAAAAwAAQAAAAQAAAACAAwAAQAMAAMAAAAFAAwAAQAHAAQAAAATAAwAAQAHAAQAAAADAAwAAQAIAAQAAAA=")
 tile_set = ExtResource("3_o4xg8")
 
-[node name="8-1Truck" parent="." instance=ExtResource("3_2kim6")]
+[node name="8-1Truck" parent="." unique_id=1030181313 instance=ExtResource("3_2kim6")]
 position = Vector2(616, 352)
 collision_enabled = true
 stop_wheels_on_scene_start = true
 
-[node name="Player" parent="." instance=ExtResource("5_kooke")]
+[node name="Player" parent="." unique_id=1080326182 instance=ExtResource("5_kooke")]
 position = Vector2(0, 400)
 speed = Vector2(100, 0)
 gravity_scale = 0.4
 
-[node name="PlayerCamera2D" type="Camera2D" parent="."]
+[node name="PlayerCamera2D" type="Camera2D" parent="." unique_id=1990742960]
 position = Vector2(320, 240)
 editor_draw_screen = false
 script = ExtResource("6_lpf50")
 metadata/_edit_lock_ = true
 
-[node name="CameraArea" parent="." instance=ExtResource("7_tdwgu")]
+[node name="CameraArea" parent="." unique_id=456443569 instance=ExtResource("7_tdwgu")]
 z_index = 100
 offset_right = 640.0
 offset_bottom = 480.0
 metadata/_edit_lock_ = true
 
-[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=431563826]
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground"]
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground" unique_id=929622304]
 z_index = -100
 position = Vector2(320, 240)
 scale = Vector2(10, 7.5)
 texture = SubResource("GradientTexture2D_fycfi")
 metadata/_edit_lock_ = true
 
-[node name="TextureRect" type="TextureRect" parent="ParallaxBackground"]
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground" unique_id=351220761]
 modulate = Color(0.490196, 0.490196, 0.490196, 1)
 offset_top = -512.0
 offset_right = 1024.0

@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" load_steps=18 format=3 uid="uid://ch1gwbf1qp55e"]
+[gd_resource type="TileSet" format=3 uid="uid://ch1gwbf1qp55e"]
 
 [ext_resource type="PackedScene" uid="uid://3tgyqgylcvji" path="res://engine/objects/bumping_blocks/brick/brick_blue.tscn" id="1_qdfpo"]
 [ext_resource type="PackedScene" uid="uid://c1tnw67dn7dmw" path="res://engine/objects/bumping_blocks/brick/templates/Coin Brick Blue.tscn" id="2_7hvvm"]

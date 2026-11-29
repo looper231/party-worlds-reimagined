@@ -1,4 +1,4 @@
-[gd_scene load_steps=33 format=3 uid="uid://bmdgspq3ggjg1"]
+[gd_scene format=3 uid="uid://bmdgspq3ggjg1"]
 
 [ext_resource type="Script" uid="uid://b2miajjwaop0p" path="res://engine/scenes/map/scripts/map.gd" id="1_notv5"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_j1s3a"]
@@ -117,20 +117,20 @@ collision_friction = 1.0
 collision_bounce = 0.0
 collision_use_scale = true
 
-[node name="Map" type="Node2D"]
+[node name="Map" type="Node2D" unique_id=2040587760]
 script = ExtResource("1_notv5")
 player = NodePath("Player")
 metadata/_edit_lock_ = true
 
-[node name="MusicLoader" parent="." instance=ExtResource("2_j1s3a")]
+[node name="MusicLoader" parent="." unique_id=330183880 instance=ExtResource("2_j1s3a")]
 music = Array[Resource]([ExtResource("3_7wynx")])
 volume_db = Array[float]([0.0])
 
-[node name="MusicOverlay" parent="." instance=ExtResource("4_lvya4")]
+[node name="MusicOverlay" parent="." unique_id=1907341530 instance=ExtResource("4_lvya4")]
 displaying_mode = 1
 text = Array[String](["estrayk - magical"])
 
-[node name="Bg" type="Sprite2D" parent="."]
+[node name="Bg" type="Sprite2D" parent="." unique_id=500540173]
 z_index = -50
 texture = ExtResource("5_4ddv4")
 centered = false
@@ -139,7 +139,7 @@ region_rect = Rect2(0, 0, 3333, 480)
 region_filter_clip_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="Bg2" type="Sprite2D" parent="."]
+[node name="Bg2" type="Sprite2D" parent="." unique_id=829231126]
 z_index = -50
 position = Vector2(3333, 0)
 texture = ExtResource("5_4ddv4")
@@ -149,7 +149,7 @@ region_rect = Rect2(0, 480, 3333, 480)
 region_filter_clip_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="Bg3" type="Sprite2D" parent="."]
+[node name="Bg3" type="Sprite2D" parent="." unique_id=1421568104]
 z_index = -50
 position = Vector2(6666, 0)
 texture = ExtResource("5_4ddv4")
@@ -159,13 +159,13 @@ region_rect = Rect2(0, 960, 3333, 480)
 region_filter_clip_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="Player" parent="." instance=ExtResource("6_vpoy0")]
+[node name="Player" parent="." unique_id=1687526342 instance=ExtResource("6_vpoy0")]
 z_index = 5
 z_as_relative = false
 position = Vector2(-16, 366)
 dots = ExtResource("7_vy7o6")
 
-[node name="Camera2D" type="Camera2D" parent="Player"]
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1884546555]
 limit_left = 0
 limit_top = 0
 limit_right = 1560
@@ -175,27 +175,27 @@ position_smoothing_speed = 10.0
 editor_draw_limits = true
 script = ExtResource("8_4eo67")
 
-[node name="GUI" type="CanvasLayer" parent="."]
+[node name="GUI" type="CanvasLayer" parent="." unique_id=1155701462]
 
-[node name="Sprite2D" type="Sprite2D" parent="GUI"]
+[node name="Sprite2D" type="Sprite2D" parent="GUI" unique_id=130519317]
 position = Vector2(320, -64)
 texture = ExtResource("9_gj3i2")
 script = ExtResource("10_h0yen")
 
-[node name="BounceMarker" type="Marker2D" parent="GUI/Sprite2D"]
+[node name="BounceMarker" type="Marker2D" parent="GUI/Sprite2D" unique_id=1233651766]
 position = Vector2(0, 146)
 
-[node name="MarioIcon" type="Sprite2D" parent="GUI"]
+[node name="MarioIcon" type="Sprite2D" parent="GUI" unique_id=1300527939]
 position = Vector2(581, 436)
 texture = ExtResource("11_3jrt1")
 metadata/_edit_lock_ = true
 
-[node name="PressStart" type="Sprite2D" parent="GUI"]
+[node name="PressStart" type="Sprite2D" parent="GUI" unique_id=1244726212]
 position = Vector2(320, 443)
 texture = ExtResource("12_dp776")
 script = ExtResource("13_oikrb")
 
-[node name="MarkerSpace" type="Node2D" parent="."]
+[node name="MarkerSpace" type="Node2D" parent="." unique_id=132811671]
 editor_description = "Use this as World"
 script = ExtResource("14_ffb1x")
 space_name = 5
@@ -204,49 +204,49 @@ x_texture = ExtResource("16_l8hig")
 draw_dots = true
 metadata/_edit_lock_ = true
 
-[node name="MapPlayerMarker9" type="Marker2D" parent="MarkerSpace"]
+[node name="MapPlayerMarker9" type="Marker2D" parent="MarkerSpace" unique_id=528877978]
 show_behind_parent = true
 z_as_relative = false
 position = Vector2(0, 366)
 script = ExtResource("17_sqw4n")
 
-[node name="MapPlayerMarker" type="Marker2D" parent="MarkerSpace"]
+[node name="MapPlayerMarker" type="Marker2D" parent="MarkerSpace" unique_id=389179959]
 show_behind_parent = true
 z_as_relative = false
 position = Vector2(111, 366)
 script = ExtResource("17_sqw4n")
 level = "res://stages/world_5/levelpartyworld5.tscn"
 
-[node name="CanvasGroup" type="CanvasGroup" parent="."]
+[node name="CanvasGroup" type="CanvasGroup" parent="." unique_id=608560113]
 
-[node name="W5P1" type="Sprite2D" parent="CanvasGroup"]
+[node name="W5P1" type="Sprite2D" parent="CanvasGroup" unique_id=1082926220]
 z_index = -1
 position = Vector2(296, 315)
 texture = ExtResource("18_lrdn5")
 
-[node name="Snow" parent="CanvasGroup" instance=ExtResource("22_apk6u")]
+[node name="Snow" parent="CanvasGroup" unique_id=1007841950 instance=ExtResource("22_apk6u")]
 position = Vector2(56, 216)
 amount = 40
 lifetime = 2.5
 visibility_rect = Rect2(56, 0, 470, 100)
 process_material = SubResource("ParticleProcessMaterial_apk6u")
 
-[node name="Mask-shape" type="Sprite2D" parent="CanvasGroup"]
+[node name="Mask-shape" type="Sprite2D" parent="CanvasGroup" unique_id=1400649987]
 material = SubResource("CanvasItemMaterial_apk6u")
 position = Vector2(296.188, 314.5)
 scale = Vector2(0.624887, 0.7325)
 texture = ExtResource("21_g642y")
 metadata/_edit_lock_ = true
 
-[node name="CanvasGroup3" type="CanvasGroup" parent="."]
+[node name="CanvasGroup3" type="CanvasGroup" parent="." unique_id=1271759491]
 position = Vector2(415, -160)
 
-[node name="W5P2" type="Sprite2D" parent="CanvasGroup3"]
+[node name="W5P2" type="Sprite2D" parent="CanvasGroup3" unique_id=2117406982]
 z_index = -2
 position = Vector2(356, 319)
 texture = ExtResource("19_g642y")
 
-[node name="Snow" parent="CanvasGroup3" instance=ExtResource("22_apk6u")]
+[node name="Snow" parent="CanvasGroup3" unique_id=1504025780 instance=ExtResource("22_apk6u")]
 position = Vector2(56, 216)
 amount = 60
 lifetime = 2.5
@@ -254,30 +254,30 @@ visibility_rect = Rect2(56, 0, 470, 100)
 process_material = SubResource("ParticleProcessMaterial_yivf3")
 metadata/_edit_lock_ = true
 
-[node name="Mask-shape" type="Sprite2D" parent="CanvasGroup3"]
+[node name="Mask-shape" type="Sprite2D" parent="CanvasGroup3" unique_id=404564676]
 material = SubResource("CanvasItemMaterial_apk6u")
 position = Vector2(355.108, 319.5)
 scale = Vector2(0.783589, 0.7875)
 texture = ExtResource("21_g642y")
 metadata/_edit_lock_ = true
 
-[node name="CanvasGroup2" type="CanvasGroup" parent="."]
+[node name="CanvasGroup2" type="CanvasGroup" parent="." unique_id=1186620829]
 position = Vector2(944, 0)
 metadata/_edit_lock_ = true
 
-[node name="W5P3" type="Sprite2D" parent="CanvasGroup2"]
+[node name="W5P3" type="Sprite2D" parent="CanvasGroup2" unique_id=985435946]
 z_index = -3
 position = Vector2(316, 315)
 texture = ExtResource("20_apk6u")
 
-[node name="Snow" parent="CanvasGroup2" instance=ExtResource("22_apk6u")]
+[node name="Snow" parent="CanvasGroup2" unique_id=1893862486 instance=ExtResource("22_apk6u")]
 position = Vector2(56, 216)
 amount = 45
 lifetime = 2.5
 visibility_rect = Rect2(56, 0, 470, 100)
 process_material = SubResource("ParticleProcessMaterial_qv01c")
 
-[node name="Mask-shape" type="Sprite2D" parent="CanvasGroup2"]
+[node name="Mask-shape" type="Sprite2D" parent="CanvasGroup2" unique_id=548931614]
 material = SubResource("CanvasItemMaterial_apk6u")
 position = Vector2(315.65, 314.5)
 scale = Vector2(0.69973, 0.7325)

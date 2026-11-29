@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://bo38g5ywpvrc7"]
+[gd_scene format=3 uid="uid://bo38g5ywpvrc7"]
 
 [ext_resource type="Texture2D" uid="uid://cnw7t13m2bojq" path="res://engine/tilesets/underground/gfx/underground_lamp.png" id="1_vjg56"]
 
@@ -16,12 +16,12 @@ fill_from = Vector2(0.5, 0.5)
 fill_to = Vector2(1, 1)
 metadata/_snap_enabled = true
 
-[node name="UndergroundLamp" type="Sprite2D"]
+[node name="UndergroundLamp" type="Sprite2D" unique_id=1151937797]
 texture = ExtResource("1_vjg56")
 region_enabled = true
 region_rect = Rect2(0, 0, 32, 48)
 
-[node name="PointLight2D" type="PointLight2D" parent="."]
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1275792443]
 color = Color(1, 0.710333, 0.21, 1)
 range_layer_min = -100
 texture = SubResource("GradientTexture2D_frw04")

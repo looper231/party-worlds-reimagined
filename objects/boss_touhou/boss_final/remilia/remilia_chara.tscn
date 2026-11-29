@@ -1,4 +1,4 @@
-[gd_scene load_steps=34 format=3 uid="uid://5oalgh6nfmj6"]
+[gd_scene format=3 uid="uid://5oalgh6nfmj6"]
 
 [ext_resource type="Script" uid="uid://b3ebtwoyxmnbe" path="res://objects/boss_touhou/boss_final/remilia/remilia_final_boss.gd" id="1_0n3y8"]
 [ext_resource type="SpriteFrames" uid="uid://k8s22ro5nmhi" path="res://objects/boss_touhou/boss_final/prefabs/remilia_scarlet.tres" id="1_nvc1h"]
@@ -77,7 +77,7 @@ func summon_patchouli() -> void:
 	connect_patchouli_signal()
 "
 
-[node name="BossRemilia" type="Node2D" node_paths=PackedStringArray("phases") groups=["#finalboss"]]
+[node name="BossRemilia" type="Node2D" unique_id=1125367657 node_paths=PackedStringArray("phases") groups=["#finalboss"]]
 script = ExtResource("1_0n3y8")
 bullet_shoot_dimmed_sfx = ExtResource("2_vckoc")
 internal_boss_name = "REMILIA"
@@ -96,7 +96,7 @@ sfx_timeout1 = ExtResource("11_bfm0r")
 nice_aura = ExtResource("14_05vnv")
 phases = [NodePath("EnterBattle"), NodePath("Sc0_Start"), NodePath("Sc0_Blue"), NodePath("Sc0_Start"), NodePath("Sc0_End"), NodePath("Sc1_Start"), NodePath("Sc1_Middle"), NodePath("Sc2_Start"), NodePath("Sc2_Middle"), NodePath("Sc2_End"), NodePath("Sc3_Start"), NodePath("Sc3_Middle"), NodePath("SummonPatchouli"), null, null, null, null, null, null, NodePath("TransitionToDual"), NodePath("Sc4_Start"), NodePath("Sc5_Start"), NodePath("Sc5_End"), NodePath("Sc6_Start"), NodePath("DoNothing"), NodePath("TransitionToDual"), NodePath("Sc7_Start"), NodePath("ScFinal_Start")]
 
-[node name="BossSprite" type="AnimatedSprite2D" parent="."]
+[node name="BossSprite" type="AnimatedSprite2D" parent="." unique_id=1067294646]
 scale = Vector2(1.3, 1.3)
 sprite_frames = ExtResource("1_nvc1h")
 autoplay = "default"
@@ -104,18 +104,18 @@ script = ExtResource("14_ms1ey")
 amplitude = Vector2(0, 5)
 frequency = 2.0
 
-[node name="Body" type="Area2D" parent="."]
+[node name="Body" type="Area2D" parent="." unique_id=1126769387]
 z_index = -1
 script = ExtResource("3_xn7xm")
 turn_back = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Body"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Body" unique_id=1897211473]
 visible = false
 position = Vector2(2.5, -4.5)
 shape = SubResource("RectangleShape2D_hhnmj")
 debug_color = Color(0, 0.648751, 0.170092, 0.42)
 
-[node name="EnemyAttacked" type="Node" parent="Body"]
+[node name="EnemyAttacked" type="Node" parent="Body" unique_id=1378746259]
 script = ExtResource("4_qw828")
 stomping_enabled = false
 stomping_standard = Vector2(0, 0)
@@ -127,59 +127,59 @@ killing_creation = null
 frozen_enabled = false
 metadata/_edit_pinned_properties_ = [&"stomping_scores", &"stomping_creation", &"stomping_sound", &"killing_creation"]
 
-[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=968700412]
 position = Vector2(1, -0.499996)
 scale = Vector2(3.3, 4.95)
 
-[node name="MagicCircleEff" type="Sprite2D" parent="."]
+[node name="MagicCircleEff" type="Sprite2D" parent="." unique_id=254413445]
 modulate = Color(1, 1, 1, 0.337255)
 z_index = -1
 material = ExtResource("5_ih5jw")
 texture = ExtResource("6_f8oat")
 script = ExtResource("7_55fi6")
 
-[node name="EnterBattle" type="Node" parent="."]
+[node name="EnterBattle" type="Node" parent="." unique_id=191403296]
 script = ExtResource("21_apgsx")
 
-[node name="SummonPatchouli" type="Node" parent="."]
+[node name="SummonPatchouli" type="Node" parent="." unique_id=1355271809]
 script = SubResource("GDScript_xy000")
 
-[node name="DoNothing" parent="." instance=ExtResource("24_4k5bb")]
+[node name="DoNothing" parent="." unique_id=97742348 instance=ExtResource("24_4k5bb")]
 
-[node name="Sc0_Start" parent="." instance=ExtResource("21_yjviw")]
+[node name="Sc0_Start" parent="." unique_id=1145015830 instance=ExtResource("21_yjviw")]
 is_new_spell_card = true
 next_attack_will_be_new = true
 
-[node name="Sc0_Blue" parent="." instance=ExtResource("21_yjviw")]
+[node name="Sc0_Blue" parent="." unique_id=1966307256 instance=ExtResource("21_yjviw")]
 alternate_fire = true
 next_attack_will_be_new = true
 
-[node name="Sc0_End" parent="." instance=ExtResource("21_yjviw")]
+[node name="Sc0_End" parent="." unique_id=674829138 instance=ExtResource("21_yjviw")]
 alternate_fire = true
 sc0_knife_speed = 3000.0
 next_attack_will_be_new = true
 player_should_get_pity_afterwards = true
 
-[node name="Sc1_Start" parent="." instance=ExtResource("23_a6fck")]
+[node name="Sc1_Start" parent="." unique_id=1118648632 instance=ExtResource("23_a6fck")]
 droplet_interval = 0.25
 next_attack_will_be_new = true
 
-[node name="Sc1_Middle" parent="." instance=ExtResource("23_a6fck")]
+[node name="Sc1_Middle" parent="." unique_id=300408337 instance=ExtResource("23_a6fck")]
 remilia_start_shooting = true
 is_new_spell_card = false
 next_attack_will_be_new = true
 end_spell_card_afterwards = true
 player_should_get_pity_afterwards = true
 
-[node name="Sc2_Start" parent="." instance=ExtResource("26_bfm0r")]
+[node name="Sc2_Start" parent="." unique_id=1849707930 instance=ExtResource("26_bfm0r")]
 sc2_phase_interval = 1.0
 next_attack_will_be_new = true
 
-[node name="Sc2_Middle" parent="." instance=ExtResource("26_bfm0r")]
+[node name="Sc2_Middle" parent="." unique_id=1135633487 instance=ExtResource("26_bfm0r")]
 is_new_spell_card = false
 next_attack_will_be_new = true
 
-[node name="Sc2_End" parent="." instance=ExtResource("26_bfm0r")]
+[node name="Sc2_End" parent="." unique_id=2145627435 instance=ExtResource("26_bfm0r")]
 sc2_shot_spread = 10.0
 sc2_phase_interval = 0.1
 sc2_is_end_phase = true
@@ -187,10 +187,10 @@ is_new_spell_card = false
 next_attack_will_be_new = true
 player_should_get_pity_afterwards = true
 
-[node name="Sc3_Start" parent="." instance=ExtResource("28_xy000")]
+[node name="Sc3_Start" parent="." unique_id=2053167516 instance=ExtResource("28_xy000")]
 next_attack_will_be_new = true
 
-[node name="Sc3_Middle" parent="." instance=ExtResource("28_xy000")]
+[node name="Sc3_Middle" parent="." unique_id=869109597 instance=ExtResource("28_xy000")]
 use_bigger_bullet = true
 bullet_amount = 11
 bullet_shoot_interval_sec = 0.85
@@ -199,20 +199,20 @@ next_attack_will_be_new = true
 end_spell_card_afterwards = true
 player_should_get_pity_afterwards = true
 
-[node name="TransitionToDual" parent="." instance=ExtResource("29_fhgu3")]
+[node name="TransitionToDual" parent="." unique_id=1179250446 instance=ExtResource("29_fhgu3")]
 
-[node name="Sc4_Start" parent="." instance=ExtResource("30_3ry0r")]
+[node name="Sc4_Start" parent="." unique_id=1563832001 instance=ExtResource("30_3ry0r")]
 is_new_spell_card = true
 next_attack_will_be_new = true
 player_should_get_pity_afterwards = true
 
-[node name="Sc5_Start" parent="." instance=ExtResource("23_a6fck")]
+[node name="Sc5_Start" parent="." unique_id=755865356 instance=ExtResource("23_a6fck")]
 droplet_interval = 0.3
 droplet_speed = 268.0
 next_attack_will_be_new = true
 spellcard_name = "Scarlet Light Blast \"Shoot the Blood Moon\""
 
-[node name="Sc5_End" parent="." instance=ExtResource("23_a6fck")]
+[node name="Sc5_End" parent="." unique_id=1617699590 instance=ExtResource("23_a6fck")]
 clear_screen_on_activate = true
 droplet_interval = 0.25
 droplet_speed = 320.0
@@ -226,7 +226,7 @@ end_spell_card_afterwards = true
 player_should_get_pity_afterwards = true
 spellcard_name = "Scarlet Light \"Shoot the Blood Moon\""
 
-[node name="Sc6_Start" parent="." instance=ExtResource("26_bfm0r")]
+[node name="Sc6_Start" parent="." unique_id=897393411 instance=ExtResource("26_bfm0r")]
 sc6_force_no_bounce = true
 sc2_shot_spread = 12.0
 sc2_phase_interval = 2.0
@@ -234,11 +234,11 @@ sc2_is_end_phase = true
 next_attack_will_be_new = true
 player_should_get_pity_afterwards = true
 
-[node name="TransitionToFinal" parent="." instance=ExtResource("29_fhgu3")]
+[node name="TransitionToFinal" parent="." unique_id=1636232748 instance=ExtResource("29_fhgu3")]
 move_time_sec = 0.2
 prep_For_final = true
 
-[node name="Sc7_Start" parent="." instance=ExtResource("30_3ry0r")]
+[node name="Sc7_Start" parent="." unique_id=1878997448 instance=ExtResource("30_3ry0r")]
 sc4_bullet_count = 13
 sc4_deceleration_time_sec = 0.8
 sc4_bullet_delay_speed = 0.5
@@ -247,6 +247,6 @@ is_new_spell_card = true
 next_attack_will_be_new = true
 player_should_get_pity_afterwards = true
 
-[node name="ScFinal_Start" parent="." instance=ExtResource("31_hkbx5")]
+[node name="ScFinal_Start" parent="." unique_id=1955291988 instance=ExtResource("31_hkbx5")]
 
 [connection signal="animation_finished" from="BossSprite" to="." method="_on_boss_sprite_animation_finished"]

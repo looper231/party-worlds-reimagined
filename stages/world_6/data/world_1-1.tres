@@ -1,8 +1,8 @@
-[gd_resource type="TileSet" load_steps=8 format=3 uid="uid://7c2rhkm1yuan"]
+[gd_resource type="TileSet" format=3 uid="uid://7c2rhkm1yuan"]
 
-[ext_resource type="Texture2D" uid="uid://djwe62jh83kf" path="res://engine/tilesets/overworld/hard_block.png" id="1_4eu1w"]
+[ext_resource type="Texture2D" uid="uid://djwe62jh83kf" path="res://engine/tilesets/overworld/gfx/hard_block.png" id="1_4eu1w"]
 [ext_resource type="Texture2D" uid="uid://bayyogcav8et3" path="res://gfx/world6/1-1.png" id="2_kfo76"]
-[ext_resource type="Texture2D" uid="uid://bviqja31upt4m" path="res://engine/tilesets/overworld/green_pipe.png" id="3_l53fp"]
+[ext_resource type="Texture2D" uid="uid://bviqja31upt4m" path="res://engine/tilesets/overworld/gfx/green_pipe.png" id="3_l53fp"]
 
 [sub_resource type="TileMapPattern" id="TileMapPattern_ll2ss"]
 tile_data = PackedInt32Array(0, 1, 9, 65536, 1, 10, 131072, 1, 11, 1, 65537, 9, 65537, 65537, 10, 131073, 65537, 11, 196609, 65537, 12, 262145, 65537, 13, 2, 131073, 9, 65538, 131073, 10, 131074, 131073, 11, 196610, 131073, 12, 262146, 131073, 13, 3, 196609, 9, 65539, 196609, 10, 131075, 196609, 11)

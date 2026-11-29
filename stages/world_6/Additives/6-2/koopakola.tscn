@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://dhcy6yu847vik"]
+[gd_scene format=3 uid="uid://dhcy6yu847vik"]
 
 [ext_resource type="Texture2D" uid="uid://iblejf6a3nf0" path="res://gfx/world6/6-2/neons/koopa-kola.png" id="1_duag7"]
 
@@ -19,11 +19,11 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ibkrk")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 4.0
 }]
 
-[node name="1Up" type="AnimatedSprite2D"]
+[node name="1Up" type="AnimatedSprite2D" unique_id=1732778919]
 sprite_frames = SubResource("SpriteFrames_58l7m")
 autoplay = "default"

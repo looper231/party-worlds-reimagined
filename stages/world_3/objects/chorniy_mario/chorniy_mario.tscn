@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=3 uid="uid://xr7htqlinm6n"]
+[gd_scene format=3 uid="uid://xr7htqlinm6n"]
 
 [ext_resource type="Shader" uid="uid://dg38ndn8bx84j" path="res://stages/world_2/shaders/grayscale.gdshader" id="1_f513f"]
 [ext_resource type="Script" uid="uid://binm1s5cg8qdc" path="res://stages/world_3/objects/chorniy_mario/chorniy_mario.gd" id="1_jcrf4"]
@@ -45,19 +45,19 @@ scale_max = 0.3
 scale_curve = SubResource("CurveTexture_7wgot")
 alpha_curve = SubResource("CurveTexture_ooec4")
 
-[node name="ChorniyMario" type="Area2D"]
+[node name="ChorniyMario" type="Area2D" unique_id=1020019902]
 script = ExtResource("1_jcrf4")
 
-[node name="Sprite" type="AnimatedSprite2D" parent="."]
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1040132153]
 z_index = 5
 material = SubResource("ShaderMaterial_e5vhl")
 sprite_frames = ExtResource("2_mr4fj")
 offset = Vector2(0, -15)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=11715768]
 shape = SubResource("CircleShape2D_h7cef")
 
-[node name="Stars" type="GPUParticles2D" parent="."]
+[node name="Stars" type="GPUParticles2D" parent="." unique_id=1681087900]
 modulate = Color(0, 0, 0, 1)
 show_behind_parent = true
 amount = 24
@@ -65,7 +65,7 @@ texture = SubResource("CompressedTexture2D_w5wp1")
 lifetime = 0.5
 process_material = SubResource("ParticleProcessMaterial_ligya")
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=1980624396]
 offset_left = -48.0
 offset_top = 5.0
 offset_right = 46.0

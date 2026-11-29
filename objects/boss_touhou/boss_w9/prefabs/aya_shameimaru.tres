@@ -1,4 +1,4 @@
-[gd_resource type="SpriteFrames" load_steps=14 format=3 uid="uid://req1wmi2upnm"]
+[gd_resource type="SpriteFrames" format=3 uid="uid://req1wmi2upnm"]
 
 [ext_resource type="Texture2D" uid="uid://d3avt1sikhgsa" path="res://objects/boss_touhou/boss_w9/textures/aya_boss.png" id="1_0lbpy"]
 
@@ -65,7 +65,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_c7x7h")
 }],
-"loop": false,
+"loop": 0,
 "name": &"attack",
 "speed": 10.0
 }, {
@@ -82,7 +82,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_m51sg")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 10.0
 }, {
@@ -99,7 +99,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_so66b")
 }],
-"loop": false,
+"loop": 0,
 "name": &"move",
 "speed": 20.0
 }, {
@@ -116,7 +116,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_w4rou")
 }],
-"loop": false,
+"loop": 0,
 "name": &"stop",
 "speed": 20.0
 }]

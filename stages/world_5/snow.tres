@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" load_steps=54 format=3 uid="uid://wi31wffjqyub"]
+[gd_resource type="TileSet" format=3 uid="uid://wi31wffjqyub"]
 
 [ext_resource type="Texture2D" uid="uid://dt24qjka222vn" path="res://gfx/world5/texture.png" id="1_ltrv8"]
 [ext_resource type="Texture2D" uid="uid://cn5h5g02b2ha6" path="res://gfx/world5/green_pipe.png" id="2_6cfgb"]

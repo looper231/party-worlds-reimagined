@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=3 uid="uid://b8lmdpwm3m5ii"]
+[gd_scene format=3 uid="uid://b8lmdpwm3m5ii"]
 
 [ext_resource type="Script" uid="uid://csl0g5f43gcwb" path="res://stages/world_6/Additives/coin-2.gd" id="1_wy76i"]
 [ext_resource type="Texture2D" uid="uid://c56cpfcs1gnnb" path="res://gfx/world6/blucoin.png" id="2_imrm1"]
@@ -37,7 +37,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_wdwor")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 15.0
 }]
@@ -55,46 +55,36 @@ func _ready():
 [sub_resource type="Resource" id="Resource_223t5"]
 script = ExtResource("5_vs5hh")
 creation_nodepack = ExtResource("4_l447u")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 0
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 custom_script = SubResource("GDScript_twjsq")
 
-[node name="Coin" type="Area2D" groups=["coin"]]
+[node name="Coin" type="Area2D" unique_id=2093106899 groups=["coin"]]
 collision_layer = 4
 collision_mask = 5
 script = ExtResource("1_wy76i")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=26485946]
 visible = false
 shape = SubResource("RectangleShape2D_xcllp")
 
-[node name="Sprite" type="AnimatedSprite2D" parent="."]
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1288501417]
 process_mode = 1
 sprite_frames = SubResource("SpriteFrames_j5osl")
 autoplay = "default"
 
-[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=551787010]
 self_modulate = Color(1, 1, 1, 0)
 rect = Rect2(-20, -20, 40, 40)
 metadata/_edit_lock_ = true
 
-[node name="Body" type="Area2D" parent="."]
+[node name="Body" type="Area2D" parent="." unique_id=42659023]
 collision_layer = 4
 collision_mask = 4
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Body"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Body" unique_id=1142907539]
 visible = false
 shape = SubResource("RectangleShape2D_l6em3")
 
-[node name="EnemyAttacked" type="Node" parent="Body"]
+[node name="EnemyAttacked" type="Node" parent="Body" unique_id=896923163]
 script = ExtResource("3_ohr2b")
 stomping_enabled = false
 killing_immune = {

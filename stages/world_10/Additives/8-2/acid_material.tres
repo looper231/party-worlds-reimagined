@@ -1,4 +1,4 @@
-[gd_resource type="ShaderMaterial" load_steps=3 format=3 uid="uid://h47qkomxpuw2"]
+[gd_resource type="ShaderMaterial" format=3 uid="uid://h47qkomxpuw2"]
 
 [ext_resource type="Texture2D" uid="uid://cugwppxn2v01t" path="res://gfx/worldfinal/10-2/acid.png" id="1_1h78y"]
 

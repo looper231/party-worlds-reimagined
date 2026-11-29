@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://cn2ci4lqkvxew"]
+[gd_scene format=3 uid="uid://cn2ci4lqkvxew"]
 
 [ext_resource type="PackedScene" uid="uid://bck46pm8sso1g" path="res://objects/boss_touhou/common/bullet_base.tscn" id="1_2ri65"]
 [ext_resource type="Script" uid="uid://du1k208uwkxq8" path="res://objects/boss_touhou/boss_final/remilia/bullets/bullet_bounce.gd" id="2_rpt2s"]
 
-[node name="BulletRedCircleRinged" instance=ExtResource("1_2ri65")]
+[node name="BulletRedCircleRinged" unique_id=580225263 instance=ExtResource("1_2ri65")]
 script = ExtResource("2_rpt2s")
 bouncy = false
 bounce_once = false

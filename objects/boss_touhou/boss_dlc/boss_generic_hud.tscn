@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://d3xftfdicrdqe"]
+[gd_scene format=3 uid="uid://d3xftfdicrdqe"]
 
 [ext_resource type="Script" uid="uid://dtdkg5p842lto" path="res://objects/boss_touhou/boss_dlc/boss_generic_hud.gd" id="1_1jxnx"]
 [ext_resource type="FontFile" uid="uid://b1pi0t5byork2" path="res://engine/components/hud/hud_font.fnt" id="2_23seq"]
@@ -7,12 +7,12 @@
 [ext_resource type="Texture2D" uid="uid://c0pdwlu4f2eai" path="res://objects/boss_touhou/common/textures/UI_spellcard.png" id="5_j4gi0"]
 [ext_resource type="Script" uid="uid://dvy81m1n0a8vd" path="res://objects/boss_touhou/common/components/time_counter.gd" id="6_2erg6"]
 
-[node name="BossGenericHUD" type="CanvasLayer"]
+[node name="BossGenericHUD" type="CanvasLayer" unique_id=1657373104]
 script = ExtResource("1_1jxnx")
 append_attack_count_to_name = false
 main_boss_name = "DEFAULT"
 
-[node name="BossName" type="Label" parent="."]
+[node name="BossName" type="Label" parent="." unique_id=663848678]
 offset_left = 48.0
 offset_top = 56.0
 offset_right = 640.0
@@ -22,7 +22,7 @@ size_flags_horizontal = 0
 theme_override_fonts/font = ExtResource("2_23seq")
 text = "DEFAULT NAME"
 
-[node name="SpellCardCount" type="TextureRect" parent="BossName"]
+[node name="SpellCardCount" type="TextureRect" parent="BossName" unique_id=342052511]
 layout_mode = 1
 anchors_preset = -1
 offset_left = 1.0
@@ -32,7 +32,7 @@ offset_bottom = 38.0
 texture = ExtResource("3_blogf")
 stretch_mode = 1
 
-[node name="SpellCardName" type="Label" parent="."]
+[node name="SpellCardName" type="Label" parent="." unique_id=136293304]
 anchors_preset = -1
 anchor_left = 1.0
 anchor_top = 0.172
@@ -55,14 +55,14 @@ horizontal_alignment = 2
 autowrap_mode = 2
 metadata/_edit_lock_ = true
 
-[node name="SCNameBack" type="Sprite2D" parent="SpellCardName"]
+[node name="SCNameBack" type="Sprite2D" parent="SpellCardName" unique_id=322927526]
 z_index = -1
 position = Vector2(414, 16)
 scale = Vector2(0.7, 0.7)
 texture = ExtResource("5_j4gi0")
 metadata/_edit_lock_ = true
 
-[node name="TimeCounter" type="Label" parent="."]
+[node name="TimeCounter" type="Label" parent="." unique_id=483033752]
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -79,7 +79,7 @@ horizontal_alignment = 2
 script = ExtResource("6_2erg6")
 metadata/_edit_lock_ = true
 
-[node name="PowerBonus" type="Label" parent="."]
+[node name="PowerBonus" type="Label" parent="." unique_id=206165210]
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
@@ -100,6 +100,6 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=1653914691]
 process_mode = 1
 one_shot = true

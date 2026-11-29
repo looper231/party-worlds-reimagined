@@ -1,10 +1,10 @@
-[gd_scene load_steps=2 format=3 uid="uid://drdseg65y1147"]
+[gd_scene format=3 uid="uid://drdseg65y1147"]
 
 [ext_resource type="Script" uid="uid://bxsj16nxq82xw" path="res://objects/boss_touhou/boss_final/attacks/remilia/sc4_0.gd" id="1_1q5ti"]
 
-[node name="Sc4_Start" type="Node"]
+[node name="Sc4_Start" type="Node" unique_id=899319381]
 script = ExtResource("1_1q5ti")
 
-[node name="RestTimer" type="Timer" parent="."]
+[node name="RestTimer" type="Timer" parent="." unique_id=1302545252]
 process_mode = 1
 one_shot = true

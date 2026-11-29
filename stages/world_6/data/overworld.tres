@@ -1,7 +1,7 @@
-[gd_resource type="TileSet" load_steps=12 format=3 uid="uid://dgj1qjxyac2gc"]
+[gd_resource type="TileSet" format=3 uid="uid://dgj1qjxyac2gc"]
 
 [ext_resource type="Texture2D" uid="uid://6t0flenvgxwf" path="res://gfx/world6/1-2.png" id="1_bqu7i"]
-[ext_resource type="Texture2D" uid="uid://bviqja31upt4m" path="res://engine/tilesets/overworld/green_pipe.png" id="1_yg3rm"]
+[ext_resource type="Texture2D" uid="uid://bviqja31upt4m" path="res://engine/tilesets/overworld/gfx/green_pipe.png" id="1_yg3rm"]
 
 [sub_resource type="TileMapPattern" id="TileMapPattern_bhetc"]
 tile_data = PackedInt32Array(0, 655363, 5, 65536, 655363, 6, 1, 720899, 5, 65537, 720899, 6, 2, 786435, 5, 65538, 786435, 6)

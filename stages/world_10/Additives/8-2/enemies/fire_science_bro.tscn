@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://bjmpdsqqawx6c"]
+[gd_scene format=3 uid="uid://bjmpdsqqawx6c"]
 
 [ext_resource type="PackedScene" uid="uid://diu2ipea3k8qy" path="res://engine/objects/enemies/hammer_bros/fire_bro.tscn" id="1_plntc"]
 [ext_resource type="PackedScene" uid="uid://oe7i3cief0g" path="res://engine/objects/enemies/_dead/enemy_killed.tscn" id="2_0gr63"]
@@ -6,19 +6,11 @@
 [ext_resource type="Script" uid="uid://bm81fg3h4j8sj" path="res://engine/scripts/resources/instance_node2d/instance_node2d.gd" id="4_q1i6p"]
 [ext_resource type="Texture2D" uid="uid://q85ypqfeniyv" path="res://gfx/worldfinal/10-2/science_bro.png" id="5_0gr63"]
 
-[sub_resource type="Resource" id="Resource_urdc8"]
+[sub_resource type="Resource" id="Resource_n8058"]
 resource_local_to_scene = true
 script = ExtResource("4_q1i6p")
 creation_nodepack = ExtResource("2_0gr63")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
 custom_vars = {
 "death": NodePath("../../Sprite"),
 "death_speed": Vector2(0, 0)
@@ -50,7 +42,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_q1i6p")
 }],
-"loop": true,
+"loop": 1,
 "name": &"attack",
 "speed": 6.0
 }, {
@@ -61,17 +53,17 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_2ssnh")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 6.0
 }]
 
-[node name="FireScienceBro" instance=ExtResource("1_plntc")]
+[node name="FireScienceBro" unique_id=1318869210 instance=ExtResource("1_plntc")]
 
-[node name="EnemyAttacked" parent="Body" index="1"]
-stomping_creation = SubResource("Resource_urdc8")
-killing_creation = SubResource("Resource_urdc8")
+[node name="EnemyAttacked" parent="Body" parent_id_path=PackedInt32Array(177313346) index="1" unique_id=1833375533]
+stomping_creation = SubResource("Resource_n8058")
+killing_creation = SubResource("Resource_n8058")
 
-[node name="Sprite" parent="." index="2"]
+[node name="Sprite" parent="." index="2" unique_id=1016435817]
 sprite_frames = SubResource("SpriteFrames_rgp23")
 animation = &"default"

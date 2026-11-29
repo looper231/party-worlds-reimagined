@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=3 uid="uid://ybg3g07loy68"]
+[gd_scene format=3 uid="uid://ybg3g07loy68"]
 
 [ext_resource type="PackedScene" uid="uid://dp2mvur34jdbv" path="res://engine/objects/enemies/paratroopas/paratroopa_green.tscn" id="1_2rawr"]
 [ext_resource type="PackedScene" uid="uid://oe7i3cief0g" path="res://engine/objects/enemies/_dead/enemy_killed.tscn" id="2_e37y7"]
@@ -12,31 +12,15 @@
 [sub_resource type="Resource" id="Resource_cg55m"]
 script = ExtResource("4_v03r7")
 creation_nodepack = ExtResource("2_mm36n")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 custom_script = ExtResource("3_yj2js")
 
-[sub_resource type="Resource" id="Resource_mm36n"]
+[sub_resource type="Resource" id="Resource_c267x"]
 resource_local_to_scene = true
 script = ExtResource("4_v03r7")
 creation_nodepack = ExtResource("2_e37y7")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
 visi_z_index = 1
-visi_z_as_relative = true
-visi_y_sort_enabled = false
 custom_vars = {
 "death": NodePath("../../Sprite/Dead"),
 "death_speed": Vector2(0, -250)
@@ -53,20 +37,20 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_mm36n")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
 
-[node name="AcidKoopaParatroopaGreen" instance=ExtResource("1_2rawr")]
+[node name="AcidKoopaParatroopaGreen" unique_id=1113284077 instance=ExtResource("1_2rawr")]
 phase = 0.0
 
-[node name="EnemyAttacked" parent="Body" index="1"]
+[node name="EnemyAttacked" parent="Body" parent_id_path=PackedInt32Array(470454337) index="1" unique_id=267483662]
 stomping_creation = SubResource("Resource_cg55m")
-killing_creation = SubResource("Resource_mm36n")
+killing_creation = SubResource("Resource_c267x")
 
-[node name="Sprite" parent="." index="1"]
+[node name="Sprite" parent="." index="1" unique_id=1866130847]
 sprite_frames = ExtResource("5_0f2a1")
 
-[node name="Dead" parent="Sprite" index="0"]
+[node name="Dead" parent="Sprite" index="0" unique_id=722413921]
 sprite_frames = SubResource("SpriteFrames_yj2js")

@@ -1,4 +1,4 @@
-[gd_scene load_steps=34 format=3 uid="uid://yfheedrhciyt"]
+[gd_scene format=3 uid="uid://yfheedrhciyt"]
 
 [ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_kwmem"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_d3m13"]
@@ -53,197 +53,159 @@ metadata/_snap_count = 8
 atlas = ExtResource("10_eijdt")
 region = Rect2(480, 0, 32, 32)
 
-[sub_resource type="Resource" id="Resource_j5ejy"]
+[sub_resource type="Resource" id="Resource_si27b"]
 resource_local_to_scene = true
 script = ExtResource("19_4fhsa")
 creation_nodepack = ExtResource("17_4xoem")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_mhana"]
+[sub_resource type="Resource" id="Resource_m1bic"]
 resource_local_to_scene = true
 script = ExtResource("19_4fhsa")
 creation_fallback_node = ExtResource("20_ed44v")
 creation_nodepack = ExtResource("21_pxat7")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_ylql3"]
+[sub_resource type="Resource" id="Resource_4ns5i"]
 resource_local_to_scene = true
 script = ExtResource("19_4fhsa")
 creation_nodepack = ExtResource("17_4xoem")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_nciky"]
+[sub_resource type="Resource" id="Resource_th5eb"]
 resource_local_to_scene = true
 script = ExtResource("19_4fhsa")
 creation_nodepack = ExtResource("17_4xoem")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_smimp"]
+[sub_resource type="Resource" id="Resource_02iua"]
 resource_local_to_scene = true
 script = ExtResource("19_4fhsa")
 creation_fallback_node = ExtResource("20_ed44v")
 creation_nodepack = ExtResource("21_pxat7")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[node name="DarknessWithin" type="Node2D"]
+[node name="DarknessWithin" type="Node2D" unique_id=1222227102]
 script = ExtResource("1_kwmem")
 completion_music = ExtResource("2_vgdtv")
 
-[node name="MusicLoader" parent="." instance=ExtResource("2_d3m13")]
+[node name="MusicLoader" parent="." unique_id=79212511 instance=ExtResource("2_d3m13")]
 music = Array[Resource]([ExtResource("4_bv882")])
 
-[node name="Mario" parent="." instance=ExtResource("4_cqdqc")]
+[node name="Mario" parent="." unique_id=1751474574 instance=ExtResource("4_cqdqc")]
 position = Vector2(96, 240)
 floor_snap_length = 8.0
 
-[node name="PlayerCamera2D" type="Camera2D" parent="."]
+[node name="PlayerCamera2D" type="Camera2D" parent="." unique_id=1926993400]
 editor_draw_screen = false
 script = ExtResource("6_70b4l")
 metadata/_edit_lock_ = true
 
-[node name="CameraArea" parent="." instance=ExtResource("7_6qpd8")]
+[node name="CameraArea" parent="." unique_id=419264617 instance=ExtResource("7_6qpd8")]
 offset_right = 11008.0
 offset_bottom = 480.0
 metadata/_edit_lock_ = true
 
-[node name="TileMap" type="TileMap" parent="."]
+[node name="TileMap" type="TileMap" parent="." unique_id=892163092]
 tile_set = ExtResource("10_kitch")
 format = 2
 layer_0/tile_data = PackedInt32Array(851970, 327680, 0, 851968, 327680, 0, 917504, 327680, 0, 851969, 327680, 0, 917505, 327680, 0, 917506, 327680, 0, 851971, 327680, 0, 917507, 327680, 0, 851972, 327680, 0, 917508, 327680, 0, 851973, 327680, 0, 917509, 327680, 0, 851974, 327680, 0, 917510, 327680, 0, 851975, 327680, 0, 917511, 327680, 0, 851976, 327680, 0, 917512, 327680, 0, 851977, 327680, 0, 917513, 327680, 0, 851978, 327680, 0, 917514, 327680, 0, 851979, 327680, 0, 917515, 327680, 0, 851980, 327680, 0, 917516, 327680, 0, 851981, 327680, 0, 917517, 327680, 0, 851982, 327680, 0, 917518, 327680, 0, 851983, 327680, 0, 917519, 327680, 0, 262162, 917504, 0, 65546, 917504, 0, 393222, 917504, 0, 786442, 720896, 1, 262157, 851968, 2, 196610, 851968, 2, 786439, 524288, 0, 720910, 589824, 0, 786446, 589824, 1, 786437, 327680, 0, 983039, 0, 0, 917503, 0, 0, 851967, 0, 0, 786431, 0, 0, 720895, 0, 0, 655359, 0, 0, 589823, 0, 0, 524287, 0, 0, 458751, 0, 0, 393215, 0, 0, 327679, 0, 0, 262143, 0, 0, 196607, 0, 0, 131071, 0, 0, 65535, 0, 0, -1, 0, 0, -65537, 0, 0, -131073, 0, 0, -196609, 0, 0, -262145, 0, 0, -327681, 0, 0, 655360, 327680, 0, 655361, 327680, 0, 720896, 327680, 0, 720897, 327680, 0, 786432, 327680, 0, 786433, 327680, 0, 524298, 1, 65536, 524300, 1, 65536, 524302, 1, 65536, 327691, 1, 65536, 327693, 1, 65536, 196616, 1, 131072, 786448, 1, 196608, 524290, 2, 0, 589826, 2, 1, 524291, 65538, 0, 589827, 65538, 1, 720899, 327680, 0, 786435, 327680, 0, 786436, 327680, 0, 720900, 327680, 0, 655363, 327680, 0, 655362, 327680, 0, 720898, 327680, 0, 786434, 327680, 0, 851984, 327680, 0, 917520, 327680, 0, 851988, 327680, 0, 917524, 327680, 0, 851989, 327680, 0, 917525, 327680, 0, 851990, 327680, 0, 917526, 327680, 0, 851991, 327680, 0, 917527, 327680, 0, 851992, 327680, 0, 917528, 327680, 0, 458775, 917504, 0, 131108, 917504, 0, 131100, 1, 131072, 851998, 327680, 0, 917534, 327680, 0, 851999, 327680, 0, 917535, 327680, 0, 852000, 327680, 0, 917536, 327680, 0, 786465, 1, 65536, 852001, 327680, 0, 917537, 327680, 0, 852002, 327680, 0, 917538, 327680, 0, 852003, 327680, 0, 917539, 327680, 0, 852004, 327680, 0, 917540, 327680, 0, 852005, 327680, 0, 917541, 327680, 0, 589854, 1, 65536, 589855, 1, 65536, 786463, 1, 196608, 393249, 1, 65536, 327714, 1, 262144, 393250, 1, 65536, 786466, 720896, 1, 786470, 524288, 0, 852006, 327680, 0, 917542, 327680, 0, 852007, 327680, 0, 917543, 327680, 0, 786472, 1, 196608, 852008, 327680, 0, 917544, 327680, 0, 655401, 2, 0, 720937, 2, 1, 786473, 2, 1, 852009, 2, 1, 917545, 2, 1, 983081, 2, 1, 655402, 65538, 0, 720938, 65538, 1, 786474, 65538, 1, 852010, 65538, 1, 917546, 65538, 1, 983082, 65538, 1, 851993, 327680, 0, 851994, 327680, 0, 851995, 327680, 0, 851996, 327680, 0, 851997, 327680, 0, 917533, 327680, 0, 917532, 327680, 0, 917531, 327680, 0, 917530, 327680, 0, 917529, 327680, 0, 458789, 851968, 2, 786461, 655360, 0, 786453, 720896, 0, 852011, 327680, 0, 917547, 327680, 0, 983083, 327680, 0, 852012, 327680, 0, 917548, 327680, 0, 983084, 327680, 0, 852013, 327680, 0, 917549, 327680, 0, 983085, 327680, 0, 852014, 327680, 0, 917550, 327680, 0, 983086, 327680, 0, 852015, 327680, 0, 917551, 327680, 0, 983087, 327680, 0, 852016, 327680, 0, 917552, 327680, 0, 983088, 327680, 0, 720945, 2, 0, 786481, 2, 1, 720946, 65538, 0, 786482, 65538, 1, 852017, 2, 1, 852018, 65538, 1, 917553, 2, 1, 917554, 65538, 1, 983089, 2, 1, 983090, 65538, 1, 458802, 1, 524288, 524344, 2, 0, 589880, 2, 1, 524345, 65538, 0, 589881, 65538, 1, 655416, 2, 1, 655417, 65538, 1, 720952, 2, 1, 720953, 65538, 1, 786488, 2, 1, 786489, 65538, 1, 852024, 2, 1, 852025, 65538, 1, 917560, 2, 1, 917561, 65538, 1, 983096, 2, 1, 983097, 65538, 1, 1048632, 2, 1, 1048633, 65538, 1, 655410, 1, 262144, 786486, 1, 262144, 852019, 327680, 0, 852020, 327680, 0, 852021, 327680, 0, 852022, 327680, 0, 852023, 327680, 0, 917559, 327680, 0, 983095, 327680, 0, 983094, 327680, 0, 983093, 327680, 0, 983092, 327680, 0, 983091, 327680, 0, 917555, 327680, 0, 917556, 327680, 0, 917557, 327680, 0, 917558, 327680, 0, 852026, 393216, 0, 917562, 393216, 0, 983098, 393216, 0, 327727, 1, 131072, 262196, 917504, 0, 49, 917504, 0, 196653, 851968, 2, 786459, 524288, 1, 786479, 524288, 1, 786484, 720896, 0, 786478, 720896, 1, 589882, 1, 65536, 524346, 1, 65536, 524347, 1, 65536, 524348, 1, 65536, 61, 393216, 0, 65597, 393216, 0, 65598, 393216, 0, 65599, 393216, 0, 65600, 393216, 0, 65601, 393216, 0, 66, 393216, 0, 65602, 393216, 0, 655404, 65536, 0, 655418, 393216, 0, 720954, 393216, 0, 786490, 393216, 0, 524351, 1, 65536, 524352, 1, 65536, 524355, 1, 65536, 524356, 1, 65536, 524357, 1, 65536, 524358, 1, 65536, 589894, 1, 65536, 655430, 393216, 0, 720966, 393216, 0, 655431, 393216, 0, 720967, 393216, 0, 786502, 393216, 0, 786503, 393216, 0, 720968, 393216, 0, 786504, 393216, 0, 786505, 393216, 0, 852041, 393216, 0, 852040, 393216, 0, 852039, 393216, 0, 852038, 393216, 0, 917574, 393216, 0, 917575, 393216, 0, 917576, 393216, 0, 917577, 393216, 0, 917578, 393216, 0, 852042, 393216, 0, 917579, 393216, 0, 917580, 393216, 0, 852044, 393216, 0, 852043, 393216, 0, 852045, 2, 0, 917581, 2, 1, 852046, 65538, 0, 917582, 65538, 1, 983117, 2, 1, 983118, 65538, 1, 589825, 262144, 0, 589895, 720896, 0, 786508, 720896, 1, 131141, 1, 131072, 262211, 851968, 2, 131132, 917504, 0, 393288, 917504, 0, 524333, 917504, 0)
 layer_1/name = "Layer1"
 metadata/_edit_lock_ = true
 
-[node name="HUD" parent="." instance=ExtResource("10_oc1um")]
+[node name="HUD" parent="." unique_id=826639353 instance=ExtResource("10_oc1um")]
 
-[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=41497168]
 
-[node name="ColorRect" type="ColorRect" parent="ParallaxBackground"]
+[node name="ColorRect" type="ColorRect" parent="ParallaxBackground" unique_id=1509571141]
 offset_right = 640.0
 offset_bottom = 480.0
 color = Color(0, 0, 0, 1)
 
-[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=352758423]
 
-[node name="OutputImage" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+[node name="OutputImage" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=1584157128]
 modulate = Color(1, 1, 1, 0.596078)
 position = Vector2(784, 336)
 texture = ExtResource("13_mah1h")
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground"]
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground" unique_id=723276007]
 material = SubResource("CanvasItemMaterial_u7mev")
 position = Vector2(320, 240)
 texture = SubResource("GradientTexture2D_rquvl")
 script = ExtResource("15_u1hhb")
 metadata/_edit_lock_ = true
 
-[node name="Objects" type="Node2D" parent="."]
+[node name="Objects" type="Node2D" parent="." unique_id=821530464]
 
-[node name="Lava" parent="." instance=ExtResource("16_qk6jp")]
+[node name="Lava" parent="." unique_id=1608324311 instance=ExtResource("16_qk6jp")]
 offset_top = 448.0
 offset_right = 1856.0
 offset_bottom = 480.0
 
-[node name="Lava2" parent="." instance=ExtResource("16_qk6jp")]
+[node name="Lava2" parent="." unique_id=1229860425 instance=ExtResource("16_qk6jp")]
 offset_left = 1888.0
 offset_top = 320.0
 offset_right = 2240.0
 offset_bottom = 496.0
 
-[node name="Lava3" parent="." instance=ExtResource("16_qk6jp")]
+[node name="Lava3" parent="." unique_id=1405471655 instance=ExtResource("16_qk6jp")]
 offset_left = 1984.0
 offset_top = -10.0
 offset_right = 2112.0
 
-[node name="Coin" parent="." instance=ExtResource("17_4xoem")]
+[node name="Coin" parent="." unique_id=1133459461 instance=ExtResource("17_4xoem")]
 position = Vector2(640, 560)
 
-[node name="PointLight2D" type="Sprite2D" parent="."]
+[node name="PointLight2D" type="Sprite2D" parent="." unique_id=829915906]
 position = Vector2(496, 80)
 texture = SubResource("GradientTexture2D_oyern")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=421170068]
 light_mask = 0
 position = Vector2(496, 80)
 texture = SubResource("AtlasTexture_5paum")
 
-[node name="QuestionBlock" parent="." instance=ExtResource("17_s8430")]
+[node name="QuestionBlock" parent="." unique_id=929716500 instance=ExtResource("17_s8430")]
 position = Vector2(368, 272)
-result = SubResource("Resource_j5ejy")
+result = SubResource("Resource_si27b")
 
-[node name="QuestionBlock4" parent="." instance=ExtResource("17_s8430")]
+[node name="QuestionBlock4" parent="." unique_id=1740938881 instance=ExtResource("17_s8430")]
 position = Vector2(1392, 336)
-result = SubResource("Resource_mhana")
+result = SubResource("Resource_m1bic")
 initially_visible_and_solid = false
 
-[node name="QuestionBlock2" parent="." instance=ExtResource("17_s8430")]
+[node name="QuestionBlock2" parent="." unique_id=2006716578 instance=ExtResource("17_s8430")]
 position = Vector2(432, 272)
-result = SubResource("Resource_ylql3")
+result = SubResource("Resource_4ns5i")
 
-[node name="QuestionBlock3" parent="." instance=ExtResource("17_s8430")]
+[node name="QuestionBlock3" parent="." unique_id=1333301638 instance=ExtResource("17_s8430")]
 position = Vector2(400, 176)
-result = SubResource("Resource_nciky")
+result = SubResource("Resource_th5eb")
 
-[node name="PiranhaPink" parent="." instance=ExtResource("19_psg76")]
+[node name="PiranhaPink" parent="." unique_id=786776111 instance=ExtResource("19_psg76")]
 position = Vector2(1344, 320)
 
-[node name="Lavafall" parent="." instance=ExtResource("23_twuf6")]
+[node name="Lavafall" parent="." unique_id=249151602 instance=ExtResource("23_twuf6")]
 position = Vector2(2048, 32)
 
-[node name="QuestionBlockFireFlower" parent="." instance=ExtResource("24_ld6a3")]
+[node name="QuestionBlockFireFlower" parent="." unique_id=1518193958 instance=ExtResource("24_ld6a3")]
 position = Vector2(1056, 592)
-result = SubResource("Resource_smimp")
+result = SubResource("Resource_02iua")
 
-[node name="Podoboo" parent="." instance=ExtResource("25_02d8b")]
+[node name="Podoboo" parent="." unique_id=2101961624 instance=ExtResource("25_02d8b")]
 position = Vector2(1984, 336)
 interval = 1.0
 jumping_height = 240.0
 
-[node name="Podoboo2" parent="." instance=ExtResource("25_02d8b")]
+[node name="Podoboo2" parent="." unique_id=476680235 instance=ExtResource("25_02d8b")]
 position = Vector2(2112, 336)
 interval = 1.0
 jumping_height = 192.0
+
+[connection signal="collided_wall" from="TileMap/Goomba" to="TileMap/Goomba" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@25575" to="TileMap/@CharacterBody2D@25575" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/KoopaGreen" to="TileMap/KoopaGreen" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@25578" to="TileMap/@CharacterBody2D@25578" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@25579" to="TileMap/@CharacterBody2D@25579" method="turn_x"]
+[connection signal="collided_wall" from="TileMap/@CharacterBody2D@25580" to="TileMap/@CharacterBody2D@25580" method="turn_x"]

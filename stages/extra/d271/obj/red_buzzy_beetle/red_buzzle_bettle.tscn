@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://dufrhv4r1vqhv"]
+
+[ext_resource type="PackedScene" uid="uid://e0fc35khrd18" path="res://engine/objects/enemies/buzzle_bettle/buzzle_beetle.tscn" id="1_2gll6"]
+[ext_resource type="PackedScene" uid="uid://oe7i3cief0g" path="res://engine/objects/enemies/_dead/enemy_killed.tscn" id="2_dacfi"]
+[ext_resource type="PackedScene" uid="uid://cbsofm0j0duch" path="res://stages/extra/d271/obj/red_buzzy_beetle/red_buzzle_bettle_shell.tscn" id="2_p7mid"]
+[ext_resource type="Script" uid="uid://du32vchaulqj6" path="res://engine/objects/enemies/_dead/prefabs/do_killed.gd" id="3_4phs0"]
+[ext_resource type="Script" uid="uid://bm81fg3h4j8sj" path="res://engine/scripts/resources/instance_node2d/instance_node2d.gd" id="4_p7mid"]
+[ext_resource type="Texture2D" uid="uid://bm0hw0prc1j0l" path="res://stages/extra/d271/obj/red_buzzy_beetle/red_buzzle_beetle.png" id="5_dacfi"]
+[ext_resource type="Texture2D" uid="uid://dohgmxtmoc2ud" path="res://stages/extra/d271/obj/red_buzzy_beetle/red_shell_buzzle.png" id="6_4phs0"]
+
+[sub_resource type="Resource" id="Resource_xxx7v"]
+script = ExtResource("4_p7mid")
+creation_nodepack = ExtResource("2_p7mid")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_p7mid"]
+resource_local_to_scene = true
+script = ExtResource("4_p7mid")
+creation_nodepack = ExtResource("2_dacfi")
+trans_inheritances = 7
+custom_vars = {
+"death": NodePath("../../Sprite/Dead"),
+"death_speed": Vector2(0, -250)
+}
+custom_script = ExtResource("3_4phs0")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4phs0"]
+atlas = ExtResource("5_dacfi")
+region = Rect2(0, 0, 31, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p7mid"]
+atlas = ExtResource("5_dacfi")
+region = Rect2(0, 32, 31, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lo6w1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4phs0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p7mid")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lo6w1"]
+atlas = ExtResource("6_4phs0")
+region = Rect2(0, 84, 32, 28)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xxx7v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lo6w1")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="RedBuzzleBeetle" unique_id=605331814 instance=ExtResource("1_2gll6")]
+
+[node name="EnemyAttacked" parent="Body" parent_id_path=PackedInt32Array(987023714) index="1" unique_id=1688138600]
+stomping_creation = SubResource("Resource_xxx7v")
+killing_creation = SubResource("Resource_p7mid")
+
+[node name="Sprite" parent="." index="2" unique_id=2079790878]
+sprite_frames = SubResource("SpriteFrames_lo6w1")
+
+[node name="Dead" parent="Sprite" index="0" unique_id=1150106202]
+sprite_frames = SubResource("SpriteFrames_xxx7v")

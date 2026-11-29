@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://dlgsihkpfr6al"]
+[gd_scene format=3 uid="uid://dlgsihkpfr6al"]
 
 [ext_resource type="Texture2D" uid="uid://mjxciu223kig" path="res://gfx/world4/sign2.png" id="1_sddql"]
 
@@ -33,12 +33,12 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_78ac0")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 9.0
 }]
 
-[node name="Sign1" type="AnimatedSprite2D"]
+[node name="Sign1" type="AnimatedSprite2D" unique_id=465206383]
 z_index = -1
 sprite_frames = SubResource("SpriteFrames_0fsc4")
 autoplay = "default"

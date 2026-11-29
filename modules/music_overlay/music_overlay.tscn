@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://c5s3uwx77gvab"]
+[gd_scene format=3 uid="uid://c5s3uwx77gvab"]
 
 [ext_resource type="Script" uid="uid://d6jwq4pkic4c" path="res://modules/music_overlay/music_overlay.gd" id="1_b0r1a"]
 [ext_resource type="FontFile" uid="uid://tni6p4cik6y3" path="res://modules/music_overlay/fonts/fagrak.otf" id="2_us3jf"]
@@ -105,11 +105,11 @@ _data = {
 &"showing_typer": SubResource("Animation_0d4b6")
 }
 
-[node name="MusicOverlay" type="CanvasLayer"]
+[node name="MusicOverlay" type="CanvasLayer" unique_id=1782424024]
 layer = 2
 script = ExtResource("1_b0r1a")
 
-[node name="MusicText" type="Label" parent="."]
+[node name="MusicText" type="Label" parent="." unique_id=1561919743]
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
@@ -136,7 +136,5 @@ MUSIC NAME"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-"": SubResource("AnimationLibrary_0spoy")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1413071886]
+libraries/ = SubResource("AnimationLibrary_0spoy")

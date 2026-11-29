@@ -1,11 +1,11 @@
-[gd_scene load_steps=3 format=3 uid="uid://y5b3mcw8w1ok"]
+[gd_scene format=3 uid="uid://y5b3mcw8w1ok"]
 
 [ext_resource type="PackedScene" uid="uid://bck46pm8sso1g" path="res://objects/boss_touhou/common/bullet_base.tscn" id="1_cs0wv"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_cs0wv"]
 radius = 5.0
 
-[node name="BulletKunaiRed" instance=ExtResource("1_cs0wv")]
+[node name="BulletKunaiRed" unique_id=587264071 instance=ExtResource("1_cs0wv")]
 bullet_erase_color = Color(1, 0, 0, 1)
 
 [node name="CollisionShape2D" parent="." index="0"]

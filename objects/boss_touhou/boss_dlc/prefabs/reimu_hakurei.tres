@@ -1,4 +1,4 @@
-[gd_resource type="SpriteFrames" load_steps=21 format=3 uid="uid://cn8px0r4en3i5"]
+[gd_resource type="SpriteFrames" format=3 uid="uid://cn8px0r4en3i5"]
 
 [ext_resource type="Texture2D" uid="uid://stjgrs4i07mf" path="res://objects/boss_touhou/boss_dlc/textures/reimu_boss2.png" id="1_m0cow"]
 [ext_resource type="Texture2D" uid="uid://drme6y4ds2r8f" path="res://objects/boss_touhou/boss_dlc/textures/reimu_boss.png" id="3_omjsq"]
@@ -102,7 +102,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_tn4u4")
 }],
-"loop": true,
+"loop": 1,
 "name": &"attack",
 "speed": 10.0
 }, {
@@ -119,7 +119,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_omjsq")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 10.0
 }, {
@@ -133,7 +133,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_cwbpi")
 }],
-"loop": false,
+"loop": 0,
 "name": &"move_left",
 "speed": 8.0
 }, {
@@ -147,7 +147,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_svaeg")
 }],
-"loop": false,
+"loop": 0,
 "name": &"move_right",
 "speed": 8.0
 }, {
@@ -161,7 +161,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_6j0o7")
 }],
-"loop": false,
+"loop": 0,
 "name": &"stop_left",
 "speed": 8.0
 }, {
@@ -175,7 +175,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_16w43")
 }],
-"loop": false,
+"loop": 0,
 "name": &"stop_right",
 "speed": 8.0
 }]

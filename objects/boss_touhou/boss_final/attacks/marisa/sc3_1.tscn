@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://7cqoemegxs2c"]
+[gd_scene format=3 uid="uid://7cqoemegxs2c"]
 
 [ext_resource type="Script" uid="uid://bw0jr4ieeknbt" path="res://objects/boss_touhou/boss_final/attacks/marisa/sc3_1.gd" id="1_1f032"]
 
-[node name="Sc3_Start" type="Node"]
+[node name="Sc3_Start" type="Node" unique_id=1134253910]
 script = ExtResource("1_1f032")
 set_target_before_shooting = false
 show_warning_line = true
@@ -13,18 +13,18 @@ player_should_get_pity_afterwards = true
 is_spell_card = true
 spellcard_name = "Love Sign \"Master Spark\""
 
-[node name="BossRestTimer" type="Timer" parent="."]
+[node name="BossRestTimer" type="Timer" parent="." unique_id=1951164027]
 process_mode = 1
 one_shot = true
 
-[node name="MasterSparkTimer" type="Timer" parent="."]
+[node name="MasterSparkTimer" type="Timer" parent="." unique_id=1635874165]
 process_mode = 1
 one_shot = true
 
-[node name="NoiseBulletTimer" type="Timer" parent="."]
+[node name="NoiseBulletTimer" type="Timer" parent="." unique_id=1925327296]
 process_mode = 1
 one_shot = true
 
-[node name="MasterSparkInterval" type="Timer" parent="."]
+[node name="MasterSparkInterval" type="Timer" parent="." unique_id=1012356116]
 process_mode = 1
 one_shot = true

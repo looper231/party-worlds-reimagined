@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://c8fdlsdrutsvd"]
+[gd_scene format=3 uid="uid://c8fdlsdrutsvd"]
 
 [ext_resource type="Script" uid="uid://dl11c0qxdgfp7" path="res://stages/world_4/Additives/vstroeni.gd" id="1_gir6t"]
 [ext_resource type="Texture2D" uid="uid://wjugbkskopwc" path="res://gfx/world4/CheeZburger.png" id="1_yshf5"]
@@ -8,17 +8,17 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ij5pk"]
 size = Vector2(32, 32)
 
-[node name="cheeseburger" type="Node2D"]
+[node name="cheeseburger" type="Node2D" unique_id=1124491607]
 script = ExtResource("1_gir6t")
 sound = ExtResource("2_8dl44")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=749083341]
 texture = ExtResource("1_yshf5")
 
-[node name="Area2D" type="Area2D" parent="."]
+[node name="Area2D" type="Area2D" parent="." unique_id=641368727]
 script = ExtResource("3_nclyj")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=326341721]
 visible = false
 shape = SubResource("RectangleShape2D_ij5pk")
 

@@ -1,15 +1,15 @@
-[gd_scene load_steps=2 format=3 uid="uid://4b6wyhwqgbl1"]
+[gd_scene format=3 uid="uid://4b6wyhwqgbl1"]
 
 [ext_resource type="Script" uid="uid://n77482nhxg4b" path="res://objects/boss_touhou/boss_w9/attacks/aya_spell/sc_0.gd" id="1_nyjf0"]
 
-[node name="sc_0" type="Node"]
+[node name="sc_0" type="Node" unique_id=174738426]
 script = ExtResource("1_nyjf0")
 spellcard_time = 13.45
 
-[node name="WaveTimer" type="Timer" parent="."]
+[node name="WaveTimer" type="Timer" parent="." unique_id=2130124492]
 process_mode = 1
 one_shot = true
 
-[node name="IntervalTimer" type="Timer" parent="."]
+[node name="IntervalTimer" type="Timer" parent="." unique_id=1578766622]
 process_mode = 1
 one_shot = true

@@ -1,4 +1,4 @@
-[gd_resource type="SpriteFrames" load_steps=12 format=3 uid="uid://crsp8vpjgti2m"]
+[gd_resource type="SpriteFrames" format=3 uid="uid://crsp8vpjgti2m"]
 
 [ext_resource type="Texture2D" uid="uid://bklpsb0bfwoln" path="res://stages/world_10/Additives/8-2/misc/acidfall.png" id="1_nirdb"]
 
@@ -75,7 +75,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_j7nsq")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 50.0
 }]

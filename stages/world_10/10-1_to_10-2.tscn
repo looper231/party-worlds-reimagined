@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=4 uid="uid://ss4esaqal7tr"]
+[gd_scene format=4 uid="uid://ss4esaqal7tr"]
 
 [ext_resource type="Script" uid="uid://bwpe24nufpj37" path="res://engine/scripts/classes/level_cutscene/level_cutscene.gd" id="1_oqd2u"]
 [ext_resource type="Script" uid="uid://fc3ttuw2tksl" path="res://stages/world_10/10-1_to_10-2.gd" id="2_g24j8"]
@@ -18,48 +18,48 @@ colors = PackedColorArray(0.227451, 0.345098, 0.470588, 1, 0, 0, 0, 1)
 gradient = SubResource("Gradient_21qqm")
 fill_to = Vector2(0, 1)
 
-[node name="10-1To10-2" type="Node2D"]
+[node name="10-1To10-2" type="Node2D" unique_id=1067334052]
 script = ExtResource("1_oqd2u")
 goto_path = "uid://c1e0mr83pnipb"
 intro_music = null
 metadata/_custom_type_script = "uid://bwpe24nufpj37"
 
-[node name="CutsceneLogic" type="Node" parent="."]
+[node name="CutsceneLogic" type="Node" parent="." unique_id=1248240895]
 script = ExtResource("2_g24j8")
 cutscene_player_speed = 260.0
 
-[node name="DisappearMarker" type="Marker2D" parent="CutsceneLogic"]
+[node name="DisappearMarker" type="Marker2D" parent="CutsceneLogic" unique_id=297577658]
 position = Vector2(528, 416)
 
-[node name="Player" parent="." instance=ExtResource("4_bjbrp")]
+[node name="Player" parent="." unique_id=589790949 instance=ExtResource("4_bjbrp")]
 position = Vector2(0, 400)
 speed = Vector2(1000, 0)
 
-[node name="PlayerCamera2D" type="Camera2D" parent="."]
+[node name="PlayerCamera2D" type="Camera2D" parent="." unique_id=693584433]
 position = Vector2(320, 240)
 editor_draw_screen = false
 script = ExtResource("5_g24j8")
 metadata/_edit_lock_ = true
 
-[node name="CameraArea" parent="." instance=ExtResource("6_2f4qy")]
+[node name="CameraArea" parent="." unique_id=145090544 instance=ExtResource("6_2f4qy")]
 z_index = 100
 offset_right = 640.0
 offset_bottom = 480.0
 metadata/_edit_lock_ = true
 
-[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1961473406]
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground"]
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground" unique_id=193440980]
 z_index = -100
 position = Vector2(320, 240)
 scale = Vector2(10, 7.5)
 texture = SubResource("GradientTexture2D_g24j8")
 metadata/_edit_lock_ = true
 
-[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1862837511]
 modulate = Color(0.489622, 0.489622, 0.489622, 1)
 
-[node name="TextureRect" type="TextureRect" parent="ParallaxBackground/ParallaxLayer"]
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground/ParallaxLayer" unique_id=1836033115]
 offset_left = -176.0
 offset_top = -504.0
 offset_right = 848.0
@@ -68,21 +68,21 @@ texture = ExtResource("6_bjbrp")
 stretch_mode = 1
 metadata/_edit_lock_ = true
 
-[node name="TileMapLayer" type="TileMapLayer" parent="."]
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1638473001]
 tile_map_data = PackedByteArray("AAD//w0AAQAAAAAAAAAAAA0AAQABAAAAAAABAA0AAQABAAAAAAACAA0AAQABAAAAAAADAA0AAQABAAAAAAAEAA0AAQABAAAAAAAFAA0AAQABAAAAAAAGAA0AAQABAAAAAAAHAA0AAQABAAAAAAAIAA0AAQABAAAAAAAJAA0AAQABAAAAAAAKAA0AAQABAAAAAAALAA0AAQABAAAAAAAMAA0AAQABAAAAAAANAA0AAQABAAAAAAAOAA0AAQABAAAAAAAPAA0AAQABAAAAAAAQAA0AAQABAAAAAAARAA0AAQABAAAAAAASAA0AAQABAAAAAAATAA0AAQABAAAAAAAUAA0AAQACAAAAAAAUAA4AAQACAAEAAAATAA4AAQABAAEAAAASAA4AAQABAAEAAAARAA4AAQABAAEAAAAQAA4AAQABAAEAAAAPAA4AAQABAAEAAAAOAA4AAQABAAEAAAANAA4AAQABAAEAAAAMAA4AAQABAAEAAAALAA4AAQABAAEAAAAKAA4AAQABAAEAAAAJAA4AAQABAAEAAAAIAA4AAQABAAEAAAAHAA4AAQABAAEAAAAGAA4AAQABAAEAAAAFAA4AAQABAAEAAAAEAA4AAQABAAEAAAADAA4AAQABAAEAAAACAA4AAQABAAEAAAABAA4AAQABAAEAAAD//w4AAQAAAAEAAAD//w8AAQAAAAIAAAAAAA8AAQABAAIAAAABAA8AAQABAAIAAAACAA8AAQABAAIAAAADAA8AAQABAAIAAAAEAA8AAQABAAIAAAAFAA8AAQABAAIAAAAGAA8AAQABAAIAAAAHAA8AAQABAAIAAAAIAA8AAQABAAIAAAAJAA8AAQABAAIAAAAKAA8AAQABAAIAAAALAA8AAQABAAIAAAAMAA8AAQABAAIAAAANAA8AAQABAAIAAAAOAA8AAQABAAIAAAAPAA8AAQABAAIAAAAQAA8AAQABAAIAAAARAA8AAQABAAIAAAASAA8AAQABAAIAAAATAA8AAQABAAIAAAAUAA8AAQACAAIAAAAAAA4AAQABAAEAAAAVAA0AAQAMAAIAAAAWAA0AAQAMAAIAAAAXAA0AAQAMAAIAAAAYAA0AAQAMAAIAAAAZAA0AAQAMAAIAAAAZAAwAAQAMAAIAAAAZAAsAAQAMAAIAAAAZAAoAAQAMAAIAAAAZAAkAAQAMAAIAAAAZAAgAAQAMAAIAAAAZAAcAAQAMAAIAAAAAAAwAAQAMAAMAAAAFAAwAAQAFAAQAAAAEAAwAAQAFAAQAAAADAAwAAQAFAAQAAAACAAwAAQAFAAQAAAABAAwAAQAEAAQAAAA=")
 tile_set = ExtResource("8_g24j8")
 metadata/_edit_lock_ = true
 
-[node name="Factory" type="Sprite2D" parent="."]
+[node name="Factory" type="Sprite2D" parent="." unique_id=2126176366]
 position = Vector2(413, 320)
 texture = ExtResource("10_g24j8")
 metadata/_edit_lock_ = true
 
-[node name="FactoryFront" type="Sprite2D" parent="."]
+[node name="FactoryFront" type="Sprite2D" parent="." unique_id=694829439]
 z_index = 7
 position = Vector2(612, 320)
 texture = ExtResource("11_2f4qy")
 metadata/_edit_lock_ = true
 
-[node name="VulkanSign" parent="." instance=ExtResource("12_2f4qy")]
+[node name="VulkanSign" parent="." unique_id=286745844 instance=ExtResource("12_2f4qy")]
 position = Vector2(426, 151)

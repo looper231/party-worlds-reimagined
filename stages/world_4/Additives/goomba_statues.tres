@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" load_steps=9 format=3 uid="uid://djl4x7thc1p36"]
+[gd_resource type="TileSet" format=3 uid="uid://djl4x7thc1p36"]
 
 [ext_resource type="Texture2D" uid="uid://bowlwdsae3nkb" path="res://gfx/world4/goombast1.png" id="1_3wgew"]
 [ext_resource type="Texture2D" uid="uid://ded0krs7aonhh" path="res://gfx/world4/goombast2.png" id="2_hcqls"]

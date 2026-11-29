@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://bc20ma7u6amr1"]
+[gd_scene format=3 uid="uid://bc20ma7u6amr1"]
 
 [ext_resource type="PackedScene" uid="uid://cno8qn60lpnvv" path="res://engine/objects/enemies/koopas/koopa_green.tscn" id="1_fhtth"]
 [ext_resource type="PackedScene" uid="uid://d3x110eiq7k0o" path="res://stages/world_2/additives/koopa_shell_green_mindblow.tscn" id="2_alhqb"]
@@ -10,43 +10,26 @@
 [sub_resource type="Resource" id="Resource_kevps"]
 script = ExtResource("4_s5mwg")
 creation_nodepack = ExtResource("2_alhqb")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 
-[sub_resource type="Resource" id="Resource_835lg"]
+[sub_resource type="Resource" id="Resource_knahi"]
 resource_local_to_scene = true
 script = ExtResource("4_s5mwg")
 creation_nodepack = ExtResource("2_pccue")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
 custom_vars = {
 "death": NodePath("../../Sprite/Dead"),
 "death_speed": Vector2(0, -250)
 }
 custom_script = ExtResource("3_y4mkq")
 
-[node name="KoopaGreen" instance=ExtResource("1_fhtth")]
+[node name="KoopaGreen" unique_id=674071218 instance=ExtResource("1_fhtth")]
 
-[node name="Body" parent="." index="1"]
+[node name="Body" parent="." index="1" unique_id=624006947]
 enable_offscreen = false
 
-[node name="EnemyAttacked" parent="Body" index="1"]
+[node name="EnemyAttacked" parent="Body" index="1" unique_id=107757371]
 stomping_creation = SubResource("Resource_kevps")
-killing_creation = SubResource("Resource_835lg")
+killing_creation = SubResource("Resource_knahi")
 
-[node name="RemoteTransform2D" parent="." index="4" instance=ExtResource("6_tiget")]
+[node name="RemoteTransform2D" parent="." index="4" unique_id=1288646358 instance=ExtResource("6_tiget")]

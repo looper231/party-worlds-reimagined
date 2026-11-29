@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://cq4ef855dctvv"]
+[gd_scene format=3 uid="uid://cq4ef855dctvv"]
 
 [ext_resource type="Script" uid="uid://c8de8er1fr57a" path="res://objects/w8_friendly_cloud/friendly_cloud_system.gd" id="1_1o60h"]
 [ext_resource type="Texture2D" uid="uid://dr27m02d1hglo" path="res://engine/objects/powerups/fire_flower/texture.png" id="1_iilye"]
@@ -9,16 +9,6 @@
 [sub_resource type="Resource" id="Resource_dp4hx"]
 script = ExtResource("3_ysunc")
 creation_nodepack = ExtResource("2_vruh4")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
-trans_inheritances = 0
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
-custom_vars = {}
 metadata/_custom_type_script = "uid://bm81fg3h4j8sj"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_b2trs"]
@@ -52,22 +42,22 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_vruh4")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 15.0
 }]
 
-[node name="FriendlyCloudSystem" type="CanvasLayer"]
+[node name="FriendlyCloudSystem" type="CanvasLayer" unique_id=1847957566]
 script = ExtResource("1_1o60h")
 initial_bonus_amount = 6
 bonus_spawning_cloud = SubResource("Resource_dp4hx")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1770009951]
 position = Vector2(32, 448)
 sprite_frames = SubResource("SpriteFrames_ysunc")
 autoplay = "default"
 
-[node name="Counter" type="Label" parent="."]
+[node name="Counter" type="Label" parent="." unique_id=2038537808]
 anchors_preset = -1
 anchor_top = 0.933
 anchor_bottom = 0.933
@@ -81,9 +71,9 @@ theme_override_fonts/font = ExtResource("2_b2trs")
 text = "~ %s"
 horizontal_alignment = 2
 
-[node name="SpawnPoint" type="Node2D" parent="."]
+[node name="SpawnPoint" type="Node2D" parent="." unique_id=1216911654]
 visible = false
 position = Vector2(736, 96)
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=995066800]
 wait_time = 5.0

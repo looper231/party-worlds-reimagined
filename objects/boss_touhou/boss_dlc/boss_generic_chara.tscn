@@ -1,4 +1,4 @@
-[gd_scene load_steps=24 format=3 uid="uid://dkv3j3gkarwol"]
+[gd_scene format=3 uid="uid://dkv3j3gkarwol"]
 
 [ext_resource type="Script" uid="uid://f31j6fbgx8wt" path="res://objects/boss_touhou/boss_dlc/boss_generic.gd" id="1_s2eat"]
 [ext_resource type="AudioStream" uid="uid://0jqk1v6iikwf" path="res://objects/boss_touhou/common/sounds/se_fault.wav" id="2_2cc32"]
@@ -26,7 +26,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_frd68"]
 size = Vector2(30, 51.5)
 
-[node name="BossGeneric" type="CharacterBody2D" groups=["#w9boss"]]
+[node name="BossGeneric" type="CharacterBody2D" unique_id=567198590 groups=["#w9boss"]]
 z_index = 1
 collision_layer = 8388609
 floor_stop_on_slope = false
@@ -51,34 +51,33 @@ max_number_of_spellcards = 3
 disable_hurtbox = true
 life_time = 300.0
 sprite = NodePath("BossSprite")
-visible_on_screen_notifier = NodePath("VisibleOnScreenNotifier2D")
 metadata/_custom_type_script = "uid://co5dvlw7m0osv"
 
-[node name="BossSprite" type="AnimatedSprite2D" parent="."]
+[node name="BossSprite" type="AnimatedSprite2D" parent="." unique_id=1475734900]
 position = Vector2(-5.96046e-07, -6)
 scale = Vector2(0.7, 0.7)
-animation = &"move_left"
+animation = &""
 autoplay = "default"
 script = ExtResource("21_2238h")
 amplitude = Vector2(0, 5)
 frequency = 2.0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1195693191]
 z_index = -1
 position = Vector2(0, -9)
 shape = SubResource("RectangleShape2D_frd68")
 
-[node name="Body" type="Area2D" parent="."]
+[node name="Body" type="Area2D" parent="." unique_id=1651988267]
 z_index = -1
 script = ExtResource("22_2yf6p")
 turn_back = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Body"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Body" unique_id=1019061861]
 position = Vector2(0, -9)
 shape = SubResource("RectangleShape2D_frd68")
 debug_color = Color(0, 0.648751, 0.170092, 0.42)
 
-[node name="EnemyAttacked" type="Node" parent="Body"]
+[node name="EnemyAttacked" type="Node" parent="Body" unique_id=653690699]
 script = ExtResource("23_f8aqa")
 stomping_enabled = false
 stomping_standard = Vector2(0, 0)
@@ -90,11 +89,11 @@ killing_creation = null
 frozen_enabled = false
 metadata/_edit_pinned_properties_ = [&"stomping_scores", &"stomping_creation", &"stomping_sound", &"killing_creation"]
 
-[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=306237958]
 position = Vector2(6, -3.5)
 scale = Vector2(2.8, 5.25)
 
-[node name="MagicCircleEff" type="Sprite2D" parent="."]
+[node name="MagicCircleEff" type="Sprite2D" parent="." unique_id=2033200300]
 modulate = Color(1, 1, 1, 0.337255)
 z_index = -1
 material = ExtResource("24_k0nbr")
@@ -102,7 +101,7 @@ texture = ExtResource("25_genlh")
 script = ExtResource("26_2t2yd")
 metadata/_edit_lock_ = true
 
-[node name="AttackTimer" type="Timer" parent="."]
+[node name="AttackTimer" type="Timer" parent="." unique_id=773116277]
 process_mode = 1
 one_shot = true
 

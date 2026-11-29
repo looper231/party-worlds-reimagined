@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://b6lrq3ap1cn7q"]
+[gd_scene format=3 uid="uid://b6lrq3ap1cn7q"]
 
 [ext_resource type="PackedScene" uid="uid://dfua3yh021nx6" path="res://objects/boss_touhou/common/magic_circle_minion.tscn" id="1_rjm0m"]
 [ext_resource type="Script" uid="uid://bylhslx82ykwl" path="res://objects/boss_touhou/boss_final/kevin_marisa/minion/laser_circle_minion.gd" id="2_swmgx"]
@@ -7,7 +7,7 @@
 [ext_resource type="Material" uid="uid://cwwy5x5gqv5mx" path="res://engine/shaders/add_effect.tres" id="5_hb7nt"]
 [ext_resource type="Texture2D" uid="uid://bba8dk36js2c8" path="res://objects/boss_touhou/common/textures/bullet_shoot_eff.png" id="5_hhbw5"]
 
-[node name="LaserCircleMinion" instance=ExtResource("1_rjm0m")]
+[node name="LaserCircleMinion" unique_id=1394911616 instance=ExtResource("1_rjm0m")]
 self_modulate = Color(0.945098, 0.917647, 0.498039, 1)
 script = ExtResource("2_swmgx")
 move_destination = Vector2(200, 200)
@@ -28,12 +28,12 @@ shoot_delay_time_sec = 2.0
 [node name="VisibleOnScreenNotifier2D" parent="." index="1"]
 position = Vector2(1.43051e-06, -2.38419e-06)
 
-[node name="LaserShootEffect" type="Sprite2D" parent="." index="2"]
+[node name="LaserShootEffect" type="Sprite2D" parent="." index="2" unique_id=1843884308]
 material = ExtResource("5_hb7nt")
 scale = Vector2(3, 3)
 texture = ExtResource("5_hhbw5")
 hframes = 8
 
-[node name="DisappearTimer" type="Timer" parent="." index="3"]
+[node name="DisappearTimer" type="Timer" parent="." index="3" unique_id=1696131184]
 process_mode = 1
 one_shot = true

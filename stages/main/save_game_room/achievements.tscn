@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://l5m51qnm6psx"]
+[gd_scene format=3 uid="uid://l5m51qnm6psx"]
 
 [ext_resource type="Script" uid="uid://b0dssnc3dibvy" path="res://stages/main/save_game_room/secrets_table.gd" id="1_htxfp"]
 [ext_resource type="Script" uid="uid://dukd6e22dewbk" path="res://stages/main/save_game_room/secrets_table_achievement.gd" id="2_jrqni"]
@@ -20,7 +20,7 @@ spacing_glyph = 2
 spacing_top = -12
 spacing_bottom = -5
 
-[node name="AchievementBox" type="VBoxContainer"]
+[node name="AchievementBox" type="VBoxContainer" unique_id=1446005996]
 offset_left = 128.0
 offset_top = 48.0
 offset_right = 512.0
@@ -28,13 +28,13 @@ offset_bottom = 388.0
 theme_override_constants/separation = 2
 script = ExtResource("1_htxfp")
 
-[node name="MainStory" type="HBoxContainer" parent="."]
+[node name="MainStory" type="HBoxContainer" parent="." unique_id=187126410]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_jrqni")
 secret_id = "main clear"
 
-[node name="Label" type="Label" parent="MainStory"]
+[node name="Label" type="Label" parent="MainStory" unique_id=286766176]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -47,7 +47,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="MainStory"]
+[node name="Toggle" type="Label" parent="MainStory" unique_id=335188550]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -62,13 +62,13 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="MainNoWarps" type="HBoxContainer" parent="."]
+[node name="MainNoWarps" type="HBoxContainer" parent="." unique_id=1298387565]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_jrqni")
 secret_id = "main nowarp"
 
-[node name="Label" type="Label" parent="MainNoWarps"]
+[node name="Label" type="Label" parent="MainNoWarps" unique_id=2022132284]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -81,7 +81,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="MainNoWarps"]
+[node name="Toggle" type="Label" parent="MainNoWarps" unique_id=66520806]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -96,13 +96,13 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Main1cc" type="HBoxContainer" parent="."]
+[node name="Main1cc" type="HBoxContainer" parent="." unique_id=344518121]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_jrqni")
 secret_id = "main 1cc"
 
-[node name="Label" type="Label" parent="Main1cc"]
+[node name="Label" type="Label" parent="Main1cc" unique_id=192003132]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -115,7 +115,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="Main1cc"]
+[node name="Toggle" type="Label" parent="Main1cc" unique_id=1589940676]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -130,13 +130,13 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="W3Warp" type="HBoxContainer" parent="."]
+[node name="W3Warp" type="HBoxContainer" parent="." unique_id=947278650]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_jrqni")
 secret_id = "w3 warp"
 
-[node name="Label" type="Label" parent="W3Warp"]
+[node name="Label" type="Label" parent="W3Warp" unique_id=1249104926]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -149,7 +149,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="W3Warp"]
+[node name="Toggle" type="Label" parent="W3Warp" unique_id=1480258210]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -164,13 +164,13 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="W5Warp" type="HBoxContainer" parent="."]
+[node name="W5Warp" type="HBoxContainer" parent="." unique_id=719915313]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_jrqni")
 secret_id = "w5 warp"
 
-[node name="Label" type="Label" parent="W5Warp"]
+[node name="Label" type="Label" parent="W5Warp" unique_id=1254688926]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -183,7 +183,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="W5Warp"]
+[node name="Toggle" type="Label" parent="W5Warp" unique_id=1657204081]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -198,13 +198,13 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="W6Warp" type="HBoxContainer" parent="."]
+[node name="W6Warp" type="HBoxContainer" parent="." unique_id=29846801]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_jrqni")
 secret_id = "w6 warp"
 
-[node name="Label" type="Label" parent="W6Warp"]
+[node name="Label" type="Label" parent="W6Warp" unique_id=1784117466]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -217,7 +217,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="W6Warp"]
+[node name="Toggle" type="Label" parent="W6Warp" unique_id=1268961572]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -232,13 +232,13 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="W9Warp" type="HBoxContainer" parent="."]
+[node name="W9Warp" type="HBoxContainer" parent="." unique_id=310760818]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_jrqni")
 secret_id = "w9 warp"
 
-[node name="Label" type="Label" parent="W9Warp"]
+[node name="Label" type="Label" parent="W9Warp" unique_id=58745186]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -251,7 +251,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="W9Warp"]
+[node name="Toggle" type="Label" parent="W9Warp" unique_id=1680411804]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -266,14 +266,14 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="BonusRooms" type="HBoxContainer" parent="."]
+[node name="BonusRooms" type="HBoxContainer" parent="." unique_id=1075560852]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_jrqni")
 secret_id = "bonus rooms"
 progress_to = 20
 
-[node name="Label" type="Label" parent="BonusRooms"]
+[node name="Label" type="Label" parent="BonusRooms" unique_id=655260565]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -286,7 +286,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="BonusRooms"]
+[node name="Toggle" type="Label" parent="BonusRooms" unique_id=1778386795]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -301,13 +301,13 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="9-2AltRoute" type="HBoxContainer" parent="."]
+[node name="9-2AltRoute" type="HBoxContainer" parent="." unique_id=1087029158]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_jrqni")
 secret_id = "9-2 alt path"
 
-[node name="Label" type="Label" parent="9-2AltRoute"]
+[node name="Label" type="Label" parent="9-2AltRoute" unique_id=572360325]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -320,7 +320,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="9-2AltRoute"]
+[node name="Toggle" type="Label" parent="9-2AltRoute" unique_id=1401317762]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -335,14 +335,14 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="9-3Bosses" type="HBoxContainer" parent="."]
+[node name="9-3Bosses" type="HBoxContainer" parent="." unique_id=1894657335]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_jrqni")
 secret_id = "9-3 defeat"
 progress_to = 2
 
-[node name="Label" type="Label" parent="9-3Bosses"]
+[node name="Label" type="Label" parent="9-3Bosses" unique_id=1886642800]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -355,7 +355,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="9-3Bosses"]
+[node name="Toggle" type="Label" parent="9-3Bosses" unique_id=141217085]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -370,14 +370,14 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="9-3BossesNoPhoto" type="HBoxContainer" parent="."]
+[node name="9-3BossesNoPhoto" type="HBoxContainer" parent="." unique_id=958570475]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_jrqni")
 secret_id = "9-3 photo"
 progress_to = 2
 
-[node name="Label" type="Label" parent="9-3BossesNoPhoto"]
+[node name="Label" type="Label" parent="9-3BossesNoPhoto" unique_id=1799469571]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -390,7 +390,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="9-3BossesNoPhoto"]
+[node name="Toggle" type="Label" parent="9-3BossesNoPhoto" unique_id=334400625]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -405,14 +405,14 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="9-3BossesNoHit" type="HBoxContainer" parent="."]
+[node name="9-3BossesNoHit" type="HBoxContainer" parent="." unique_id=1277013769]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_jrqni")
 secret_id = "9-3 nohit"
 progress_to = 2
 
-[node name="Label" type="Label" parent="9-3BossesNoHit"]
+[node name="Label" type="Label" parent="9-3BossesNoHit" unique_id=416356768]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -425,7 +425,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="9-3BossesNoHit"]
+[node name="Toggle" type="Label" parent="9-3BossesNoHit" unique_id=1808677452]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -440,13 +440,13 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="10-4Secret" type="HBoxContainer" parent="."]
+[node name="10-4Secret" type="HBoxContainer" parent="." unique_id=1673302473]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_jrqni")
 secret_id = "sakuya izayoi defeated"
 
-[node name="Label" type="Label" parent="10-4Secret"]
+[node name="Label" type="Label" parent="10-4Secret" unique_id=1522703372]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -459,7 +459,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="10-4Secret"]
+[node name="Toggle" type="Label" parent="10-4Secret" unique_id=412395871]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -474,13 +474,13 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="FinalNoHit" type="HBoxContainer" parent="."]
+[node name="FinalNoHit" type="HBoxContainer" parent="." unique_id=1601297613]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_jrqni")
 secret_id = "final boss no-hit"
 
-[node name="Label" type="Label" parent="FinalNoHit"]
+[node name="Label" type="Label" parent="FinalNoHit" unique_id=76437278]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -493,7 +493,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="FinalNoHit"]
+[node name="Toggle" type="Label" parent="FinalNoHit" unique_id=355573975]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8

@@ -1,4 +1,4 @@
-[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://dr2i81ema20uk"]
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dr2i81ema20uk"]
 
 [ext_resource type="Shader" uid="uid://qhmtggecruub" path="res://stages/world_2/shaders/2-3.gdshader" id="1_vnwit"]
 

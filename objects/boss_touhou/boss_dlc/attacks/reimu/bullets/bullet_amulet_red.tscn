@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://lw4wfsv3uqy1"]
+[gd_scene format=3 uid="uid://lw4wfsv3uqy1"]
 
 [ext_resource type="PackedScene" uid="uid://bck46pm8sso1g" path="res://objects/boss_touhou/common/bullet_base.tscn" id="1_thdoy"]
 [ext_resource type="Script" uid="uid://dagygr7w7f5o4" path="res://objects/boss_touhou/boss_w9/attacks/bullets/bullet_arrow_red.gd" id="2_afbql"]
@@ -6,7 +6,7 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_v155y"]
 radius = 2.0
 
-[node name="BulletAmuletRed" instance=ExtResource("1_thdoy")]
+[node name="BulletAmuletRed" unique_id=1406712688 instance=ExtResource("1_thdoy")]
 script = ExtResource("2_afbql")
 bullet_erase_color = Color(0.917647, 0, 0, 1)
 

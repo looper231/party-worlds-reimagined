@@ -1,4 +1,4 @@
-[gd_scene load_steps=20 format=3 uid="uid://cfg1q1jdomjus"]
+[gd_scene format=3 uid="uid://cfg1q1jdomjus"]
 
 [ext_resource type="PackedScene" uid="uid://vqn6y17pt5mx" path="res://engine/objects/enemies/goombas/goomba.tscn" id="1_oynjl"]
 [ext_resource type="PackedScene" uid="uid://dj2b5g2smonyu" path="res://engine/objects/enemies/_dead/enemy_stomped.tscn" id="2_plsjw"]
@@ -15,37 +15,22 @@ size = Vector2(30, 34)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5rn1x"]
 size = Vector2(30, 34)
 
-[sub_resource type="Resource" id="Resource_7qiu4"]
+[sub_resource type="Resource" id="Resource_i4x7j"]
 resource_local_to_scene = true
 script = ExtResource("4_5rn1x")
 creation_nodepack = ExtResource("2_plsjw")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
 custom_vars = {
 "death": NodePath("../../Sprite/Dead")
 }
 custom_script = ExtResource("3_ck8c0")
 
-[sub_resource type="Resource" id="Resource_4xj3j"]
+[sub_resource type="Resource" id="Resource_ko7d8"]
 resource_local_to_scene = true
 script = ExtResource("4_5rn1x")
 creation_nodepack = ExtResource("5_rk8a0")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
 visi_z_index = 1
-visi_z_as_relative = true
-visi_y_sort_enabled = false
 custom_vars = {
 "death": NodePath("../../Sprite"),
 "death_speed": Vector2(0, -250)
@@ -97,30 +82,30 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_r4286")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 8.0
 }]
 
-[node name="Blue Fairy" instance=ExtResource("1_oynjl")]
+[node name="Blue Fairy" unique_id=448469991 instance=ExtResource("1_oynjl")]
 turn_sprite = true
 
-[node name="Collision" parent="." index="0"]
+[node name="Collision" parent="." index="0" unique_id=1586526616]
 position = Vector2(0, -1)
 shape = SubResource("RectangleShape2D_ck8c0")
 
-[node name="Collision" parent="Body" index="0"]
+[node name="Collision" parent="Body" parent_id_path=PackedInt32Array(236003745) index="0" unique_id=4933515]
 position = Vector2(0, -2)
 shape = SubResource("RectangleShape2D_5rn1x")
 
-[node name="EnemyAttacked" parent="Body" index="1"]
-stomping_creation = SubResource("Resource_7qiu4")
-killing_creation = SubResource("Resource_4xj3j")
+[node name="EnemyAttacked" parent="Body" parent_id_path=PackedInt32Array(236003745) index="1" unique_id=1084172465]
+stomping_creation = SubResource("Resource_i4x7j")
+killing_creation = SubResource("Resource_ko7d8")
 
-[node name="Sprite" parent="." index="2"]
+[node name="Sprite" parent="." index="2" unique_id=1503713437]
 position = Vector2(0, -4)
 sprite_frames = SubResource("SpriteFrames_ecdpl")
 
-[node name="Dead" parent="Sprite" index="0"]
+[node name="Dead" parent="Sprite" index="0" unique_id=1983431084]
 position = Vector2(0, 5)
 texture = ExtResource("8_ck8c0")

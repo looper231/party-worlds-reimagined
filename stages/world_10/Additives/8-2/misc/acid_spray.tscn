@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://cwttglyxetss5"]
+[gd_scene format=3 uid="uid://cwttglyxetss5"]
 
 [ext_resource type="PackedScene" uid="uid://cpn0cbef28lyp" path="res://engine/objects/effects/sprays/lava_spray.tscn" id="1_blcir"]
 [ext_resource type="Texture2D" uid="uid://osrmiu5gykbm" path="res://gfx/worldfinal/10-2/spray_acid.png" id="3_mk03i"]
@@ -48,10 +48,10 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_80p8m")
 }],
-"loop": false,
+"loop": 0,
 "name": &"default",
 "speed": 25.0
 }]
 
-[node name="LavaSpray" instance=ExtResource("1_blcir")]
+[node name="LavaSpray" unique_id=25524355 instance=ExtResource("1_blcir")]
 sprite_frames = SubResource("SpriteFrames_5yr61")

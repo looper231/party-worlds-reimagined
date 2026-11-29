@@ -1,7 +1,7 @@
-[gd_resource type="TileSet" load_steps=15 format=3 uid="uid://c8vmqwxodub03"]
+[gd_resource type="TileSet" format=3 uid="uid://c8vmqwxodub03"]
 
 [ext_resource type="Texture2D" uid="uid://ucldpb8tou4p" path="res://stages/extra/d271/gfx/darkness_within_tileset.png" id="1_aesvi"]
-[ext_resource type="PackedScene" uid="uid://dvmhwh1khygq6" path="res://engine/objects/bumping_blocks/brick/brick_grey.tscn" id="2_eusr1"]
+[ext_resource type="PackedScene" uid="uid://dvmhwh1khygq6" path="res://engine/objects/bumping_blocks/brick/brick_gray.tscn" id="2_eusr1"]
 [ext_resource type="Texture2D" uid="uid://20ivu6our5d8" path="res://gfx/world2/gray_pipe.png" id="3_0ipfd"]
 [ext_resource type="PackedScene" uid="uid://dg12bonbdhd2u" path="res://gfx/d271/prefabs/lava_cloud.tscn" id="3_iqgp2"]
 [ext_resource type="PackedScene" uid="uid://vqn6y17pt5mx" path="res://engine/objects/enemies/goombas/goomba.tscn" id="4_sda4a"]

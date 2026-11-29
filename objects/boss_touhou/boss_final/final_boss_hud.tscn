@@ -1,10 +1,10 @@
-[gd_scene load_steps=4 format=3 uid="uid://bfjmx5hk7bmic"]
+[gd_scene format=3 uid="uid://bfjmx5hk7bmic"]
 
 [ext_resource type="PackedScene" uid="uid://cefmm6mdbm842" path="res://objects/boss_touhou/boss_w9/boss_hud.tscn" id="1_tll4x"]
 [ext_resource type="Script" uid="uid://cpvgkwvx882ol" path="res://objects/boss_touhou/boss_final/final_boss_hud.gd" id="2_s1wyl"]
 [ext_resource type="Script" uid="uid://b2vm48nynnwtb" path="res://objects/boss_touhou/common/components/general_counter.gd" id="3_auwy2"]
 
-[node name="FinalBossHUD" instance=ExtResource("1_tll4x")]
+[node name="FinalBossHUD" unique_id=1707075098 instance=ExtResource("1_tll4x")]
 script = ExtResource("2_s1wyl")
 transition_boss_name = "PATCHOULI KNOWLEDGE"
 final_phase_name = "REMILIA & MARISA?"

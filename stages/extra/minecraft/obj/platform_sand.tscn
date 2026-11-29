@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://srn1mh7eah7w"]
+[gd_scene format=3 uid="uid://srn1mh7eah7w"]
 
 [ext_resource type="Script" uid="uid://ck0i5tcbxjott" path="res://engine/objects/platform/platform_path.gd" id="1_8b4fw"]
 [ext_resource type="Script" uid="uid://ddh5g4b7vqg8n" path="res://engine/objects/platform/platform_block.gd" id="2_8mdg6"]
@@ -36,46 +36,46 @@ func _ready():
 
 "
 
-[node name="PlatformPathSmall" type="PathFollow2D"]
+[node name="PlatformPathSmall" type="PathFollow2D" unique_id=1114745130]
 rotates = false
 loop = false
 script = ExtResource("1_8b4fw")
 sprite = NodePath("Block/Sprite2D")
 
-[node name="Block" type="AnimatableBody2D" parent="."]
+[node name="Block" type="AnimatableBody2D" parent="." unique_id=1252741014]
 collision_layer = 112
 collision_mask = 0
 script = ExtResource("2_8mdg6")
 metadata/_edit_group_ = true
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Block"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Block" unique_id=825872933]
 polygon = PackedVector2Array(-16, 0, 16, 0, 16, 32, -16, 32)
 one_way_collision = true
 one_way_collision_margin = 8.0
 
-[node name="Surface" type="Area2D" parent="Block"]
+[node name="Surface" type="Area2D" parent="Block" unique_id=778115244]
 visible = false
 collision_layer = 0
 collision_mask = 7
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Block/Surface"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Block/Surface" unique_id=192476318]
 modulate = Color(0.921569, 0, 0.647059, 1)
 polygon = PackedVector2Array(-16, -1, 16, -1, 16, 0, -16, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Block"]
+[node name="Sprite2D" type="Sprite2D" parent="Block" unique_id=1914507511]
 position = Vector2(0, 16)
 texture = ExtResource("3_mcodh")
 region_enabled = true
 region_rect = Rect2(64, 32, 32, 32)
 
-[node name="GPUParticles2D" type="GPUParticles2D" parent="."]
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=933046885]
 z_index = -1
 position = Vector2(0, 32)
 amount = 4
-process_material = SubResource("ParticleProcessMaterial_h8gnb")
 texture = ExtResource("4_4c00m")
 lifetime = 2.0
 preprocess = 4.0
 randomness = 1.0
 visibility_rect = Rect2(-320, -272, 640, 480)
+process_material = SubResource("ParticleProcessMaterial_h8gnb")
 script = SubResource("GDScript_hhwl5")

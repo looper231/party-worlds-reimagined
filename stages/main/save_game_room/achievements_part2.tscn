@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://bsrfnwarx7dfo"]
+[gd_scene format=3 uid="uid://bsrfnwarx7dfo"]
 
 [ext_resource type="Script" uid="uid://b0dssnc3dibvy" path="res://stages/main/save_game_room/secrets_table.gd" id="1_m73ep"]
 [ext_resource type="Script" uid="uid://dukd6e22dewbk" path="res://stages/main/save_game_room/secrets_table_achievement.gd" id="2_2ckv0"]
@@ -20,7 +20,7 @@ spacing_glyph = 2
 spacing_top = -12
 spacing_bottom = -5
 
-[node name="AchievementBox2" type="VBoxContainer"]
+[node name="AchievementBox2" type="VBoxContainer" unique_id=1144790783]
 offset_left = 128.0
 offset_top = 48.0
 offset_right = 512.0
@@ -28,14 +28,14 @@ offset_bottom = 388.0
 theme_override_constants/separation = 2
 script = ExtResource("1_m73ep")
 
-[node name="D271World" type="HBoxContainer" parent="."]
+[node name="D271World" type="HBoxContainer" parent="." unique_id=1095977433]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_2ckv0")
 secret_id = "d271 clear"
 hidden_on_init = true
 
-[node name="Label" type="Label" parent="D271World"]
+[node name="Label" type="Label" parent="D271World" unique_id=1271793074]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -48,7 +48,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="D271World"]
+[node name="Toggle" type="Label" parent="D271World" unique_id=1157320920]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -63,14 +63,14 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="D271NoDeath" type="HBoxContainer" parent="."]
+[node name="D271NoDeath" type="HBoxContainer" parent="." unique_id=641806572]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_2ckv0")
 secret_id = "d271 no death"
 hidden_on_init = true
 
-[node name="Label" type="Label" parent="D271NoDeath"]
+[node name="Label" type="Label" parent="D271NoDeath" unique_id=1925850323]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -83,7 +83,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="D271NoDeath"]
+[node name="Toggle" type="Label" parent="D271NoDeath" unique_id=282049299]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -98,14 +98,14 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="MinecraftLevel" type="HBoxContainer" parent="."]
+[node name="MinecraftLevel" type="HBoxContainer" parent="." unique_id=948879049]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_2ckv0")
 secret_id = "minecraft extra"
 hidden_on_init = true
 
-[node name="Label" type="Label" parent="MinecraftLevel"]
+[node name="Label" type="Label" parent="MinecraftLevel" unique_id=2000676518]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -118,7 +118,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="MinecraftLevel"]
+[node name="Toggle" type="Label" parent="MinecraftLevel" unique_id=319149213]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -133,14 +133,14 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="NeedleLevel" type="HBoxContainer" parent="."]
+[node name="NeedleLevel" type="HBoxContainer" parent="." unique_id=395275900]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_2ckv0")
 secret_id = "needle extra"
 hidden_on_init = true
 
-[node name="Label" type="Label" parent="NeedleLevel"]
+[node name="Label" type="Label" parent="NeedleLevel" unique_id=646952782]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -153,7 +153,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="NeedleLevel"]
+[node name="Toggle" type="Label" parent="NeedleLevel" unique_id=1141180011]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -168,14 +168,14 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="NeedleLives" type="HBoxContainer" parent="."]
+[node name="NeedleLives" type="HBoxContainer" parent="." unique_id=2133748759]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_2ckv0")
 secret_id = "needle lives 0"
 hidden_on_init = true
 
-[node name="Label" type="Label" parent="NeedleLives"]
+[node name="Label" type="Label" parent="NeedleLives" unique_id=1329957353]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -188,7 +188,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="NeedleLives"]
+[node name="Toggle" type="Label" parent="NeedleLives" unique_id=741487824]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -203,14 +203,14 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="NeedleLives30" type="HBoxContainer" parent="."]
+[node name="NeedleLives30" type="HBoxContainer" parent="." unique_id=761416312]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_2ckv0")
 secret_id = "needle lives 30"
 hidden_on_init = true
 
-[node name="Label" type="Label" parent="NeedleLives30"]
+[node name="Label" type="Label" parent="NeedleLives30" unique_id=323840016]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -223,7 +223,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="NeedleLives30"]
+[node name="Toggle" type="Label" parent="NeedleLives30" unique_id=955798220]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8

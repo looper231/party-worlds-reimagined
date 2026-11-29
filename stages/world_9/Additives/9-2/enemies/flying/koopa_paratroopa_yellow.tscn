@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://b1ccfvy323ic6"]
+[gd_scene format=3 uid="uid://b1ccfvy323ic6"]
 
 [ext_resource type="PackedScene" uid="uid://bhv4emxagkyao" path="res://engine/objects/enemies/paratroopas/paratroopa_yellow.tscn" id="1_eg8h0"]
 [ext_resource type="PackedScene" uid="uid://oe7i3cief0g" path="res://engine/objects/enemies/_dead/enemy_killed.tscn" id="2_3dgh3"]
@@ -10,41 +10,26 @@
 [sub_resource type="Resource" id="Resource_o1065"]
 script = ExtResource("4_0g2md")
 creation_nodepack = ExtResource("2_i0cxk")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
-visi_z_index = 0
-visi_z_as_relative = true
-visi_y_sort_enabled = false
 custom_vars = {
 "life_time": 4.0
 }
 custom_script = ExtResource("3_0g2md")
 
-[sub_resource type="Resource" id="Resource_5tfev"]
+[sub_resource type="Resource" id="Resource_w2xhe"]
 resource_local_to_scene = true
 script = ExtResource("4_0g2md")
 creation_nodepack = ExtResource("2_3dgh3")
-creation_force_sibling = false
-trans_offset = Vector2(0, 0)
 trans_inheritances = 7
-trans_rotation = 0.0
-trans_scale = Vector2(1, 1)
-trans_skew = 0.0
 visi_z_index = 1
-visi_z_as_relative = true
-visi_y_sort_enabled = false
 custom_vars = {
 "death": NodePath("../../Sprite/Dead"),
 "death_speed": Vector2(0, -250)
 }
 custom_script = ExtResource("3_i0cxk")
 
-[node name="KoopaParatroopaYellow" instance=ExtResource("1_eg8h0")]
+[node name="KoopaParatroopaYellow" unique_id=1896281848 instance=ExtResource("1_eg8h0")]
 
-[node name="EnemyAttacked" parent="Body" index="1"]
+[node name="EnemyAttacked" parent="Body" parent_id_path=PackedInt32Array(134788608) index="1" unique_id=1182096482]
 stomping_creation = SubResource("Resource_o1065")
-killing_creation = SubResource("Resource_5tfev")
+killing_creation = SubResource("Resource_w2xhe")

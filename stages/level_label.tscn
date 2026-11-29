@@ -1,4 +1,4 @@
-[gd_scene load_steps=3 format=3 uid="uid://dtabu5xxrq1yl"]
+[gd_scene format=3 uid="uid://dtabu5xxrq1yl"]
 
 [ext_resource type="FontFile" uid="uid://blaokmcj1basl" path="res://gfx/whoopass.regular.ttf" id="1_gxlbo"]
 
@@ -6,7 +6,7 @@
 base_font = ExtResource("1_gxlbo")
 spacing_bottom = -10
 
-[node name="Label" type="Label"]
+[node name="Label" type="Label" unique_id=1053902883]
 offset_left = 336.0
 offset_top = 16.0
 offset_right = 512.0

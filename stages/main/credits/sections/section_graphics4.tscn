@@ -1,21 +1,21 @@
-[gd_scene load_steps=5 format=3 uid="uid://2xrnuovntj0"]
+[gd_scene format=3 uid="uid://2xrnuovntj0"]
 
 [ext_resource type="PackedScene" uid="uid://p23jgidr27o5" path="res://stages/main/credits/sections/template/credits_section.tscn" id="1_1pnuj"]
 [ext_resource type="Texture2D" uid="uid://b4qj56imxy32e" path="res://stages/main/credits/textures/levelpng8.png" id="2_1pnuj"]
 [ext_resource type="FontFile" uid="uid://dam7p4rtnpfd7" path="res://addons/fonts/special_fonts/ComixHeavy_Telexified+Cyr.otf" id="3_uk288"]
 [ext_resource type="FontFile" uid="uid://cl6pg5xvm17g4" path="res://addons/fonts/special_fonts/WhoopAssTelex.otf" id="4_yj8y8"]
 
-[node name="SectionGraphics4" instance=ExtResource("1_1pnuj")]
+[node name="SectionGraphics4" unique_id=1918402385 instance=ExtResource("1_1pnuj")]
 life_time_sec = 6.0
 
-[node name="Sprite2D" type="Sprite2D" parent="." index="0"]
+[node name="Sprite2D" type="Sprite2D" parent="." index="0" unique_id=741727219]
 z_index = -1
 position = Vector2(256, 192)
 rotation = -0.120428
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("2_1pnuj")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="." index="1"]
+[node name="RichTextLabel" type="RichTextLabel" parent="." index="1" unique_id=1513078004]
 offset_top = 160.0
 offset_right = 600.0
 offset_bottom = 424.0
@@ -33,7 +33,7 @@ nintendo "
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="Label" type="Label" parent="." index="2"]
+[node name="Label" type="Label" parent="." index="2" unique_id=149517713]
 offset_left = 152.0
 offset_right = 712.0
 offset_bottom = 31.0

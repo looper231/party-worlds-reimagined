@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://cgc4y6yylfxt8"]
+[gd_scene format=3 uid="uid://cgc4y6yylfxt8"]
 
 [ext_resource type="Script" uid="uid://jpysu8qdpwnl" path="res://objects/boss_touhou/boss_dlc/attacks/reimu/sc_1.gd" id="1_l30iv"]
 
-[node name="sc_1" type="Node"]
+[node name="sc_1" type="Node" unique_id=369099149]
 script = ExtResource("1_l30iv")
 is_spell_card = true
 spellcard_name = "Spirit Sign \"Hakurei Homing Amulet\""

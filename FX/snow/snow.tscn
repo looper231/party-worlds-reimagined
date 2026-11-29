@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://nb73iuycaqgi"]
+[gd_scene format=3 uid="uid://nb73iuycaqgi"]
 
 [ext_resource type="Texture2D" uid="uid://ccbxwg48wp34y" path="res://FX/snow/particle.png" id="1_51l4j"]
 
@@ -47,12 +47,12 @@ collision_friction = 1.0
 collision_bounce = 0.0
 collision_use_scale = true
 
-[node name="Snow" type="GPUParticles2D"]
+[node name="Snow" type="GPUParticles2D" unique_id=1892505179]
 amount = 1000
-process_material = SubResource("ParticleProcessMaterial_ffriq")
 texture = ExtResource("1_51l4j")
 lifetime = 8.0
 preprocess = 5.0
 fixed_fps = 120
 collision_base_size = 0.5
 visibility_rect = Rect2(0, 0, 14336, 480)
+process_material = SubResource("ParticleProcessMaterial_ffriq")

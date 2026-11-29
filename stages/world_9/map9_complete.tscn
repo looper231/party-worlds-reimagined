@@ -1,4 +1,4 @@
-[gd_scene load_steps=32 format=3 uid="uid://bh4hvwf4d31co"]
+[gd_scene format=3 uid="uid://bh4hvwf4d31co"]
 
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_cc3ot"]
 [ext_resource type="AudioStream" uid="uid://cx6jafqubqpsj" path="res://stages/main/intronumber102.mod" id="3_v2bfy"]
@@ -138,20 +138,20 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_lhowb")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 25.0
 }]
 
-[node name="Map-complete" type="Node2D"]
+[node name="Map-complete" type="Node2D" unique_id=611515808]
 script = SubResource("GDScript_kme3n")
 goto_scene = "res://stages/world_9/after_9-3_cutscene.tscn"
 world_name = "9"
 
-[node name="MusicLoader" parent="." instance=ExtResource("2_cc3ot")]
+[node name="MusicLoader" parent="." unique_id=667473551 instance=ExtResource("2_cc3ot")]
 music = Array[Resource]([ExtResource("3_v2bfy")])
 
-[node name="Bg" type="Sprite2D" parent="."]
+[node name="Bg" type="Sprite2D" parent="." unique_id=1148311484]
 z_index = -9
 position = Vector2(-192, 0)
 texture = ExtResource("4_40n7q")
@@ -161,36 +161,36 @@ region_rect = Rect2(0, 0, 3333, 480)
 region_filter_clip_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="GUI" type="CanvasLayer" parent="."]
+[node name="GUI" type="CanvasLayer" parent="." unique_id=543849055]
 
-[node name="MarioIcon" type="Sprite2D" parent="GUI"]
+[node name="MarioIcon" type="Sprite2D" parent="GUI" unique_id=941736992]
 position = Vector2(581, 436)
 texture = ExtResource("5_d2vvm")
 script = ExtResource("6_ml3l5")
 metadata/_edit_lock_ = true
 
-[node name="WorldText" type="Sprite2D" parent="GUI"]
+[node name="WorldText" type="Sprite2D" parent="GUI" unique_id=1884757564]
 position = Vector2(320, -64)
 texture = ExtResource("7_n148e")
 script = ExtResource("8_bmtwq")
 
-[node name="BounceMarker" type="Marker2D" parent="GUI/WorldText"]
+[node name="BounceMarker" type="Marker2D" parent="GUI/WorldText" unique_id=291325263]
 position = Vector2(0, 146)
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="GUI/WorldText"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="GUI/WorldText" unique_id=473891199]
 position = Vector2(0, 44)
 sprite_frames = SubResource("SpriteFrames_ypd1c")
 autoplay = "default"
 
-[node name="MusicOverlay" parent="." instance=ExtResource("10_kwyno")]
+[node name="MusicOverlay" parent="." unique_id=1933932238 instance=ExtResource("10_kwyno")]
 text = Array[String](["wotw - intro number 102"])
 
-[node name="9-2Level2" type="Sprite2D" parent="."]
+[node name="9-2Level2" type="Sprite2D" parent="." unique_id=743403046]
 position = Vector2(318, 590)
 texture = ExtResource("12_s87vh")
 metadata/_edit_lock_ = true
 
-[node name="9-2Waterfall" type="TextureRect" parent="."]
+[node name="9-2Waterfall" type="TextureRect" parent="." unique_id=447876985]
 self_modulate = Color(1, 1, 1, 0.619608)
 z_index = -1
 offset_left = 209.0
@@ -200,13 +200,13 @@ offset_bottom = 540.0
 texture = ExtResource("12_6hybh")
 stretch_mode = 1
 
-[node name="9-2Bg2" type="Sprite2D" parent="."]
+[node name="9-2Bg2" type="Sprite2D" parent="." unique_id=1429442224]
 z_index = -3
 position = Vector2(318, 590)
 texture = ExtResource("13_6hybh")
 metadata/_edit_lock_ = true
 
-[node name="9-3" type="Sprite2D" parent="."]
+[node name="9-3" type="Sprite2D" parent="." unique_id=724166555]
 z_index = -7
 position = Vector2(320, 220)
 texture = ExtResource("12_gg345")

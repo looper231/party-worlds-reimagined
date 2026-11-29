@@ -1,14 +1,14 @@
-[gd_scene load_steps=3 format=3 uid="uid://blyljjka46qyg"]
+[gd_scene format=3 uid="uid://blyljjka46qyg"]
 
 [ext_resource type="Texture2D" uid="uid://bpk5girgri245" path="res://stages/world_9/Additives/cutscene/newspaper.png" id="1_dwyp7"]
 [ext_resource type="Script" uid="uid://cjorglrqpu31d" path="res://stages/world_9/Additives/cutscene/newspaper.gd" id="2_csj2j"]
 
-[node name="Newspaper" type="Sprite2D"]
+[node name="Newspaper" type="Sprite2D" unique_id=1403491686]
 scale = Vector2(1.5, 1.5)
 texture = ExtResource("1_dwyp7")
 script = ExtResource("2_csj2j")
 
-[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1501071555]
 position = Vector2(0.333333, -2.38419e-07)
 scale = Vector2(0.966667, 1.73333)
 

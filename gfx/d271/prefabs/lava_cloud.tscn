@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://dg12bonbdhd2u"]
+[gd_scene format=3 uid="uid://dg12bonbdhd2u"]
 
 [ext_resource type="Texture2D" uid="uid://cal8wgmni0vjp" path="res://stages/extra/d271/gfx/lava_cloud.png" id="1_7rg4l"]
 
@@ -26,11 +26,11 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_r75jx")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
 
-[node name="LavaCloud" type="AnimatedSprite2D"]
+[node name="LavaCloud" type="AnimatedSprite2D" unique_id=549986331]
 sprite_frames = SubResource("SpriteFrames_7mnmj")
 autoplay = "default"

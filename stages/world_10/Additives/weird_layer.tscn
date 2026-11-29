@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://coaujkfk2lcc4"]
+[gd_scene format=3 uid="uid://coaujkfk2lcc4"]
 
 [ext_resource type="TileSet" uid="uid://ch1gwbf1qp55e" path="res://stages/world_10/Additives/w8_office.tres" id="1_tv35r"]
 [ext_resource type="PackedScene" uid="uid://dfm7d4qtja67b" path="res://engine/objects/core/finish_line/finish_line.tscn" id="2_sm1ag"]
@@ -53,22 +53,22 @@ size = Vector2(32, 40)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sm1ag"]
 size = Vector2(96, 40)
 
-[node name="WeirdLayer" type="TileMapLayer"]
+[node name="WeirdLayer" type="TileMapLayer" unique_id=1680162520]
 tile_map_data = PackedByteArray(0, 0, 252, 255, 4, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 4, 0, 1, 0, 1, 0, 0, 0, 0, 0, 3, 0, 4, 0, 1, 0, 1, 0, 0, 0, 0, 0, 2, 0, 4, 0, 1, 0, 2, 0, 0, 0, 0, 0)
 tile_set = ExtResource("1_tv35r")
 script = SubResource("GDScript_tv35r")
 
-[node name="FinishLine" parent="." instance=ExtResource("2_sm1ag")]
+[node name="FinishLine" parent="." unique_id=1876871186 instance=ExtResource("2_sm1ag")]
 position = Vector2(-128, 128)
 use_strict_detection_area = true
 
-[node name="Area2D" type="Area2D" parent="."]
+[node name="Area2D" type="Area2D" parent="." unique_id=104460702]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1055603025]
 position = Vector2(-112, 148)
 shape = SubResource("RectangleShape2D_tv35r")
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D"]
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D" unique_id=1888984673]
 position = Vector2(80, 148)
 shape = SubResource("RectangleShape2D_sm1ag")
 

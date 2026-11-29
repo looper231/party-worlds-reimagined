@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://cjlwg40br8xp6"]
+[gd_scene format=3 uid="uid://cjlwg40br8xp6"]
 
 [ext_resource type="Texture2D" uid="uid://c8gxdojq3ou6a" path="res://gfx/world6/6-2/neons/fry_guys.png" id="1_rnc08"]
 
@@ -19,11 +19,11 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ieqn4")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 4.0
 }]
 
-[node name="1Up" type="AnimatedSprite2D"]
+[node name="1Up" type="AnimatedSprite2D" unique_id=860307034]
 sprite_frames = SubResource("SpriteFrames_0xrp0")
 autoplay = "default"

@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://btdb2v4sceapy"]
+[gd_scene format=3 uid="uid://btdb2v4sceapy"]
 
 [ext_resource type="PackedScene" uid="uid://p23jgidr27o5" path="res://stages/main/credits/sections/template/credits_section.tscn" id="1_vjkfs"]
 [ext_resource type="FontFile" uid="uid://dam7p4rtnpfd7" path="res://addons/fonts/special_fonts/ComixHeavy_Telexified+Cyr.otf" id="2_dilmh"]
@@ -6,10 +6,10 @@
 [ext_resource type="Texture2D" uid="uid://dhoetbxel1kbm" path="res://stages/main/credits/textures/pipe_big.png" id="5_ilenx"]
 [ext_resource type="FontVariation" uid="uid://u83p423iwekg" path="res://addons/fonts/special_fonts/misterearlbt_variation.tres" id="6_yb0y7"]
 
-[node name="SectionDev1" instance=ExtResource("1_vjkfs")]
+[node name="SectionDev1" unique_id=1002867321 instance=ExtResource("1_vjkfs")]
 life_time_sec = 26.7
 
-[node name="YLGName" type="RichTextLabel" parent="." index="0"]
+[node name="YLGName" type="RichTextLabel" parent="." index="0" unique_id=1835153365]
 offset_top = 42.0
 offset_right = 640.0
 offset_bottom = 90.0
@@ -22,7 +22,7 @@ text = "[color=95FBFF]yaolinggui[/color] (1/2)"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="RichTextLabel2" type="RichTextLabel" parent="." index="1"]
+[node name="RichTextLabel2" type="RichTextLabel" parent="." index="1" unique_id=1735885688]
 z_index = 2
 offset_left = 24.0
 offset_top = 80.0
@@ -38,7 +38,7 @@ text = "\"I honestly had not expected to do this much for Party Worlds. At the o
 This is the second project I've been working on since my return from a hiatus as well. The first one being a port of one of my older projects to get me up to speed with Godot. By all accounts, I was not that well-equipped to handle something as large as Party Worlds.\""
 horizontal_alignment = 1
 
-[node name="DevCom2" type="Label" parent="." index="2"]
+[node name="DevCom2" type="Label" parent="." index="2" unique_id=1310564689]
 offset_top = 8.0
 offset_right = 640.0
 offset_bottom = 57.0
@@ -51,7 +51,7 @@ text = "Developer Commentary"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Art" type="Label" parent="." index="3"]
+[node name="Art" type="Label" parent="." index="3" unique_id=1289412348]
 offset_left = 496.0
 offset_top = 112.0
 offset_right = 631.0
@@ -65,10 +65,10 @@ text = "Art by QDylm"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Yaolinggui" type="Sprite2D" parent="." index="4"]
+[node name="Yaolinggui" type="Sprite2D" parent="." index="4" unique_id=986566414]
 position = Vector2(560, 216)
 texture = ExtResource("3_vjkfs")
 
-[node name="PipeBig" type="Sprite2D" parent="." index="5"]
+[node name="PipeBig" type="Sprite2D" parent="." index="5" unique_id=1150623091]
 position = Vector2(568, 336)
 texture = ExtResource("5_ilenx")

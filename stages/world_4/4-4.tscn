@@ -1,4 +1,4 @@
-[gd_scene load_steps=65 format=3 uid="uid://cmtyxxgj03mt8"]
+[gd_scene format=3 uid="uid://cmtyxxgj03mt8"]
 
 [ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_02r2s"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_1un3h"]
@@ -625,7 +625,7 @@ colors = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 1)
 gradient = SubResource("Gradient_7agbq")
 fill_to = Vector2(0, 1)
 
-[node name="4-4" type="Node2D"]
+[node name="4-4" type="Node2D" unique_id=1142522744]
 script = ExtResource("1_02r2s")
 time = 595
 completion_music = ExtResource("2_ohhvi")
@@ -633,25 +633,25 @@ jump_to_scene = "res://stages/world_4/map_4.tscn"
 lighting_force_hide_on_start = false
 lighting_show_on_quality = 7
 
-[node name="MusicLoader" parent="." instance=ExtResource("2_1un3h")]
+[node name="MusicLoader" parent="." unique_id=1458363874 instance=ExtResource("2_1un3h")]
 music = Array[Resource]([ExtResource("4_esxb3")])
 volume_db = Array[float]([-6.0])
 
-[node name="Mario" parent="." instance=ExtResource("4_hu1mk")]
+[node name="Mario" parent="." unique_id=1875908189 instance=ExtResource("4_hu1mk")]
 position = Vector2(112, 400)
 
-[node name="PlayerCamera2D" type="Camera2D" parent="."]
+[node name="PlayerCamera2D" type="Camera2D" parent="." unique_id=1084438307]
 editor_draw_screen = false
 script = ExtResource("6_7uart")
 metadata/_edit_lock_ = true
 
-[node name="CameraArea" parent="." instance=ExtResource("7_ulyhv")]
+[node name="CameraArea" parent="." unique_id=1628686977 instance=ExtResource("7_ulyhv")]
 offset_right = 11008.0
 offset_bottom = 480.0
 smooth_transition = true
 metadata/_edit_lock_ = true
 
-[node name="CamArea" parent="." instance=ExtResource("7_ulyhv")]
+[node name="CamArea" parent="." unique_id=258614759 instance=ExtResource("7_ulyhv")]
 offset_left = 10368.0
 offset_top = 480.0
 offset_right = 15872.0
@@ -659,18 +659,18 @@ offset_bottom = 960.0
 smooth_transition = true
 metadata/_edit_lock_ = true
 
-[node name="CamArea2" parent="." instance=ExtResource("7_ulyhv")]
+[node name="CamArea2" parent="." unique_id=1522720211 instance=ExtResource("7_ulyhv")]
 offset_left = 15360.0
 offset_right = 19264.0
 offset_bottom = 480.0
 smooth_transition = true
 metadata/_edit_lock_ = true
 
-[node name="CanvasModulate" type="CanvasModulate" parent="."]
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1059136864]
 color = Color(0.1, 0.1, 0.1, 1)
 script = ExtResource("7_m6vh2")
 
-[node name="TileMap" type="TileMap" parent="."]
+[node name="TileMap" type="TileMap" parent="." unique_id=2048260506]
 z_index = 6
 tile_set = SubResource("TileSet_3dul0")
 format = 2
@@ -683,7 +683,7 @@ layer_2/tile_data = PackedInt32Array(720909, 262144, 4, 720910, 327680, 4, 72091
 metadata/_edit_lock_ = true
 metadata/_edit_group_ = true
 
-[node name="TileMapObjects" type="TileMap" parent="."]
+[node name="TileMapObjects" type="TileMap" parent="." unique_id=1988244072]
 z_index = 5
 tile_set = SubResource("TileSet_3dul0")
 format = 2
@@ -695,7 +695,7 @@ layer_2/tile_data = PackedInt32Array(1114608, 196608, 1, 393700, 2, 196608, 1971
 metadata/_edit_lock_ = true
 metadata/_edit_group_ = true
 
-[node name="TileMapUnderwater" type="TileMap" parent="."]
+[node name="TileMapUnderwater" type="TileMap" parent="." unique_id=1561227634]
 tile_set = SubResource("TileSet_3dul0")
 format = 2
 layer_0/name = "Main"
@@ -707,299 +707,299 @@ layer_2/tile_data = PackedInt32Array(1835457, 131072, 3, 1769921, 131072, 1, 170
 metadata/_edit_lock_ = true
 metadata/_edit_group_ = true
 
-[node name="HUD" parent="." instance=ExtResource("10_hmhfn")]
+[node name="HUD" parent="." unique_id=330360887 instance=ExtResource("10_hmhfn")]
 
-[node name="Label" parent="HUD" instance=ExtResource("13_unms0")]
+[node name="Label" parent="HUD" unique_id=213335239 instance=ExtResource("13_unms0")]
 text = "Omniswamp"
 
-[node name="MusicOverlay" parent="." instance=ExtResource("13_gg5rn")]
+[node name="MusicOverlay" parent="." unique_id=1616861209 instance=ExtResource("13_gg5rn")]
 text = Array[String](["Emortal - Omnispace"])
 
-[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1657230287]
 
-[node name="Gradient" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="Gradient" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1634063018]
 motion_scale = Vector2(0, 1)
 
-[node name="Grad" type="Sprite2D" parent="ParallaxBackground/Gradient"]
+[node name="Grad" type="Sprite2D" parent="ParallaxBackground/Gradient" unique_id=2101306918]
 position = Vector2(320, 240)
 scale = Vector2(10, 7.5)
 texture = SubResource("GradientTexture2D_03ajm")
 metadata/_edit_lock_ = true
 
-[node name="TreeBack" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="TreeBack" type="ParallaxLayer" parent="ParallaxBackground" unique_id=667392654]
 motion_scale = Vector2(0.5, 1)
 motion_mirroring = Vector2(640, 0)
 
-[node name="4-4Back" type="Sprite2D" parent="ParallaxBackground/TreeBack"]
+[node name="4-4Back" type="Sprite2D" parent="ParallaxBackground/TreeBack" unique_id=2143574572]
 modulate = Color(0.639216, 0.639216, 0.639216, 1)
 position = Vector2(320, -16)
 texture = ExtResource("12_i270o")
 metadata/_edit_lock_ = true
 
-[node name="TreeMid" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="TreeMid" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1052440224]
 motion_scale = Vector2(0.7, 1)
 motion_mirroring = Vector2(640, 0)
 
-[node name="4-4Mid" type="Sprite2D" parent="ParallaxBackground/TreeMid"]
+[node name="4-4Mid" type="Sprite2D" parent="ParallaxBackground/TreeMid" unique_id=392252275]
 position = Vector2(320, -16)
 texture = ExtResource("13_ls05o")
 metadata/_edit_lock_ = true
 
-[node name="TreeFront" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="TreeFront" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1234146787]
 motion_scale = Vector2(0.9, 1)
 motion_mirroring = Vector2(640, 0)
 
-[node name="4-4Front" type="Sprite2D" parent="ParallaxBackground/TreeFront"]
+[node name="4-4Front" type="Sprite2D" parent="ParallaxBackground/TreeFront" unique_id=219183260]
 position = Vector2(320, 144)
 texture = ExtResource("14_hf8w2")
 metadata/_edit_lock_ = true
 
-[node name="Gradientblack" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="Gradientblack" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1192428727]
 motion_scale = Vector2(0, 1)
 
-[node name="Grad" type="Sprite2D" parent="ParallaxBackground/Gradientblack"]
+[node name="Grad" type="Sprite2D" parent="ParallaxBackground/Gradientblack" unique_id=432326728]
 position = Vector2(320, 832)
 scale = Vector2(10, 10)
 texture = SubResource("GradientTexture2D_x5iu7")
 
-[node name="Waters" type="Node2D" parent="."]
+[node name="Waters" type="Node2D" parent="." unique_id=726819290]
 
-[node name="Water" parent="Waters" instance=ExtResource("34_vvdvv")]
+[node name="Water" parent="Waters" unique_id=56176326 instance=ExtResource("34_vvdvv")]
 offset_left = 928.0
 offset_top = 352.0
 offset_right = 1296.0
 offset_bottom = 416.0
 metadata/_edit_lock_ = true
 
-[node name="TextureRect" parent="Waters/Water" index="0"]
+[node name="TextureRect" parent="Waters/Water" index="0" unique_id=1340852869]
 z_index = 5
 
-[node name="ColorRect" parent="Waters/Water" index="2"]
+[node name="ColorRect" parent="Waters/Water" index="2" unique_id=1714164599]
 z_index = 5
 
-[node name="Water2" parent="Waters" instance=ExtResource("34_vvdvv")]
+[node name="Water2" parent="Waters" unique_id=338972859 instance=ExtResource("34_vvdvv")]
 offset_left = 1520.0
 offset_top = 416.0
 offset_right = 2032.0
 offset_bottom = 512.0
 metadata/_edit_lock_ = true
 
-[node name="TextureRect" parent="Waters/Water2" index="0"]
+[node name="TextureRect" parent="Waters/Water2" index="0" unique_id=1340852869]
 z_index = 5
 
-[node name="ColorRect" parent="Waters/Water2" index="2"]
+[node name="ColorRect" parent="Waters/Water2" index="2" unique_id=1714164599]
 z_index = 5
 
-[node name="Water3" parent="Waters" instance=ExtResource("34_vvdvv")]
+[node name="Water3" parent="Waters" unique_id=2066371711 instance=ExtResource("34_vvdvv")]
 offset_left = 2000.0
 offset_top = 384.0
 offset_right = 2288.0
 offset_bottom = 480.0
 metadata/_edit_lock_ = true
 
-[node name="TextureRect" parent="Waters/Water3" index="0"]
+[node name="TextureRect" parent="Waters/Water3" index="0" unique_id=1340852869]
 z_index = 5
 
-[node name="ColorRect" parent="Waters/Water3" index="2"]
+[node name="ColorRect" parent="Waters/Water3" index="2" unique_id=1714164599]
 z_index = 5
 
-[node name="Water4" parent="Waters" instance=ExtResource("34_vvdvv")]
+[node name="Water4" parent="Waters" unique_id=761629209 instance=ExtResource("34_vvdvv")]
 offset_left = 2880.0
 offset_top = 416.0
 offset_right = 3168.0
 offset_bottom = 512.0
 metadata/_edit_lock_ = true
 
-[node name="TextureRect" parent="Waters/Water4" index="0"]
+[node name="TextureRect" parent="Waters/Water4" index="0" unique_id=1340852869]
 z_index = 5
 
-[node name="ColorRect" parent="Waters/Water4" index="2"]
+[node name="ColorRect" parent="Waters/Water4" index="2" unique_id=1714164599]
 z_index = 5
 
-[node name="Water5" parent="Waters" instance=ExtResource("34_vvdvv")]
+[node name="Water5" parent="Waters" unique_id=1891451185 instance=ExtResource("34_vvdvv")]
 offset_left = 3392.0
 offset_top = 432.0
 offset_right = 3904.0
 offset_bottom = 528.0
 metadata/_edit_lock_ = true
 
-[node name="TextureRect" parent="Waters/Water5" index="0"]
+[node name="TextureRect" parent="Waters/Water5" index="0" unique_id=1340852869]
 z_index = 5
 
-[node name="ColorRect" parent="Waters/Water5" index="2"]
+[node name="ColorRect" parent="Waters/Water5" index="2" unique_id=1714164599]
 z_index = 5
 
-[node name="Water6" parent="Waters" instance=ExtResource("34_vvdvv")]
+[node name="Water6" parent="Waters" unique_id=370440378 instance=ExtResource("34_vvdvv")]
 offset_left = 4000.0
 offset_top = 384.0
 offset_right = 4224.0
 offset_bottom = 528.0
 metadata/_edit_lock_ = true
 
-[node name="TextureRect" parent="Waters/Water6" index="0"]
+[node name="TextureRect" parent="Waters/Water6" index="0" unique_id=1340852869]
 z_index = 5
 
-[node name="ColorRect" parent="Waters/Water6" index="2"]
+[node name="ColorRect" parent="Waters/Water6" index="2" unique_id=1714164599]
 z_index = 5
 
-[node name="Water7" parent="Waters" instance=ExtResource("34_vvdvv")]
+[node name="Water7" parent="Waters" unique_id=1503249776 instance=ExtResource("34_vvdvv")]
 offset_left = 4320.0
 offset_top = 432.0
 offset_right = 4544.0
 offset_bottom = 544.0
 metadata/_edit_lock_ = true
 
-[node name="TextureRect" parent="Waters/Water7" index="0"]
+[node name="TextureRect" parent="Waters/Water7" index="0" unique_id=1340852869]
 z_index = 5
 
-[node name="ColorRect" parent="Waters/Water7" index="2"]
+[node name="ColorRect" parent="Waters/Water7" index="2" unique_id=1714164599]
 z_index = 5
 
-[node name="Water8" parent="Waters" instance=ExtResource("34_vvdvv")]
+[node name="Water8" parent="Waters" unique_id=71595122 instance=ExtResource("34_vvdvv")]
 offset_left = 6208.0
 offset_top = 384.0
 offset_right = 7376.0
 offset_bottom = 544.0
 metadata/_edit_lock_ = true
 
-[node name="TextureRect" parent="Waters/Water8" index="0"]
+[node name="TextureRect" parent="Waters/Water8" index="0" unique_id=1340852869]
 z_index = 5
 
-[node name="ColorRect" parent="Waters/Water8" index="2"]
+[node name="ColorRect" parent="Waters/Water8" index="2" unique_id=1714164599]
 z_index = 5
 
-[node name="Water9" parent="Waters" instance=ExtResource("34_vvdvv")]
+[node name="Water9" parent="Waters" unique_id=1777200315 instance=ExtResource("34_vvdvv")]
 offset_left = 7440.0
 offset_top = 288.0
 offset_right = 7808.0
 offset_bottom = 544.0
 metadata/_edit_lock_ = true
 
-[node name="TextureRect" parent="Waters/Water9" index="0"]
+[node name="TextureRect" parent="Waters/Water9" index="0" unique_id=1340852869]
 z_index = 5
 
-[node name="ColorRect" parent="Waters/Water9" index="2"]
+[node name="ColorRect" parent="Waters/Water9" index="2" unique_id=1714164599]
 z_index = 5
 
-[node name="Water10" parent="Waters" instance=ExtResource("34_vvdvv")]
+[node name="Water10" parent="Waters" unique_id=1683609197 instance=ExtResource("34_vvdvv")]
 offset_left = 8576.0
 offset_top = 368.0
 offset_right = 9568.0
 offset_bottom = 544.0
 metadata/_edit_lock_ = true
 
-[node name="TextureRect" parent="Waters/Water10" index="0"]
+[node name="TextureRect" parent="Waters/Water10" index="0" unique_id=1340852869]
 z_index = 5
 
-[node name="ColorRect" parent="Waters/Water10" index="2"]
+[node name="ColorRect" parent="Waters/Water10" index="2" unique_id=1714164599]
 z_index = 5
 
-[node name="Water12" parent="Waters" instance=ExtResource("34_vvdvv")]
+[node name="Water12" parent="Waters" unique_id=1955639569 instance=ExtResource("34_vvdvv")]
 offset_left = 16720.0
 offset_top = 304.0
 offset_right = 17520.0
 offset_bottom = 480.0
 
-[node name="TextureRect" parent="Waters/Water12" index="0"]
+[node name="TextureRect" parent="Waters/Water12" index="0" unique_id=1340852869]
 z_index = 5
 metadata/_edit_lock_ = true
 
-[node name="ColorRect" parent="Waters/Water12" index="2"]
+[node name="ColorRect" parent="Waters/Water12" index="2" unique_id=1714164599]
 z_index = 5
 metadata/_edit_lock_ = true
 
-[node name="Water14" parent="Waters" instance=ExtResource("34_vvdvv")]
+[node name="Water14" parent="Waters" unique_id=1815472257 instance=ExtResource("34_vvdvv")]
 offset_left = 15936.0
 offset_top = 368.0
 offset_right = 16320.0
 offset_bottom = 544.0
 
-[node name="TextureRect" parent="Waters/Water14" index="0"]
+[node name="TextureRect" parent="Waters/Water14" index="0" unique_id=1340852869]
 z_index = 5
 metadata/_edit_lock_ = true
 
-[node name="ColorRect" parent="Waters/Water14" index="2"]
+[node name="ColorRect" parent="Waters/Water14" index="2" unique_id=1714164599]
 z_index = 5
 metadata/_edit_lock_ = true
 
-[node name="Water13" parent="Waters" instance=ExtResource("34_vvdvv")]
+[node name="Water13" parent="Waters" unique_id=1272573671 instance=ExtResource("34_vvdvv")]
 offset_left = 17552.0
 offset_top = 336.0
 offset_right = 18288.0
 offset_bottom = 512.0
 
-[node name="TextureRect" parent="Waters/Water13" index="0"]
+[node name="TextureRect" parent="Waters/Water13" index="0" unique_id=1340852869]
 z_index = 5
 metadata/_edit_lock_ = true
 
-[node name="ColorRect" parent="Waters/Water13" index="2"]
+[node name="ColorRect" parent="Waters/Water13" index="2" unique_id=1714164599]
 z_index = 5
 metadata/_edit_lock_ = true
 
-[node name="Water11" parent="Waters" instance=ExtResource("34_vvdvv")]
+[node name="Water11" parent="Waters" unique_id=629772222 instance=ExtResource("34_vvdvv")]
 offset_left = 10384.0
 offset_top = 448.0
 offset_right = 15872.0
 offset_bottom = 1024.0
 metadata/_edit_lock_ = true
 
-[node name="TextureRect" parent="Waters/Water11" index="0"]
+[node name="TextureRect" parent="Waters/Water11" index="0" unique_id=1340852869]
 z_index = 5
 metadata/_edit_lock_ = true
 
-[node name="ColorRect" parent="Waters/Water11" index="2"]
+[node name="ColorRect" parent="Waters/Water11" index="2" unique_id=1714164599]
 z_index = 5
 metadata/_edit_lock_ = true
 
-[node name="FinishLine" parent="." instance=ExtResource("35_ndknm")]
+[node name="FinishLine" parent="." unique_id=863931696 instance=ExtResource("35_ndknm")]
 position = Vector2(18816, 416)
 
-[node name="Checkpoint" parent="." instance=ExtResource("36_1puhn")]
+[node name="Checkpoint" parent="." unique_id=1637169898 instance=ExtResource("36_1puhn")]
 position = Vector2(10480, 416)
 
-[node name="Node2D" type="Node2D" parent="."]
+[node name="Node2D" type="Node2D" parent="." unique_id=479061946]
 
-[node name="svetlakov" parent="Node2D" instance=ExtResource("34_ihpxb")]
+[node name="svetlakov" parent="Node2D" unique_id=1035446012 instance=ExtResource("34_ihpxb")]
 z_index = -1
 position = Vector2(11264, 800)
 
-[node name="svetlakov2" parent="Node2D" instance=ExtResource("34_ihpxb")]
+[node name="svetlakov2" parent="Node2D" unique_id=327212126 instance=ExtResource("34_ihpxb")]
 z_index = -1
 position = Vector2(12336, 640)
 
-[node name="svetlakov3" parent="Node2D" instance=ExtResource("34_ihpxb")]
+[node name="svetlakov3" parent="Node2D" unique_id=980821318 instance=ExtResource("34_ihpxb")]
 z_index = -1
 position = Vector2(13648, 672)
 
-[node name="svetlakov4" parent="Node2D" instance=ExtResource("34_ihpxb")]
+[node name="svetlakov4" parent="Node2D" unique_id=1131345695 instance=ExtResource("34_ihpxb")]
 z_index = -1
 position = Vector2(14320, 800)
 
-[node name="svetlakov5" parent="Node2D" instance=ExtResource("34_ihpxb")]
+[node name="svetlakov5" parent="Node2D" unique_id=1486131747 instance=ExtResource("34_ihpxb")]
 z_index = -1
 position = Vector2(15680, 640)
 
-[node name="generator" type="Node" parent="."]
+[node name="generator" type="Node" parent="." unique_id=53955500]
 script = ExtResource("35_exdwa")
 active = false
 
-[node name="Sign1" type="Sprite2D" parent="."]
+[node name="Sign1" type="Sprite2D" parent="." unique_id=1516572129]
 z_index = -1
 position = Vector2(10752, 400)
 rotation = -0.785397
 texture = ExtResource("36_3spt1")
 
-[node name="Sign3" type="Sprite2D" parent="."]
+[node name="Sign3" type="Sprite2D" parent="." unique_id=1197410666]
 z_index = -1
 position = Vector2(15632, 560)
 rotation = 2.09439
 texture = ExtResource("36_3spt1")
 
-[node name="Sign2" type="Sprite2D" parent="."]
+[node name="Sign2" type="Sprite2D" parent="." unique_id=43591923]
 position = Vector2(8038, 361)
 texture = ExtResource("38_u1hau")
 
-[node name="LabelMisterEarl" parent="Sign2" instance=ExtResource("39_ilpcp")]
+[node name="LabelMisterEarl" parent="Sign2" unique_id=936214359 instance=ExtResource("39_ilpcp")]
 offset_left = -50.0
 offset_top = -48.0
 offset_right = 48.0
@@ -1009,166 +1009,166 @@ text = "have cheeseburger
 autowrap_mode = 2
 metadata/_edit_lock_ = true
 
-[node name="cheeseburger" parent="." instance=ExtResource("42_j2ood")]
+[node name="cheeseburger" parent="." unique_id=873966570 instance=ExtResource("42_j2ood")]
 position = Vector2(8070, 400)
 
-[node name="Rotos" type="Node2D" parent="."]
+[node name="Rotos" type="Node2D" parent="." unique_id=732158555]
 
-[node name="RotoCenter" parent="Rotos" instance=ExtResource("43_6cxey")]
+[node name="RotoCenter" parent="Rotos" unique_id=529253614 instance=ExtResource("43_6cxey")]
 z_index = 6
 position = Vector2(1584, 336)
 
-[node name="RotoRed" parent="Rotos/RotoCenter" instance=ExtResource("44_4lci5")]
+[node name="RotoRed" parent="Rotos/RotoCenter" unique_id=340158999 instance=ExtResource("44_4lci5")]
 position = Vector2(119, 52)
 preview = true
 amplitude = Vector2(130, 70)
 phase = 7.501
 track_rot = 20.0
 
-[node name="RotoRed2" parent="Rotos/RotoCenter" instance=ExtResource("44_4lci5")]
+[node name="RotoRed2" parent="Rotos/RotoCenter" unique_id=1455636152 instance=ExtResource("44_4lci5")]
 position = Vector2(-119, -52)
 preview = true
 amplitude = Vector2(130, 70)
 phase = -172.5
 track_rot = 20.0
 
-[node name="RotoCenter2" parent="Rotos" instance=ExtResource("43_6cxey")]
+[node name="RotoCenter2" parent="Rotos" unique_id=1000263342 instance=ExtResource("43_6cxey")]
 z_index = 6
 position = Vector2(3280, 304)
 
-[node name="RotoRed" parent="Rotos/RotoCenter2" instance=ExtResource("44_4lci5")]
+[node name="RotoRed" parent="Rotos/RotoCenter2" unique_id=1295926774 instance=ExtResource("44_4lci5")]
 position = Vector2(100, 0)
 amplitude = Vector2(100, 100)
 
-[node name="RotoRed2" parent="Rotos/RotoCenter2" instance=ExtResource("44_4lci5")]
+[node name="RotoRed2" parent="Rotos/RotoCenter2" unique_id=25278481 instance=ExtResource("44_4lci5")]
 position = Vector2(135, 0)
 amplitude = Vector2(135, 100)
 
-[node name="RotoRed3" parent="Rotos/RotoCenter2" instance=ExtResource("44_4lci5")]
+[node name="RotoRed3" parent="Rotos/RotoCenter2" unique_id=1208601304 instance=ExtResource("44_4lci5")]
 position = Vector2(170, 0)
 amplitude = Vector2(170, 100)
 
-[node name="RotoRed4" parent="Rotos/RotoCenter2" instance=ExtResource("44_4lci5")]
+[node name="RotoRed4" parent="Rotos/RotoCenter2" unique_id=650795002 instance=ExtResource("44_4lci5")]
 position = Vector2(-100, 0)
 amplitude = Vector2(100, 100)
 phase = 180.0
 
-[node name="RotoRed5" parent="Rotos/RotoCenter2" instance=ExtResource("44_4lci5")]
+[node name="RotoRed5" parent="Rotos/RotoCenter2" unique_id=1488424123 instance=ExtResource("44_4lci5")]
 position = Vector2(-135, 0)
 amplitude = Vector2(135, 100)
 phase = 180.0
 
-[node name="RotoRed6" parent="Rotos/RotoCenter2" instance=ExtResource("44_4lci5")]
+[node name="RotoRed6" parent="Rotos/RotoCenter2" unique_id=237658794 instance=ExtResource("44_4lci5")]
 position = Vector2(-170, 0)
 amplitude = Vector2(170, 100)
 phase = 180.0
 
-[node name="RotoCenter3" parent="Rotos" instance=ExtResource("43_6cxey")]
+[node name="RotoCenter3" parent="Rotos" unique_id=238687184 instance=ExtResource("43_6cxey")]
 z_index = 6
 position = Vector2(8816, 336)
 
-[node name="RotoRed" parent="Rotos/RotoCenter3" instance=ExtResource("44_4lci5")]
+[node name="RotoRed" parent="Rotos/RotoCenter3" unique_id=1995335163 instance=ExtResource("44_4lci5")]
 position = Vector2(-22, 117)
 preview = true
 amplitude = Vector2(150, 118)
 phase = 97.5
 frequency = -50.0
 
-[node name="RotoRed2" parent="Rotos/RotoCenter3" instance=ExtResource("44_4lci5")]
+[node name="RotoRed2" parent="Rotos/RotoCenter3" unique_id=594150194 instance=ExtResource("44_4lci5")]
 position = Vector2(-22, 148)
 preview = true
 phase = 97.5
 frequency = -50.0
 
-[node name="RotoRed3" parent="Rotos/RotoCenter3" instance=ExtResource("44_4lci5")]
+[node name="RotoRed3" parent="Rotos/RotoCenter3" unique_id=2039289465 instance=ExtResource("44_4lci5")]
 position = Vector2(-22, 85)
 preview = true
 amplitude = Vector2(150, 86)
 phase = 97.5
 frequency = -50.0
 
-[node name="RotoRed4" parent="Rotos/RotoCenter3" instance=ExtResource("44_4lci5")]
+[node name="RotoRed4" parent="Rotos/RotoCenter3" unique_id=361883697 instance=ExtResource("44_4lci5")]
 position = Vector2(22, -117)
 preview = true
 amplitude = Vector2(150, 118)
 phase = -82.499
 frequency = -50.0
 
-[node name="RotoRed5" parent="Rotos/RotoCenter3" instance=ExtResource("44_4lci5")]
+[node name="RotoRed5" parent="Rotos/RotoCenter3" unique_id=1394769260 instance=ExtResource("44_4lci5")]
 position = Vector2(22, -148)
 preview = true
 phase = -82.499
 frequency = -50.0
 
-[node name="RotoRed6" parent="Rotos/RotoCenter3" instance=ExtResource("44_4lci5")]
+[node name="RotoRed6" parent="Rotos/RotoCenter3" unique_id=1530693762 instance=ExtResource("44_4lci5")]
 position = Vector2(22, -85)
 preview = true
 amplitude = Vector2(150, 86)
 phase = -82.499
 frequency = -50.0
 
-[node name="Enemies" type="Node2D" parent="."]
+[node name="Enemies" type="Node2D" parent="." unique_id=2120751304]
 
-[node name="FireBro" parent="Enemies" instance=ExtResource("45_pyx30")]
+[node name="FireBro" parent="Enemies" unique_id=820906483 instance=ExtResource("45_pyx30")]
 position = Vector2(6160, 272)
 
-[node name="HammerBroJumpMarker" parent="Enemies" instance=ExtResource("46_vg1w7")]
+[node name="HammerBroJumpMarker" parent="Enemies" unique_id=983373456 instance=ExtResource("46_vg1w7")]
 position = Vector2(6048, 256)
 
-[node name="FireBro2" parent="Enemies" instance=ExtResource("45_pyx30")]
+[node name="FireBro2" parent="Enemies" unique_id=541002602 instance=ExtResource("45_pyx30")]
 position = Vector2(5424, 208)
 
-[node name="HammerBroJumpMarker2" parent="Enemies" instance=ExtResource("46_vg1w7")]
+[node name="HammerBroJumpMarker2" parent="Enemies" unique_id=624489898 instance=ExtResource("46_vg1w7")]
 position = Vector2(5312, 192)
 
-[node name="HammerBro" parent="Enemies" instance=ExtResource("47_2fx08")]
+[node name="HammerBro" parent="Enemies" unique_id=2023302858 instance=ExtResource("47_2fx08")]
 position = Vector2(9920, 400)
 
-[node name="HammerBroJumpMarker3" parent="Enemies" instance=ExtResource("46_vg1w7")]
+[node name="HammerBroJumpMarker3" parent="Enemies" unique_id=1152136542 instance=ExtResource("46_vg1w7")]
 position = Vector2(9808, 384)
 
-[node name="FireBro3" parent="Enemies" instance=ExtResource("45_pyx30")]
+[node name="FireBro3" parent="Enemies" unique_id=1973673514 instance=ExtResource("45_pyx30")]
 position = Vector2(18096, 304)
 
-[node name="PiranhaGreen5" parent="Enemies" instance=ExtResource("37_es0wk")]
+[node name="PiranhaGreen5" parent="Enemies" unique_id=685827020 instance=ExtResource("37_es0wk")]
 position = Vector2(11040, 768)
 
-[node name="PiranhaPink" parent="Enemies" instance=ExtResource("41_psg0t")]
+[node name="PiranhaPink" parent="Enemies" unique_id=170066662 instance=ExtResource("41_psg0t")]
 position = Vector2(11968, 768)
 
-[node name="PiranhaPink2" parent="Enemies" instance=ExtResource("41_psg0t")]
+[node name="PiranhaPink2" parent="Enemies" unique_id=2131413968 instance=ExtResource("41_psg0t")]
 position = Vector2(12672, 672)
 rotation = -3.14159
 
-[node name="PiranhaGreen6" parent="Enemies" instance=ExtResource("37_es0wk")]
+[node name="PiranhaGreen6" parent="Enemies" unique_id=1762204738 instance=ExtResource("37_es0wk")]
 position = Vector2(13504, 672)
 
-[node name="PiranhaGreen7" parent="Enemies" instance=ExtResource("37_es0wk")]
+[node name="PiranhaGreen7" parent="Enemies" unique_id=1165064860 instance=ExtResource("37_es0wk")]
 position = Vector2(13824, 864)
 
-[node name="PiranhaPink3" parent="Enemies" instance=ExtResource("41_psg0t")]
+[node name="PiranhaPink3" parent="Enemies" unique_id=311299801 instance=ExtResource("41_psg0t")]
 position = Vector2(14464, 800)
 
-[node name="PiranhaPink4" parent="Enemies" instance=ExtResource("41_psg0t")]
+[node name="PiranhaPink4" parent="Enemies" unique_id=1879666202 instance=ExtResource("41_psg0t")]
 position = Vector2(15104, 672)
 rotation = -3.14159
 
-[node name="PiranhaGreen8" parent="Enemies" instance=ExtResource("37_es0wk")]
+[node name="PiranhaGreen8" parent="Enemies" unique_id=547717616 instance=ExtResource("37_es0wk")]
 position = Vector2(15136, 832)
 
-[node name="PiranhaGreen9" parent="Enemies" instance=ExtResource("37_es0wk")]
+[node name="PiranhaGreen9" parent="Enemies" unique_id=723323529 instance=ExtResource("37_es0wk")]
 position = Vector2(16608, 224)
 
-[node name="PiranhaGreen" parent="Enemies" instance=ExtResource("37_es0wk")]
+[node name="PiranhaGreen" parent="Enemies" unique_id=231087848 instance=ExtResource("37_es0wk")]
 position = Vector2(6208, 288)
 
-[node name="PiranhaGreen4" parent="Enemies" instance=ExtResource("37_es0wk")]
+[node name="PiranhaGreen4" parent="Enemies" unique_id=711870063 instance=ExtResource("37_es0wk")]
 position = Vector2(8576, 288)
 
-[node name="PiranhaGreen2" parent="Enemies" instance=ExtResource("37_es0wk")]
+[node name="PiranhaGreen2" parent="Enemies" unique_id=1231714220 instance=ExtResource("37_es0wk")]
 position = Vector2(4704, 352)
 
-[node name="PiranhaGreen3" parent="Enemies" instance=ExtResource("37_es0wk")]
+[node name="PiranhaGreen3" parent="Enemies" unique_id=427511000 instance=ExtResource("37_es0wk")]
 position = Vector2(4768, 320)
 
 [connection signal="view_section_changed" from="CameraArea" to="CanvasModulate" method="_on_camera_area_view_section_changed"]
@@ -1177,71 +1177,71 @@ position = Vector2(4768, 320)
 [connection signal="collided_floor" from="TileMapObjects/KoopaParatroopaBlue" to="TileMapObjects/KoopaParatroopaBlue" method="jump" binds= [0.0]]
 [connection signal="collided_wall" from="TileMapObjects/KoopaParatroopaBlue" to="TileMapObjects/KoopaParatroopaBlue" method="turn_x"]
 [connection signal="collided_wall" from="TileMapObjects/Goomba" to="TileMapObjects/Goomba" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27720" to="TileMapObjects/@CharacterBody2D@27720" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29153" to="TileMapObjects/@CharacterBody2D@29153" method="turn_x"]
 [connection signal="collided_wall" from="TileMapObjects/SpinyRed" to="TileMapObjects/SpinyRed" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27721" to="TileMapObjects/@CharacterBody2D@27721" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27722" to="TileMapObjects/@CharacterBody2D@27722" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29154" to="TileMapObjects/@CharacterBody2D@29154" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29155" to="TileMapObjects/@CharacterBody2D@29155" method="turn_x"]
 [connection signal="collided_wall" from="TileMapObjects/KoopaRed" to="TileMapObjects/KoopaRed" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27724" to="TileMapObjects/@CharacterBody2D@27724" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27725" to="TileMapObjects/@CharacterBody2D@27725" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29157" to="TileMapObjects/@CharacterBody2D@29157" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29158" to="TileMapObjects/@CharacterBody2D@29158" method="turn_x"]
 [connection signal="collided_wall" from="TileMapObjects/KoopaGreen" to="TileMapObjects/KoopaGreen" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27735" to="TileMapObjects/@CharacterBody2D@27735" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27736" to="TileMapObjects/@CharacterBody2D@27736" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29168" to="TileMapObjects/@CharacterBody2D@29168" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29169" to="TileMapObjects/@CharacterBody2D@29169" method="turn_x"]
 [connection signal="collided_ceiling" from="TileMapObjects/CheepBlue" to="TileMapObjects/CheepBlue" method="turn_y"]
 [connection signal="collided_floor" from="TileMapObjects/CheepBlue" to="TileMapObjects/CheepBlue" method="turn_y"]
 [connection signal="collided_wall" from="TileMapObjects/CheepBlue" to="TileMapObjects/CheepBlue" method="turn_x"]
-[connection signal="collided_ceiling" from="TileMapObjects/@CharacterBody2D@27737" to="TileMapObjects/@CharacterBody2D@27737" method="turn_y"]
-[connection signal="collided_floor" from="TileMapObjects/@CharacterBody2D@27737" to="TileMapObjects/@CharacterBody2D@27737" method="turn_y"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27737" to="TileMapObjects/@CharacterBody2D@27737" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27738" to="TileMapObjects/@CharacterBody2D@27738" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27747" to="TileMapObjects/@CharacterBody2D@27747" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27750" to="TileMapObjects/@CharacterBody2D@27750" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27751" to="TileMapObjects/@CharacterBody2D@27751" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27756" to="TileMapObjects/@CharacterBody2D@27756" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27757" to="TileMapObjects/@CharacterBody2D@27757" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27758" to="TileMapObjects/@CharacterBody2D@27758" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27759" to="TileMapObjects/@CharacterBody2D@27759" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27760" to="TileMapObjects/@CharacterBody2D@27760" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27761" to="TileMapObjects/@CharacterBody2D@27761" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27762" to="TileMapObjects/@CharacterBody2D@27762" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27763" to="TileMapObjects/@CharacterBody2D@27763" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27764" to="TileMapObjects/@CharacterBody2D@27764" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27769" to="TileMapObjects/@CharacterBody2D@27769" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27770" to="TileMapObjects/@CharacterBody2D@27770" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27771" to="TileMapObjects/@CharacterBody2D@27771" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27772" to="TileMapObjects/@CharacterBody2D@27772" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27773" to="TileMapObjects/@CharacterBody2D@27773" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27774" to="TileMapObjects/@CharacterBody2D@27774" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27775" to="TileMapObjects/@CharacterBody2D@27775" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27776" to="TileMapObjects/@CharacterBody2D@27776" method="turn_x"]
-[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@27807" to="TileMapObjects/@CharacterBody2D@27807" method="turn_x"]
+[connection signal="collided_ceiling" from="TileMapObjects/@CharacterBody2D@29170" to="TileMapObjects/@CharacterBody2D@29170" method="turn_y"]
+[connection signal="collided_floor" from="TileMapObjects/@CharacterBody2D@29170" to="TileMapObjects/@CharacterBody2D@29170" method="turn_y"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29170" to="TileMapObjects/@CharacterBody2D@29170" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29171" to="TileMapObjects/@CharacterBody2D@29171" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29180" to="TileMapObjects/@CharacterBody2D@29180" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29183" to="TileMapObjects/@CharacterBody2D@29183" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29184" to="TileMapObjects/@CharacterBody2D@29184" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29189" to="TileMapObjects/@CharacterBody2D@29189" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29190" to="TileMapObjects/@CharacterBody2D@29190" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29191" to="TileMapObjects/@CharacterBody2D@29191" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29192" to="TileMapObjects/@CharacterBody2D@29192" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29193" to="TileMapObjects/@CharacterBody2D@29193" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29194" to="TileMapObjects/@CharacterBody2D@29194" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29195" to="TileMapObjects/@CharacterBody2D@29195" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29196" to="TileMapObjects/@CharacterBody2D@29196" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29197" to="TileMapObjects/@CharacterBody2D@29197" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29202" to="TileMapObjects/@CharacterBody2D@29202" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29203" to="TileMapObjects/@CharacterBody2D@29203" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29204" to="TileMapObjects/@CharacterBody2D@29204" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29205" to="TileMapObjects/@CharacterBody2D@29205" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29206" to="TileMapObjects/@CharacterBody2D@29206" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29207" to="TileMapObjects/@CharacterBody2D@29207" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29208" to="TileMapObjects/@CharacterBody2D@29208" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29209" to="TileMapObjects/@CharacterBody2D@29209" method="turn_x"]
+[connection signal="collided_wall" from="TileMapObjects/@CharacterBody2D@29240" to="TileMapObjects/@CharacterBody2D@29240" method="turn_x"]
 [connection signal="collided_ceiling" from="TileMapUnderwater/CheepBlue" to="TileMapUnderwater/CheepBlue" method="turn_y"]
 [connection signal="collided_floor" from="TileMapUnderwater/CheepBlue" to="TileMapUnderwater/CheepBlue" method="turn_y"]
 [connection signal="collided_wall" from="TileMapUnderwater/CheepBlue" to="TileMapUnderwater/CheepBlue" method="turn_x"]
-[connection signal="collided_ceiling" from="TileMapUnderwater/@CharacterBody2D@27808" to="TileMapUnderwater/@CharacterBody2D@27808" method="turn_y"]
-[connection signal="collided_floor" from="TileMapUnderwater/@CharacterBody2D@27808" to="TileMapUnderwater/@CharacterBody2D@27808" method="turn_y"]
-[connection signal="collided_wall" from="TileMapUnderwater/@CharacterBody2D@27808" to="TileMapUnderwater/@CharacterBody2D@27808" method="turn_x"]
-[connection signal="collided_ceiling" from="TileMapUnderwater/@CharacterBody2D@27809" to="TileMapUnderwater/@CharacterBody2D@27809" method="turn_y"]
-[connection signal="collided_floor" from="TileMapUnderwater/@CharacterBody2D@27809" to="TileMapUnderwater/@CharacterBody2D@27809" method="turn_y"]
-[connection signal="collided_wall" from="TileMapUnderwater/@CharacterBody2D@27809" to="TileMapUnderwater/@CharacterBody2D@27809" method="turn_x"]
-[connection signal="collided_ceiling" from="TileMapUnderwater/@CharacterBody2D@27810" to="TileMapUnderwater/@CharacterBody2D@27810" method="turn_y"]
-[connection signal="collided_floor" from="TileMapUnderwater/@CharacterBody2D@27810" to="TileMapUnderwater/@CharacterBody2D@27810" method="turn_y"]
-[connection signal="collided_wall" from="TileMapUnderwater/@CharacterBody2D@27810" to="TileMapUnderwater/@CharacterBody2D@27810" method="turn_x"]
-[connection signal="collided_ceiling" from="TileMapUnderwater/@CharacterBody2D@27811" to="TileMapUnderwater/@CharacterBody2D@27811" method="turn_y"]
-[connection signal="collided_floor" from="TileMapUnderwater/@CharacterBody2D@27811" to="TileMapUnderwater/@CharacterBody2D@27811" method="turn_y"]
-[connection signal="collided_wall" from="TileMapUnderwater/@CharacterBody2D@27811" to="TileMapUnderwater/@CharacterBody2D@27811" method="turn_x"]
-[connection signal="collided_ceiling" from="TileMapUnderwater/@CharacterBody2D@27812" to="TileMapUnderwater/@CharacterBody2D@27812" method="turn_y"]
-[connection signal="collided_floor" from="TileMapUnderwater/@CharacterBody2D@27812" to="TileMapUnderwater/@CharacterBody2D@27812" method="turn_y"]
-[connection signal="collided_wall" from="TileMapUnderwater/@CharacterBody2D@27812" to="TileMapUnderwater/@CharacterBody2D@27812" method="turn_x"]
-[connection signal="collided_ceiling" from="TileMapUnderwater/@CharacterBody2D@27813" to="TileMapUnderwater/@CharacterBody2D@27813" method="turn_y"]
-[connection signal="collided_floor" from="TileMapUnderwater/@CharacterBody2D@27813" to="TileMapUnderwater/@CharacterBody2D@27813" method="turn_y"]
-[connection signal="collided_wall" from="TileMapUnderwater/@CharacterBody2D@27813" to="TileMapUnderwater/@CharacterBody2D@27813" method="turn_x"]
-[connection signal="collided_ceiling" from="TileMapUnderwater/@CharacterBody2D@27814" to="TileMapUnderwater/@CharacterBody2D@27814" method="turn_y"]
-[connection signal="collided_floor" from="TileMapUnderwater/@CharacterBody2D@27814" to="TileMapUnderwater/@CharacterBody2D@27814" method="turn_y"]
-[connection signal="collided_wall" from="TileMapUnderwater/@CharacterBody2D@27814" to="TileMapUnderwater/@CharacterBody2D@27814" method="turn_x"]
-[connection signal="collided_ceiling" from="TileMapUnderwater/@CharacterBody2D@27815" to="TileMapUnderwater/@CharacterBody2D@27815" method="turn_y"]
-[connection signal="collided_floor" from="TileMapUnderwater/@CharacterBody2D@27815" to="TileMapUnderwater/@CharacterBody2D@27815" method="turn_y"]
-[connection signal="collided_wall" from="TileMapUnderwater/@CharacterBody2D@27815" to="TileMapUnderwater/@CharacterBody2D@27815" method="turn_x"]
+[connection signal="collided_ceiling" from="TileMapUnderwater/@CharacterBody2D@29241" to="TileMapUnderwater/@CharacterBody2D@29241" method="turn_y"]
+[connection signal="collided_floor" from="TileMapUnderwater/@CharacterBody2D@29241" to="TileMapUnderwater/@CharacterBody2D@29241" method="turn_y"]
+[connection signal="collided_wall" from="TileMapUnderwater/@CharacterBody2D@29241" to="TileMapUnderwater/@CharacterBody2D@29241" method="turn_x"]
+[connection signal="collided_ceiling" from="TileMapUnderwater/@CharacterBody2D@29242" to="TileMapUnderwater/@CharacterBody2D@29242" method="turn_y"]
+[connection signal="collided_floor" from="TileMapUnderwater/@CharacterBody2D@29242" to="TileMapUnderwater/@CharacterBody2D@29242" method="turn_y"]
+[connection signal="collided_wall" from="TileMapUnderwater/@CharacterBody2D@29242" to="TileMapUnderwater/@CharacterBody2D@29242" method="turn_x"]
+[connection signal="collided_ceiling" from="TileMapUnderwater/@CharacterBody2D@29243" to="TileMapUnderwater/@CharacterBody2D@29243" method="turn_y"]
+[connection signal="collided_floor" from="TileMapUnderwater/@CharacterBody2D@29243" to="TileMapUnderwater/@CharacterBody2D@29243" method="turn_y"]
+[connection signal="collided_wall" from="TileMapUnderwater/@CharacterBody2D@29243" to="TileMapUnderwater/@CharacterBody2D@29243" method="turn_x"]
+[connection signal="collided_ceiling" from="TileMapUnderwater/@CharacterBody2D@29244" to="TileMapUnderwater/@CharacterBody2D@29244" method="turn_y"]
+[connection signal="collided_floor" from="TileMapUnderwater/@CharacterBody2D@29244" to="TileMapUnderwater/@CharacterBody2D@29244" method="turn_y"]
+[connection signal="collided_wall" from="TileMapUnderwater/@CharacterBody2D@29244" to="TileMapUnderwater/@CharacterBody2D@29244" method="turn_x"]
+[connection signal="collided_ceiling" from="TileMapUnderwater/@CharacterBody2D@29245" to="TileMapUnderwater/@CharacterBody2D@29245" method="turn_y"]
+[connection signal="collided_floor" from="TileMapUnderwater/@CharacterBody2D@29245" to="TileMapUnderwater/@CharacterBody2D@29245" method="turn_y"]
+[connection signal="collided_wall" from="TileMapUnderwater/@CharacterBody2D@29245" to="TileMapUnderwater/@CharacterBody2D@29245" method="turn_x"]
+[connection signal="collided_ceiling" from="TileMapUnderwater/@CharacterBody2D@29246" to="TileMapUnderwater/@CharacterBody2D@29246" method="turn_y"]
+[connection signal="collided_floor" from="TileMapUnderwater/@CharacterBody2D@29246" to="TileMapUnderwater/@CharacterBody2D@29246" method="turn_y"]
+[connection signal="collided_wall" from="TileMapUnderwater/@CharacterBody2D@29246" to="TileMapUnderwater/@CharacterBody2D@29246" method="turn_x"]
+[connection signal="collided_ceiling" from="TileMapUnderwater/@CharacterBody2D@29247" to="TileMapUnderwater/@CharacterBody2D@29247" method="turn_y"]
+[connection signal="collided_floor" from="TileMapUnderwater/@CharacterBody2D@29247" to="TileMapUnderwater/@CharacterBody2D@29247" method="turn_y"]
+[connection signal="collided_wall" from="TileMapUnderwater/@CharacterBody2D@29247" to="TileMapUnderwater/@CharacterBody2D@29247" method="turn_x"]
+[connection signal="collided_ceiling" from="TileMapUnderwater/@CharacterBody2D@29248" to="TileMapUnderwater/@CharacterBody2D@29248" method="turn_y"]
+[connection signal="collided_floor" from="TileMapUnderwater/@CharacterBody2D@29248" to="TileMapUnderwater/@CharacterBody2D@29248" method="turn_y"]
+[connection signal="collided_wall" from="TileMapUnderwater/@CharacterBody2D@29248" to="TileMapUnderwater/@CharacterBody2D@29248" method="turn_x"]
 
 [editable path="Waters/Water"]
 [editable path="Waters/Water2"]

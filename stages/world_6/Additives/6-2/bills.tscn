@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://bt8y8srtcdtht"]
+[gd_scene format=3 uid="uid://bt8y8srtcdtht"]
 
 [ext_resource type="Texture2D" uid="uid://cop6ys8kb3hsq" path="res://gfx/world6/6-2/neons/bullet_bills.png" id="1_6o5m1"]
 
@@ -19,11 +19,11 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_8cecy")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 4.0
 }]
 
-[node name="1Up" type="AnimatedSprite2D"]
+[node name="1Up" type="AnimatedSprite2D" unique_id=1493590367]
 sprite_frames = SubResource("SpriteFrames_1fn72")
 autoplay = "default"

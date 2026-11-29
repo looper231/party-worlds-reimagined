@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://dsrrip7igjgpw"]
+[gd_scene format=3 uid="uid://dsrrip7igjgpw"]
 
 [ext_resource type="Material" uid="uid://cwwy5x5gqv5mx" path="res://engine/shaders/add_effect.tres" id="1_clw7h"]
 [ext_resource type="Script" uid="uid://8d5jduat55gw" path="res://objects/boss_touhou/boss_w9/attacks/bullets/camera_viewfinder/camera_viewfinder.gd" id="1_e6g8q"]
@@ -9,28 +9,28 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_clw7h"]
 size = Vector2(248, 184)
 
-[node name="AyaCamera" type="Area2D"]
+[node name="AyaCamera" type="Area2D" unique_id=109968112]
 z_index = 15
 collision_layer = 8388609
 script = ExtResource("1_e6g8q")
 player_in_camera = ExtResource("2_4hbti")
 camera_shutter = ExtResource("3_hu230")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=707239732]
 material = ExtResource("1_clw7h")
 texture = ExtResource("1_tw6ft")
 hframes = 2
 
-[node name="FlashEffect" type="Sprite2D" parent="Sprite2D"]
+[node name="FlashEffect" type="Sprite2D" parent="Sprite2D" unique_id=1499341960]
 self_modulate = Color(1, 1, 1, 0)
 material = ExtResource("1_clw7h")
 texture = ExtResource("1_tw6ft")
 hframes = 2
 frame = 1
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1972755280]
 shape = SubResource("RectangleShape2D_clw7h")
 
-[node name="LifeTime" type="Timer" parent="."]
+[node name="LifeTime" type="Timer" parent="." unique_id=1798990249]
 process_mode = 1
 one_shot = true

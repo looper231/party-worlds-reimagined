@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://dcmbnla4rvcop"]
+[gd_scene format=3 uid="uid://dcmbnla4rvcop"]
 
 [ext_resource type="PackedScene" uid="uid://deqaf1juj2xh7" path="res://objects/boss_touhou/common/components/spell_cutin.tscn" id="1_hccmg"]
 [ext_resource type="Texture2D" uid="uid://2t88h6qxdt3b" path="res://objects/boss_touhou/boss_w9/textures/aya_spell.png" id="2_78m63"]
@@ -17,7 +17,7 @@ func _ready() -> void:
 	super()
 "
 
-[node name="SpellCutinW9" instance=ExtResource("1_hccmg")]
+[node name="SpellCutinW9" unique_id=140604710 instance=ExtResource("1_hccmg")]
 texture = ExtResource("2_78m63")
 script = SubResource("GDScript_hccmg")
 secret_boss_portrait = ExtResource("3_o1gso")

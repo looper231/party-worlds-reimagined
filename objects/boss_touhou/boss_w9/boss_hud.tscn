@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://cefmm6mdbm842"]
+[gd_scene format=3 uid="uid://cefmm6mdbm842"]
 
 [ext_resource type="FontFile" uid="uid://b1pi0t5byork2" path="res://engine/components/hud/hud_font.fnt" id="1_4phmr"]
 [ext_resource type="Script" uid="uid://cnrytm6sx6ge8" path="res://objects/boss_touhou/boss_w9/boss_hud.gd" id="1_gljph"]
@@ -8,11 +8,11 @@
 [ext_resource type="Script" uid="uid://b2vm48nynnwtb" path="res://objects/boss_touhou/common/components/general_counter.gd" id="6_cyjyk"]
 [ext_resource type="Script" uid="uid://dvy81m1n0a8vd" path="res://objects/boss_touhou/common/components/time_counter.gd" id="6_ncitu"]
 
-[node name="BossHUD" type="CanvasLayer"]
+[node name="BossHUD" type="CanvasLayer" unique_id=43452918]
 script = ExtResource("1_gljph")
 append_attack_count_to_name = false
 
-[node name="BossName" type="Label" parent="."]
+[node name="BossName" type="Label" parent="." unique_id=2138209294]
 offset_left = 48.0
 offset_top = 56.0
 offset_right = 640.0
@@ -22,7 +22,7 @@ size_flags_horizontal = 0
 theme_override_fonts/font = ExtResource("1_4phmr")
 text = "AYA SHAMEIMARU"
 
-[node name="SpellCardCount" type="TextureRect" parent="BossName"]
+[node name="SpellCardCount" type="TextureRect" parent="BossName" unique_id=690458387]
 layout_mode = 1
 anchors_preset = -1
 offset_left = 1.0
@@ -32,7 +32,7 @@ offset_bottom = 38.0
 texture = ExtResource("3_4f5oy")
 stretch_mode = 1
 
-[node name="SpellCardName" type="Label" parent="."]
+[node name="SpellCardName" type="Label" parent="." unique_id=1508557643]
 anchors_preset = -1
 anchor_left = 1.0
 anchor_top = 0.172
@@ -54,14 +54,14 @@ text = "Default Sign \"Default Name\""
 horizontal_alignment = 2
 autowrap_mode = 2
 
-[node name="SCNameBack" type="Sprite2D" parent="SpellCardName"]
+[node name="SCNameBack" type="Sprite2D" parent="SpellCardName" unique_id=1715169304]
 z_index = -1
 position = Vector2(414, 16)
 scale = Vector2(0.7, 0.7)
 texture = ExtResource("5_rfeak")
 metadata/_edit_lock_ = true
 
-[node name="TimeCounter" type="Label" parent="."]
+[node name="TimeCounter" type="Label" parent="." unique_id=1483043171]
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -78,7 +78,7 @@ horizontal_alignment = 2
 script = ExtResource("6_ncitu")
 metadata/_edit_lock_ = true
 
-[node name="PowerBonus" type="Label" parent="."]
+[node name="PowerBonus" type="Label" parent="." unique_id=73374600]
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
@@ -99,7 +99,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="Photos" type="Label" parent="."]
+[node name="Photos" type="Label" parent="." unique_id=509398125]
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -115,7 +115,7 @@ text = "PHOTOS"
 horizontal_alignment = 2
 script = ExtResource("6_cyjyk")
 
-[node name="PhotoCounter" type="Label" parent="."]
+[node name="PhotoCounter" type="Label" parent="." unique_id=775989387]
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -130,6 +130,6 @@ text = "%s/%s"
 horizontal_alignment = 2
 script = ExtResource("6_cyjyk")
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=1784974722]
 process_mode = 1
 one_shot = true

@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" load_steps=7 format=3 uid="uid://vwodnefb28fb"]
+[gd_resource type="TileSet" format=3 uid="uid://vwodnefb28fb"]
 
 [ext_resource type="Texture2D" uid="uid://by6022t0w675a" path="res://stages/extra/minecraft/gfx/terrain.png" id="1_m7eu2"]
 [ext_resource type="Texture2D" uid="uid://cqj17tbvp6myq" path="res://stages/extra/minecraft/gfx/water.png" id="2_p50tf"]
