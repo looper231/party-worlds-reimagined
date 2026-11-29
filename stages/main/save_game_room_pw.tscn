@@ -24,7 +24,7 @@
 [ext_resource type="PackedScene" uid="uid://o3k018cbex8g" path="res://engine/objects/powerups/green_lui/green_lui.tscn" id="17_elo2e"]
 [ext_resource type="PackedScene" uid="uid://b2d7bys2llvfr" path="res://engine/objects/bumping_blocks/reset_power_block/reset_power_block.tscn" id="18_eof12"]
 [ext_resource type="Script" uid="uid://o5lqwq60ibm4" path="res://stages/main/save_game_room/pipe_save_with_select.gd" id="19_8x5mf"]
-[ext_resource type="PackedScene" uid="uid://bevyddig02i1e" path="res://stages/world_9/Additives/9-2/waterfall.tscn" id="20_we7ml"]
+[ext_resource type="PackedScene" uid="uid://bevyddig02i1e" path="res://objects/waterfall.tscn" id="20_we7ml"]
 [ext_resource type="Script" uid="uid://clm1anrf3fw3j" path="res://engine/scripts/nodes/general_movement/circle_movement.gd" id="21_f1o1t"]
 [ext_resource type="FontVariation" uid="uid://4h0cbbutybo2" path="res://engine/fonts/font_variations/mister_earl_variation.tres" id="22_dbn72"]
 [ext_resource type="Texture2D" uid="uid://dh5ox7gb4u8fq" path="res://gfx/world3/3-1cloud.png" id="23_8x5mf"]

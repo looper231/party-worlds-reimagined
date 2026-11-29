@@ -11,7 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="8_god5w"]
 [ext_resource type="TileSet" uid="uid://dt1cibwye4su2" path="res://stages/world_9/Additives/9-2/9-2.tres" id="8_knfcq"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://modules/music_overlay/music_overlay.tscn" id="10_cdhn6"]
-[ext_resource type="PackedScene" uid="uid://bevyddig02i1e" path="res://stages/world_9/Additives/9-2/waterfall.tscn" id="10_knfcq"]
+[ext_resource type="PackedScene" uid="uid://bevyddig02i1e" path="res://objects/waterfall.tscn" id="10_knfcq"]
 [ext_resource type="PackedScene" uid="uid://dtabu5xxrq1yl" path="res://stages/level_label.tscn" id="10_peuqm"]
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="11_dhrba"]
 [ext_resource type="PackedScene" uid="uid://hkhy751lpyx5" path="res://engine/objects/fluid/water_area.tscn" id="12_tg1ag"]

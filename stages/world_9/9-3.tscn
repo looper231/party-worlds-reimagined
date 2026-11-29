@@ -10,7 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://bxdrage1nk8fs" path="res://gfx/world9/sunset_bg.png" id="9_jb8jw"]
 [ext_resource type="Texture2D" uid="uid://bnaneta2ngy3l" path="res://gfx/world9/hills_and_trees.png" id="10_ie0s7"]
 [ext_resource type="Script" uid="uid://bru2vo44xhb8a" path="res://stages/world_9/Additives/9-3/tbd_backdrops.gd" id="11_dps7q"]
-[ext_resource type="PackedScene" uid="uid://bevyddig02i1e" path="res://stages/world_9/Additives/9-2/waterfall.tscn" id="11_ibkg3"]
+[ext_resource type="PackedScene" uid="uid://bevyddig02i1e" path="res://objects/waterfall.tscn" id="11_ibkg3"]
 [ext_resource type="PackedScene" uid="uid://dtabu5xxrq1yl" path="res://stages/level_label.tscn" id="11_vaiw3"]
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="11_yx5jh"]
 [ext_resource type="PackedScene" uid="uid://vkk13sb8mecf" path="res://stages/world_3/additives/3-1grass.tscn" id="12_opsaf"]

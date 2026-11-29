@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://qgwf0ktqf4j"]
 
-[ext_resource type="PackedScene" uid="uid://bevyddig02i1e" path="res://stages/world_9/Additives/9-2/waterfall.tscn" id="1_mh0r5"]
+[ext_resource type="PackedScene" uid="uid://bevyddig02i1e" path="res://objects/waterfall.tscn" id="1_mh0r5"]
 [ext_resource type="Shader" uid="uid://bwrvisfkvh5uc" path="res://stages/world_9/Additives/9-2/panning.gdshader" id="2_2mf40"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_vj04r"]

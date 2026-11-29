@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://xik1wtr0img2"]
 
-[ext_resource type="PackedScene" uid="uid://bevyddig02i1e" path="res://stages/world_9/Additives/9-2/waterfall.tscn" id="1_4kdvc"]
+[ext_resource type="PackedScene" uid="uid://bevyddig02i1e" path="res://objects/waterfall.tscn" id="1_4kdvc"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_4kdvc"]
 load_path = "res://.godot/imported/waterfall.png-f1d8da6c6aebaba215fe5d3c8af65a02.ctex"
