@@ -11,14 +11,16 @@ config_version=5
 [application]
 
 config/name="Mario Forever: Party Worlds Reimagined"
+config/version="1.1.0"
 run/main_scene="uid://bvsf4hcgm2vav"
+config/custom_user_dir_name="ThunderEngine/PartyWorldsReimagined"
 config/project_settings_override="user://boot.thss"
 config/features=PackedStringArray("4.7", "Mobile")
 boot_splash/bg_color=Color(1, 1, 1, 1)
+boot_splash/stretch_mode=0
 boot_splash/image="uid://cfs011efm6bq7"
 config/icon="uid://dq71vq3sm2ji6"
 config/windows_native_icon="res://taskbar.ico"
-boot_splash/minimum_display_time=75
 thunder_settings/save_game_room_path="res://stages/main/save_game_room_pw.tscn"
 thunder_settings/main_menu_path="res://stages/main_menu/main_menu.tscn"
 thunder_settings/player/jumpable_when_crouching=false
@@ -43,6 +45,10 @@ thunder_settings/tweaks/f4_keybind=true
 thunder_settings/tweaks/revamp_item_shop=false
 thunder_settings/tweaks/faster_save_deletion=false
 thunder_settings/tweaks/crouch_jumping=true
+
+[audio]
+
+driver/output_latency=20
 
 [autoload]
 
@@ -77,6 +83,7 @@ runtime/balloon_path="res://objects/boss_touhou/dialogue/balloon.tscn"
 
 window/size/viewport_width=640
 window/size/viewport_height=480
+window/subwindows/embed_subwindows=false
 window/vsync/buffer_count=1
 window/vsync/swapchain_count=2
 
@@ -94,6 +101,10 @@ folder_colors={
 "res://objects/": "teal",
 "res://stages/": "yellow"
 }
+
+[filesystem]
+
+import/blender/enabled=false
 
 [global_group]
 
@@ -196,11 +207,17 @@ locale/translations_pot_files=PackedStringArray("res://objects/boss_touhou/dialo
 [physics]
 
 common/max_physics_steps_per_frame=4
+3d/physics_engine="Dummy"
+2d/default_gravity=2500.0
 common/physics_interpolation=true
+common/enable_object_picking=false
 
 [rendering]
 
+rendering_device/vsync/swapchain_image_count=2
 textures/canvas_textures/default_texture_filter=0
+rendering_device/driver.windows="d3d12"
 renderer/rendering_method="mobile"
+anti_aliasing/screen_space_roughness_limiter/enabled=false
 2d/snap/snap_2d_transforms_to_pixel=true
 2d/snap/snap_2d_vertices_to_pixel=true

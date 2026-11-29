@@ -413,6 +413,7 @@ trans_inheritances = 7
 [node name="D271-2" type="Node2D" unique_id=953086520]
 script = ExtResource("1_n162v")
 completion_music = ExtResource("2_gjsoe")
+jump_to_scene = "uid://cwd4tlvk6fa33"
 metadata/_custom_type_script = "uid://dh7ob1sbo8lx7"
 
 [node name="MusicLoader" parent="." unique_id=1875910777 instance=ExtResource("3_l45qs")]
