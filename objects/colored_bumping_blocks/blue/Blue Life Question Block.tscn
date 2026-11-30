@@ -16,4 +16,3 @@ result = SubResource("Resource_s2i0q")
 
 [node name="AnimatedSprite2D" parent="Sprites" parent_id_path=PackedInt32Array(1632475222) index="1" unique_id=173702970]
 sprite_frames = ExtResource("4_s2i0q")
-animation = &"empty"

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_4yj4w"]
 [ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_1sbro"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_qma6o"]
+[ext_resource type="AudioStream" uid="uid://bjx4ixpfsqggd" path="res://stages/extra/d271/music/tsu_2nd_floor.ogg" id="4_j64ku"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="4_r64hk"]
 [ext_resource type="Script" uid="uid://cugmax5psc2oo" path="res://engine/objects/players/player_camera_2d.gd" id="6_hfhmn"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="7_6kqbs"]
@@ -37,7 +38,7 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_6im7a"]
+[sub_resource type="Resource" id="Resource_uyl1h"]
 resource_local_to_scene = true
 script = ExtResource("17_1d48e")
 creation_nodepack = ExtResource("16_oxd42")
@@ -49,6 +50,7 @@ time = 480
 completion_music = ExtResource("2_1sbro")
 
 [node name="MusicLoader" parent="." unique_id=854457986 instance=ExtResource("2_qma6o")]
+music = Array[Resource]([ExtResource("4_j64ku")])
 
 [node name="Mario" parent="." unique_id=123985664 instance=ExtResource("4_r64hk")]
 position = Vector2(80, 0)
@@ -154,9 +156,9 @@ position = Vector2(6592, 320)
 
 [node name="QuestionBlockLife" parent="." unique_id=426394194 instance=ExtResource("15_knyp5")]
 position = Vector2(4688, 304)
-result = SubResource("Resource_6im7a")
+result = SubResource("Resource_uyl1h")
 initially_visible_and_solid = false
 
 [connection signal="collided_wall" from="TileMapLayer2/Goomba" to="TileMapLayer2/Goomba" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer2/@CharacterBody2D@25545" to="TileMapLayer2/@CharacterBody2D@25545" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer2/@CharacterBody2D@25546" to="TileMapLayer2/@CharacterBody2D@25546" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer2/@CharacterBody2D@225172" to="TileMapLayer2/@CharacterBody2D@225172" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer2/@CharacterBody2D@225173" to="TileMapLayer2/@CharacterBody2D@225173" method="turn_x"]
