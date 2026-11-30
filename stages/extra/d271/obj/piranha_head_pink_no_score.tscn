@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://6wwc2qk14nyd"]
+
+[ext_resource type="PackedScene" uid="uid://djq81hkvdxf8a" path="res://engine/objects/enemies/piranha_plants/piranha_head_pink.tscn" id="1_5qick"]
+
+[node name="PiranhaHeadPinkNoScore" unique_id=1907126208 instance=ExtResource("1_5qick")]
+
+[node name="EnemyAttacked" parent="Body" parent_id_path=PackedInt32Array(1817882490) index="1" unique_id=1400885768]
+killing_can_combo = false
