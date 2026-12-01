@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c1is26xx2crqh"]
+
+[ext_resource type="Texture2D" uid="uid://daydgunfsd35h" path="res://gfx/d271/palmtree.png" id="1_bmcvo"]
+
+[node name="PalmTree" type="Sprite2D" unique_id=1238712517]
+texture = ExtResource("1_bmcvo")
+centered = false
+offset = Vector2(-66, -144)

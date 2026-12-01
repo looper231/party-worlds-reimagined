@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://864otgoesxi4"]
+
+[ext_resource type="PackedScene" uid="uid://7bb3d7d65ec4" path="res://engine/tilesets/overworld/scenes/hills.tscn" id="1_yktu0"]
+
+[node name="Hills" unique_id=489203094 instance=ExtResource("1_yktu0")]
+self_modulate = Color(1, 1, 1, 0.5019608)
+z_index = -20
