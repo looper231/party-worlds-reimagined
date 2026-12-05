@@ -28,7 +28,7 @@ colors = PackedColorArray(0, 0.019999886, 0.4, 1, 0.86, 0.86, 0.86, 1)
 gradient = SubResource("Gradient_csllp")
 fill_to = Vector2(0, 1)
 
-[sub_resource type="Resource" id="Resource_c52my"]
+[sub_resource type="Resource" id="Resource_6im7a"]
 resource_local_to_scene = true
 script = ExtResource("13_2eg7b")
 creation_nodepack = ExtResource("12_cfonv")
@@ -117,7 +117,7 @@ rotation = -3.1415925
 
 [node name="QuestionBlockPoisonous" parent="Objects" unique_id=1077108751 instance=ExtResource("11_7dnvd")]
 position = Vector2(2224, 112)
-result = SubResource("Resource_c52my")
+result = SubResource("Resource_6im7a")
 initially_visible_and_solid = false
 
 [node name="RedMushroom" parent="Objects" unique_id=417575905 instance=ExtResource("14_cfonv")]
@@ -135,6 +135,6 @@ result = SubResource("Resource_j64ku")
 initially_visible_and_solid = false
 
 [connection signal="collided_wall" from="Main/Goomba" to="Main/Goomba" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@84008" to="Main/@CharacterBody2D@84008" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@84009" to="Main/@CharacterBody2D@84009" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@84010" to="Main/@CharacterBody2D@84010" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@21095" to="Main/@CharacterBody2D@21095" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@21096" to="Main/@CharacterBody2D@21096" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@21097" to="Main/@CharacterBody2D@21097" method="turn_x"]
