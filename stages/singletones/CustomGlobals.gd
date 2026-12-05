@@ -117,5 +117,6 @@ func check_if_old_save_complete(save_profile) -> bool:
 
 var boss_should_give_pity: bool = true
 
+## Checks if Weird Route is on. Returns true if yes.
 func is_easy_mode_enabled() -> bool:
 	return ProfileManager.current_profile.data.get("game_journalist", false)
