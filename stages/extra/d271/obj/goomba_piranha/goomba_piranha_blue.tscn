@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://l58d1wqyyxqw"]
+
+[ext_resource type="PackedScene" uid="uid://cxn37xpumyh1l" path="res://engine/objects/enemies/piranha_plants/piranha_blue_pink.tscn" id="1_62mgx"]
+[ext_resource type="Texture2D" uid="uid://btlxhyvxnfm7" path="res://stages/extra/d271/obj/goomba_piranha/goomba_piranha.png" id="2_q5pvw"]
+[ext_resource type="AudioStream" uid="uid://d3yvw7id12vv" path="res://engine/objects/enemies/lakitus/sounds/lakitu_mek.ogg" id="2_y3y61"]
+[ext_resource type="PackedScene" uid="uid://cb5bu6hsd4l5n" path="res://stages/extra/d271/obj/goomba_bro/goomba_thrown.tscn" id="3_xwbve"]
+[ext_resource type="Script" uid="uid://bm81fg3h4j8sj" path="res://engine/scripts/resources/instance_node2d/instance_node2d.gd" id="4_csphn"]
+
+[sub_resource type="Resource" id="Resource_wc0qv"]
+script = ExtResource("4_csphn")
+creation_nodepack = ExtResource("3_xwbve")
+trans_offset = Vector2(0, -28)
+trans_inheritances = 6
+
+[node name="PiranhaBlueGoomba" unique_id=1342841014 instance=ExtResource("1_62mgx")]
+custom_vars = {
+"attack_amount": 1,
+"attack_interval": 0.2,
+"attack_sound": ExtResource("2_y3y61"),
+"attack_thrower": SubResource("Resource_wc0qv"),
+"attack_times": 3,
+"projectile_collision": false,
+"projectile_gravity_scale": "0.2",
+"projectile_integer_speed": false,
+"projectile_offscreen_time": 2.0,
+"projectile_speed_correction": true,
+"projectile_speed_max": Vector2(200, -550),
+"projectile_speed_min": Vector2(-200, -250)
+}
+
+[node name="Sprite2D" parent="Sprite" parent_id_path=PackedInt32Array(439088943) index="0" unique_id=1303288151]
+texture = ExtResource("2_q5pvw")
+region_enabled = true
+region_rect = Rect2(0, 32, 32, 16)

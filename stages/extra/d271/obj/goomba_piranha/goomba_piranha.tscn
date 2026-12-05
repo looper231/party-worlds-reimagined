@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://dmdwyryh4uwyv"]
+
+[ext_resource type="PackedScene" uid="uid://oja3uy1y4hpl" path="res://engine/objects/enemies/piranha_plants/piranha_pink.tscn" id="1_us3k6"]
+[ext_resource type="Texture2D" uid="uid://btlxhyvxnfm7" path="res://stages/extra/d271/obj/goomba_piranha/goomba_piranha.png" id="2_c2hbb"]
+[ext_resource type="AudioStream" uid="uid://d3yvw7id12vv" path="res://engine/objects/enemies/lakitus/sounds/lakitu_mek.ogg" id="2_xyt4k"]
+[ext_resource type="PackedScene" uid="uid://cb5bu6hsd4l5n" path="res://stages/extra/d271/obj/goomba_bro/goomba_thrown.tscn" id="3_cx6a2"]
+[ext_resource type="Script" uid="uid://bm81fg3h4j8sj" path="res://engine/scripts/resources/instance_node2d/instance_node2d.gd" id="4_rnesi"]
+
+[sub_resource type="Resource" id="Resource_ymvfi"]
+script = ExtResource("4_rnesi")
+creation_nodepack = ExtResource("3_cx6a2")
+trans_offset = Vector2(0, -28)
+trans_inheritances = 6
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3r7h6"]
+atlas = ExtResource("2_c2hbb")
+region = Rect2(0, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e43qo"]
+atlas = ExtResource("2_c2hbb")
+region = Rect2(32, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xyt4k"]
+atlas = ExtResource("2_c2hbb")
+region = Rect2(64, 0, 32, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cx6a2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3r7h6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e43qo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xyt4k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e43qo")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 20.0
+}]
+
+[node name="PiranhaGoomba" unique_id=1342841014 instance=ExtResource("1_us3k6")]
+custom_vars = {
+"attack_amount": 1,
+"attack_interval": 0.2,
+"attack_sound": ExtResource("2_xyt4k"),
+"attack_thrower": SubResource("Resource_ymvfi"),
+"attack_times": 3,
+"projectile_collision": false,
+"projectile_gravity_scale": "0.2",
+"projectile_integer_speed": false,
+"projectile_offscreen_time": 2.0,
+"projectile_speed_correction": true,
+"projectile_speed_max": Vector2(200, -550),
+"projectile_speed_min": Vector2(-200, -250)
+}
+
+[node name="Sprite" parent="." index="2" unique_id=439088943]
+sprite_frames = SubResource("SpriteFrames_cx6a2")

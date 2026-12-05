@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b2miajjwaop0p" path="res://engine/scenes/map/scripts/map.gd" id="1_mo8ah"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_owrod"]
-[ext_resource type="AudioStream" uid="uid://bwjuwojpa3v24" path="res://stages/world_1/music/cheebacheeba.mod" id="3_yfeyp"]
+[ext_resource type="AudioStream" uid="uid://cch0utshicatp" path="res://stages/extra/d271/music/remixhills.ogg" id="3_x1k2f"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://modules/music_overlay/music_overlay.tscn" id="4_3kmqt"]
 [ext_resource type="Texture2D" uid="uid://usm6n80msr7n" path="res://engine/scenes/map/textures/bg.png" id="5_cjy2n"]
 [ext_resource type="PackedScene" uid="uid://w4jc7nb1lcsy" path="res://engine/scenes/map/prefabs/player.tscn" id="14_651qg"]
@@ -24,7 +24,7 @@ player = NodePath("Player")
 metadata/_edit_lock_ = true
 
 [node name="MusicLoader" parent="." unique_id=662533410 instance=ExtResource("2_owrod")]
-music = Array[Resource]([ExtResource("3_yfeyp")])
+music = Array[Resource]([ExtResource("3_x1k2f")])
 
 [node name="MusicOverlay" parent="." unique_id=1352072696 instance=ExtResource("4_3kmqt")]
 displaying_mode = 1
@@ -118,174 +118,28 @@ level = "uid://ch7lv6ys8mqgt"
 [node name="MapPlayerMarker2" type="Marker2D" parent="MarkerSpace" unique_id=1948336116]
 show_behind_parent = true
 z_as_relative = false
-position = Vector2(128, 280)
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker3" type="Marker2D" parent="MarkerSpace" unique_id=1781591785]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(352, 280)
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker5" type="Marker2D" parent="MarkerSpace" unique_id=1567420370]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(472, 312)
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker28" type="Marker2D" parent="MarkerSpace" unique_id=491935049]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(552, 312)
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker4" type="Marker2D" parent="MarkerSpace" unique_id=1810154643]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(600, 296)
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker26" type="Marker2D" parent="MarkerSpace" unique_id=899713028]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(656, 296)
+position = Vector2(280, 312)
 script = ExtResource("25_i5vsv")
 
 [node name="MapPlayerMarker27" type="Marker2D" parent="MarkerSpace" unique_id=1012206403]
 show_behind_parent = true
 z_as_relative = false
-position = Vector2(744, 320)
+position = Vector2(512, 312)
 script = ExtResource("25_i5vsv")
 level = "uid://bpwmprd4n6rrg"
-
-[node name="MapPlayerMarker6" type="Marker2D" parent="MarkerSpace" unique_id=1669142854]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(888, 320)
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker10" type="Marker2D" parent="MarkerSpace" unique_id=740790460]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(1016, 312)
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker7" type="Marker2D" parent="MarkerSpace" unique_id=618355899]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(1120, 312)
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker8" type="Marker2D" parent="MarkerSpace" unique_id=40080635]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(1176, 320)
-rotation = -1.57068
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker11" type="Marker2D" parent="MarkerSpace" unique_id=1809528465]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(1296, 320)
-rotation = -1.57068
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker12" type="Marker2D" parent="MarkerSpace" unique_id=1195292084]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(1296, 280)
-rotation = -1.57068
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker13" type="Marker2D" parent="MarkerSpace" unique_id=65171623]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(1200, 280)
-rotation = -1.57068
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker14" type="Marker2D" parent="MarkerSpace" unique_id=13138634]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(1200, 208)
-rotation = -1.57068
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker15" type="Marker2D" parent="MarkerSpace" unique_id=153607105]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(1320, 208)
-rotation = -1.57068
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker16" type="Marker2D" parent="MarkerSpace" unique_id=1933071316]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(1376, 320)
-rotation = -1.57068
-script = ExtResource("25_i5vsv")
 
 [node name="MapPlayerMarker17" type="Marker2D" parent="MarkerSpace" unique_id=591769030]
 show_behind_parent = true
 z_as_relative = false
-position = Vector2(1616, 320)
+position = Vector2(888, 320)
 rotation = -1.57068
 script = ExtResource("25_i5vsv")
-level = "uid://b0xkd26rtl2bu"
-
-[node name="MapPlayerMarker18" type="Marker2D" parent="MarkerSpace" unique_id=286508883]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(1840, 320)
-rotation = -1.57068
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker19" type="Marker2D" parent="MarkerSpace" unique_id=1795565041]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(1840, 416)
-rotation = -1.57068
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker20" type="Marker2D" parent="MarkerSpace" unique_id=867425282]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(2272, 416)
-rotation = -1.57068
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker21" type="Marker2D" parent="MarkerSpace" unique_id=765868098]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(2272, 320)
-rotation = -1.57068
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker22" type="Marker2D" parent="MarkerSpace" unique_id=1209801882]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(2608, 320)
-rotation = -1.57068
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker23" type="Marker2D" parent="MarkerSpace" unique_id=1100452624]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(2608, 224)
-rotation = -1.57068
-script = ExtResource("25_i5vsv")
-
-[node name="MapPlayerMarker24" type="Marker2D" parent="MarkerSpace" unique_id=1068829273]
-show_behind_parent = true
-z_as_relative = false
-position = Vector2(3008, 224)
-rotation = -1.57068
-script = ExtResource("25_i5vsv")
+level = "uid://m1c1e3v2yi3c"
 
 [node name="MapPlayerMarker25" type="Marker2D" parent="MarkerSpace" unique_id=1346072441]
 show_behind_parent = true
 z_as_relative = false
-position = Vector2(3104, 320)
+position = Vector2(1152, 280)
 rotation = -1.57068
 script = ExtResource("25_i5vsv")
 level = "res://stages/world_1/1-4.tscn"
