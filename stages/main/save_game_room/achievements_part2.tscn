@@ -28,14 +28,13 @@ offset_bottom = 388.0
 theme_override_constants/separation = 2
 script = ExtResource("1_m73ep")
 
-[node name="D271World" type="HBoxContainer" parent="." unique_id=1095977433]
+[node name="D271World" type="HBoxContainer" parent="." unique_id=530141581]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_2ckv0")
 secret_id = "d271 clear"
-hidden_on_init = true
 
-[node name="Label" type="Label" parent="D271World" unique_id=1271793074]
+[node name="Label" type="Label" parent="D271World" unique_id=1187099579]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -48,7 +47,7 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="D271World" unique_id=1157320920]
+[node name="Toggle" type="Label" parent="D271World" unique_id=1507228034]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -63,14 +62,13 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="D271NoDeath" type="HBoxContainer" parent="." unique_id=641806572]
+[node name="D271NoContinues" type="HBoxContainer" parent="." unique_id=1732315874]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_2ckv0")
-secret_id = "d271 no death"
-hidden_on_init = true
+secret_id = "d271 1cc"
 
-[node name="Label" type="Label" parent="D271NoDeath" unique_id=1925850323]
+[node name="Label" type="Label" parent="D271NoContinues" unique_id=522652835]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -78,12 +76,12 @@ theme_override_colors/font_outline_color = Color(0, 0, 0.368627, 1)
 theme_override_constants/outline_size = 6
 theme_override_fonts/font = SubResource("FontVariation_m1ut6")
 theme_override_font_sizes/font_size = 20
-text = "world d271 no deaths"
+text = "world d271 no continues"
 vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="D271NoDeath" unique_id=282049299]
+[node name="Toggle" type="Label" parent="D271NoContinues" unique_id=1563372338]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -103,7 +101,6 @@ layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_2ckv0")
 secret_id = "minecraft extra"
-hidden_on_init = true
 
 [node name="Label" type="Label" parent="MinecraftLevel" unique_id=2000676518]
 layout_mode = 2
@@ -113,7 +110,7 @@ theme_override_colors/font_outline_color = Color(0, 0, 0.368627, 1)
 theme_override_constants/outline_size = 6
 theme_override_fonts/font = SubResource("FontVariation_m1ut6")
 theme_override_font_sizes/font_size = 20
-text = "block game level completed"
+text = "block game completed"
 vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
@@ -133,14 +130,14 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="NeedleLevel" type="HBoxContainer" parent="." unique_id=395275900]
+[node name="NeedleLevel" type="HBoxContainer" parent="." unique_id=1455518621]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_2ckv0")
 secret_id = "needle extra"
 hidden_on_init = true
 
-[node name="Label" type="Label" parent="NeedleLevel" unique_id=646952782]
+[node name="Label" type="Label" parent="NeedleLevel" unique_id=1874883448]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -148,12 +145,12 @@ theme_override_colors/font_outline_color = Color(0, 0, 0.368627, 1)
 theme_override_constants/outline_size = 6
 theme_override_fonts/font = SubResource("FontVariation_m1ut6")
 theme_override_font_sizes/font_size = 20
-text = "needle level completed"
+text = "needle completed"
 vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="NeedleLevel" unique_id=1141180011]
+[node name="Toggle" type="Label" parent="NeedleLevel" unique_id=1277140835]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -183,7 +180,7 @@ theme_override_colors/font_outline_color = Color(0, 0, 0.368627, 1)
 theme_override_constants/outline_size = 6
 theme_override_fonts/font = SubResource("FontVariation_m1ut6")
 theme_override_font_sizes/font_size = 20
-text = "needle level with more than 0 lives"
+text = "needle with more than 0 lives"
 vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
@@ -218,7 +215,7 @@ theme_override_colors/font_outline_color = Color(0, 0, 0.368627, 1)
 theme_override_constants/outline_size = 6
 theme_override_fonts/font = SubResource("FontVariation_m1ut6")
 theme_override_font_sizes/font_size = 20
-text = "needle level with more than -30 lives"
+text = "needle with more than -30 lives"
 vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true

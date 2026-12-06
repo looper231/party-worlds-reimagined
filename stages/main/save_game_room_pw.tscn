@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="4_gvhqi"]
 [ext_resource type="Script" uid="uid://db8widi15epm" path="res://engine/scenes/save_game_room/scripts/save_room_logic.gd" id="5_a2pht"]
 [ext_resource type="Script" uid="uid://cugmax5psc2oo" path="res://engine/objects/players/player_camera_2d.gd" id="5_axrby"]
+[ext_resource type="Script" uid="uid://c7xvwquye660r" path="res://addons/secrets_manager/secret_unlocker.gd" id="5_xcw5j"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="6_rd34b"]
 [ext_resource type="Texture2D" uid="uid://cwwgmgsjprj1p" path="res://engine/scenes/save_game_room/textures/reset_counter_bg.png" id="9_mwdyk"]
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="9_nq56u"]
@@ -231,6 +232,13 @@ metadata/_edit_lock_ = true
 
 [node name="MusicLoader" parent="." unique_id=2122225781 instance=ExtResource("2_t10h0")]
 music = Array[Resource]([ExtResource("3_c8i6b")])
+
+[node name="Secret Unlocker" type="Node" parent="." unique_id=47325807]
+script = ExtResource("5_xcw5j")
+secrets = Array[String](["d271 found", "minecraft found", "needle found"])
+toast_text_overrides = Array[String](["world d271 found", "block game found", "needle found"])
+progress_by_id = "1-1"
+progress_to = 20
 
 [node name="SaveRoomLogic" type="Node" parent="." unique_id=1542646820]
 script = ExtResource("5_a2pht")
@@ -888,10 +896,9 @@ position = Vector2(2080, 368)
 collision_layer = 112
 collision_mask = 0
 script = ExtResource("32_dc2yg")
-secrets_conditionals = Array[String](["main clear"])
+secrets_conditionals = Array[String](["main clear", "9-2 alt path"])
 achievements_to_unlock = Array[String](["NeedleLevel", "NeedleLives", "NeedleLives30"])
 metadata/_edit_group_ = true
-metadata/_edit_lock_ = true
 
 [node name="Label" type="Label" parent="Extras/NeedleUnlock" unique_id=1385185856]
 offset_left = -64.0
@@ -1044,7 +1051,7 @@ collision_layer = 112
 collision_mask = 0
 script = ExtResource("32_dc2yg")
 secrets_conditionals = Array[String](["main clear"])
-achievements_to_unlock = Array[String](["D271World", "D271NoDeath"])
+achievements_to_unlock = Array[String](["D271World", "D271NoContinues"])
 metadata/_edit_group_ = true
 
 [node name="PipeIn" parent="Extras/D271Unlock" unique_id=415309037 instance=ExtResource("28_cenxx")]

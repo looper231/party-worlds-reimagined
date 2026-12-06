@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://byur8vvlb0hey"]
+
+[ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_cvtch"]
+[ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_in1nn"]
+[ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="3_wbuvp"]
+[ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_5eyqf"]
+[ext_resource type="Texture2D" uid="uid://h3mavfvsswcf" path="res://gfx/d271/smb3/fortress_smb3.png" id="7_8jssq"]
+[ext_resource type="Script" uid="uid://cugmax5psc2oo" path="res://engine/objects/players/player_camera_2d.gd" id="7_jt7lt"]
+[ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="8_c5ygy"]
+[ext_resource type="FontFile" uid="uid://b1pi0t5byork2" path="res://engine/components/hud/hud_font.fnt" id="9_8jssq"]
+[ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="11_dof72"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wkgaq"]
+texture = ExtResource("7_8jssq")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:3/size_in_atlas = Vector2i(2, 2)
+0:3/0 = 0
+0:3/0/texture_origin = Vector2i(-16, -16)
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:3/0 = 0
+2:3/0/z_index = -1
+2:4/0 = 0
+2:4/0/z_index = -1
+3:3/0 = 0
+3:3/0/z_index = -1
+3:0/0 = 0
+3:0/0/z_index = -1
+3:1/0 = 0
+3:1/0/z_index = -1
+3:2/0 = 0
+3:2/0/z_index = -1
+4:2/0 = 0
+4:2/0/z_index = -1
+4:1/0 = 0
+4:1/0/z_index = -1
+4:0/0 = 0
+4:0/0/z_index = -1
+5:0/0 = 0
+5:0/0/z_index = -1
+5:1/0 = 0
+5:1/0/z_index = -1
+5:2/0 = 0
+5:2/0/z_index = -1
+5:3/size_in_atlas = Vector2i(1, 2)
+5:3/0 = 0
+5:3/0/z_index = -1
+
+[sub_resource type="TileSet" id="TileSet_5vkcg"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 112
+physics_layer_0/collision_mask = 0
+sources/1 = SubResource("TileSetAtlasSource_wkgaq")
+
+[node name="D2716" type="Node2D" unique_id=494355318]
+script = ExtResource("1_cvtch")
+completion_music = ExtResource("2_in1nn")
+metadata/_custom_type_script = "uid://dh7ob1sbo8lx7"
+
+[node name="MusicLoader" parent="." unique_id=1674830763 instance=ExtResource("3_wbuvp")]
+
+[node name="Player" parent="." unique_id=169935397 instance=ExtResource("5_5eyqf")]
+position = Vector2(80, 400)
+
+[node name="PlayerCamera2D" type="Camera2D" parent="." unique_id=2029108283]
+editor_draw_screen = false
+script = ExtResource("7_jt7lt")
+metadata/_edit_lock_ = true
+
+[node name="CameraArea" parent="." unique_id=1790766850 instance=ExtResource("8_c5ygy")]
+offset_right = 11008.0
+offset_bottom = 480.0
+metadata/_edit_lock_ = true
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1977225003]
+tile_set = SubResource("TileSet_5vkcg")
+navigation_enabled = false
+
+[node name="HUD" parent="." unique_id=469826780 instance=ExtResource("11_dof72")]
+
+[node name="Label" type="Label" parent="HUD" unique_id=981620700]
+offset_left = 370.0
+offset_top = 16.0
+offset_right = 445.0
+offset_bottom = 49.0
+theme_override_fonts/font = ExtResource("9_8jssq")
+text = "WORLD
+d271-6"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1701957936]
+z_index = -100
+metadata/_edit_lock_ = true
