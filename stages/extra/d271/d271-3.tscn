@@ -4,7 +4,7 @@
 [ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_1sbro"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_qma6o"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="4_r64hk"]
-[ext_resource type="AudioStream" uid="uid://cch0utshicatp" path="res://stages/extra/d271/music/remixhills.ogg" id="5_cfonv"]
+[ext_resource type="AudioStream" uid="uid://d2kjb0i6tkgmf" path="res://stages/extra/d271/music/jazzjr.s3m" id="4_tr7y5"]
 [ext_resource type="Script" uid="uid://cugmax5psc2oo" path="res://engine/objects/players/player_camera_2d.gd" id="6_hfhmn"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="7_6kqbs"]
 [ext_resource type="TileSet" uid="uid://doehxkd116squ" path="res://gfx/d271/prefabs/d271-3.tres" id="10_bmxe3"]
@@ -35,6 +35,7 @@
 [ext_resource type="AudioStream" uid="uid://d3yvw7id12vv" path="res://engine/objects/enemies/lakitus/sounds/lakitu_mek.ogg" id="33_vmpyn"]
 [ext_resource type="PackedScene" uid="uid://cb5bu6hsd4l5n" path="res://stages/extra/d271/obj/goomba_bro/goomba_thrown.tscn" id="34_tr7y5"]
 [ext_resource type="Script" uid="uid://bm81fg3h4j8sj" path="res://engine/scripts/resources/instance_node2d/instance_node2d.gd" id="35_lxl5u"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://modules/music_overlay/music_overlay.tscn" id="36_lxl5u"]
 
 [sub_resource type="Gradient" id="Gradient_csllp"]
 interpolation_mode = 2
@@ -51,13 +52,13 @@ creation_nodepack = ExtResource("34_tr7y5")
 trans_offset = Vector2(0, -28)
 trans_inheritances = 6
 
-[sub_resource type="Resource" id="Resource_vmpyn"]
+[sub_resource type="Resource" id="Resource_lv6p4"]
 resource_local_to_scene = true
 script = ExtResource("13_2eg7b")
 creation_nodepack = ExtResource("12_cfonv")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_tr7y5"]
+[sub_resource type="Resource" id="Resource_n3hfg"]
 resource_local_to_scene = true
 script = ExtResource("13_2eg7b")
 creation_fallback_node = ExtResource("14_cfonv")
@@ -90,7 +91,7 @@ jump_to_scene = "uid://cwd4tlvk6fa33"
 metadata/_custom_type_script = "uid://dh7ob1sbo8lx7"
 
 [node name="MusicLoader" parent="." unique_id=1674830763 instance=ExtResource("2_qma6o")]
-music = Array[Resource]([ExtResource("5_cfonv")])
+music = Array[Resource]([ExtResource("4_tr7y5")])
 volume_db = Array[float]([1.0])
 
 [node name="Player" parent="." unique_id=169935397 instance=ExtResource("4_r64hk")]
@@ -288,7 +289,7 @@ position = Vector2(16224, 416)
 
 [node name="QuestionBlockPoisonous" parent="Objects" unique_id=1077108751 instance=ExtResource("11_7dnvd")]
 position = Vector2(2224, 112)
-result = SubResource("Resource_vmpyn")
+result = SubResource("Resource_lv6p4")
 initially_visible_and_solid = false
 
 [node name="RedMushroom" parent="Objects" unique_id=417575905 instance=ExtResource("14_cfonv")]
@@ -302,7 +303,7 @@ speed = Vector2(0, 0)
 
 [node name="QuestionBlockFireFlower" parent="Objects" unique_id=1928634976 instance=ExtResource("16_f0xxo")]
 position = Vector2(4048, 208)
-result = SubResource("Resource_tr7y5")
+result = SubResource("Resource_n3hfg")
 initially_visible_and_solid = false
 
 [node name="PlatformPath" parent="Objects" unique_id=1292152067 instance=ExtResource("19_uyl1h")]
@@ -315,7 +316,6 @@ curve = SubResource("Curve2D_le8sr")
 [node name="PlatformPath" parent="Objects/Path2D" unique_id=18238145 instance=ExtResource("19_uyl1h")]
 position = Vector2(0, -9.1856)
 progress = 102.8144
-smooth_enabled = false
 
 [node name="Path2D3" type="Path2D" parent="Objects" unique_id=1091877210]
 position = Vector2(11120, 256)
@@ -324,7 +324,6 @@ curve = SubResource("Curve2D_bsybd")
 [node name="PlatformPath" parent="Objects/Path2D3" unique_id=1976199190 instance=ExtResource("19_uyl1h")]
 position = Vector2(0, -33.1856)
 progress = 102.8144
-smooth_enabled = false
 
 [node name="Path2D2" type="Path2D" parent="Objects" unique_id=1718445508]
 position = Vector2(5744, 240)
@@ -333,7 +332,6 @@ curve = SubResource("Curve2D_84hei")
 [node name="PlatformPath" parent="Objects/Path2D2" unique_id=1664357889 instance=ExtResource("19_uyl1h")]
 position = Vector2(0, -23.391998)
 progress = 40.608
-smooth_enabled = false
 
 [node name="Checkpoint" parent="Objects" unique_id=1170161289 instance=ExtResource("24_le8sr")]
 position = Vector2(7800, 223)
@@ -351,21 +349,24 @@ position = Vector2(12256, 312)
 scale = Vector2(1, 6.5)
 texture = ExtResource("31_8lh2r")
 
+[node name="MusicOverlay" parent="." unique_id=1782424024 instance=ExtResource("36_lxl5u")]
+text = Array[String](["ALEXANDER BRANDON - DARK GROOVE"])
+
 [connection signal="collided_wall" from="Main/Goomba" to="Main/Goomba" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@63268" to="Main/@CharacterBody2D@63268" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@63269" to="Main/@CharacterBody2D@63269" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@63270" to="Main/@CharacterBody2D@63270" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@63317" to="Main/@CharacterBody2D@63317" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@22137" to="Main/@CharacterBody2D@22137" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@22138" to="Main/@CharacterBody2D@22138" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@22139" to="Main/@CharacterBody2D@22139" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@22186" to="Main/@CharacterBody2D@22186" method="turn_x"]
 [connection signal="collided_wall" from="Main/SpinyRed" to="Main/SpinyRed" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@63357" to="Main/@CharacterBody2D@63357" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@22226" to="Main/@CharacterBody2D@22226" method="turn_x"]
 [connection signal="collided_wall" from="Main/KoopaRed" to="Main/KoopaRed" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@63361" to="Main/@CharacterBody2D@63361" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@63362" to="Main/@CharacterBody2D@63362" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@63460" to="Main/@CharacterBody2D@63460" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@63461" to="Main/@CharacterBody2D@63461" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@63462" to="Main/@CharacterBody2D@63462" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@63463" to="Main/@CharacterBody2D@63463" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@63464" to="Main/@CharacterBody2D@63464" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@63553" to="Main/@CharacterBody2D@63553" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@63554" to="Main/@CharacterBody2D@63554" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@63555" to="Main/@CharacterBody2D@63555" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@22230" to="Main/@CharacterBody2D@22230" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@22231" to="Main/@CharacterBody2D@22231" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@22329" to="Main/@CharacterBody2D@22329" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@22330" to="Main/@CharacterBody2D@22330" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@22331" to="Main/@CharacterBody2D@22331" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@22332" to="Main/@CharacterBody2D@22332" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@22333" to="Main/@CharacterBody2D@22333" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@22422" to="Main/@CharacterBody2D@22422" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@22423" to="Main/@CharacterBody2D@22423" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@22424" to="Main/@CharacterBody2D@22424" method="turn_x"]
