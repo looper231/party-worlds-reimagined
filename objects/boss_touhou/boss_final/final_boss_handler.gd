@@ -47,6 +47,7 @@ const FINAL_BOSS_HUD = preload("res://objects/boss_touhou/boss_final/final_boss_
 @export var settings_scbg_marisa_layer_1_opacity = 0.65
 @export var settings_scbg_marisa_layer_2_opacity = 0.45
 
+@onready var camera_anchor: PathFollow2D = $PathFollow2D
 @onready var original_time_scale = Engine.time_scale
 @onready var music_sync_node: MusicSync = $MusicSync
 
@@ -222,6 +223,7 @@ func start_boss_dialog() -> void:
 		start_boss_fight()
 		return
 	Thunder._current_player.completed = true
+	Thunder._current_player.ignore_input = true
 	if !is_instance_valid(trigger_dialogue):
 		trigger_dialogue = NEW_BALLOON.instantiate()
 		Scenes.current_scene.add_child(trigger_dialogue)
@@ -244,6 +246,7 @@ func SPECIAL_start_fight() -> void:
 		trigger_dialogue.hide_boss_title()
 	await get_tree().create_timer(0.3, false).timeout
 	Thunder._current_player.completed = false
+	Thunder._current_player.ignore_input = false
 	start_boss_fight()
 
 func start_boss_fight() -> void:
@@ -255,12 +258,11 @@ func boss_fight_camera() -> void:
 	var cam: Camera2D = Thunder._current_camera
 	if cam: 
 		_cam_parent = cam.get_parent()
-		cam.reparent(self)
+		cam.reparent(camera_anchor)
 		cam.par = cam.get_parent()
 		cam.force_update_transform()
 		cam.reset_physics_interpolation()
 		cam.force_update_scroll()
-		cam.process_mode = Node.PROCESS_MODE_DISABLED
 		cam.stop_blocking_edges = false
 
 func boss_fight_music() -> void:

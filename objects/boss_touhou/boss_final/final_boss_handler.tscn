@@ -32,4 +32,6 @@ script = ExtResource("3_obxrk")
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1693648240]
 bus = &"Sound"
 
+[node name="PathFollow2D" type="PathFollow2D" parent="." unique_id=1171049335]
+
 [connection signal="body_entered" from="PlayerDetector" to="." method="_on_player_detector_body_entered"]

@@ -13,7 +13,9 @@
 [ext_resource type="PackedScene" uid="uid://bevyddig02i1e" path="res://objects/waterfall.tscn" id="11_ibkg3"]
 [ext_resource type="PackedScene" uid="uid://dtabu5xxrq1yl" path="res://stages/level_label.tscn" id="11_vaiw3"]
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="11_yx5jh"]
+[ext_resource type="FontFile" uid="uid://b1pi0t5byork2" path="res://engine/components/hud/hud_font.fnt" id="12_m6pbq"]
 [ext_resource type="PackedScene" uid="uid://vkk13sb8mecf" path="res://stages/world_3/additives/3-1grass.tscn" id="12_opsaf"]
+[ext_resource type="Script" uid="uid://c16leefpl385e" path="res://stages/rematch_label.gd" id="13_52j26"]
 [ext_resource type="Texture2D" uid="uid://bhvl2t5kjitfh" path="res://gfx/world8/bgsun.png" id="13_fufsc"]
 [ext_resource type="PackedScene" uid="uid://0ef5ytfu5wv0" path="res://objects/boss_touhou/boss_w9/boss_w9_handler.tscn" id="13_qwf7c"]
 [ext_resource type="Script" uid="uid://bjoweaars85tr" path="res://stages/world_9/Additives/9-3/music_overlay.gd" id="15_0k80g"]
@@ -205,6 +207,19 @@ theme_override_constants/line_spacing = -1
 theme_override_font_sizes/font_size = 28
 text = "DOUBLE
 SPOILER"
+
+[node name="RematchText" parent="HUD" unique_id=1053902883 instance=ExtResource("11_vaiw3")]
+anchors_preset = -1
+anchor_left = 0.619
+anchor_right = 0.619
+offset_left = -216.16
+offset_right = -16.160004
+offset_bottom = 40.0
+theme_override_constants/line_spacing = -1
+theme_override_fonts/font = ExtResource("12_m6pbq")
+text = "REMATCH"
+autowrap_mode = 0
+script = ExtResource("13_52j26")
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=625187136]
 layer = -101

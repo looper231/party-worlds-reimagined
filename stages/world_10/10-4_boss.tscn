@@ -12,6 +12,8 @@
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="11_jhiy2"]
 [ext_resource type="FontFile" uid="uid://blaokmcj1basl" path="res://gfx/whoopass.regular.ttf" id="11_xgg62"]
 [ext_resource type="PackedScene" uid="uid://dtabu5xxrq1yl" path="res://stages/level_label.tscn" id="13_dt2yg"]
+[ext_resource type="FontFile" uid="uid://b1pi0t5byork2" path="res://engine/components/hud/hud_font.fnt" id="13_t2a5y"]
+[ext_resource type="Script" uid="uid://c16leefpl385e" path="res://stages/rematch_label.gd" id="14_il8rm"]
 [ext_resource type="Texture2D" uid="uid://cxr02iacx8jr5" path="res://gfx/worldfinal/10-4/bg3.png" id="15_y6ghm"]
 [ext_resource type="Texture2D" uid="uid://bsppec0v1sp3b" path="res://gfx/worldfinal/10-4/bg2.png" id="16_1m34i"]
 [ext_resource type="Script" uid="uid://cctriqq4m41wb" path="res://stages/world_10/Additives/gpu_particles_2d.gd" id="16_xgg62"]
@@ -158,6 +160,7 @@ const TEXT3 = \"Try not to take the Easy Route next time.\"
 const TEXT4 = \"You have a long way to go.\\nCome back two hours earlier.\"
 const GOAL_LAYER = preload(\"res://stages/world_10/Additives/weird_layer.tscn\")
 
+@onready var camera_anchor: PathFollow2D = $PathFollow2D
 @onready var weird_layer = $WeirdLayer
 @onready var text_msg = $TextDialog
 
@@ -176,7 +179,6 @@ func _ready() -> void:
 
 func execute_cutscene() -> void:
 	if cutscene_started: return
-	enable_borders.emit()
 	cutscene_started = true
 	fix_camera()
 	await wait_time(2.0)
@@ -218,12 +220,11 @@ func fix_camera() -> void:
 	var cam: Camera2D = Thunder._current_camera
 	if cam: 
 		var _cam_parent = cam.get_parent()
-		cam.reparent(self)
+		cam.reparent(camera_anchor)
 		cam.par = cam.get_parent()
 		cam.force_update_transform()
 		cam.reset_physics_interpolation()
 		cam.force_update_scroll()
-		cam.process_mode = Node.PROCESS_MODE_DISABLED
 		cam.stop_blocking_edges = false
 
 func wait_time(seconds: float) -> void:
@@ -240,24 +241,6 @@ func _cancel_tween() -> void:
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tmt3m"]
 size = Vector2(624, 480)
-
-[sub_resource type="GDScript" id="GDScript_oylyn"]
-script/source = "extends StaticBody2D
-
-@onready var current_level = Scenes.current_scene
-
-func _ready() -> void:
-	process_mode = Node.PROCESS_MODE_DISABLED
-
-func _delete_borders() -> void:
-	queue_free()
-
-func _activate_borders() -> void:
-	process_mode = Node.PROCESS_MODE_ALWAYS
-"
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_oylyn"]
-size = Vector2(32, 992)
 
 [node name="10-4Boss" type="Node2D" unique_id=1903037333]
 script = SubResource("GDScript_w8w0w")
@@ -284,7 +267,6 @@ metadata/_edit_lock_ = true
 [node name="CameraArea" parent="." unique_id=364827852 instance=ExtResource("8_y6ghm")]
 offset_right = 1856.0
 offset_bottom = 480.0
-metadata/_edit_lock_ = true
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1302183979]
 tile_map_data = PackedByteArray("AABAAPP/AQABAAAAAAAEAAsAAQABAAAAAAANAAsAAQABAAAAAAAQAAsAAQABAAAAAAAXAAsAAQABAAAAAAAfAAAAAQACAAMAAAAeAAAAAQACAAMAAAAdAAAAAQACAAMAAAAcAAAAAQACAAMAAAAbAAAAAQACAAMAAAAaAAAAAQACAAMAAAAZAAAAAQACAAMAAAAYAAAAAQACAAMAAAAXAAAAAQACAAMAAAAWAAAAAQACAAMAAAAVAAAAAQACAAMAAAAUAAAAAQACAAMAAAATAAAAAQACAAMAAAASAAAAAQACAAMAAAARAAAAAQACAAMAAAAQAAAAAQACAAMAAAAPAAAAAQACAAMAAAAOAAAAAQACAAMAAAANAAAAAQAFAAcAAAAMAAAAAQACAAMAAAALAAAAAQACAAMAAAAKAAAAAQACAAMAAAAJAAAAAQACAAMAAAAIAAAAAQACAAMAAAAHAAAAAQACAAMAAAAGAAAAAQACAAMAAAAFAAAAAQACAAMAAAAEAAAAAQAFAAcAAAADAAAAAQACAAMAAAACAAAAAQACAAMAAAABAAAAAQACAAMAAAAAAAAAAQACAAMAAAAEAAUAAQABAAMAAAAEAAgAAQABAAMAAAAEAAkAAQABAAMAAAAEAAoAAQABAAMAAAAEAAcAAQAFAAcAAAAEAAYAAQABAAMAAAANAAwAAQABAAMAAAANAA0AAQABAAMAAAANAA4AAQABAAMAAAAQAAwAAQABAAMAAAAQAA0AAQABAAMAAAAQAA4AAQABAAMAAAAXAAwAAQABAAMAAAAXAA0AAQABAAMAAAAXAA4AAQABAAMAAAAbAAsAAQACAAAAAAAcAAsAAQACAAAAAAAdAAsAAQACAAAAAAAeAAsAAQACAAAAAAAfAAsAAQACAAAAAAAFAAsAAQACAAAAAAAGAAsAAQACAAAAAAAHAAsAAQACAAAAAAAIAAsAAQACAAAAAAAJAAsAAQACAAAAAAAKAAsAAQACAAAAAAALAAsAAQACAAAAAAAMAAsAAQACAAAAAAARAAsAAQACAAAAAAASAAsAAQACAAAAAAATAAsAAQACAAAAAAAUAAsAAQACAAAAAAAVAAsAAQACAAAAAAAWAAsAAQACAAAAAAAOAAsAAQAEAAIAAAAPAAsAAQAFAAIAAAAYAAsAAQAEAAIAAAAZAAsAAQAFAAIAAAAOAA0AAQAEAAMAAAAPAA0AAQAFAAMAAAAOAAwAAQAEAAMAAAAPAAwAAQAFAAMAAAAOAA4AAQAEAAMAAAAPAA4AAQAFAAMAAAAYAAwAAQAEAAMAAAAZAAwAAQAFAAMAAAAYAA0AAQAEAAMAAAAZAA0AAQAFAAMAAAAYAA4AAQAEAAMAAAAZAA4AAQAFAAMAAAAaAAsAAQABAAAAAAAaAAwAAQABAAMAAAAaAA0AAQABAAMAAAAaAA4AAQABAAMAAAAEAAMAAQABAAMAAAANAAMAAQAFAAcAAAAOAAMAAQADAAEAAAAPAAMAAQADAAEAABAQAAMAAQAFAAcAAAARAAMAAQADAAEAAAASAAMAAQADAAEAABATAAMAAQAFAAcAAAAUAAMAAQADAAEAAAAVAAMAAQADAAEAABAWAAMAAQAFAAcAAAAXAAMAAQADAAEAAAAYAAMAAQADAAEAABAZAAMAAQAFAAcAAAAaAAMAAQADAAEAAAAbAAMAAQADAAEAABAcAAMAAQAFAAcAAAAdAAMAAQADAAEAAAAeAAMAAQADAAEAABAfAAMAAQAFAAcAAAAEAAQAAQABAAMAAAASAAcAAAAAAAAAAQAVAAcAAAAAAAAAAQAUAAcAAAAAAAAABQATAAcAAAAAAAAABwAEAAwAAQABAAMAAAAEAA0AAQABAAMAAAAEAA4AAQABAAMAAAAEAAIAAQABAAMAAAAEAAEAAQABAAMAAAAAAAIAAQAEAAAAAAAAAAMAAQAEAAEAAAABAAIAAQAFAAAAAAABAAMAAQAFAAEAAAACAAcAAQAGAAAAAAACAAgAAQAGAAEAAAADAAcAAQAHAAAAAAADAAgAAQAHAAEAAAABAAwAAQAAAAEAAAABAA0AAQAAAAIAAAACAAwAAQABAAEAAAACAA0AAQABAAIAAAAGAA0AAQAEAAAAAAAGAA4AAQAEAAEAAAAHAA0AAQAFAAAAAAAHAA4AAQAFAAEAAAAKAAwAAQAGAAAAAAAKAA0AAQAGAAEAAAALAAwAAQAHAAAAAAALAA0AAQAHAAEAAAAUAA4AAQAEAAAAAAAUAA8AAQAEAAEAAAAVAA4AAQAFAAAAAAAVAA8AAQAFAAEAAAAdAAwAAQAAAAEAAAAdAA0AAQAAAAIAAAAeAAwAAQABAAEAAAAeAA0AAQABAAIAAAAVAAEAAQAAAAEAAAAVAAIAAQAAAAIAAAAWAAEAAQABAAEAAAAWAAIAAQABAAIAAAAHAAEAAQAAAAEAAAAHAAIAAQAAAAIAAAAIAAEAAQABAAEAAAAIAAIAAQABAAIAAAARAAIAAQADAAAAAAARAA4AAQADAAAAAAAHAAcAAQAFAAcAAAAKAAcAAQAFAAcAAAANAAcAAQAFAAcAAAAFAAcAAQADAAEAAAAIAAcAAQADAAEAAAALAAcAAQADAAEAAAAGAAcAAQADAAEAABAJAAcAAQADAAEAABAMAAcAAQADAAEAABANAAQAAQABAAMAAAANAAUAAQABAAMAAAANAAYAAQABAAMAAAANAAEAAQABAAMAAAANAAIAAQABAAMAAAALAAQAAQAGAAAAAAALAAUAAQAGAAEAAAAMAAQAAQAHAAAAAAAMAAUAAQAHAAEAAAAFAAUAAQAEAAAAAAAFAAYAAQAEAAEAAAAGAAUAAQAFAAAAAAAGAAYAAQAFAAEAAAA=")
@@ -365,6 +347,19 @@ WIN"
 horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_lock_ = true
+
+[node name="RematchText" parent="HUD" unique_id=1053902883 instance=ExtResource("13_dt2yg")]
+anchors_preset = -1
+anchor_left = 0.619
+anchor_right = 0.619
+offset_left = -76.16
+offset_top = 40.0
+offset_right = 123.84
+theme_override_constants/line_spacing = -1
+theme_override_fonts/font = ExtResource("13_t2a5y")
+text = "REMATCH"
+autowrap_mode = 0
+script = ExtResource("14_il8rm")
 
 [node name="ParallaxBackground2" type="ParallaxBackground" parent="." unique_id=2045249487]
 
@@ -532,22 +527,8 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="WeirdBorder" type="StaticBody2D" parent="." unique_id=1392857324]
-position = Vector2(1216, 0)
-collision_layer = 112
-script = SubResource("GDScript_oylyn")
-metadata/_edit_lock_ = true
-metadata/_edit_group_ = true
+[node name="PathFollow2D" type="PathFollow2D" parent="WeirdRoute" unique_id=1217766907]
 
-[node name="Left" type="CollisionShape2D" parent="WeirdBorder" unique_id=573681615]
-position = Vector2(-16, -48)
-shape = SubResource("RectangleShape2D_oylyn")
-
-[node name="Right" type="CollisionShape2D" parent="WeirdBorder" unique_id=2098165863]
-position = Vector2(656, -48)
-shape = SubResource("RectangleShape2D_oylyn")
-
-[connection signal="level_completed" from="." to="WeirdBorder" method="_delete_borders"]
 [connection signal="damaged" from="Player" to="FinalBossHandler" method="_on_player_damaged"]
 [connection signal="died" from="Player" to="FinalBossHandler" method="_on_player_died"]
 [connection signal="final_boss_damageless" from="FinalBossHandler" to="End World Handler" method="unlock_secret" binds= [1]]
@@ -558,6 +539,5 @@ shape = SubResource("RectangleShape2D_oylyn")
 [connection signal="final_boss_triggered" from="FinalBossHandler" to="GPUParticles2D" method="_on_final_boss_handler_final_boss_triggered"]
 [connection signal="final_boss_triggered" from="FinalBossHandler" to="Label" method="_on_final_boss_handler_final_boss_triggered"]
 [connection signal="bumped" from="Label/SwitchBlockSwitcher" to="Label" method="change_bonus_status"]
-[connection signal="enable_borders" from="WeirdRoute" to="WeirdBorder" method="_activate_borders"]
 [connection signal="funny_interaction" from="WeirdRoute/WeirdLayer" to="WeirdRoute" method="_cancel_tween"]
 [connection signal="body_entered" from="WeirdRoute/Area2D" to="WeirdRoute" method="_on_area_2d_body_entered"]
