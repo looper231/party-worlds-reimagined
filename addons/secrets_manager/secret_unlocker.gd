@@ -23,7 +23,7 @@ func unlock_secret(id: int = 0) -> void:
 		SecretsManager.set_secret(secrets[id], true, true, show_toast, toast_text_overrides[id])
 
 
-## "warped", "damaged", "died"
+## "warped", "damaged", "died", "gameover"
 func unlock_if(conditions: PackedStringArray, id: int = 0) -> void:
 	if ProfileManager.current_profile.data.get("started_from_middle", false):
 		print("[Secrets] Profile was started from middle! Cancelling ID %d. (conditions)" % [id])

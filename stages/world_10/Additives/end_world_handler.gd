@@ -1,6 +1,7 @@
 extends "res://addons/secrets_manager/secret_unlocker.gd"
 
 func _end_world_functions() -> void:
+	if CustomGlobals.is_boss_rematch: return
 	unlock_secret(0)
 	unlock_if(["warped"], 2)
 	unlock_if(["gameover"], 3)

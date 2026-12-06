@@ -93,6 +93,11 @@ resource_local_to_scene = true
 atlas = ExtResource("5_fjyvq")
 region = Rect2(0, 0, 16, 16)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ifjr"]
+resource_local_to_scene = true
+atlas = ExtResource("5_fjyvq")
+region = Rect2(0, 0, 16, 16)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_qkbaa"]
 resource_local_to_scene = true
 atlas = ExtResource("5_fjyvq")
@@ -1074,7 +1079,7 @@ tweak_name = "disable_danmaku_scoring"
 default_value = true
 tweak_description = "during certain battles in the game, score pop-up effects may clutter up the screen. this tweak disables them.
 
-note: this does not affect gameplay in any way!"
+note: this does not affect gameplay or scoring in any way!"
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Aesthetic/HBoxContainer18" unique_id=1938648322]
@@ -1087,7 +1092,7 @@ theme_override_constants/shadow_offset_y = 3
 theme_override_constants/outline_size = 4
 theme_override_fonts/font = ExtResource("2_5xeuf")
 theme_override_font_sizes/font_size = 12
-text = "disable score pop-ups during certain battles"
+text = "disable score pop-ups for certain battles"
 uppercase = true
 
 [node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer18" unique_id=851594487]
@@ -1098,6 +1103,49 @@ texture = SubResource("AtlasTexture_yorwq")
 stretch_mode = 2
 
 [node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer18/Toggle" unique_id=1400014456]
+modulate = Color(0, 0, 0, 0.462745)
+z_index = -1
+layout_mode = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 19.0
+offset_bottom = 19.0
+size_flags_horizontal = 10
+texture = SubResource("AtlasTexture_lobhh")
+stretch_mode = 2
+
+[node name="HBoxContainer19" type="HBoxContainer" parent="Aesthetic" unique_id=774989528]
+layout_mode = 2
+script = ExtResource("3_pxu1a")
+tweak_name = "enable_gameover_music"
+default_value = true
+tweak_description = "changes whether the game over screen would play custom music or stay silent.
+
+smw-styled arrange composed by bebn legg;
+original track is \"player's score\" by ZUN."
+selected_sound = ExtResource("3_ltw82")
+
+[node name="Label" type="Label" parent="Aesthetic/HBoxContainer19" unique_id=1837586906]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
+theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
+theme_override_constants/line_spacing = 1
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_5xeuf")
+theme_override_font_sizes/font_size = 12
+text = "play music on game over screen"
+uppercase = true
+
+[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer19" unique_id=1611297026]
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+texture = SubResource("AtlasTexture_0ifjr")
+stretch_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer19/Toggle" unique_id=1594772275]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
 layout_mode = 0

@@ -140,7 +140,7 @@ func boss_fight_music() -> void:
 		Audio.play_music(boss_bgm, 32, {
 			start_from_sec = boss_music_start_from_sec,
 			volume = boss_music_volume,
-			ignore_pause = true,
+			ignore_pause = false,
 		} if !boss_music_fading else {
 			volume = -20,
 			start_from_sec = boss_music_start_from_sec,
@@ -148,7 +148,7 @@ func boss_fight_music() -> void:
 			fade_to = boss_music_volume,
 			fade_method = Tween.TransitionType.TRANS_EXPO,
 			fade_ease = Tween.EaseType.EASE_OUT,
-			ignore_pause = true,
+			ignore_pause = false,
 		})
 	if music_overlay:
 		music_overlay.play(1)

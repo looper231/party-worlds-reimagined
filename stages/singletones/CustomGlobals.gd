@@ -1,6 +1,7 @@
 extends Node
-# Alt boss checker
+## Alt boss checker. If true, W9 should have the other boss.
 var w9_alt_boss: bool
+## Whether boss rematch mode is currently enabled.
 var is_boss_rematch: bool
 
 ## Checks whether Hatate Himekaidou should be the boss for 9-3 or not.
