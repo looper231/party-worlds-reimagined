@@ -24,6 +24,4 @@ shape = SubResource("RectangleShape2D_ghknn")
 process_mode = 1
 bus = &"Sound"
 
-[node name="PathFollow2D" type="PathFollow2D" parent="." unique_id=1032303749]
-
 [connection signal="body_entered" from="PlayerDetector" to="." method="_on_player_detector_body_entered"]

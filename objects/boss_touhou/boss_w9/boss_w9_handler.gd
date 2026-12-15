@@ -43,7 +43,6 @@ var spellcard_background_enabled: bool = false
 var force_end_due_to_player_death: bool = false
 var is_time_slow_active: bool = false
 
-@onready var camera_anchor: PathFollow2D = $PathFollow2D
 @onready var SFXPlayer: AudioStreamPlayer = $AudioStreamPlayer
 
 func _ready() -> void:
@@ -123,7 +122,7 @@ func boss_fight_camera() -> void:
 	var cam: Camera2D = Thunder._current_camera
 	if cam: 
 		_cam_parent = cam.get_parent()
-		cam.reparent(camera_anchor)
+		cam.halt_follow_player = true
 		cam.par = cam.get_parent()
 		cam.force_update_transform()
 		cam.reset_physics_interpolation()
