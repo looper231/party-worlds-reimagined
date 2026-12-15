@@ -706,9 +706,9 @@ position = Vector2(14031, 408)
 position = Vector2(13967, 304)
 
 [node name="RotoRed" parent="Enemies/RotoCenter12" unique_id=414398055 instance=ExtResource("22_8m7ho")]
-position = Vector2(142, 49)
+position = Vector2(-147, -27)
 preview = true
-phase = 14.500400000002706
+phase = -174.16626666655642
 frequency = -280.0
 
 [node name="FireScienceBro5" parent="Enemies" unique_id=1313518953 instance=ExtResource("24_id3ex")]
@@ -806,23 +806,23 @@ rotation = -3.14159
 warp_direction = 3
 
 [connection signal="collided_wall" from="TileMapLayer/Goomba" to="TileMapLayer/Goomba" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21733" to="TileMapLayer/@CharacterBody2D@21733" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@24881" to="TileMapLayer/@CharacterBody2D@24881" method="turn_x"]
 [connection signal="collided_wall" from="TileMapLayer/AcidGoomba" to="TileMapLayer/AcidGoomba" method="turn_x"]
 [connection signal="collided_wall" from="TileMapLayer/SpinyRed" to="TileMapLayer/SpinyRed" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21747" to="TileMapLayer/@CharacterBody2D@21747" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@24895" to="TileMapLayer/@CharacterBody2D@24895" method="turn_x"]
 [connection signal="collided_wall" from="TileMapLayer/KoopaRed" to="TileMapLayer/KoopaRed" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21773" to="TileMapLayer/@CharacterBody2D@21773" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21774" to="TileMapLayer/@CharacterBody2D@21774" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21775" to="TileMapLayer/@CharacterBody2D@21775" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@24921" to="TileMapLayer/@CharacterBody2D@24921" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@24922" to="TileMapLayer/@CharacterBody2D@24922" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@24923" to="TileMapLayer/@CharacterBody2D@24923" method="turn_x"]
 [connection signal="collided_wall" from="TileMapLayer/AcidKoopaRed" to="TileMapLayer/AcidKoopaRed" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21793" to="TileMapLayer/@CharacterBody2D@21793" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21794" to="TileMapLayer/@CharacterBody2D@21794" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21809" to="TileMapLayer/@CharacterBody2D@21809" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21810" to="TileMapLayer/@CharacterBody2D@21810" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21814" to="TileMapLayer/@CharacterBody2D@21814" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@24941" to="TileMapLayer/@CharacterBody2D@24941" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@24942" to="TileMapLayer/@CharacterBody2D@24942" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@24957" to="TileMapLayer/@CharacterBody2D@24957" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@24958" to="TileMapLayer/@CharacterBody2D@24958" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@24962" to="TileMapLayer/@CharacterBody2D@24962" method="turn_x"]
 [connection signal="collided_wall" from="TileMapLayer/AcidSpinyRed" to="TileMapLayer/AcidSpinyRed" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21825" to="TileMapLayer/@CharacterBody2D@21825" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21826" to="TileMapLayer/@CharacterBody2D@21826" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21846" to="TileMapLayer/@CharacterBody2D@21846" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21847" to="TileMapLayer/@CharacterBody2D@21847" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@24973" to="TileMapLayer/@CharacterBody2D@24973" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@24974" to="TileMapLayer/@CharacterBody2D@24974" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@24994" to="TileMapLayer/@CharacterBody2D@24994" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@24995" to="TileMapLayer/@CharacterBody2D@24995" method="turn_x"]
 [connection signal="warp_ended" from="PipeOut" to="Secret Unlocker" method="progress_secret" binds= [0]]

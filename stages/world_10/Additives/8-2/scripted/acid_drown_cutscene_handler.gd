@@ -115,18 +115,24 @@ func player_enters_cutscene() -> void:
 	return
 
 func set_camera_offset(new_x: float, reset_camera: bool = false) -> void:
+	var player = Thunder._current_player
 	var camera = Thunder._current_camera
 	if !camera: return
-	var to_x = new_x - camera.position.x
-	if reset_camera: to_x = 0.0
+	if !reset_camera: camera.halt_follow_player = true
+	var to_x = new_x - camera.global_position.x
+	if reset_camera: to_x = camera.offset.x - ((camera.global_position.x + camera.offset.x) - player.global_position.x)
 	var tw = get_tree().create_tween()
-	tw.tween_property(camera, "offset", Vector2(to_x, 0.0), delay_before_acid_rises)
+	tw.set_parallel(false)
+	tw.tween_property(camera, "offset:x", to_x, delay_before_acid_rises)
+	if reset_camera:
+		tw.tween_callback(func() -> void:
+			camera.offset.x = 0.0
+			camera.halt_follow_player = false
+			if player and pause_player_movement:
+				player.completed = false
+				player.ignore_input = false)
 
 func player_exits_cutscene() -> void:
-	var player = Thunder._current_player
-	if player and pause_player_movement:
-		player.completed = false
-		player.ignore_input = false
 	var camera = Thunder._current_camera
 	set_camera_offset(0.0, true)
 	return
