@@ -9,9 +9,9 @@
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="7_6kqbs"]
 [ext_resource type="TileSet" uid="uid://bn337yp5bsu8p" path="res://stages/world_1/tilesets/1-2.tres" id="9_q5xh3"]
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="10_vwks5"]
+[ext_resource type="Texture2D" uid="uid://bw6tt0msakat6" path="res://engine/tilesets/underground/gfx/underground.png" id="12_2cdmw"]
 [ext_resource type="FontFile" uid="uid://b1pi0t5byork2" path="res://engine/components/hud/hud_font.fnt" id="12_4jnrj"]
 [ext_resource type="TileSet" uid="uid://duodk2nyl4k2h" path="res://stages/extra/d271/prefabs/overworld_green.tres" id="13_25dvm"]
-[ext_resource type="Texture2D" uid="uid://b86bmc8mhm875" path="res://gfx/d271/underground.png" id="13_v4uil"]
 [ext_resource type="PackedScene" uid="uid://dgcgfl28trox0" path="res://engine/objects/springboard/springboard.tscn" id="14_2ofh7"]
 [ext_resource type="PackedScene" uid="uid://b8kgbn8f7lvf0" path="res://engine/objects/items/coin/coin.tscn" id="15_et0cg"]
 [ext_resource type="PackedScene" uid="uid://cv7p8xyw12pbx" path="res://engine/objects/bumping_blocks/question_block/templates/Life Mushroom Question Block.tscn" id="15_knyp5"]
@@ -38,7 +38,7 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_uyl1h"]
+[sub_resource type="Resource" id="Resource_inugx"]
 resource_local_to_scene = true
 script = ExtResource("17_1d48e")
 creation_nodepack = ExtResource("16_oxd42")
@@ -96,7 +96,7 @@ motion_mirroring = Vector2(1024, 0)
 
 [node name="Underground" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=515249213]
 texture_repeat = 2
-texture = ExtResource("13_v4uil")
+texture = ExtResource("12_2cdmw")
 centered = false
 region_enabled = true
 region_rect = Rect2(0, 0, 1024, 480)
@@ -156,9 +156,9 @@ position = Vector2(6592, 320)
 
 [node name="QuestionBlockLife" parent="." unique_id=426394194 instance=ExtResource("15_knyp5")]
 position = Vector2(4688, 304)
-result = SubResource("Resource_uyl1h")
+result = SubResource("Resource_inugx")
 initially_visible_and_solid = false
 
 [connection signal="collided_wall" from="TileMapLayer2/Goomba" to="TileMapLayer2/Goomba" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer2/@CharacterBody2D@225172" to="TileMapLayer2/@CharacterBody2D@225172" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer2/@CharacterBody2D@225173" to="TileMapLayer2/@CharacterBody2D@225173" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer2/@CharacterBody2D@35390" to="TileMapLayer2/@CharacterBody2D@35390" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer2/@CharacterBody2D@35391" to="TileMapLayer2/@CharacterBody2D@35391" method="turn_x"]

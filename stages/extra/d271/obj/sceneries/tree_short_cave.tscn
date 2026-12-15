@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dxktjgvs68wf1"]
+
+[ext_resource type="PackedScene" uid="uid://daj1wvxfervpr" path="res://engine/tilesets/overworld/scenes/tree_short.tscn" id="1_ighar"]
+
+[node name="TreeShort" unique_id=1109758191 instance=ExtResource("1_ighar")]
+position = Vector2(0, -14)
