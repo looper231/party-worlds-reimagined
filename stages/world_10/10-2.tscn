@@ -706,9 +706,8 @@ position = Vector2(14031, 408)
 position = Vector2(13967, 304)
 
 [node name="RotoRed" parent="Enemies/RotoCenter12" unique_id=414398055 instance=ExtResource("22_8m7ho")]
-position = Vector2(-147, -27)
-preview = true
-phase = -174.16626666655642
+position = Vector2(86, -123)
+phase = -54.832933333209105
 frequency = -280.0
 
 [node name="FireScienceBro5" parent="Enemies" unique_id=1313518953 instance=ExtResource("24_id3ex")]
