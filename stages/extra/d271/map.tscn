@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b2miajjwaop0p" path="res://engine/scenes/map/scripts/map.gd" id="1_mo8ah"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_owrod"]
-[ext_resource type="AudioStream" uid="uid://cch0utshicatp" path="res://stages/extra/d271/music/remixhills.ogg" id="3_x1k2f"]
+[ext_resource type="AudioStream" uid="uid://dcfqd3ecp2m2c" path="res://stages/extra/d271/music/mrgbed.xm" id="3_x1k2f"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://modules/music_overlay/music_overlay.tscn" id="4_3kmqt"]
 [ext_resource type="Texture2D" uid="uid://usm6n80msr7n" path="res://engine/scenes/map/textures/bg.png" id="5_cjy2n"]
 [ext_resource type="PackedScene" uid="uid://w4jc7nb1lcsy" path="res://engine/scenes/map/prefabs/player.tscn" id="14_651qg"]
@@ -28,7 +28,7 @@ music = Array[Resource]([ExtResource("3_x1k2f")])
 
 [node name="MusicOverlay" parent="." unique_id=1352072696 instance=ExtResource("4_3kmqt")]
 displaying_mode = 1
-text = Array[String](["Clawz - cheeba cheeba"])
+text = Array[String](["MrGamer - Under Bed Remix"])
 
 [node name="Bg" type="Sprite2D" parent="." unique_id=1154270776]
 texture = ExtResource("5_cjy2n")
