@@ -18,6 +18,7 @@
 [ext_resource type="PackedScene" uid="uid://dteushnb2qyc3" path="res://objects/colored_bumping_blocks/blue/Blue Lui Question Block.tscn" id="14_gkcp6"]
 [ext_resource type="PackedScene" uid="uid://cno8qn60lpnvv" path="res://engine/objects/enemies/koopas/koopa_green.tscn" id="14_m6vf7"]
 [ext_resource type="Texture2D" uid="uid://bviqja31upt4m" path="res://engine/tilesets/overworld/gfx/green_pipe.png" id="14_rigws"]
+[ext_resource type="PackedScene" uid="uid://bmn3h8x3rv47u" path="res://objects/colored_bumping_blocks/blue/Blue Beetroot Question Block.tscn" id="15_37yl1"]
 [ext_resource type="PackedScene" uid="uid://b24hnsctae1a0" path="res://engine/objects/enemies/koopas/koopa_red.tscn" id="15_gkcp6"]
 [ext_resource type="PackedScene" uid="uid://c58i0gaq0il4o" path="res://engine/objects/enemies/spinies/spiny_red.tscn" id="16_37yl1"]
 [ext_resource type="PackedScene" uid="uid://dt52xvrtre8h3" path="res://engine/objects/enemies/piranha_plants/piranha_head.tscn" id="17_223fb"]
@@ -363,6 +364,7 @@ scenes/5/scene = ExtResource("10_37yl1")
 scenes/6/scene = ExtResource("11_223fb")
 scenes/7/scene = ExtResource("12_l6ghj")
 scenes/8/scene = ExtResource("14_gkcp6")
+scenes/9/scene = ExtResource("15_37yl1")
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_78or0"]
 resource_name = "Enemies"
@@ -398,7 +400,7 @@ texture_region_size = Vector2i(32, 32)
 3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
 4:0/0 = 0
 4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-0:1/next_alternative_id = 3
+0:1/next_alternative_id = 4
 0:1/0 = 0
 0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
 0:1/1 = 1
@@ -406,7 +408,9 @@ texture_region_size = Vector2i(32, 32)
 0:1/1/z_index = -3
 0:1/2 = 2
 0:1/2/texture_origin = Vector2i(0, 16)
-1:1/next_alternative_id = 3
+0:1/3 = 3
+0:1/3/texture_origin = Vector2i(0, -16)
+1:1/next_alternative_id = 4
 1:1/0 = 0
 1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
 1:1/1 = 1
@@ -414,6 +418,8 @@ texture_region_size = Vector2i(32, 32)
 1:1/1/z_index = -3
 1:1/2 = 2
 1:1/2/texture_origin = Vector2i(0, 16)
+1:1/3 = 3
+1:1/3/texture_origin = Vector2i(0, -16)
 2:1/0 = 0
 2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
 3:1/0 = 0
