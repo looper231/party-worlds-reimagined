@@ -114,6 +114,7 @@ z_as_relative = false
 position = Vector2(88, 312)
 script = ExtResource("25_i5vsv")
 level = "uid://ch7lv6ys8mqgt"
+level_override_save = "uid://ch7lv6ys8mqgt"
 
 [node name="MapPlayerMarker3" type="Marker2D" parent="MarkerSpace" unique_id=1948336116]
 show_behind_parent = true
@@ -127,6 +128,7 @@ z_as_relative = false
 position = Vector2(512, 312)
 script = ExtResource("25_i5vsv")
 level = "uid://bpwmprd4n6rrg"
+level_override_save = "uid://bpwmprd4n6rrg"
 
 [node name="MapPlayerMarker5" type="Marker2D" parent="MarkerSpace" unique_id=591769030]
 show_behind_parent = true
@@ -135,6 +137,7 @@ position = Vector2(888, 320)
 rotation = -1.57068
 script = ExtResource("25_i5vsv")
 level = "uid://m1c1e3v2yi3c"
+level_override_save = "uid://m1c1e3v2yi3c"
 
 [node name="MapPlayerMarker6" type="Marker2D" parent="MarkerSpace" unique_id=1346072441]
 show_behind_parent = true
@@ -143,10 +146,22 @@ position = Vector2(1152, 280)
 rotation = -1.57068
 script = ExtResource("25_i5vsv")
 level = "uid://dsq3641nijyon"
+level_override_save = "uid://dsq3641nijyon"
 
 [node name="MapPlayerMarker7" type="Marker2D" parent="MarkerSpace" unique_id=985184993]
 show_behind_parent = true
 z_as_relative = false
-position = Vector2(1280, 280)
+position = Vector2(1440, 360)
 rotation = -1.57068
 script = ExtResource("25_i5vsv")
+level = "uid://cwucpswrp1nfr"
+level_override_save = "uid://cwucpswrp1nfr"
+
+[node name="MapPlayerMarker8" type="Marker2D" parent="MarkerSpace" unique_id=738502800]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1496, 96)
+rotation = -1.57068
+script = ExtResource("25_i5vsv")
+level = "uid://byur8vvlb0hey"
+level_override_save = "uid://byur8vvlb0hey"
