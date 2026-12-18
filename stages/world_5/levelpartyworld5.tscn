@@ -740,19 +740,19 @@ id = 1
 [node name="Snow" parent="." unique_id=1717443375 instance=ExtResource("14_wty65")]
 position = Vector2(32, 0)
 amount = 1500
-visibility_rect = Rect2(0, 0, 14700, 480)
+visibility_rect = Rect2(0, -128, 14700, 608)
 process_material = SubResource("ParticleProcessMaterial_w0h4a")
 
 [node name="Snow2" parent="." unique_id=346948273 instance=ExtResource("14_wty65")]
 position = Vector2(32, -1120)
 amount = 1500
-visibility_rect = Rect2(0, 0, 14700, 480)
+visibility_rect = Rect2(0, -128, 14700, 608)
 process_material = SubResource("ParticleProcessMaterial_w0h4a")
 
 [node name="Snow3" parent="." unique_id=625485037 instance=ExtResource("14_wty65")]
 position = Vector2(32, -2272)
 amount = 1500
-visibility_rect = Rect2(0, 0, 12000, 480)
+visibility_rect = Rect2(0, -128, 12000, 608)
 process_material = SubResource("ParticleProcessMaterial_mnwnb")
 
 [node name="HUD" parent="." unique_id=1440759180 instance=ExtResource("16_jt882")]
@@ -2288,7 +2288,7 @@ preview = true
 position = Vector2(28, -42)
 preview = true
 amplitude = Vector2(50, 50)
-phase = -59.16567000000002
+phase = -58.99900333333934
 frequency = -170.0
 
 [node name="RotoCenter2" parent="Rotos" unique_id=390827520 instance=ExtResource("29_gfsuv")]
@@ -2299,7 +2299,7 @@ preview = true
 position = Vector2(28, 42)
 preview = true
 amplitude = Vector2(50, 50)
-phase = 59.16667000000002
+phase = 59.0000033333393
 frequency = 170.0
 
 [node name="RotoCenter3" parent="Rotos" unique_id=1840735801 instance=ExtResource("29_gfsuv")]
@@ -2307,10 +2307,10 @@ position = Vector2(4048, 368)
 preview = true
 
 [node name="RotoRed" parent="Rotos/RotoCenter3" unique_id=937472936 instance=ExtResource("30_ej2eg")]
-position = Vector2(40, 29)
+position = Vector2(41, 29)
 preview = true
 amplitude = Vector2(50, 50)
-phase = 38.8337
+phase = 38.66703333333932
 frequency = 170.0
 
 [node name="RotoCenter4" parent="Rotos" unique_id=247620883 instance=ExtResource("29_gfsuv")]
@@ -2318,10 +2318,10 @@ position = Vector2(4144, 368)
 preview = true
 
 [node name="RotoRed" parent="Rotos/RotoCenter4" unique_id=1607775647 instance=ExtResource("30_ej2eg")]
-position = Vector2(-40, 29)
+position = Vector2(-41, 29)
 preview = true
 amplitude = Vector2(50, 50)
-phase = 141.16899999999984
+phase = 141.33566666666056
 frequency = -170.0
 
 [node name="RotoCenter5" parent="Rotos" unique_id=2096503951 instance=ExtResource("29_gfsuv")]
@@ -2329,20 +2329,20 @@ position = Vector2(5296, 208)
 preview = true
 
 [node name="RotoRed" parent="Rotos/RotoCenter5" unique_id=1253148617 instance=ExtResource("30_ej2eg")]
-position = Vector2(-3, 100)
+position = Vector2(-95, -30)
 preview = true
 amplitude = Vector2(100, 100)
-phase = 92.50069999999991
+phase = -161.66596666666018
 
 [node name="RotoCenter6" parent="Rotos" unique_id=1925015869 instance=ExtResource("29_gfsuv")]
 position = Vector2(5392, 208)
 preview = true
 
 [node name="RotoRed" parent="Rotos/RotoCenter6" unique_id=902319804 instance=ExtResource("30_ej2eg")]
-position = Vector2(3, 100)
+position = Vector2(95, -30)
 preview = true
 amplitude = Vector2(100, 100)
-phase = 87.50000000000009
+phase = -18.33333333333363
 frequency = -50.0
 
 [node name="RotoCenter7" parent="Rotos" unique_id=1009315197 instance=ExtResource("29_gfsuv")]
@@ -2350,10 +2350,10 @@ position = Vector2(3504, -2000)
 preview = true
 
 [node name="RotoRed" parent="Rotos/RotoCenter7" unique_id=1496961774 instance=ExtResource("30_ej2eg")]
-position = Vector2(43, 56)
+position = Vector2(-6, 70)
 preview = true
 amplitude = Vector2(70, 70)
-phase = 50.0
+phase = 92.5
 frequency = -150.0
 
 [node name="RotoCenter8" parent="Rotos" unique_id=1736709488 instance=ExtResource("29_gfsuv")]
@@ -2361,10 +2361,10 @@ position = Vector2(4208, -2000)
 preview = true
 
 [node name="RotoRed" parent="Rotos/RotoCenter8" unique_id=92139025 instance=ExtResource("30_ej2eg")]
-position = Vector2(-52, 47)
+position = Vector2(-6, 70)
 preview = true
 amplitude = Vector2(70, 70)
-phase = 140.0
+phase = 97.5
 frequency = 150.0
 metadata/_edit_lock_ = true
 
@@ -2373,10 +2373,10 @@ position = Vector2(2320, -2032)
 preview = true
 
 [node name="RotoRed" parent="Rotos/RotoCenter10" unique_id=1464363580 instance=ExtResource("30_ej2eg")]
-position = Vector2(-52, 47)
+position = Vector2(-6, 70)
 preview = true
 amplitude = Vector2(70, 70)
-phase = 140.0
+phase = 97.5
 frequency = 150.0
 metadata/_edit_lock_ = true
 
@@ -2385,13 +2385,13 @@ position = Vector2(5008, -1936)
 preview = true
 
 [node name="RotoRed" parent="Rotos/RotoCenter9" unique_id=611217061 instance=ExtResource("30_ej2eg")]
-position = Vector2(126, -31)
+position = Vector2(-7, 5)
 preview = true
 amplitude_enable = true
-amplitude = Vector2(132.32236, 132.32236)
+amplitude = Vector2(11.785112, 11.785112)
 amplitude_changing_speed = 250.0
 amplitude_max = Vector2(150, 150)
-phase = -12.5
+phase = 146.25
 frequency = 75.0
 metadata/_edit_lock_ = true
 
