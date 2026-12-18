@@ -106,6 +106,7 @@ collision_use_scale = true
 [node name="StartTo9-1" type="Node2D" unique_id=801605756]
 script = ExtResource("1_uahoh")
 goto_path = "uid://b5latap6q3udv"
+can_be_skipped = true
 metadata/_custom_type_script = "uid://bwpe24nufpj37"
 
 [node name="CutsceneLogic" type="Node" parent="." unique_id=432126652]

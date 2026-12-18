@@ -19,6 +19,7 @@ fill_to = Vector2(0, 1)
 [node name="StartTo10-1" type="Node2D" unique_id=548025563]
 script = ExtResource("1_mgmgr")
 goto_path = "uid://3lj443kh0yv"
+can_be_skipped = true
 intro_music = null
 metadata/_custom_type_script = "uid://bwpe24nufpj37"
 

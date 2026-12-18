@@ -21,6 +21,7 @@ fill_to = Vector2(0, 1)
 [node name="10-1To10-2" type="Node2D" unique_id=1067334052]
 script = ExtResource("1_oqd2u")
 goto_path = "uid://c1e0mr83pnipb"
+can_be_skipped = true
 intro_music = null
 metadata/_custom_type_script = "uid://bwpe24nufpj37"
 

@@ -575,6 +575,7 @@ fill_to = Vector2(0, 0)
 [node name="StartTo9-1" type="Node2D" unique_id=873998090]
 script = ExtResource("1_ttxxt")
 goto_path = "uid://p4jrhkp0ff31"
+can_be_skipped = true
 intro_music = null
 lighting_force_hide_on_start = false
 metadata/_custom_type_script = "uid://bwpe24nufpj37"
