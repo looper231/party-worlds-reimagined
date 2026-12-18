@@ -1,0 +1,151 @@
+[gd_scene format=4 uid="uid://dgqulp37rohbf"]
+
+[ext_resource type="Script" uid="uid://bwpe24nufpj37" path="res://engine/scripts/classes/level_cutscene/level_cutscene.gd" id="1_o1h28"]
+[ext_resource type="Script" uid="uid://dlkn3px085yet" path="res://engine/scripts/classes/level_cutscene/cutscenes/cave_cutscene.gd" id="2_u5ili"]
+[ext_resource type="TileSet" uid="uid://duodk2nyl4k2h" path="res://stages/extra/d271/prefabs/overworld_green.tres" id="3_mvxc6"]
+[ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_kiur8"]
+[ext_resource type="Script" uid="uid://cugmax5psc2oo" path="res://engine/objects/players/player_camera_2d.gd" id="7_otopf"]
+[ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="8_s7g18"]
+[ext_resource type="Texture2D" uid="uid://bghn6wrlbas7n" path="res://engine/tilesets/overworld/gfx/green_pipe_entering_another.png" id="11_cael2"]
+[ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="11_lc57q"]
+[ext_resource type="Texture2D" uid="uid://b3eo7fllhc7uy" path="res://gfx/d271/9-2_bg.png" id="12_1eidi"]
+[ext_resource type="Script" uid="uid://pw7svhovnfmq" path="res://stages/extra/d271/obj/wide_clouds_moving/parallax_layer_offset.gd" id="13_kiur8"]
+[ext_resource type="Texture2D" uid="uid://dboyy56p5qal4" path="res://stages/extra/d271/obj/wide_clouds_moving/texture_alpha.png" id="14_exl6r"]
+[ext_resource type="Texture2D" uid="uid://cv02pgqxmcho" path="res://stages/extra/d271/obj/wide_clouds_moving/texture_cloud.png" id="15_otopf"]
+[ext_resource type="Script" uid="uid://bq7icuvs1dilb" path="res://engine/scripts/classes/effecters/point_light_2d_appear.gd" id="33_oee15"]
+[ext_resource type="PackedScene" uid="uid://dh4kf1w7jyseo" path="res://engine/objects/warps/pipe_in.tscn" id="37_1lq68"]
+[ext_resource type="AudioStream" uid="uid://b76ae2v10akqg" path="res://engine/objects/players/prefabs/sounds/pipe_cutscene.wav" id="38_qwwnx"]
+
+[sub_resource type="Gradient" id="Gradient_pr7ql"]
+colors = PackedColorArray(1, 1, 1, 0.501961, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_nspta"]
+gradient = SubResource("Gradient_pr7ql")
+width = 160
+height = 160
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.8, 0.1)
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_4yjyb"]
+colors = PackedColorArray(1, 1, 0.894118, 1, 0.827451, 0.458824, 0.180392, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_s7g18"]
+gradient = SubResource("Gradient_4yjyb")
+width = 640
+height = 480
+fill = 1
+fill_from = Vector2(0.5, 1)
+fill_to = Vector2(0.5, 0.1)
+metadata/_snap_enabled = true
+
+[node name="StartToD271-2" type="Node2D" unique_id=873998090]
+script = ExtResource("1_o1h28")
+goto_path = "uid://bpwmprd4n6rrg"
+can_be_skipped = true
+lighting_force_hide_on_start = false
+metadata/_custom_type_script = "uid://bwpe24nufpj37"
+
+[node name="CutsceneLogic" type="Node" parent="." unique_id=1066695611]
+script = ExtResource("2_u5ili")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1199208569]
+z_index = 1
+tile_map_data = PackedByteArray("AAD//w0AAAAAAAAAAAAAAA0AAAABAAAAAAABAA0AAAABAAAAAAACAA0AAAABAAAAAAADAA4AAAABAAEAAAAEAA4AAAABAAEAAAAFAA4AAAABAAEAAAAGAA4AAAABAAEAAAAHAA4AAAABAAEAAAAIAA4AAAABAAEAAAAJAA4AAAABAAEAAAAKAA4AAAABAAEAAAALAA4AAAABAAEAAAAMAA4AAAABAAEAAAANAA4AAAABAAEAAAAOAA4AAAABAAEAAAAPAA4AAAABAAEAAAAQAA4AAAABAAEAAAARAA4AAAABAAEAAAAUAA4AAAACAAEAAAAUAA0AAAACAAAAAAATAA4AAAABAAEAAAATAA0AAAABAAAAAAASAA4AAAABAAEAAAASAA0AAAABAAAAAAARAA0AAAABAAAAAAAQAA0AAAABAAAAAAAPAA0AAAABAAAAAAAOAA0AAAABAAAAAAANAA0AAAABAAAAAAAMAA0AAAABAAAAAAALAA0AAAABAAAAAAAKAA0AAAABAAAAAAAJAA0AAAABAAAAAAAIAA0AAAABAAAAAAAHAA0AAAABAAAAAAAGAA0AAAABAAAAAAAFAA0AAAABAAAAAAAEAA0AAAABAAAAAAADAA0AAAABAAAAAAACAA4AAAABAAEAAAABAA4AAAABAAEAAAAAAA4AAAABAAEAAAD//w4AAAAAAAEAAAAPAAsABAACAAAAAAAPAAwABAACAAEAAAAQAAsABAADAAAAAAAQAAwABAADAAEAAAARAAkABAAAAAAAAAARAAoABAAAAAEAAAASAAkABAABAAAAAAASAAoABAABAAEAAAARAAsABAAAAAEAAAASAAsABAABAAEAAAARAAwABAAAAAEAAAASAAwABAABAAEAAAATAAsAAgAAAAAAAAATAAwAAgAAAAAAAAABAAwABQAAAAAAAQAFAAwABQAAAAAAAgAHAAwABQAAAAAAAwAVAA4ABQAAAAAABwANAAwABQAAAAAACAAMAAwABQAAAAAACAALAAwABQAAAAAACAAKAAwABQAAAAAACAAUAA8AAAACAAIAAAATAA8AAAABAAIAAAASAA8AAAABAAIAAAARAA8AAAABAAIAAAAQAA8AAAABAAIAAAAPAA8AAAABAAIAAAAOAA8AAAABAAIAAAANAA8AAAABAAIAAAAMAA8AAAABAAIAAAALAA8AAAABAAIAAAAKAA8AAAABAAIAAAAJAA8AAAABAAIAAAAIAA8AAAABAAIAAAAHAA8AAAABAAIAAAAGAA8AAAABAAIAAAAFAA8AAAABAAIAAAAEAA8AAAABAAIAAAADAA8AAAABAAIAAAACAA8AAAABAAIAAAABAA8AAAABAAIAAAAAAA8AAAABAAIAAAD//w8AAAAAAAIAAAA=")
+tile_set = ExtResource("3_mvxc6")
+
+[node name="Player" parent="." unique_id=34936315 instance=ExtResource("5_kiur8")]
+position = Vector2(0, 400)
+
+[node name="PointLight2D" type="PointLight2D" parent="Player" unique_id=726394993 groups=["stage2d_ctrl_light"]]
+position = Vector2(9.53674e-07, -4.76837e-07)
+scale = Vector2(1.25, 1.25)
+blend_mode = 2
+range_layer_min = -100
+texture = SubResource("GradientTexture2D_nspta")
+texture_scale = 0.01
+script = ExtResource("33_oee15")
+duration = 0.1
+
+[node name="PlayerCamera2D" type="Camera2D" parent="." unique_id=1777075985]
+position = Vector2(320, 240)
+script = ExtResource("7_otopf")
+metadata/_custom_type_script = "uid://cugmax5psc2oo"
+
+[node name="CameraArea" parent="." unique_id=1693035336 instance=ExtResource("8_s7g18")]
+z_index = 100
+offset_right = 640.0
+offset_bottom = 480.0
+metadata/_edit_lock_ = true
+
+[node name="PipeIn" parent="." unique_id=139915683 instance=ExtResource("37_1lq68")]
+position = Vector2(464, 384)
+rotation = -1.5708
+warp_direction = 1
+warp_to_scene = "uid://bpwmprd4n6rrg"
+warping_sound = ExtResource("38_qwwnx")
+warp_disable_smooth_entry = true
+use_circle_transition = true
+
+[node name="HUD" parent="." unique_id=567197468 instance=ExtResource("11_lc57q")]
+visible = false
+pause_timer_countdown = true
+
+[node name="GreenPipeEnteringAnother" type="Sprite2D" parent="." unique_id=454280543]
+z_index = 1
+position = Vector2(544, 384)
+texture = ExtResource("11_cael2")
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=541505753]
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground" unique_id=963649]
+texture = SubResource("GradientTexture2D_s7g18")
+centered = false
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1925532689]
+motion_scale = Vector2(0.8, 1)
+motion_mirroring = Vector2(815, 0)
+
+[node name="9-2Bg" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3" unique_id=691587392]
+position = Vector2(-496, 0)
+texture = ExtResource("12_1eidi")
+centered = false
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=169483784]
+motion_mirroring = Vector2(640, 0)
+script = ExtResource("13_kiur8")
+speed = Vector2(60, 0)
+metadata/_edit_group_ = true
+metadata/_edit_lock_ = true
+
+[node name="TextureAlpha" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=567440694]
+texture_repeat = 2
+position = Vector2(0, 32)
+texture = ExtResource("14_exl6r")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 640, 32)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=530322550]
+texture_repeat = 2
+position = Vector2(0, -16)
+texture = ExtResource("15_otopf")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 640, 64)
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="ParallaxBackground" unique_id=62563810]
+motion_mirroring = Vector2(640, 0)
+script = ExtResource("13_kiur8")
+speed = Vector2(120, 0)
+metadata/_edit_group_ = true
+metadata/_edit_lock_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=238257623]
+texture_repeat = 2
+position = Vector2(0, -32)
+texture = ExtResource("15_otopf")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 640, 64)
