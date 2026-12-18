@@ -18,8 +18,7 @@ func _ready() -> void:
 	var path2d = current_scene.get_child(2)
 	if path2d: pathfollow = path2d.get_child(0)
 	
-	if !timer:
-		return
+	if !timer: return
 	timer.timeout.connect(deploy_another_bonus)
 
 func _physics_process(delta: float) -> void:
@@ -34,6 +33,7 @@ func _physics_process(delta: float) -> void:
 			var tw2 = get_tree().create_tween()
 			tw2.tween_property(counter, "modulate:a", 0.0, 1.5)
 			stop_dropping_bonus = true
+	
 	if !Thunder.is_player_power(Data.PLAYER_POWER.SMALL) and spawned_bonus:
 		spawned_bonus = false
 	if timer:
@@ -42,7 +42,6 @@ func _physics_process(delta: float) -> void:
 	if bonus_amount <= 0 or !Thunder.is_player_power(Data.PLAYER_POWER.SMALL): return
 	if !spawned_bonus:
 		if timer: timer.stop()
-		
 		spawn_bonus()
 
 func spawn_bonus() -> void:
@@ -51,5 +50,5 @@ func spawn_bonus() -> void:
 	spawned_bonus = true
 
 func deploy_another_bonus() -> void:
-	if bonus_amount <= 0 or !Thunder.is_player_power(Data.PLAYER_POWER.SMALL): return
+	if bonus_amount <= 0 or !Thunder.is_player_power(Data.PLAYER_POWER.SMALL) or spawned_bonus: return
 	spawn_bonus()
