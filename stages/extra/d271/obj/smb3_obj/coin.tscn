@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://dnjmqael82mb5"]
+
+[ext_resource type="PackedScene" uid="uid://b8kgbn8f7lvf0" path="res://engine/objects/items/coin/coin.tscn" id="1_jpx4m"]
+[ext_resource type="Texture2D" uid="uid://c5uwfk7gn3khs" path="res://gfx/d271/smb3/smb3_coin.png" id="2_lhhs2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nmtg8"]
+atlas = ExtResource("2_lhhs2")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_24fbr"]
+atlas = ExtResource("2_lhhs2")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nnhpp"]
+atlas = ExtResource("2_lhhs2")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g5rmg"]
+atlas = ExtResource("2_lhhs2")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vvlyj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nmtg8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_24fbr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nnhpp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g5rmg")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[node name="Coin" unique_id=829951400 instance=ExtResource("1_jpx4m")]
+
+[node name="Sprite" parent="." index="1" unique_id=741934893]
+sprite_frames = SubResource("SpriteFrames_vvlyj")

@@ -4,81 +4,16 @@
 [ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_in1nn"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="3_wbuvp"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_5eyqf"]
-[ext_resource type="Texture2D" uid="uid://h3mavfvsswcf" path="res://gfx/d271/smb3/fortress_smb3.png" id="7_8jssq"]
 [ext_resource type="Script" uid="uid://cugmax5psc2oo" path="res://engine/objects/players/player_camera_2d.gd" id="7_jt7lt"]
+[ext_resource type="TileSet" uid="uid://bxw8cxtp0mmwa" path="res://stages/extra/d271/prefabs/d271-6.tres" id="7_wbuvp"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="8_c5ygy"]
 [ext_resource type="FontFile" uid="uid://b1pi0t5byork2" path="res://engine/components/hud/hud_font.fnt" id="9_8jssq"]
-[ext_resource type="Texture2D" uid="uid://dklgp7bcqa05q" path="res://gfx/world6/1-1bg.png" id="10_wbuvp"]
+[ext_resource type="Texture2D" uid="uid://e6khladqiork" path="res://gfx/d271/smb3/smb3_castle_front.png" id="10_wbuvp"]
 [ext_resource type="PackedScene" uid="uid://dvcxbvtn34x5w" path="res://engine/objects/centipede/centipede_pathpoints.tscn" id="11_3uv0o"]
-[ext_resource type="Texture2D" uid="uid://do1eteauwn8hy" path="res://gfx/world6/1-1bg1.png" id="11_32lsa"]
+[ext_resource type="Texture2D" uid="uid://beyrtv2iu7vwk" path="res://gfx/d271/smb3/smb3_castle_back.png" id="11_32lsa"]
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="11_dof72"]
 [ext_resource type="PackedScene" uid="uid://d2mlgd3sub1t5" path="res://stages/extra/d271/obj/centipede_smw.tscn" id="11_in1nn"]
 [ext_resource type="PackedScene" uid="uid://dpli8hxnleju4" path="res://engine/objects/centipede/centipede_pathpoint.tscn" id="12_cvtch"]
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wkgaq"]
-texture = ExtResource("7_8jssq")
-texture_region_size = Vector2i(32, 32)
-0:0/0 = 0
-0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-0:1/0 = 0
-0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-0:2/0 = 0
-0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-1:2/0 = 0
-1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-2:2/0 = 0
-2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-2:1/0 = 0
-2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-2:0/0 = 0
-2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-0:3/size_in_atlas = Vector2i(2, 2)
-0:3/0 = 0
-0:3/0/texture_origin = Vector2i(-16, -16)
-6:2/0 = 0
-6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-2:3/0 = 0
-2:3/0/z_index = -1
-2:4/0 = 0
-2:4/0/z_index = -1
-3:3/0 = 0
-3:3/0/z_index = -1
-3:0/0 = 0
-3:0/0/z_index = -1
-3:1/0 = 0
-3:1/0/z_index = -1
-3:2/0 = 0
-3:2/0/z_index = -1
-4:2/0 = 0
-4:2/0/z_index = -1
-4:1/0 = 0
-4:1/0/z_index = -1
-4:0/0 = 0
-4:0/0/z_index = -1
-5:0/0 = 0
-5:0/0/z_index = -1
-5:1/0 = 0
-5:1/0/z_index = -1
-5:2/0 = 0
-5:2/0/z_index = -1
-5:3/size_in_atlas = Vector2i(1, 2)
-5:3/0 = 0
-5:3/0/z_index = -1
-
-[sub_resource type="TileSet" id="TileSet_5vkcg"]
-tile_size = Vector2i(32, 32)
-physics_layer_0/collision_layer = 112
-physics_layer_0/collision_mask = 0
-sources/1 = SubResource("TileSetAtlasSource_wkgaq")
-
-[sub_resource type="Gradient" id="Gradient_4mqjo"]
-colors = PackedColorArray(0.415686, 0.427451, 0.972549, 1, 1, 1, 1, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_5eyqf"]
-gradient = SubResource("Gradient_4mqjo")
-width = 640
-height = 480
-fill_to = Vector2(0, 1)
 
 [node name="D2716" type="Node2D" unique_id=494355318]
 script = ExtResource("1_cvtch")
@@ -88,7 +23,7 @@ metadata/_custom_type_script = "uid://dh7ob1sbo8lx7"
 [node name="MusicLoader" parent="." unique_id=1674830763 instance=ExtResource("3_wbuvp")]
 
 [node name="Player" parent="." unique_id=169935397 instance=ExtResource("5_5eyqf")]
-position = Vector2(80, 240)
+position = Vector2(144, 240)
 
 [node name="PlayerCamera2D" type="Camera2D" parent="." unique_id=2029108283]
 editor_draw_screen = false
@@ -101,8 +36,8 @@ offset_bottom = 480.0
 metadata/_edit_lock_ = true
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1977225003]
-tile_map_data = PackedByteArray("AAAAAA0AAQAAAAAAAAABAA0AAQAAAAAAAAACAA0AAQAAAAAAAAADAA0AAQAAAAAAAAAEAA0AAQAAAAAAAAAFAA0AAQAAAAAAAAAGAA0AAQAAAAAAAAAHAA0AAQAAAAAAAAAIAA0AAQAAAAAAAAAJAA0AAQAAAAAAAAAJAA4AAQAAAAAAAAAIAA4AAQAAAAAAAAAHAA4AAQAAAAAAAAAGAA4AAQAAAAAAAAAFAA4AAQAAAAAAAAAEAA4AAQAAAAAAAAADAA4AAQAAAAAAAAACAA4AAQAAAAAAAAABAA4AAQAAAAAAAAAAAA4AAQAAAAAAAAAAAAIAAQAAAAAAAAABAAIAAQAAAAAAAAACAAIAAQAAAAAAAAADAAIAAQAAAAAAAAAEAAIAAQAAAAAAAAAFAAIAAQAAAAAAAAAGAAIAAQAAAAAAAAAHAAIAAQAAAAAAAAAIAAIAAQAAAAAAAAAJAAIAAQAAAAAAAAAKAAIAAQAAAAAAAAALAAIAAQAAAAAAAAAMAAIAAQAAAAAAAAANAAIAAQAAAAAAAAAOAAIAAQAAAAAAAAAPAAIAAQAAAAAAAAAQAAIAAQAAAAAAAAARAAIAAQAAAAAAAAASAAIAAQAAAAAAAAATAAIAAQAAAAAAAAATAAEAAQAAAAAAAAASAAEAAQAAAAAAAAARAAEAAQAAAAAAAAAQAAEAAQAAAAAAAAAPAAEAAQAAAAAAAAAOAAEAAQAAAAAAAAANAAEAAQAAAAAAAAAMAAEAAQAAAAAAAAALAAEAAQAAAAAAAAAKAAEAAQAAAAAAAAAJAAEAAQAAAAAAAAAIAAEAAQAAAAAAAAAHAAEAAQAAAAAAAAAGAAEAAQAAAAAAAAAFAAEAAQAAAAAAAAAEAAEAAQAAAAAAAAADAAEAAQAAAAAAAAACAAEAAQAAAAAAAAABAAEAAQAAAAAAAAAAAAEAAQAAAAAAAAAAAAAAAQAAAAAAAAABAAAAAQAAAAAAAAACAAAAAQAAAAAAAAADAAAAAQAAAAAAAAAEAAAAAQAAAAAAAAAFAAAAAQAAAAAAAAAGAAAAAQAAAAAAAAAHAAAAAQAAAAAAAAAIAAAAAQAAAAAAAAAJAAAAAQAAAAAAAAAKAAAAAQAAAAAAAAALAAAAAQAAAAAAAAAMAAAAAQAAAAAAAAANAAAAAQAAAAAAAAAOAAAAAQAAAAAAAAAPAAAAAQAAAAAAAAAQAAAAAQAAAAAAAAARAAAAAQAAAAAAAAASAAAAAQAAAAAAAAATAAAAAQAAAAAAAAD//wAAAQAAAAAAAAD//wEAAQAAAAAAAAD//wIAAQAAAAAAAAD//wMAAQAAAAAAAAD//wQAAQAAAAAAAAD//wUAAQAAAAAAAAD//wYAAQAAAAAAAAD//wcAAQAAAAAAAAD//wgAAQAAAAAAAAD//wkAAQAAAAAAAAD//woAAQAAAAAAAAD//wsAAQAAAAAAAAD//wwAAQAAAAAAAAD//w0AAQAAAAAAAAD//w4AAQAAAAAAAAAAAAgAAQAAAAAAAAAAAAkAAQAAAAAAAAAAAAoAAQAAAAAAAAAAAAsAAQAAAAAAAAAAAAwAAQAAAAAAAAABAAgAAQAAAAAAAAABAAkAAQAAAAAAAAABAAoAAQAAAAAAAAABAAsAAQAAAAAAAAABAAwAAQAAAAAAAAACAAgAAQAAAAAAAAACAAkAAQAAAAAAAAACAAoAAQAAAAAAAAACAAsAAQAAAAAAAAACAAwAAQAAAAAAAAADAAgAAQAAAAAAAAADAAkAAQAAAAAAAAADAAoAAQAAAAAAAAADAAsAAQAAAAAAAAADAAwAAQAAAAAAAAAEAAgAAQAAAAAAAAAEAAkAAQAAAAAAAAAEAAoAAQAAAAAAAAAEAAsAAQAAAAAAAAAEAAwAAQAAAAAAAAAFAAgAAQAAAAAAAAAFAAkAAQAAAAAAAAAFAAoAAQAAAAAAAAAFAAsAAQAAAAAAAAAFAAwAAQAAAAAAAAAGAAgAAQAAAAAAAAAGAAkAAQAAAAAAAAAGAAoAAQAAAAAAAAAGAAsAAQAAAAAAAAAGAAwAAQAAAAAAAAAHAAgAAQAAAAAAAAAHAAkAAQAAAAAAAAAHAAoAAQAAAAAAAAAHAAsAAQAAAAAAAAAHAAwAAQAAAAAAAAAIAAgAAQAAAAAAAAAIAAkAAQAAAAAAAAAIAAoAAQAAAAAAAAAIAAsAAQAAAAAAAAAIAAwAAQAAAAAAAAAJAAgAAQAAAAAAAAAJAAkAAQAAAAAAAAAJAAoAAQAAAAAAAAAJAAsAAQAAAAAAAAAJAAwAAQAAAAAAAAAKAAgAAQAAAAAAAAAKAAkAAQAAAAAAAAAKAAoAAQAAAAAAAAAKAAsAAQAAAAAAAAAKAAwAAQAAAAAAAAAKAA0AAQAAAAAAAAAKAA4AAQAAAAAAAAALAAgAAQAAAAAAAAALAAkAAQAAAAAAAAALAAoAAQAAAAAAAAALAAsAAQAAAAAAAAALAAwAAQAAAAAAAAALAA0AAQAAAAAAAAALAA4AAQAAAAAAAAAMAAgAAQAAAAAAAAAMAAkAAQAAAAAAAAAMAAoAAQAAAAAAAAAMAAsAAQAAAAAAAAAMAAwAAQAAAAAAAAAMAA0AAQAAAAAAAAAMAA4AAQAAAAAAAAA=")
-tile_set = SubResource("TileSet_5vkcg")
+tile_map_data = PackedByteArray("AAAAAA0AAQAAAAAAAAABAA0AAQAAAAAAAAACAA0AAQAAAAAAAAADAA0AAQAAAAAAAAAEAA0AAQAAAAAAAAAFAA0AAQAAAAAAAAAGAA0AAQAAAAAAAAAHAA0AAQAAAAAAAAAIAA0AAQAAAAAAAAAJAA0AAQAAAAAAAAAJAA4AAQAAAAAAAAAIAA4AAQAAAAAAAAAHAA4AAQAAAAAAAAAGAA4AAQAAAAAAAAAFAA4AAQAAAAAAAAAEAA4AAQAAAAAAAAADAA4AAQAAAAAAAAACAA4AAQAAAAAAAAABAA4AAQAAAAAAAAAAAA4AAQAAAAAAAAAAAAIAAQAAAAAAAAABAAIAAQAAAAAAAAACAAIAAQAAAAAAAAADAAIAAQAAAAAAAAAEAAIAAQAAAAAAAAAFAAIAAQAAAAAAAAAGAAIAAQAAAAAAAAAHAAIAAQAAAAAAAAAIAAIAAQAAAAAAAAAJAAIAAQAAAAAAAAAKAAIAAQAAAAAAAAALAAIAAQAAAAAAAAAMAAIAAQAAAAAAAAANAAIAAQAAAAAAAAAOAAIAAQAAAAAAAAAPAAEAAQAAAAAAAAAOAAEAAQAAAAAAAAANAAEAAQAAAAAAAAAMAAEAAQAAAAAAAAALAAEAAQAAAAAAAAAKAAEAAQAAAAAAAAAJAAEAAQAAAAAAAAAIAAEAAQAAAAAAAAAHAAEAAQAAAAAAAAAGAAEAAQAAAAAAAAAFAAEAAQAAAAAAAAAEAAEAAQAAAAAAAAADAAEAAQAAAAAAAAACAAEAAQAAAAAAAAABAAEAAQAAAAAAAAAAAAEAAQAAAAAAAAAAAAAAAQAAAAAAAAABAAAAAQAAAAAAAAACAAAAAQAAAAAAAAADAAAAAQAAAAAAAAAEAAAAAQAAAAAAAAAFAAAAAQAAAAAAAAAGAAAAAQAAAAAAAAAHAAAAAQAAAAAAAAAIAAAAAQAAAAAAAAAJAAAAAQAAAAAAAAAKAAAAAQAAAAAAAAALAAAAAQAAAAAAAAAMAAAAAQAAAAAAAAANAAAAAQAAAAAAAAAOAAAAAQAAAAAAAAAPAAAAAQAAAAAAAAAQAAAAAQAAAAAAAAD//wMAAQAAAAAAAAD//wQAAQAAAAAAAAAAAAgAAQAAAAAAAAAAAAkAAQAAAAAAAAAAAAoAAQAAAAAAAAAAAAsAAQAAAAAAAAAAAAwAAQAAAAAAAAABAAgAAQAAAAAAAAABAAkAAQAAAAAAAAABAAoAAQAAAAAAAAABAAsAAQAAAAAAAAABAAwAAQAAAAAAAAACAAgAAQAAAAAAAAACAAkAAQAAAAAAAAACAAoAAQAAAAAAAAACAAsAAQAAAAAAAAACAAwAAQAAAAAAAAADAAgAAQAAAAAAAAADAAkAAQAAAAAAAAADAAoAAQAAAAAAAAADAAsAAQAAAAAAAAADAAwAAQAAAAAAAAAEAAgAAQAAAAAAAAAEAAkAAQAAAAAAAAAEAAoAAQAAAAAAAAAEAAsAAQAAAAAAAAAEAAwAAQAAAAAAAAAFAAgAAQAAAAAAAAAFAAkAAQAAAAAAAAAFAAoAAQAAAAAAAAAFAAsAAQAAAAAAAAAFAAwAAQAAAAAAAAAGAAgAAQAAAAAAAAAGAAkAAQAAAAAAAAAGAAoAAQAAAAAAAAAGAAsAAQAAAAAAAAAGAAwAAQAAAAAAAAAHAAgAAQAAAAAAAAAHAAkAAQAAAAAAAAAHAAoAAQAAAAAAAAAHAAsAAQAAAAAAAAAHAAwAAQAAAAAAAAAIAAgAAQAAAAAAAAAIAAkAAQAAAAAAAAAIAAoAAQAAAAAAAAAIAAsAAQAAAAAAAAAIAAwAAQAAAAAAAAAJAAgAAQAAAAAAAAAJAAkAAQAAAAAAAAAJAAoAAQAAAAAAAAAJAAsAAQAAAAAAAAAJAAwAAQAAAAAAAAAKAAgAAQAAAAAAAAAKAAkAAQAAAAAAAAAKAAoAAQAAAAAAAAAKAAsAAQAAAAAAAAAKAAwAAQAAAAAAAAAKAA0AAQAAAAAAAAAKAA4AAQAAAAAAAAALAAgAAQAAAAAAAAALAAkAAQAAAAAAAAALAAoAAQAAAAAAAAALAAsAAQAAAAAAAAALAAwAAQAAAAAAAAALAA0AAQAAAAAAAAALAA4AAQAAAAAAAAAMAAgAAQAAAAAAAAAMAAkAAQAAAAAAAAAMAAoAAQAAAAAAAAAMAAsAAQAAAAAAAAAMAAwAAQAAAAAAAAAMAA0AAQAAAAAAAAAMAA4AAQAAAAAAAAAQAP//AQAAAAAAAAAQAP7/AQAAAAAAAAAQAP3/AQAAAAAAAAAQAPz/AQAAAAAAAAAQAPv/AQAAAAAAAAAQAPr/AQAAAAAAAAAQAPn/AQAAAAAAAAAQAPj/AQAAAAAAAAAQAPf/AQAAAAAAAAAQAPb/AQAAAAAAAAAXAAgAAQAAAAAAAAAYAAgAAQAAAAAAAAAZAAgAAQAAAAAAAAAaAAgAAQAAAAAAAAAbAAgAAQAAAAAAAAAcAAgAAQAAAAAAAAAYAAkAAQAAAAAAAAAZAAkAAQAAAAAAAAAaAAkAAQAAAAAAAAAbAAkAAQAAAAAAAAAZAAoAAQAAAAAAAQAaAAoAAQAAAAAAAQAZAAsAAQAAAAAAAAAZAAwAAQAAAAAAAAAZAA0AAQAAAAAAAAAZAA4AAQAAAAAAAAAaAA4AAQAAAAAAAAAaAA0AAQAAAAAAAAAaAAwAAQAAAAAAAAAZAAQAAgAAAAAABwAaAAQAAgAAAAAACAAYAAYAAgAAAAAABAAZAAYAAgAAAAAABAAaAAYAAgAAAAAABAAbAAYAAgAAAAAABAAaAAsAAQAAAAAAAAABAAMAAQADAAAAAAALAAMAAQADAAAAAAAGAAMAAQADAAAAAAAGAAcAAQADAAIAAAALAAcAAQADAAIAAAALAAQAAQADAAEAAAALAAUAAQADAAEAAAALAAYAAQADAAEAAAAGAAQAAQADAAEAAAAGAAUAAQADAAEAAAAGAAYAAQADAAEAAAABAAQAAQADAAEAAAAAAAUAAQAAAAAAAAAAAAYAAQAAAAAAAAAAAAcAAQAAAAAAAAABAAcAAQAAAAAAAAABAAYAAQAAAAAAAAACAAcAAQAAAAAAAAABAAUAAQADAAIAAAAMAA8AAQAAAAAAAAAZAA8AAQAAAAAAAAAaAA8AAQAAAAAAAAAnAAgAAQAAAAAAAAAnAAcAAQAAAAAAAAAnAAYAAQAAAAAAAAAnAAUAAQAAAAAAAAAnAAAAAQAAAAAAAAAnAAEAAQAAAAAAAAAnAAIAAQAAAAAAAAAnAAMAAQAAAAAAAAAnAAQAAQAAAAAAAAAnAPb/AQAAAAAAAAAnAPf/AQAAAAAAAAAnAPv/AQAAAAAAAAAnAPz/AQAAAAAAAAAnAP3/AQAAAAAAAAAnAP7/AQAAAAAAAAAnAP//AQAAAAAAAAAnAPr/AQAAAAAAAAAnAPn/AQAAAAAAAAAnAPj/AQAAAAAAAAA=")
+tile_set = ExtResource("7_wbuvp")
 navigation_enabled = false
 
 [node name="HUD" parent="." unique_id=469826780 instance=ExtResource("11_dof72")]
@@ -119,44 +54,110 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=726893077]
-
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground" unique_id=1921302755]
-texture = SubResource("GradientTexture2D_5eyqf")
-centered = false
-metadata/_edit_lock_ = true
-
-[node name="TreesBack" type="ParallaxLayer" parent="ParallaxBackground" unique_id=610723256]
-motion_scale = Vector2(0.65, 0)
-motion_mirroring = Vector2(1024, 0)
-
-[node name="1-1Bg" type="Sprite2D" parent="ParallaxBackground/TreesBack" unique_id=1833295366]
-position = Vector2(256, 336)
-texture = ExtResource("10_wbuvp")
-metadata/_edit_lock_ = true
-
-[node name="1-1Bg2" type="Sprite2D" parent="ParallaxBackground/TreesBack" unique_id=808447182]
-position = Vector2(768, 336)
-texture = ExtResource("10_wbuvp")
-metadata/_edit_lock_ = true
-
-[node name="TreesFore" type="ParallaxLayer" parent="ParallaxBackground" unique_id=837692547]
-motion_scale = Vector2(0.8, 0)
-motion_mirroring = Vector2(1024, 0)
-
-[node name="1-1Bg1" type="Sprite2D" parent="ParallaxBackground/TreesFore" unique_id=23313665]
-position = Vector2(256, 208)
-texture = ExtResource("11_32lsa")
-metadata/_edit_lock_ = true
-
-[node name="1-1Bg2" type="Sprite2D" parent="ParallaxBackground/TreesFore" unique_id=130014505]
-position = Vector2(768, 208)
-texture = ExtResource("11_32lsa")
-metadata/_edit_lock_ = true
-
-[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1701957936]
+[node name="BGFront" type="Parallax2D" parent="." unique_id=1701957936]
 z_index = -100
+scroll_scale = Vector2(0.5, 1)
+repeat_size = Vector2(1023, 0)
 metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="BGFront" unique_id=1284335875]
+position = Vector2(511, 240)
+texture = ExtResource("10_wbuvp")
+
+[node name="BGBack" type="Parallax2D" parent="." unique_id=470798115]
+z_index = -101
+scroll_scale = Vector2(0.2, 1)
+repeat_size = Vector2(1022, 0)
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="BGBack" unique_id=1013181188]
+position = Vector2(255, 302)
+texture = ExtResource("11_32lsa")
+
+[node name="Sprite2D2" type="Sprite2D" parent="BGBack" unique_id=964483880]
+position = Vector2(766, 302)
+texture = ExtResource("11_32lsa")
+
+[node name="Centipedes" type="Node2D" parent="." unique_id=1348991023]
+
+[node name="CentipedeSMW2" parent="Centipedes" unique_id=1688669479 instance=ExtResource("11_in1nn")]
+position = Vector2(432, 256)
+speed = 110.0
+waiting = 0.1
+centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
+trigger_area = Rect2(-8, 0, 48, 480)
+
+[node name="CentipedeSMW3" parent="Centipedes" unique_id=191507410 instance=ExtResource("11_in1nn")]
+position = Vector2(432, 256)
+speed = 110.0
+waiting = 0.1
+centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
+trigger_area = Rect2(-8, 0, 48, 480)
+
+[node name="CentipedeSMW4" parent="Centipedes" unique_id=729126910 instance=ExtResource("11_in1nn")]
+position = Vector2(432, 256)
+speed = 110.0
+waiting = 0.1
+centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
+trigger_area = Rect2(-8, 0, 48, 480)
+
+[node name="CentipedeSMW5" parent="Centipedes" unique_id=6745508 instance=ExtResource("11_in1nn")]
+position = Vector2(432, 256)
+speed = 110.0
+waiting = 0.1
+centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
+trigger_area = Rect2(-8, 0, 48, 480)
+
+[node name="CentipedeSMW6" parent="Centipedes" unique_id=1155380736 instance=ExtResource("11_in1nn")]
+position = Vector2(432, 256)
+speed = 110.0
+waiting = 0.1
+centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
+trigger_area = Rect2(-8, 0, 48, 480)
+
+[node name="CentipedeSMW7" parent="Centipedes" unique_id=1156157841 instance=ExtResource("11_in1nn")]
+position = Vector2(432, 256)
+speed = 110.0
+waiting = 0.1
+centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
+trigger_area = Rect2(-8, 0, 48, 480)
+
+[node name="CentipedeSMW8" parent="Centipedes" unique_id=257046487 instance=ExtResource("11_in1nn")]
+position = Vector2(432, 256)
+speed = 110.0
+waiting = 0.1
+centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
+trigger_area = Rect2(-8, 0, 48, 480)
+
+[node name="CentipedeSMW9" parent="Centipedes" unique_id=1847372139 instance=ExtResource("11_in1nn")]
+position = Vector2(432, 256)
+speed = 110.0
+waiting = 0.1
+centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
+trigger_area = Rect2(-8, 0, 48, 480)
+
+[node name="CentipedeSMW10" parent="Centipedes" unique_id=1800300662 instance=ExtResource("11_in1nn")]
+position = Vector2(432, 256)
+speed = 110.0
+waiting = 0.1
+centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
+trigger_area = Rect2(-8, 0, 48, 480)
+
+[node name="CentipedeSMW11" parent="Centipedes" unique_id=1220610249 instance=ExtResource("11_in1nn")]
+position = Vector2(432, 256)
+speed = 110.0
+waiting = 0.1
+centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
+trigger_area = Rect2(-8, 0, 48, 480)
+
+[node name="CentipedeSMW" parent="Centipedes" unique_id=746693803 instance=ExtResource("11_in1nn")]
+position = Vector2(432, 256)
+speed = 110.0
+waiting = 0.1
+centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
+trigger_area = Rect2(-8, 0, 48, 480)
 
 [node name="CentipedePathpoints" parent="." unique_id=2073007238 instance=ExtResource("11_3uv0o")]
 
@@ -164,70 +165,16 @@ metadata/_edit_lock_ = true
 position = Vector2(432, 256)
 
 [node name="CentipedePathpoint2" parent="CentipedePathpoints" unique_id=1874034938 instance=ExtResource("12_cvtch")]
-position = Vector2(656, 256)
+position = Vector2(720, 256)
 
 [node name="CentipedePathpoint3" parent="CentipedePathpoints" unique_id=2000188784 instance=ExtResource("12_cvtch")]
-position = Vector2(656, 320)
+position = Vector2(720, 320)
 
 [node name="CentipedePathpoint4" parent="CentipedePathpoints" unique_id=1097617912 instance=ExtResource("12_cvtch")]
-position = Vector2(832, 320)
+position = Vector2(944, 320)
 
 [node name="CentipedePathpoint5" parent="CentipedePathpoints" unique_id=711929153 instance=ExtResource("12_cvtch")]
-position = Vector2(1024, 128)
+position = Vector2(944, 256)
 
-[node name="Centipedes" type="Node2D" parent="." unique_id=1348991023]
-
-[node name="CentipedeSMW2" parent="Centipedes" unique_id=1688669479 instance=ExtResource("11_in1nn")]
-position = Vector2(432, 256)
-centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
-trigger_area = Rect2(-8, 0, 48, 480)
-
-[node name="CentipedeSMW3" parent="Centipedes" unique_id=191507410 instance=ExtResource("11_in1nn")]
-position = Vector2(432, 256)
-centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
-trigger_area = Rect2(-8, 0, 48, 480)
-
-[node name="CentipedeSMW4" parent="Centipedes" unique_id=729126910 instance=ExtResource("11_in1nn")]
-position = Vector2(432, 256)
-centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
-trigger_area = Rect2(-8, 0, 48, 480)
-
-[node name="CentipedeSMW5" parent="Centipedes" unique_id=6745508 instance=ExtResource("11_in1nn")]
-position = Vector2(432, 256)
-centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
-trigger_area = Rect2(-8, 0, 48, 480)
-
-[node name="CentipedeSMW6" parent="Centipedes" unique_id=1155380736 instance=ExtResource("11_in1nn")]
-position = Vector2(432, 256)
-centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
-trigger_area = Rect2(-8, 0, 48, 480)
-
-[node name="CentipedeSMW7" parent="Centipedes" unique_id=1156157841 instance=ExtResource("11_in1nn")]
-position = Vector2(432, 256)
-centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
-trigger_area = Rect2(-8, 0, 48, 480)
-
-[node name="CentipedeSMW8" parent="Centipedes" unique_id=257046487 instance=ExtResource("11_in1nn")]
-position = Vector2(432, 256)
-centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
-trigger_area = Rect2(-8, 0, 48, 480)
-
-[node name="CentipedeSMW9" parent="Centipedes" unique_id=1847372139 instance=ExtResource("11_in1nn")]
-position = Vector2(432, 256)
-centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
-trigger_area = Rect2(-8, 0, 48, 480)
-
-[node name="CentipedeSMW10" parent="Centipedes" unique_id=1800300662 instance=ExtResource("11_in1nn")]
-position = Vector2(432, 256)
-centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
-trigger_area = Rect2(-8, 0, 48, 480)
-
-[node name="CentipedeSMW11" parent="Centipedes" unique_id=1220610249 instance=ExtResource("11_in1nn")]
-position = Vector2(432, 256)
-centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
-trigger_area = Rect2(-8, 0, 48, 480)
-
-[node name="CentipedeSMW" parent="Centipedes" unique_id=746693803 instance=ExtResource("11_in1nn")]
-position = Vector2(432, 256)
-centipede_pathpoints_path = NodePath("../../CentipedePathpoints")
-trigger_area = Rect2(-8, 0, 48, 480)
+[node name="CentipedePathpoint6" parent="CentipedePathpoints" unique_id=1267592559 instance=ExtResource("12_cvtch")]
+position = Vector2(1136, 256)

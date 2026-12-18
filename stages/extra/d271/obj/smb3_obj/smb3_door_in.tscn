@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b74vew0k6cj6e"]
+
+[ext_resource type="PackedScene" uid="uid://b15mtpvvr38vx" path="res://engine/objects/warps/door/door_in.tscn" id="1_ap3ql"]
+[ext_resource type="Texture2D" uid="uid://bkug3o8onpvhr" path="res://gfx/d271/smb3/smb3_door.png" id="2_cyulf"]
+[ext_resource type="SpriteFrames" uid="uid://dofgak6l0usre" path="res://stages/extra/d271/prefabs/smb3_door_animation.tres" id="2_vydmj"]
+
+[node name="DoorIn" unique_id=625661437 instance=ExtResource("1_ap3ql")]
+sprite_frames = ExtResource("2_vydmj")
+
+[node name="SpriteBG" parent="." index="0" unique_id=1710566795]
+texture = ExtResource("2_cyulf")
+region_enabled = true
+region_rect = Rect2(128, 0, 32, 64)
+
+[node name="AnimatedSprite2D" parent="." index="1" unique_id=527929244]
+sprite_frames = ExtResource("2_vydmj")

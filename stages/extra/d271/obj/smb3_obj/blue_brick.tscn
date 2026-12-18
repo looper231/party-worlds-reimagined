@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://di72i88f7ujbl"]
+
+[ext_resource type="PackedScene" uid="uid://3tgyqgylcvji" path="res://engine/objects/bumping_blocks/brick/brick_blue.tscn" id="1_f0o3i"]
+[ext_resource type="SpriteFrames" uid="uid://cs4c4ly24lji2" path="res://stages/extra/d271/prefabs/smb3_brick_blue.tres" id="2_w1ncy"]
+
+[node name="Brick" unique_id=272787534 instance=ExtResource("1_f0o3i")]
+
+[node name="AnimatedSprite2D" parent="Sprites" parent_id_path=PackedInt32Array(71549024) index="1" unique_id=1077893406]
+sprite_frames = ExtResource("2_w1ncy")

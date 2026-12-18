@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://6mo8kgdv6j7o"]
+
+[ext_resource type="PackedScene" uid="uid://5pmwnbbklcjj" path="res://engine/objects/enemies/spikes/spike.tscn" id="1_i6b8d"]
+[ext_resource type="Texture2D" uid="uid://fbxi5htukkcy" path="res://gfx/d271/smb3/smb3_spike.png" id="2_yyhc1"]
+
+[node name="Spike" unique_id=247076585 instance=ExtResource("1_i6b8d")]
+
+[node name="CollisionPolygon2D" parent="." index="0" unique_id=1223536454]
+polygon = PackedVector2Array(-8, -32, 0, 0, -16, 0)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="." index="1" unique_id=376645826]
+visible = false
+position = Vector2(16, 0)
+polygon = PackedVector2Array(-8, -32, 0, 0, -16, 0)
+
+[node name="Sprite" parent="." index="2" unique_id=841909151]
+texture = ExtResource("2_yyhc1")

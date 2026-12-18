@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://pfmr33sjl5dk"]
+
+[ext_resource type="PackedScene" uid="uid://bnr3rfhkdf6j2" path="res://engine/objects/bumping_blocks/question_block/question_block.tscn" id="1_eu0l2"]
+[ext_resource type="PackedScene" uid="uid://b8kgbn8f7lvf0" path="res://engine/objects/items/coin/coin.tscn" id="2_v4mjx"]
+[ext_resource type="Script" uid="uid://chvjy6okoognf" path="res://engine/objects/powerups/instance_powerup.gd" id="3_c8bfc"]
+[ext_resource type="SpriteFrames" uid="uid://7u4ea33clorv" path="res://stages/extra/d271/prefabs/smb3_blue_qblock.tres" id="4_v4mjx"]
+[ext_resource type="Texture2D" uid="uid://cv4ajosu5y5xl" path="res://engine/objects/items/coin/texture.png" id="4_womcb"]
+
+[sub_resource type="Resource" id="Resource_7ag58"]
+resource_local_to_scene = true
+script = ExtResource("3_c8bfc")
+creation_nodepack = ExtResource("2_v4mjx")
+trans_inheritances = 7
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t3wug"]
+atlas = ExtResource("4_womcb")
+region = Rect2(0, 0, 32, 32)
+
+[node name="QuestionBlock" unique_id=1319373763 instance=ExtResource("1_eu0l2")]
+result = SubResource("Resource_7ag58")
+
+[node name="AnimatedSprite2D" parent="Sprites" parent_id_path=PackedInt32Array(1632475222) index="1" unique_id=173702970]
+sprite_frames = ExtResource("4_v4mjx")
+
+[node name="ItemDisplayer" parent="Sprites" parent_id_path=PackedInt32Array(1632475222) index="2" unique_id=755681795]
+texture = SubResource("AtlasTexture_t3wug")
