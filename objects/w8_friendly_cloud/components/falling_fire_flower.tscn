@@ -83,7 +83,7 @@ appear_speed = 0.0
 appear_visible = 0.0
 appear_collectable = 0.0
 sprite = NodePath("Sprite")
-gravity_scale = 0.2
+gravity_scale = 0.9
 max_falling_speed = 500.0
 metadata/_edit_pinned_properties_ = [&"max_falling_speed", &"gravity_scale"]
 
