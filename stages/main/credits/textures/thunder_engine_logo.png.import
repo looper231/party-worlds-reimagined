@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c5pn73y35wetd"
-path="res://.godot/imported/engine_icon.png-b149a60821cfe1352ec51f5526ab7adb.ctex"
+uid="uid://cktlxdmmnamwx"
+path="res://.godot/imported/thunder_engine_logo.png-0d2d5f14f8dddc2f47f6d04f4a52a034.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://stages/main/credits/textures/engine_icon.png"
-dest_files=["res://.godot/imported/engine_icon.png-b149a60821cfe1352ec51f5526ab7adb.ctex"]
+source_file="res://stages/main/credits/textures/thunder_engine_logo.png"
+dest_files=["res://.godot/imported/thunder_engine_logo.png-0d2d5f14f8dddc2f47f6d04f4a52a034.ctex"]
 
 [params]
 

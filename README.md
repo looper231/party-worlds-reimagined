@@ -66,9 +66,10 @@ Sonikku, Askywalker, Yingchun Soul, SuperSledgeBro,<br/>
 Walmaker2022, Gamma V, Sednaiur, Crafink,<br/>
 Shikaternia, Evan.F, Hellfire, Electro_Kun,<br/>
 SuperMany, SerafimGWS, Random.Nick, Pixelator,<br/>
-Eevee, Smuglutena, Nitrox, Nicelife
+Eevee, Smuglutena, Nitrox, Nicelife,<br/>
+CoreShinobi124
 
-Mario assets: Nintendo<br/>
+Vanilla Mario assets: Nintendo<br/>
 Touhou assets: Team Shanghai Alice - ZUN
 
 </div>
@@ -90,8 +91,8 @@ Team Shanghai Alice
 **SFX Sources:**
 
 The Sounds Resource, Nintendo,<br/>
-Team Shanghai Alice, Public Domain,<br/>
-Trick Nostalgie
+Team Shanghai Alice, Trick Nostalgie,<br/>
+Public Domain
 
 </div>
 
