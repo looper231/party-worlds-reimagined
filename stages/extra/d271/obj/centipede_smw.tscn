@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://d2mlgd3sub1t5"]
+
+[ext_resource type="PackedScene" uid="uid://c02e27qkcrmvw" path="res://engine/objects/centipede/centipede.tscn" id="1_e1aco"]
+[ext_resource type="Texture2D" uid="uid://7k46sqqmk7cl" path="res://gfx/d271/smb3/snake_smw.png" id="2_k7dgi"]
+[ext_resource type="AudioStream" uid="uid://jq5c1haa1twb" path="res://stages/extra/d271/obj/nsmbwii_snakeblock.wav" id="2_v1y82"]
+
+[node name="CentipedeSMW" unique_id=1688669479 instance=ExtResource("1_e1aco")]
+moving_sound = ExtResource("2_v1y82")
+
+[node name="Spikeball" parent="." index="1" unique_id=562455977]
+visible = false
+texture = null
+
+[node name="Sprite2D" parent="." index="2" unique_id=398984377]
+texture = ExtResource("2_k7dgi")
