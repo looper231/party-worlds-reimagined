@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dvuob42k7fykm"]
+
+[ext_resource type="PackedScene" uid="uid://h3wdek115xb4" path="res://engine/objects/platform/donut_lift.tscn" id="1_1w1nj"]
+
+[node name="DonutLift" unique_id=971174920 instance=ExtResource("1_1w1nj")]
+respawnable = true

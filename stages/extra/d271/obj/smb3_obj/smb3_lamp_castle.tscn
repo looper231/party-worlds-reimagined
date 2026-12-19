@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://qm6r6lrjesh4"]
+
+[ext_resource type="PackedScene" uid="uid://kobrygxpt5kd" path="res://engine/tilesets/underground/scenes/lamp-castle.tscn" id="1_yp8bl"]
+[ext_resource type="Texture2D" uid="uid://h3mavfvsswcf" path="res://gfx/d271/smb3/fortress_smb3.png" id="2_1gn8v"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lxaxb"]
+atlas = ExtResource("2_1gn8v")
+region = Rect2(96, 96, 32, 32)
+
+[node name="Sprite2D7" unique_id=60087750 instance=ExtResource("1_yp8bl")]
+position = Vector2(0, 0)
+texture = SubResource("AtlasTexture_lxaxb")

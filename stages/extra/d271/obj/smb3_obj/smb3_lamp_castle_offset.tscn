@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dk7447fm8kyic"]
+
+[ext_resource type="PackedScene" uid="uid://qm6r6lrjesh4" path="res://stages/extra/d271/obj/smb3_obj/smb3_lamp_castle.tscn" id="1_e7weo"]
+
+[node name="Sprite2D7" unique_id=60087750 instance=ExtResource("1_e7weo")]
+position = Vector2(16, 0)

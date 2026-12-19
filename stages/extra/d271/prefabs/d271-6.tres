@@ -1,6 +1,5 @@
 [gd_resource type="TileSet" format=3 uid="uid://bxw8cxtp0mmwa"]
 
-[ext_resource type="Texture2D" uid="uid://lomx01s1ohnj" path="res://gfx/worldfinal/10-3pipe.png" id="1_ov1te"]
 [ext_resource type="Texture2D" uid="uid://h3mavfvsswcf" path="res://gfx/d271/smb3/fortress_smb3.png" id="1_x052w"]
 [ext_resource type="PackedScene" uid="uid://cajclcsr1dy38" path="res://stages/extra/d271/obj/smb3_obj/blue_bumping_blocks/poisonous_question_block.tscn" id="2_vr8pj"]
 [ext_resource type="PackedScene" uid="uid://dnjmqael82mb5" path="res://stages/extra/d271/obj/smb3_obj/coin.tscn" id="3_0oeg0"]
@@ -13,34 +12,13 @@
 [ext_resource type="PackedScene" uid="uid://e0fc35khrd18" path="res://engine/objects/enemies/buzzle_bettle/buzzle_beetle.tscn" id="10_ov1te"]
 [ext_resource type="PackedScene" uid="uid://vqn6y17pt5mx" path="res://engine/objects/enemies/goombas/goomba.tscn" id="11_k3lqi"]
 [ext_resource type="PackedScene" uid="uid://crb8jkwa0r1dl" path="res://engine/objects/enemies/spinies/spiny_iron.tscn" id="12_a2urk"]
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_k3lqi"]
-texture = ExtResource("1_ov1te")
-texture_region_size = Vector2i(32, 32)
-0:0/0 = 0
-0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-1:0/0 = 0
-1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-2:0/0 = 0
-2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-3:0/0 = 0
-3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-4:0/0 = 0
-4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-0:1/0 = 0
-0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-1:1/0 = 0
-1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-2:1/0 = 0
-2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-3:1/0 = 0
-3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-4:1/0 = 0
-4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-0:2/0 = 0
-0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-1:2/0 = 0
-1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+[ext_resource type="PackedScene" uid="uid://b4bjvmqtj8nv0" path="res://engine/objects/enemies/dry_bones/dry_bones.tscn" id="13_1ypqu"]
+[ext_resource type="Texture2D" uid="uid://c8xsgh5igrgoq" path="res://gfx/d271/smb3/smb3_purple_pipe.png" id="13_ov1te"]
+[ext_resource type="PackedScene" uid="uid://qm6r6lrjesh4" path="res://stages/extra/d271/obj/smb3_obj/smb3_lamp_castle.tscn" id="14_k3lqi"]
+[ext_resource type="PackedScene" uid="uid://cmt22ua3i8s4c" path="res://engine/objects/enemies/boo/boo.tscn" id="14_ljgdn"]
+[ext_resource type="PackedScene" uid="uid://h3wdek115xb4" path="res://engine/objects/platform/donut_lift.tscn" id="15_a2urk"]
+[ext_resource type="PackedScene" uid="uid://dvuob42k7fykm" path="res://stages/extra/d271/obj/perma_donut_lift.tscn" id="16_k5qpq"]
+[ext_resource type="PackedScene" uid="uid://dk7447fm8kyic" path="res://stages/extra/d271/obj/smb3_obj/smb3_lamp_castle_offset.tscn" id="19_ljgdn"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wkgaq"]
 texture = ExtResource("1_x052w")
@@ -65,15 +43,20 @@ texture_region_size = Vector2i(32, 32)
 2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
 2:0/0 = 0
 2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
-0:3/size_in_atlas = Vector2i(2, 2)
-0:3/0 = 0
-0:3/0/texture_origin = Vector2i(-16, -16)
 6:2/0 = 0
 6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:3/next_alternative_id = 2
 2:3/0 = 0
 2:3/0/z_index = -1
+2:3/1 = 1
+2:3/1/texture_origin = Vector2i(-16, 0)
+2:3/1/z_index = -1
+2:4/next_alternative_id = 2
 2:4/0 = 0
 2:4/0/z_index = -1
+2:4/1 = 1
+2:4/1/texture_origin = Vector2i(-16, 0)
+2:4/1/z_index = -1
 3:3/0 = 0
 3:3/0/z_index = -1
 3:0/0 = 0
@@ -103,6 +86,20 @@ texture_region_size = Vector2i(32, 32)
 5:3/size_in_atlas = Vector2i(1, 2)
 5:3/0 = 0
 5:3/0/z_index = -1
+4:3/next_alternative_id = 2
+4:3/0 = 0
+4:3/0/z_index = -1
+4:3/1 = 1
+4:3/1/texture_origin = Vector2i(-16, 0)
+4:3/1/z_index = -1
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:4/0 = 0
+1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:4/0 = 0
+0:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_dmlqb"]
 resource_name = "Bonus"
@@ -120,6 +117,35 @@ scenes/1/scene = ExtResource("9_vue07")
 scenes/2/scene = ExtResource("10_ov1te")
 scenes/3/scene = ExtResource("11_k3lqi")
 scenes/4/scene = ExtResource("12_a2urk")
+scenes/5/scene = ExtResource("13_1ypqu")
+scenes/6/scene = ExtResource("14_ljgdn")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_k3lqi"]
+texture = ExtResource("13_ov1te")
+texture_region_size = Vector2i(32, 32)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:0/1 = 1
+0:0/1/flip_v = true
+0:0/1/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:0/next_alternative_id = 2
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:0/1 = 1
+1:0/1/flip_v = true
+1:0/1/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_ov1te"]
+resource_name = "Sceneries"
+scenes/1/scene = ExtResource("14_k3lqi")
+scenes/2/scene = ExtResource("15_a2urk")
+scenes/3/scene = ExtResource("16_k5qpq")
+scenes/4/scene = ExtResource("19_ljgdn")
 
 [resource]
 tile_size = Vector2i(32, 32)
@@ -128,4 +154,5 @@ physics_layer_0/collision_mask = 0
 sources/1 = SubResource("TileSetAtlasSource_wkgaq")
 sources/2 = SubResource("TileSetScenesCollectionSource_dmlqb")
 sources/3 = SubResource("TileSetScenesCollectionSource_x052w")
-sources/0 = SubResource("TileSetAtlasSource_k3lqi")
+sources/4 = SubResource("TileSetAtlasSource_k3lqi")
+sources/5 = SubResource("TileSetScenesCollectionSource_ov1te")
