@@ -248,13 +248,13 @@ position = Vector2(4896, 64)
 rotation = -3.1415925
 
 [node name="PiranhaGoomba" parent="Enemies" unique_id=1890104812 instance=ExtResource("32_8ip5q")]
-position = Vector2(7808, 320)
+position = Vector2(7968, 320)
 
 [node name="PiranhaGoomba2" parent="Enemies" unique_id=218211651 instance=ExtResource("32_8ip5q")]
 position = Vector2(7648, 320)
 
 [node name="PiranhaGreen3" parent="Enemies" unique_id=674611549 instance=ExtResource("20_pm6o7")]
-position = Vector2(7968, 320)
+position = Vector2(7808, 320)
 
 [node name="PiranhaGreen4" parent="Enemies" unique_id=551743688 instance=ExtResource("20_pm6o7")]
 position = Vector2(8736, 224)
@@ -353,20 +353,20 @@ scale = Vector2(1, 6.5)
 texture = ExtResource("31_8lh2r")
 
 [connection signal="collided_wall" from="Main/Goomba" to="Main/Goomba" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@21310" to="Main/@CharacterBody2D@21310" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@21311" to="Main/@CharacterBody2D@21311" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@21312" to="Main/@CharacterBody2D@21312" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@21359" to="Main/@CharacterBody2D@21359" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@44304" to="Main/@CharacterBody2D@44304" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@44305" to="Main/@CharacterBody2D@44305" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@44306" to="Main/@CharacterBody2D@44306" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@44353" to="Main/@CharacterBody2D@44353" method="turn_x"]
 [connection signal="collided_wall" from="Main/SpinyRed" to="Main/SpinyRed" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@21399" to="Main/@CharacterBody2D@21399" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@44393" to="Main/@CharacterBody2D@44393" method="turn_x"]
 [connection signal="collided_wall" from="Main/KoopaRed" to="Main/KoopaRed" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@21403" to="Main/@CharacterBody2D@21403" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@21404" to="Main/@CharacterBody2D@21404" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@21502" to="Main/@CharacterBody2D@21502" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@21503" to="Main/@CharacterBody2D@21503" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@21504" to="Main/@CharacterBody2D@21504" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@21505" to="Main/@CharacterBody2D@21505" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@21506" to="Main/@CharacterBody2D@21506" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@21595" to="Main/@CharacterBody2D@21595" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@21596" to="Main/@CharacterBody2D@21596" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@21597" to="Main/@CharacterBody2D@21597" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@44397" to="Main/@CharacterBody2D@44397" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@44398" to="Main/@CharacterBody2D@44398" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@44496" to="Main/@CharacterBody2D@44496" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@44497" to="Main/@CharacterBody2D@44497" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@44498" to="Main/@CharacterBody2D@44498" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@44499" to="Main/@CharacterBody2D@44499" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@44500" to="Main/@CharacterBody2D@44500" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@44589" to="Main/@CharacterBody2D@44589" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@44590" to="Main/@CharacterBody2D@44590" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@44591" to="Main/@CharacterBody2D@44591" method="turn_x"]
