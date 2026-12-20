@@ -5,7 +5,7 @@ const AYA_VIEWFINDER = preload("res://objects/boss_touhou/boss_w9/attacks/bullet
 const sc3_arrow_speed_max: float = 800.0
 const sc3_arrow_speed_min: float = 70.0
 const sc3_arrow_dist: float = 20.0
-const sc3_arrow_number_per_burst: int = 300
+const sc3_arrow_number_per_burst: int = 290
 const sc3_arrow_range: float = deg_to_rad(42)
 const sc3_boss_leap_time: float = 0.5
 const sc3_viewfinder_distance_from_boss: float = 90.0
@@ -15,6 +15,7 @@ const sc3_rest_time: float = 1.9
 var viewfinder_bullet: CameraViewfinder
 @onready var ViewfinderTimer: Timer = $ViewfinderExistTimer
 @onready var RestTimer: Timer = $RestTimer
+@onready var QUALITY = SettingsManager.QUALITY
 
 var photos_attempted: int = 0
 var sc3_actual_leap_time: float
@@ -65,7 +66,7 @@ func _physics_process(delta: float) -> void:
 		# Shoot away from player
 		var shoot_range_min = aim_at_player() + (sc3_arrow_range / 2)
 		var shoot_range_max = aim_at_player() + ((PI*2) - (sc3_arrow_range / 2))
-		shoot_wave(BULLET_ARROW_RED, sc3_arrow_dist, sc3_arrow_number_per_burst, shoot_range_min, shoot_range_max)
+		shoot_wave(BULLET_ARROW_RED, sc3_arrow_dist, get_arrow_per_burst(), shoot_range_min, shoot_range_max)
 		await _set_timer(0.4)
 		var origin_point = Vector2(boss.boss_handler.global_position.x, boss.global_position.y)
 		# Jump time
@@ -132,7 +133,6 @@ func shoot_instant_viewfinder(scale: float, angle: float, rotation: float, rotat
 	viewfinder_bullet.instant_flash = true
 	viewfinder_bullet.camera_flash = true
 	viewfinder_bullet.global_rotation = rotation + rotation_offset
-	viewfinder_bullet.scale = Vector2(scale, scale)
 	viewfinder_bullet.start_moving = false
 	viewfinder_bullet.life_time = 0.02
 	Scenes.current_scene.add_child(viewfinder_bullet)
@@ -143,3 +143,12 @@ func shoot_instant_viewfinder(scale: float, angle: float, rotation: float, rotat
 	viewfinder_bullet.global_position = boss.global_position + distance_from_boss
 	viewfinder_bullet.reset_physics_interpolation()
 	viewfinder_bullet.appear_anim()
+
+func get_arrow_per_burst() -> int:
+	var quality = SettingsManager.settings.quality
+	if quality == QUALITY.MID:
+		return clampi(floori(sc3_arrow_number_per_burst * (70.0/100)), 10, sc3_arrow_number_per_burst)
+	elif quality == QUALITY.MIN:
+		return clampi(floori(sc3_arrow_number_per_burst * (55.0/100)), 10, sc3_arrow_number_per_burst)
+	else:
+		return sc3_arrow_number_per_burst

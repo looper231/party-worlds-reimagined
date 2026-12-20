@@ -7,7 +7,7 @@
 [ext_resource type="AudioStream" uid="uid://dcpmh8765gsp5" path="res://objects/boss_touhou/common/sounds/se_shutter.wav" id="3_hu230"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_clw7h"]
-size = Vector2(248, 184)
+size = Vector2(252, 188)
 
 [node name="AyaCamera" type="Area2D" unique_id=109968112]
 z_index = 15

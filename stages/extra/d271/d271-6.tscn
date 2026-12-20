@@ -249,40 +249,40 @@ position = Vector2(1360, 416)
 position = Vector2(1360, 256)
 
 [node name="CentipedePathpoint19" parent="CentipedePathpoints" unique_id=2028559853 instance=ExtResource("12_cvtch")]
-position = Vector2(1840, 256)
-
-[node name="CentipedePathpoint20" parent="CentipedePathpoints" unique_id=844550818 instance=ExtResource("12_cvtch")]
-position = Vector2(1840, 288)
-
-[node name="CentipedePathpoint21" parent="CentipedePathpoints" unique_id=267225632 instance=ExtResource("12_cvtch")]
-position = Vector2(1808, 288)
-
-[node name="CentipedePathpoint22" parent="CentipedePathpoints" unique_id=1255597875 instance=ExtResource("12_cvtch")]
 position = Vector2(1808, 256)
 
+[node name="CentipedePathpoint20" parent="CentipedePathpoints" unique_id=844550818 instance=ExtResource("12_cvtch")]
+position = Vector2(1808, 288)
+
+[node name="CentipedePathpoint21" parent="CentipedePathpoints" unique_id=267225632 instance=ExtResource("12_cvtch")]
+position = Vector2(1840, 288)
+
+[node name="CentipedePathpoint22" parent="CentipedePathpoints" unique_id=1255597875 instance=ExtResource("12_cvtch")]
+position = Vector2(1840, 256)
+
 [node name="CentipedePathpoint10" parent="CentipedePathpoints" unique_id=114977291 instance=ExtResource("12_cvtch")]
-position = Vector2(2032, 256)
-
-[node name="CentipedePathpoint11" parent="CentipedePathpoints" unique_id=931671388 instance=ExtResource("12_cvtch")]
-position = Vector2(2032, 288)
-
-[node name="CentipedePathpoint12" parent="CentipedePathpoints" unique_id=1633882330 instance=ExtResource("12_cvtch")]
-position = Vector2(2000, 288)
-
-[node name="CentipedePathpoint13" parent="CentipedePathpoints" unique_id=1589799558 instance=ExtResource("12_cvtch")]
 position = Vector2(2000, 256)
 
+[node name="CentipedePathpoint11" parent="CentipedePathpoints" unique_id=931671388 instance=ExtResource("12_cvtch")]
+position = Vector2(2000, 288)
+
+[node name="CentipedePathpoint12" parent="CentipedePathpoints" unique_id=1633882330 instance=ExtResource("12_cvtch")]
+position = Vector2(2032, 288)
+
+[node name="CentipedePathpoint13" parent="CentipedePathpoints" unique_id=1589799558 instance=ExtResource("12_cvtch")]
+position = Vector2(2032, 256)
+
 [node name="CentipedePathpoint14" parent="CentipedePathpoints" unique_id=1239040892 instance=ExtResource("12_cvtch")]
-position = Vector2(2224, 256)
+position = Vector2(2192, 256)
 
 [node name="CentipedePathpoint15" parent="CentipedePathpoints" unique_id=1481394042 instance=ExtResource("12_cvtch")]
-position = Vector2(2224, 288)
-
-[node name="CentipedePathpoint16" parent="CentipedePathpoints" unique_id=375177074 instance=ExtResource("12_cvtch")]
 position = Vector2(2192, 288)
 
+[node name="CentipedePathpoint16" parent="CentipedePathpoints" unique_id=375177074 instance=ExtResource("12_cvtch")]
+position = Vector2(2224, 288)
+
 [node name="CentipedePathpoint17" parent="CentipedePathpoints" unique_id=1367879876 instance=ExtResource("12_cvtch")]
-position = Vector2(2192, 256)
+position = Vector2(2224, 256)
 
 [node name="CentipedePathpoint18" parent="CentipedePathpoints" unique_id=1012891250 instance=ExtResource("12_cvtch")]
 position = Vector2(2608, 256)
@@ -467,13 +467,13 @@ offset_bottom = -704.0
 [connection signal="view_section_changed" from="CameraArea" to="CanvasModulate" method="_show_modulate"]
 [connection signal="view_section_changed" from="CameraArea2" to="CanvasModulate" method="_hide_modulate"]
 [connection signal="collided_wall" from="Main/SpinyIron" to="Main/SpinyIron" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@28482" to="Main/@CharacterBody2D@28482" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@28516" to="Main/@CharacterBody2D@28516" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@28517" to="Main/@CharacterBody2D@28517" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@28518" to="Main/@CharacterBody2D@28518" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@29719" to="Main/@CharacterBody2D@29719" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@29753" to="Main/@CharacterBody2D@29753" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@29754" to="Main/@CharacterBody2D@29754" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@29755" to="Main/@CharacterBody2D@29755" method="turn_x"]
 [connection signal="collided_wall" from="Main/DryBones" to="Main/DryBones" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@28572" to="Main/@CharacterBody2D@28572" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@28573" to="Main/@CharacterBody2D@28573" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@28574" to="Main/@CharacterBody2D@28574" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@28575" to="Main/@CharacterBody2D@28575" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@28576" to="Main/@CharacterBody2D@28576" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@29809" to="Main/@CharacterBody2D@29809" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@29810" to="Main/@CharacterBody2D@29810" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@29811" to="Main/@CharacterBody2D@29811" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@29812" to="Main/@CharacterBody2D@29812" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@29813" to="Main/@CharacterBody2D@29813" method="turn_x"]

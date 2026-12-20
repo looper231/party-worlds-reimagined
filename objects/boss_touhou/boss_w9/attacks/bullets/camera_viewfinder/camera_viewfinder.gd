@@ -11,9 +11,11 @@ class_name CameraViewfinder
 @export var destination: Vector2
 @export var homing: bool = false
 @export var homing_speed: float = 5.0
-@export var instant_flash: bool = false
 @export var camera_flash: bool = false
 @export var hatate_camera: bool = false
+@export_group("Instant Shot Settings")
+@export var instant_flash: bool = false
+@export var instant_camera_scale: float = 1.85
 @export_group("Sound Effects")
 @export var player_in_camera: AudioStream
 @export var camera_shutter: AudioStream
@@ -37,8 +39,15 @@ var player: Player
 func _ready() -> void:
 	if instant_flash:
 		camera_flash = true
+		if is_instance_valid(viewfinder_sprite):
+			viewfinder_sprite.scale = Vector2(instant_camera_scale, instant_camera_scale)
 		if is_instance_valid(instant_flash_sprite):
 			instant_flash_sprite.self_modulate.a = 1.0
+		if is_instance_valid(collision_box):
+			if collision_box.shape:
+				var old_shape_vector := Vector2(collision_box.shape.size.x, collision_box.shape.size.y)
+				collision_box.shape = collision_box.shape.duplicate()
+				collision_box.shape.size = old_shape_vector * instant_camera_scale
 	if !camera_flash and instant_flash_sprite:
 		instant_flash_sprite.queue_free()
 	viewfinder_sprite.self_modulate.a = 0.0
