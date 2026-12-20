@@ -171,7 +171,7 @@ func boss_nice_aura() -> void:
 	_spawn_nice_aura()
 
 func _spawn_nice_aura() -> void:
-	if SettingsManager.settings.quality == SettingsManager.QUALITY.MIN: return
+	if SettingsManager.settings.quality != SettingsManager.QUALITY.MAX: return
 	var nice_aura = NICE_AURA.instantiate()
 	Scenes.current_scene.add_child(nice_aura)
 	if boss:

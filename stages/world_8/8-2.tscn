@@ -959,54 +959,54 @@ metadata/_edit_lock_ = true
 position = Vector2(1120, 1168)
 
 [node name="RotoRed" parent="Objects/RotoCenter" unique_id=1087800396 instance=ExtResource("35_svg54")]
-position = Vector2(101, -28)
+position = Vector2(-110, -25)
 preview = true
 amplitude = Vector2(140, 40)
-phase = -42.8329
+phase = -140.66623333333555
 frequency = 70.0
 
 [node name="RotoRed2" parent="Objects/RotoCenter" unique_id=1706915994 instance=ExtResource("35_svg54")]
-position = Vector2(-101, 28)
+position = Vector2(110, 25)
 preview = true
 amplitude = Vector2(140, 40)
-phase = 137.167
+phase = 39.33366666666443
 frequency = 70.0
 
 [node name="RotoCenter2" parent="Objects" unique_id=1398154313 instance=ExtResource("34_wrkfh")]
 position = Vector2(1872, 1360)
 
 [node name="RotoRed" parent="Objects/RotoCenter2" unique_id=1867144179 instance=ExtResource("35_svg54")]
-position = Vector2(-27, -89)
+position = Vector2(-49, 57)
 preview = true
 amplitude = Vector2(60, 100)
-phase = -115.5
+phase = 146.66666666666652
 frequency = 70.0
 
 [node name="RotoRed2" parent="Objects/RotoCenter2" unique_id=991333358 instance=ExtResource("35_svg54")]
-position = Vector2(27, 89)
+position = Vector2(49, -57)
 preview = true
 amplitude = Vector2(60, 100)
-phase = 64.5004
+phase = -33.3329333333354
 frequency = 70.0
 
 [node name="RotoCenter3" parent="Objects" unique_id=1781883745 instance=ExtResource("34_wrkfh")]
 position = Vector2(2352, 1168)
 
 [node name="RotoRed" parent="Objects/RotoCenter3" unique_id=663895710 instance=ExtResource("35_svg54")]
-position = Vector2(-35, 35)
+position = Vector2(34, 36)
 preview = true
 amplitude = Vector2(50, 50)
-phase = 136.667
+phase = 48.333666666664385
 frequency = 100.0
 
 [node name="RotoCenter4" parent="Objects" unique_id=333108097 instance=ExtResource("34_wrkfh")]
 position = Vector2(2448, 1168)
 
 [node name="RotoRed" parent="Objects/RotoCenter4" unique_id=1127870402 instance=ExtResource("35_svg54")]
-position = Vector2(35, 35)
+position = Vector2(-34, 36)
 preview = true
 amplitude = Vector2(50, 50)
-phase = 43.3333
+phase = 131.66666666666882
 frequency = -100.0
 
 [node name="Candle" type="AnimatedSprite2D" parent="Objects" unique_id=156875851]
@@ -1274,25 +1274,25 @@ position = Vector2(320, 1312)
 [connection signal="view_section_changed" from="CameraArea3" to="Sfx" method="_on_camera_area_3_view_section_changed"]
 [connection signal="view_section_changed" from="CameraArea4" to="Sfx" method="_on_camera_area_3_view_section_changed"]
 [connection signal="collided_wall" from="Front/KoopaGreen" to="Front/KoopaGreen" method="turn_x"]
-[connection signal="collided_wall" from="Front/@CharacterBody2D@30804" to="Front/@CharacterBody2D@30804" method="turn_x"]
+[connection signal="collided_wall" from="Front/@CharacterBody2D@44593" to="Front/@CharacterBody2D@44593" method="turn_x"]
 [connection signal="collided_wall" from="Front/JumpingGoomba" to="Front/JumpingGoomba" method="turn_x"]
 [connection signal="collided_wall" from="Front/GoombaInBricks" to="Front/GoombaInBricks" method="turn_x"]
-[connection signal="collided_wall" from="Front/@CharacterBody2D@30805" to="Front/@CharacterBody2D@30805" method="turn_x"]
-[connection signal="collided_wall" from="Front/@CharacterBody2D@30806" to="Front/@CharacterBody2D@30806" method="turn_x"]
-[connection signal="collided_wall" from="Front/@CharacterBody2D@30807" to="Front/@CharacterBody2D@30807" method="turn_x"]
-[connection signal="collided_wall" from="Front/@CharacterBody2D@30808" to="Front/@CharacterBody2D@30808" method="turn_x"]
-[connection signal="collided_wall" from="Front/@CharacterBody2D@30809" to="Front/@CharacterBody2D@30809" method="turn_x"]
-[connection signal="collided_wall" from="Front/@CharacterBody2D@30810" to="Front/@CharacterBody2D@30810" method="turn_x"]
-[connection signal="collided_wall" from="Front/@CharacterBody2D@30811" to="Front/@CharacterBody2D@30811" method="turn_x"]
-[connection signal="collided_wall" from="Front/@CharacterBody2D@30812" to="Front/@CharacterBody2D@30812" method="turn_x"]
-[connection signal="collided_wall" from="Underground/GoombaInBricks" to="Underground/GoombaInBricks" method="turn_x"]
-[connection signal="collided_wall" from="Underground/@CharacterBody2D@30834" to="Underground/@CharacterBody2D@30834" method="turn_x"]
-[connection signal="collided_wall" from="Underground/KoopaGreen" to="Underground/KoopaGreen" method="turn_x"]
-[connection signal="collided_wall" from="Underground/JumpingGoomba" to="Underground/JumpingGoomba" method="turn_x"]
-[connection signal="collided_wall" from="Underground/@CharacterBody2D@30835" to="Underground/@CharacterBody2D@30835" method="turn_x"]
-[connection signal="collided_wall" from="Underground/@CharacterBody2D@30836" to="Underground/@CharacterBody2D@30836" method="turn_x"]
-[connection signal="collided_wall" from="Underground/@CharacterBody2D@30857" to="Underground/@CharacterBody2D@30857" method="turn_x"]
-[connection signal="collided_wall" from="Underground/@CharacterBody2D@30858" to="Underground/@CharacterBody2D@30858" method="turn_x"]
+[connection signal="collided_wall" from="Front/@CharacterBody2D@44594" to="Front/@CharacterBody2D@44594" method="turn_x"]
+[connection signal="collided_wall" from="Front/@CharacterBody2D@44595" to="Front/@CharacterBody2D@44595" method="turn_x"]
+[connection signal="collided_wall" from="Front/@CharacterBody2D@44596" to="Front/@CharacterBody2D@44596" method="turn_x"]
+[connection signal="collided_wall" from="Front/@CharacterBody2D@44597" to="Front/@CharacterBody2D@44597" method="turn_x"]
+[connection signal="collided_wall" from="Front/@CharacterBody2D@44598" to="Front/@CharacterBody2D@44598" method="turn_x"]
+[connection signal="collided_wall" from="Front/@CharacterBody2D@44599" to="Front/@CharacterBody2D@44599" method="turn_x"]
+[connection signal="collided_wall" from="Front/@CharacterBody2D@44600" to="Front/@CharacterBody2D@44600" method="turn_x"]
+[connection signal="collided_wall" from="Front/@CharacterBody2D@44601" to="Front/@CharacterBody2D@44601" method="turn_x"]
+[connection signal="collided_wall" from="Underground/@CharacterBody2D@44469" to="Underground/@CharacterBody2D@44469" method="turn_x"]
+[connection signal="collided_wall" from="Underground/@CharacterBody2D@44470" to="Underground/@CharacterBody2D@44470" method="turn_x"]
+[connection signal="collided_wall" from="Underground/@CharacterBody2D@44471" to="Underground/@CharacterBody2D@44471" method="turn_x"]
+[connection signal="collided_wall" from="Underground/@CharacterBody2D@44472" to="Underground/@CharacterBody2D@44472" method="turn_x"]
+[connection signal="collided_wall" from="Underground/@CharacterBody2D@44473" to="Underground/@CharacterBody2D@44473" method="turn_x"]
+[connection signal="collided_wall" from="Underground/@CharacterBody2D@44474" to="Underground/@CharacterBody2D@44474" method="turn_x"]
+[connection signal="collided_wall" from="Underground/@CharacterBody2D@44495" to="Underground/@CharacterBody2D@44495" method="turn_x"]
+[connection signal="collided_wall" from="Underground/@CharacterBody2D@44496" to="Underground/@CharacterBody2D@44496" method="turn_x"]
 [connection signal="collided_wall" from="UndergroundBack/GoombaInBricks" to="UndergroundBack/GoombaInBricks" method="turn_x"]
-[connection signal="collided_wall" from="UndergroundBack/@CharacterBody2D@30873" to="UndergroundBack/@CharacterBody2D@30873" method="turn_x"]
-[connection signal="collided_wall" from="UndergroundBack/@CharacterBody2D@30874" to="UndergroundBack/@CharacterBody2D@30874" method="turn_x"]
+[connection signal="collided_wall" from="UndergroundBack/@CharacterBody2D@44511" to="UndergroundBack/@CharacterBody2D@44511" method="turn_x"]
+[connection signal="collided_wall" from="UndergroundBack/@CharacterBody2D@44512" to="UndergroundBack/@CharacterBody2D@44512" method="turn_x"]
