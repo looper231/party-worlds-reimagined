@@ -10,18 +10,18 @@ life_time_sec = 35.0
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." index="0" unique_id=1169057841]
 z_index = 2
-offset_left = 32.0
+offset_left = 16.0
 offset_top = 64.0
-offset_right = 616.0
+offset_right = 624.0
 offset_bottom = 416.0
 theme_override_colors/font_outline_color = Color(0, 0, 0.466667, 1)
 theme_override_constants/outline_size = 15
 theme_override_fonts/normal_font = ExtResource("2_53upt")
 theme_override_font_sizes/normal_font_size = 36
 bbcode_enabled = true
-text = "\"This project started on March 30, 2024. It took me more than a year to finish this (with the help of my pal, Yaolinggui later on). I redid most of the levels from scratch to balance out the difficulty the best I could. It was way too late for me to realize, that the original Party Worlds were much harder than I had expected.
+text = "This project started on March 30, 2024. It took me more than a year to finish this (with the help of my pal, [color=95FBFF]Yaolinggui[/color] later on). I redid most of the levels from scratch to balance out the difficulty the best I could. It was way too late for me to realize, that the original Party Worlds were much harder than I had expected.
 
-So, I hope you enjoyed this completely new touch on my world series! Once again, the worlds try to follow their own structure, not related to any \"standard\" ways. And there is a bit of lore now, but it was thought of way later on :P\""
+So, I hope you enjoyed this completely new touch on my world series! Once again, the worlds try to follow their own structure, not related to any \"standard\" ways. And there is a bit of lore now, but it was thought of way later on :P"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -34,7 +34,7 @@ theme_override_colors/font_outline_color = Color(0, 0, 0.466667, 1)
 theme_override_constants/outline_size = 15
 theme_override_fonts/font = ExtResource("3_71v0h")
 theme_override_font_sizes/font_size = 43
-text = "Developer Commentary"
+text = "DEVELOPER COMMENTARY"
 horizontal_alignment = 1
 vertical_alignment = 1
 

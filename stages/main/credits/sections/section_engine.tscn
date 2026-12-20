@@ -8,26 +8,27 @@
 life_time_sec = 5.0
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." index="0" unique_id=983333252]
-offset_top = 56.0
+offset_top = 24.0
 offset_right = 640.0
-offset_bottom = 384.0
+offset_bottom = 392.0
 theme_override_colors/font_outline_color = Color(0, 0, 0.466667, 1)
 theme_override_constants/outline_size = 15
 theme_override_fonts/normal_font = ExtResource("4_y17lv")
 theme_override_font_sizes/normal_font_size = 31
 bbcode_enabled = true
-text = "powered by
+text = "POWERED BY
 
 
 
-engine developers:
 
-zoyune
-[color=BEFFCB]jue13[/color]
-[color=FFFBBE]yukana[/color]"
+ENGINE DEVELOPERS:
+
+ZOYUNE
+[color=BEFFCB]JUE13[/color]
+[color=FFFBBE]YUKANA[/color]"
 horizontal_alignment = 1
 
 [node name="ThunderEngineLogo" type="Sprite2D" parent="." index="1" unique_id=2051943573]
-position = Vector2(320, 144)
-scale = Vector2(0.6, 0.6)
+position = Vector2(320, 124)
+scale = Vector2(0.8, 0.8)
 texture = ExtResource("3_8ojue")

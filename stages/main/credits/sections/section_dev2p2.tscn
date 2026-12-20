@@ -2,8 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://p23jgidr27o5" path="res://stages/main/credits/sections/template/credits_section.tscn" id="1_5tlwk"]
 [ext_resource type="FontFile" uid="uid://dam7p4rtnpfd7" path="res://addons/fonts/special_fonts/ComixHeavy_Telexified+Cyr.otf" id="2_k2avc"]
-[ext_resource type="Texture2D" uid="uid://bytek5mbamgj3" path="res://stages/main/credits/textures/yaolinggui.png" id="3_u0dtt"]
-[ext_resource type="Texture2D" uid="uid://dhoetbxel1kbm" path="res://stages/main/credits/textures/pipe_big.png" id="5_xcpj6"]
+[ext_resource type="Texture2D" uid="uid://bdkjcdg7iant3" path="res://stages/main/credits/textures/yaolinggui.png" id="3_u0dtt"]
 [ext_resource type="FontVariation" uid="uid://u83p423iwekg" path="res://addons/fonts/special_fonts/misterearlbt_variation.tres" id="6_0cdni"]
 
 [node name="SectionDev2P2" unique_id=901198811 instance=ExtResource("1_5tlwk")]
@@ -18,31 +17,27 @@ theme_override_constants/outline_size = 15
 theme_override_fonts/normal_font = ExtResource("2_k2avc")
 theme_override_font_sizes/normal_font_size = 25
 bbcode_enabled = true
-text = "[color=95FBFF]yaolinggui[/color] (2/2)"
+text = "[color=95FBFF]YAOLINGGUI[/color] (2/2)"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Yaolinggui" type="Sprite2D" parent="." index="1" unique_id=1436936137]
-position = Vector2(560, 216)
-texture = ExtResource("3_u0dtt")
-
-[node name="RichTextLabel2" type="RichTextLabel" parent="." index="2" unique_id=1468234702]
+[node name="RichTextLabel2" type="RichTextLabel" parent="." index="1" unique_id=1468234702]
 z_index = 2
-offset_left = 16.0
-offset_top = 88.0
-offset_right = 496.0
-offset_bottom = 416.0
+offset_left = 24.0
+offset_top = 105.0
+offset_right = 616.0
+offset_bottom = 385.0
 theme_override_colors/font_outline_color = Color(0, 0, 0.466667, 1)
 theme_override_constants/outline_size = 15
 theme_override_fonts/normal_font = ExtResource("6_0cdni")
 theme_override_font_sizes/normal_font_size = 33
 bbcode_enabled = true
-text = "\"Still saw the project through to the end anyways :P I can at least say that this has given me invaluable experience on how to work with Godot and Thunder Engine from now on. It's bound to be much, much easier for me to start my own projects after this.
+text = "Still saw the project through to the end anyways :P I can at least say that this has given me invaluable experience on how to work with Godot and Thunder Engine from now on. It's bound to be much, much easier for me to start my own projects after this.
 
-I would like to thank LooPeR immensely, not only for being there always, but also being a decisive pillar of support. Were it not for him and his year-long project, I likely would have stopped at the port of my old, dusty project. Now? There will be more to expect from me in the (near) future.\""
+I would like to thank LooPeR immensely, not only for being there always, but also being a decisive pillar of support. Were it not for him and his year-long project, I likely would have stopped at the port of my old, dusty project. From now on, however, expect more from me in the (near) future."
 horizontal_alignment = 1
 
-[node name="DevCom2" type="Label" parent="." index="3" unique_id=978146326]
+[node name="DevCom2" type="Label" parent="." index="2" unique_id=978146326]
 offset_top = 8.0
 offset_right = 640.0
 offset_bottom = 57.0
@@ -51,24 +46,13 @@ theme_override_colors/font_outline_color = Color(0, 0, 0.466667, 1)
 theme_override_constants/outline_size = 15
 theme_override_fonts/font = ExtResource("2_k2avc")
 theme_override_font_sizes/font_size = 43
-text = "Developer Commentary"
+text = "DEVELOPER COMMENTARY"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="PipeBig" type="Sprite2D" parent="." index="4" unique_id=1606938028]
-position = Vector2(568, 336)
-texture = ExtResource("5_xcpj6")
-
-[node name="Art" type="Label" parent="." index="5" unique_id=1013988133]
-offset_left = 496.0
-offset_top = 112.0
-offset_right = 631.0
-offset_bottom = 161.0
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_outline_color = Color(0, 0, 0.466667, 1)
-theme_override_constants/outline_size = 15
-theme_override_fonts/font = ExtResource("2_k2avc")
-theme_override_font_sizes/font_size = 15
-text = "Art by QDylm"
-horizontal_alignment = 1
-vertical_alignment = 1
+[node name="Yaolinggui" type="Sprite2D" parent="." index="3" unique_id=249321441]
+self_modulate = Color(1, 1, 1, 0.36862746)
+position = Vector2(456, 240)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("3_u0dtt")
+metadata/_edit_lock_ = true

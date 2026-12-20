@@ -19,7 +19,7 @@ theme_override_constants/outline_size = 15
 theme_override_fonts/normal_font = ExtResource("2_ugf3j")
 theme_override_font_sizes/normal_font_size = 42
 bbcode_enabled = true
-text = "\"This project wouldn't have been finished without Yaolinggui. He's carried it at the most important time ever, so big thanks to him, seriously. This project took more than a year to finish and thus might be the first and last MF project I release this year. I'm not done however, so expect more from Meteo Dream very soon!\""
+text = "This project wouldn't have been finished without [color=95FBFF]Yaolinggui[/color]. He's carried it at the most important time ever, so big thanks to him, seriously. This project took more than a year to finish and thus might be the first and last MF project I release this year. I'm not done however, so expect more from Meteo Dream very soon!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -32,7 +32,7 @@ theme_override_colors/font_outline_color = Color(0, 0, 0.466667, 1)
 theme_override_constants/outline_size = 15
 theme_override_fonts/font = ExtResource("2_nl0wt")
 theme_override_font_sizes/font_size = 43
-text = "Developer Commentary"
+text = "DEVELOPER COMMENTARY"
 horizontal_alignment = 1
 vertical_alignment = 1
 
