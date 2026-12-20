@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_w1gwg"]
 [ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_42ejt"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="3_g8yo2"]
-[ext_resource type="AudioStream" uid="uid://c3iuj8ofrx1px" path="res://stages/world_8/music/fist2.mp3" id="4_hb1mq"]
+[ext_resource type="AudioStream" uid="uid://gb022hwmveau" path="res://stages/world_8/music/fist2.opus" id="4_ukia1"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_gys8t"]
 [ext_resource type="Script" uid="uid://c7xvwquye660r" path="res://addons/secrets_manager/secret_unlocker.gd" id="5_ukia1"]
 [ext_resource type="Script" uid="uid://cugmax5psc2oo" path="res://engine/objects/players/player_camera_2d.gd" id="7_t8iax"]
@@ -451,7 +451,7 @@ jump_to_scene = "uid://b8h0v5oov177y"
 metadata/_custom_type_script = "uid://dh7ob1sbo8lx7"
 
 [node name="MusicLoader" parent="." unique_id=1601494845 instance=ExtResource("3_g8yo2")]
-music = Array[Resource]([ExtResource("4_hb1mq")])
+music = Array[Resource]([ExtResource("4_ukia1")])
 volume_db = Array[float]([-5.0])
 
 [node name="Secret Unlocker" type="Node" parent="." unique_id=850113492]
