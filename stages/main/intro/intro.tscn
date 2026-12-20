@@ -2,8 +2,10 @@
 
 [ext_resource type="Texture2D" uid="uid://cixteknhv1ino" path="res://stages/main/intro/textures/disclaimer.png" id="1_72tey"]
 [ext_resource type="Script" uid="uid://cut0su45io4y6" path="res://stages/main/intro/scripts/intro.gd" id="1_sljtl"]
+[ext_resource type="FontFile" uid="uid://b1pi0t5byork2" path="res://engine/components/hud/hud_font.fnt" id="2_2nxbv"]
+[ext_resource type="Texture2D" uid="uid://dq71vq3sm2ji6" path="res://taskbar.png" id="3_avcy5"]
 
-[node name="Intro" type="Control" unique_id=2004044589]
+[node name="Intro" type="Control" unique_id=2107598778]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -12,17 +14,37 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_sljtl")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=2084301075]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=422131509]
 layout_mode = 0
 offset_right = 640.0
 offset_bottom = 480.0
 
-[node name="CenterContainer" type="CenterContainer" parent="." unique_id=291999280]
+[node name="Text" type="Label" parent="." unique_id=512234632]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -32.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_2nxbv")
+text = "game is loading, please wait!"
+horizontal_alignment = 1
+uppercase = true
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=258801656]
 layout_mode = 0
 offset_right = 640.0
 offset_bottom = 480.0
 
-[node name="Disclaimer" type="TextureRect" parent="CenterContainer" unique_id=1933474104]
+[node name="Icon" type="TextureRect" parent="CenterContainer" unique_id=134694467]
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_avcy5")
+
+[node name="Disclaimer" type="TextureRect" parent="CenterContainer" unique_id=563601037]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 2
 texture = ExtResource("1_72tey")
