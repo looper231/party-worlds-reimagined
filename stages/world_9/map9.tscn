@@ -27,7 +27,7 @@
 [ext_resource type="Texture2D" uid="uid://rkokb3sjh4rh" path="res://gfx/world9/cave/dust.png" id="24_if2h7"]
 [ext_resource type="Texture2D" uid="uid://dp3eh1lqvl8wj" path="res://FX/fg_fog/mask-shape.png" id="24_tbesx"]
 [ext_resource type="PackedScene" uid="uid://et2504ye38n4" path="res://FX/leaves/leaves-falling.tscn" id="25_if2h7"]
-[ext_resource type="Texture2D" uid="uid://bvtsgaq1l5w8i" path="res://FX/leaves/cherry2.png" id="27_edmcy"]
+[ext_resource type="Texture2D" uid="uid://bvtsgaq1l5w8i" path="res://gfx/bg-elements/leaves/cherry2.png" id="27_edmcy"]
 [ext_resource type="Texture2D" uid="uid://n1e15y87rcxo" path="res://gfx/maps/9-3.png" id="27_if2h7"]
 [ext_resource type="Texture2D" uid="uid://nrclyr5t2khk" path="res://gfx/maps/9-1_pre.png" id="30_lj3gg"]
 
@@ -60,6 +60,7 @@ var facing: float
 @onready var center: Vector2 = position
 
 func _ready() -> void:
+	CustomGlobals.load_boss_status_w9()
 	if CustomGlobals.check_for_hatate_boss():
 		texture = alternate_sprite
 

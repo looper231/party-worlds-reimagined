@@ -86,6 +86,30 @@ collision_friction = 1.0
 collision_bounce = 0.0
 collision_use_scale = true
 
+[sub_resource type="GDScript" id="GDScript_7q3t6"]
+script/source = "extends \"res://FX/viewport-attach.gd\"
+
+@export_category(\"Leaves fall only on these Quality Settings\")
+@export var maximum: bool = true
+@export var medium: bool = true
+@export var minimum: bool = false
+
+@onready var quality: SettingsManager.QUALITY = SettingsManager.settings.quality
+@onready var QUALITY = SettingsManager.QUALITY
+
+func _ready() -> void:
+	SettingsManager.settings_updated.connect(_update_visibility)
+	_update_visibility.call_deferred()
+
+func _update_visibility() -> void:
+	quality = SettingsManager.settings.quality
+	emitting = (
+		(maximum && quality == QUALITY.MAX) ||
+		(medium && quality == QUALITY.MID) ||
+		(minimum && quality == QUALITY.MIN)
+	)
+"
+
 [sub_resource type="GDScript" id="GDScript_3nuat"]
 script/source = "extends \"res://engine/objects/bumping_blocks/message_block/message_block_choicer.gd\"
 
@@ -191,6 +215,10 @@ z_index = 20
 amount = 100
 visibility_rect = Rect2(0, 0, 2240, 480)
 process_material = SubResource("ParticleProcessMaterial_qtxsy")
+script = SubResource("GDScript_7q3t6")
+maximum = true
+medium = true
+minimum = false
 
 [node name="HUD" parent="." unique_id=431387402 instance=ExtResource("11_yx5jh")]
 layer = 2
