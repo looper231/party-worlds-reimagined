@@ -1,11 +1,12 @@
 [gd_scene format=3 uid="uid://bevyddig02i1e"]
 
-[ext_resource type="Shader" uid="uid://bwrvisfkvh5uc" path="res://stages/world_9/Additives/9-2/panning.gdshader" id="1_f15o0"]
-[ext_resource type="Texture2D" uid="uid://cdi62hbmuxfp4" path="res://gfx/world9/waterfall/waterfall.png" id="1_rqvo3"]
-[ext_resource type="Texture2D" uid="uid://bc1wcisjbs7kl" path="res://gfx/world9/waterfall/sparkle.png" id="3_1kf6r"]
+[ext_resource type="Shader" uid="uid://bwrvisfkvh5uc" path="res://stages/world_9/Additives/9-2/panning.gdshader" id="1_1a2vm"]
+[ext_resource type="Texture2D" uid="uid://cdi62hbmuxfp4" path="res://gfx/world9/waterfall/waterfall.png" id="2_ckahe"]
+[ext_resource type="Script" uid="uid://de33crdlftclw" path="res://objects/waterfall/waterfall.gd" id="3_47wnu"]
+[ext_resource type="Texture2D" uid="uid://bc1wcisjbs7kl" path="res://gfx/world9/waterfall/sparkle.png" id="4_lkxxm"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_e7ppr"]
-shader = ExtResource("1_f15o0")
+shader = ExtResource("1_1a2vm")
 shader_parameter/speed = Vector2(0, 0.7)
 
 [sub_resource type="Curve" id="Curve_kdu6j"]
@@ -29,20 +30,21 @@ self_modulate = Color(1, 1, 1, 0.615686)
 z_index = -5
 texture_repeat = 2
 material = SubResource("ShaderMaterial_e7ppr")
-texture = ExtResource("1_rqvo3")
+texture = ExtResource("2_ckahe")
 region_enabled = true
 region_rect = Rect2(0, 0, 32, 480)
+script = ExtResource("3_47wnu")
 
 [node name="WaterfallStatic" type="Sprite2D" parent="." unique_id=1084079469]
 self_modulate = Color(1, 1, 1, 0.513726)
 z_index = -1
-texture = ExtResource("1_rqvo3")
+texture = ExtResource("2_ckahe")
 region_enabled = true
 region_rect = Rect2(16, 0, 32, 480)
 
 [node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1476178498]
 amount = 5
-texture = ExtResource("3_1kf6r")
+texture = ExtResource("4_lkxxm")
 lifetime = 0.3
 visibility_rect = Rect2(-32, -240, 64, 480)
 process_material = SubResource("ParticleProcessMaterial_ll4i1")
