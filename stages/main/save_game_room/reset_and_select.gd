@@ -10,6 +10,7 @@ extends "res://engine/scenes/save_game_room/scripts/reset.gd"
 @onready var hold_delete: Label = get_node_or_null(^"VBoxContainer/Label")
 
 func _ready() -> void:
+	SecretsManager.set_save_icon()
 	super()
 	move_down_by_px += 16
 	if _tweak && count_world_start_tweak:

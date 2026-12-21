@@ -16,7 +16,7 @@ var _tween_game_save: Tween
 @onready var label: Label = $AchievementText
 @onready var ninepatch: NinePatchRect = $AchievementText/NinePatchRect
 @onready var marker_2d: Marker2D = $Marker2D
-#@onready var saved: Control = $Saved
+@onready var saved: Control = $Saved
 
 signal secret_set(_name: String)
 
@@ -181,15 +181,14 @@ func save_secrets() -> void:
 
 
 func game_saved() -> void:
-	return
 	if ProfileManager.current_profile.name == "debug":
 		return
 	if _tween_game_save && _tween_game_save.is_valid():
 		_tween_game_save.kill()
 	_tween_game_save = create_tween().set_trans(Tween.TRANS_SINE)
-	#_tween_game_save.tween_property(saved, "modulate:a", 1.0, 0.3).from(0.0)
+	_tween_game_save.tween_property(saved, "modulate:a", 1.0, 0.3).from(0.0)
 	_tween_game_save.tween_interval(3.0)
-	#_tween_game_save.tween_property(saved, "modulate:a", 0.0, 0.5).set_ease(Tween.EASE_IN)
+	_tween_game_save.tween_property(saved, "modulate:a", 0.0, 0.5).set_ease(Tween.EASE_IN)
 
 
 func set_save_icon():
