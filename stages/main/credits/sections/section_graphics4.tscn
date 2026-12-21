@@ -16,20 +16,21 @@ scale = Vector2(0.3, 0.3)
 texture = ExtResource("2_1pnuj")
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." index="1" unique_id=1513078004]
-offset_top = 160.0
+offset_top = 144.0
 offset_right = 600.0
-offset_bottom = 424.0
+offset_bottom = 408.0
 theme_override_colors/font_outline_color = Color(0, 0, 0.466667, 1)
 theme_override_constants/outline_size = 15
 theme_override_fonts/normal_font = ExtResource("3_uk288")
 theme_override_font_sizes/normal_font_size = 31
 bbcode_enabled = true
-text = "various touhou graphics: 
-team shanghai alice - zun 
-dairi 
+text = "VARIOUS TOUHOU GRAPHICS: 
+TEAM SHANGHAI ALICE - ZUN 
+IRUKA UNABARA 
+DAIRI 
 
-various mario graphics: 
-nintendo "
+VARIOUS MARIO GRAPHICS: 
+NINTENDO "
 horizontal_alignment = 2
 vertical_alignment = 1
 

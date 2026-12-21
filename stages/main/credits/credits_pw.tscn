@@ -59,19 +59,19 @@ scale = Vector2(0.8, 0.8)
 texture = ExtResource("8_owpsj")
 
 [node name="MrsW" type="Sprite2D" parent="Text" unique_id=980312903]
-position = Vector2(320, 1852)
+position = Vector2(320, 1871)
 texture = ExtResource("8_td670")
 
 [node name="RmW" type="Sprite2D" parent="Text" unique_id=777659672]
-position = Vector2(320, 2040)
+position = Vector2(320, 2062)
 texture = ExtResource("9_f0t52")
 
 [node name="TailsW" type="Sprite2D" parent="Text" unique_id=1498703453]
-position = Vector2(320, 2233)
+position = Vector2(320, 2252)
 texture = ExtResource("10_bg184")
 
 [node name="ThunderEngineLogo" type="Sprite2D" parent="Text" unique_id=1061490317]
-position = Vector2(320, 1570.0001)
+position = Vector2(320, 1589.0001)
 scale = Vector2(0.7, 0.7)
 texture = ExtResource("11_f0t52")
 
@@ -126,10 +126,11 @@ Boss coding, several cutscenes, credits: [color=95FBFF]YAOLINGGUI[/color]
 
 VARIOUS TOUHOU GRAPHICS: 
 TEAM SHANGHAI ALICE - ZUN 
+IRUKA UNABARA 
+DAIRI 
 
 VARIOUS MARIO GRAPHICS: 
 NINTENDO 
-DAIRI
 
 
 --AUDIO CREDITS--
