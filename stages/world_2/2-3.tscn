@@ -47,7 +47,7 @@
 [ext_resource type="PackedScene" uid="uid://u383towqhd0i" path="res://engine/objects/warps/pipe_out.tscn" id="45_p6xm2"]
 [ext_resource type="Texture2D" uid="uid://dltqgwojd0ywp" path="res://engine/tilesets/signs/sign2.png" id="46_3jorg"]
 [ext_resource type="PackedScene" uid="uid://bj3fvmd6bah6d" path="res://engine/fonts/templates/mister_earl_font.tscn" id="47_m5ltw"]
-[ext_resource type="PackedScene" uid="uid://r6cjy42kbtru" path="res://stages/world_7/Additives/gray_coin_brick.tscn" id="48_3jorg"]
+[ext_resource type="PackedScene" uid="uid://bqjnaf8ggec04" path="res://engine/objects/bumping_blocks/brick/templates/Coin Brick Gray.tscn" id="48_3jorg"]
 
 [sub_resource type="TileMapPattern" id="TileMapPattern_nsshg"]
 tile_data = PackedInt32Array(0, 1, 0, 65536, 65537, 0, 1, 65537, 0, 65537, 1, 0)
