@@ -5,6 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://dcfqd3ecp2m2c" path="res://stages/extra/d271/music/mrgbed.xm" id="3_x1k2f"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://modules/music_overlay/music_overlay.tscn" id="4_3kmqt"]
 [ext_resource type="Texture2D" uid="uid://usm6n80msr7n" path="res://engine/scenes/map/textures/bg.png" id="5_cjy2n"]
+[ext_resource type="Texture2D" uid="uid://bpx00qq4fx807" path="res://gfx/maps/mapd271p1.png" id="6_acay5"]
 [ext_resource type="PackedScene" uid="uid://w4jc7nb1lcsy" path="res://engine/scenes/map/prefabs/player.tscn" id="14_651qg"]
 [ext_resource type="PackedScene" uid="uid://beu6ovtvrvpfc" path="res://engine/scenes/map/prefabs/dot.tscn" id="15_ckfhv"]
 [ext_resource type="Script" uid="uid://w38wmhi8lagh" path="res://engine/scenes/map/scripts/map_camera.gd" id="16_b5pf2"]
@@ -56,10 +57,15 @@ region_rect = Rect2(0, 960, 3333, 480)
 region_filter_clip_enabled = true
 metadata/_edit_lock_ = true
 
+[node name="Mapd271p1" type="Sprite2D" parent="." unique_id=984136380]
+position = Vector2(1384, 272)
+texture = ExtResource("6_acay5")
+metadata/_edit_lock_ = true
+
 [node name="Player" parent="." unique_id=684718987 instance=ExtResource("14_651qg")]
 z_index = 5
 z_as_relative = false
-position = Vector2(-16, 312)
+position = Vector2(-16, 218)
 dots = ExtResource("15_ckfhv")
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=729349738]
@@ -105,13 +111,13 @@ metadata/_edit_lock_ = true
 [node name="MapPlayerMarker1" type="Marker2D" parent="MarkerSpace" unique_id=687179963]
 show_behind_parent = true
 z_as_relative = false
-position = Vector2(0, 312)
+position = Vector2(0, 218)
 script = ExtResource("25_i5vsv")
 
 [node name="MapPlayerMarker2" type="Marker2D" parent="MarkerSpace" unique_id=1768961760]
 show_behind_parent = true
 z_as_relative = false
-position = Vector2(88, 312)
+position = Vector2(51, 218)
 script = ExtResource("25_i5vsv")
 level = "uid://ch7lv6ys8mqgt"
 level_override_save = "uid://ch7lv6ys8mqgt"
@@ -119,30 +125,266 @@ level_override_save = "uid://ch7lv6ys8mqgt"
 [node name="MapPlayerMarker3" type="Marker2D" parent="MarkerSpace" unique_id=1948336116]
 show_behind_parent = true
 z_as_relative = false
-position = Vector2(280, 216)
+position = Vector2(80, 218)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker9" type="Marker2D" parent="MarkerSpace" unique_id=1011841763]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(227, 218)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker10" type="Marker2D" parent="MarkerSpace" unique_id=1599390348]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(268, 211)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker11" type="Marker2D" parent="MarkerSpace" unique_id=1306994199]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(363, 168)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker12" type="Marker2D" parent="MarkerSpace" unique_id=102894613]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(424, 168)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker13" type="Marker2D" parent="MarkerSpace" unique_id=1287345452]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(522, 232)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker14" type="Marker2D" parent="MarkerSpace" unique_id=416453766]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(714, 232)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker15" type="Marker2D" parent="MarkerSpace" unique_id=702158238]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(714, 298)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker16" type="Marker2D" parent="MarkerSpace" unique_id=476600397]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(684, 298)
 script = ExtResource("25_i5vsv")
 
 [node name="MapPlayerMarker4" type="Marker2D" parent="MarkerSpace" unique_id=1012206403]
 show_behind_parent = true
 z_as_relative = false
-position = Vector2(512, 312)
+position = Vector2(684, 423)
 script = ExtResource("25_i5vsv")
 level = "uid://bpwmprd4n6rrg"
 level_override_save = "uid://bpwmprd4n6rrg"
 
+[node name="MapPlayerMarker17" type="Marker2D" parent="MarkerSpace" unique_id=455770558]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(755, 423)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker18" type="Marker2D" parent="MarkerSpace" unique_id=1472317952]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(755, 362)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker19" type="Marker2D" parent="MarkerSpace" unique_id=914776540]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(833, 362)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker20" type="Marker2D" parent="MarkerSpace" unique_id=553190678]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(911, 418)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker21" type="Marker2D" parent="MarkerSpace" unique_id=944033395]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(944, 418)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker22" type="Marker2D" parent="MarkerSpace" unique_id=600913268]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(984, 368)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker23" type="Marker2D" parent="MarkerSpace" unique_id=1507826256]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1088, 368)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker24" type="Marker2D" parent="MarkerSpace" unique_id=1526568424]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1136, 406)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker25" type="Marker2D" parent="MarkerSpace" unique_id=1343585153]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1171, 406)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker26" type="Marker2D" parent="MarkerSpace" unique_id=458231094]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1171, 432)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker27" type="Marker2D" parent="MarkerSpace" unique_id=1100524946]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1223, 432)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker28" type="Marker2D" parent="MarkerSpace" unique_id=1566334502]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1223, 372)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker29" type="Marker2D" parent="MarkerSpace" unique_id=710005947]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1300, 372)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker30" type="Marker2D" parent="MarkerSpace" unique_id=33325513]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1300, 432)
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker31" type="Marker2D" parent="MarkerSpace" unique_id=1428483576]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1358, 432)
+script = ExtResource("25_i5vsv")
+
 [node name="MapPlayerMarker5" type="Marker2D" parent="MarkerSpace" unique_id=591769030]
 show_behind_parent = true
 z_as_relative = false
-position = Vector2(888, 320)
+position = Vector2(1358.0001, 208.00005)
 rotation = -1.57068
 script = ExtResource("25_i5vsv")
 level = "uid://m1c1e3v2yi3c"
 level_override_save = "uid://m1c1e3v2yi3c"
 
+[node name="MapPlayerMarker32" type="Marker2D" parent="MarkerSpace" unique_id=1223433610]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1377.0001, 208.00005)
+rotation = -1.57068
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker33" type="Marker2D" parent="MarkerSpace" unique_id=980220868]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1377.0001, 230.00005)
+rotation = -1.57068
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker34" type="Marker2D" parent="MarkerSpace" unique_id=1283898289]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1431.0001, 230.00005)
+rotation = -1.57068
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker35" type="Marker2D" parent="MarkerSpace" unique_id=1727545648]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1783.0001, 230.00005)
+rotation = -1.57068
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker36" type="Marker2D" parent="MarkerSpace" unique_id=1568382580]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1783.0001, 183.00005)
+rotation = -1.57068
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker37" type="Marker2D" parent="MarkerSpace" unique_id=555247532]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1827.0001, 183.00005)
+rotation = -1.57068
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker38" type="Marker2D" parent="MarkerSpace" unique_id=1581938241]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1827.0001, 153.00005)
+rotation = -1.57068
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker39" type="Marker2D" parent="MarkerSpace" unique_id=2092934573]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1863.0001, 153.00003)
+rotation = -1.57068
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker40" type="Marker2D" parent="MarkerSpace" unique_id=405267605]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(1863, 228.00003)
+rotation = -1.57068
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker41" type="Marker2D" parent="MarkerSpace" unique_id=962434836]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(2367, 228.00005)
+rotation = -1.57068
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker42" type="Marker2D" parent="MarkerSpace" unique_id=1280726808]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(2367.0002, 194.00005)
+rotation = -1.57068
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker43" type="Marker2D" parent="MarkerSpace" unique_id=540165679]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(2663.0002, 194.00005)
+rotation = -1.57068
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker44" type="Marker2D" parent="MarkerSpace" unique_id=1355199963]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(2663, 245.00005)
+rotation = -1.57068
+script = ExtResource("25_i5vsv")
+
+[node name="MapPlayerMarker45" type="Marker2D" parent="MarkerSpace" unique_id=1490429426]
+show_behind_parent = true
+z_as_relative = false
+position = Vector2(2759, 245.00003)
+rotation = -1.57068
+script = ExtResource("25_i5vsv")
+
 [node name="MapPlayerMarker6" type="Marker2D" parent="MarkerSpace" unique_id=1346072441]
 show_behind_parent = true
 z_as_relative = false
-position = Vector2(1152, 280)
+position = Vector2(2808, 248)
 rotation = -1.57068
 script = ExtResource("25_i5vsv")
 level = "uid://dsq3641nijyon"
@@ -151,7 +393,7 @@ level_override_save = "uid://dsq3641nijyon"
 [node name="MapPlayerMarker7" type="Marker2D" parent="MarkerSpace" unique_id=985184993]
 show_behind_parent = true
 z_as_relative = false
-position = Vector2(1440, 360)
+position = Vector2(3032, 216)
 rotation = -1.57068
 script = ExtResource("25_i5vsv")
 level = "uid://cwucpswrp1nfr"
@@ -160,7 +402,7 @@ level_override_save = "uid://cwucpswrp1nfr"
 [node name="MapPlayerMarker8" type="Marker2D" parent="MarkerSpace" unique_id=738502800]
 show_behind_parent = true
 z_as_relative = false
-position = Vector2(1496, 96)
+position = Vector2(3272.0002, 264)
 rotation = -1.57068
 script = ExtResource("25_i5vsv")
 level = "uid://byur8vvlb0hey"
