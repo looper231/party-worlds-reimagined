@@ -16,13 +16,13 @@
 [ext_resource type="Texture2D" uid="uid://dteo0brshonxx" path="res://gfx/worldfinal/10-4/bg1.png" id="15_udvmh"]
 [ext_resource type="PackedScene" uid="uid://dtabu5xxrq1yl" path="res://stages/level_label.tscn" id="15_w2ghe"]
 [ext_resource type="PackedScene" uid="uid://xupxs1ig4f5p" path="res://engine/objects/enemies/chain_chomp/chain_chomp.tscn" id="16_cjk5q"]
-[ext_resource type="PackedScene" uid="uid://clv1ed2vceooo" path="res://objects/robot_piranha/robot_piranha.tscn" id="17_7xi2v"]
 [ext_resource type="Script" uid="uid://cctriqq4m41wb" path="res://stages/world_10/Additives/gpu_particles_2d.gd" id="17_nw5wu"]
 [ext_resource type="Texture2D" uid="uid://clr8oicjc816y" path="res://FX/particle1.png" id="20_w2ghe"]
 [ext_resource type="Script" uid="uid://cky11k5avjhhn" path="res://stages/world_10/Additives/10-4/door_in.gd" id="21_xuqhq"]
 [ext_resource type="PackedScene" uid="uid://ddwxc43m3q1c6" path="res://engine/objects/core/checkpoint/checkpoint.tscn" id="24_tdkfg"]
 [ext_resource type="PackedScene" uid="uid://b15mtpvvr38vx" path="res://engine/objects/warps/door/door_in.tscn" id="25_cjk5q"]
 [ext_resource type="PackedScene" uid="uid://sjgkfkg51cmo" path="res://objects/boss_touhou/boss_final/bait_sakuya/sakuya_bait.tscn" id="26_qnx7y"]
+[ext_resource type="PackedScene" uid="uid://clv1ed2vceooo" path="res://engine/objects/enemies/piranha_plants/piranha_robot.tscn" id="28_rl0yc"]
 [ext_resource type="PackedScene" uid="uid://chwsfunxfau7o" path="res://engine/objects/enemies/chain_chomp/chain_chomp_pile.tscn" id="32_qdiev"]
 [ext_resource type="PackedScene" uid="uid://bvolo50530iv7" path="res://engine/objects/enemies/bullet_bill/launcher/bullet_launcher.tscn" id="33_pfk5w"]
 [ext_resource type="PackedScene" uid="uid://bkaivnr6tufb" path="res://engine/objects/enemies/bullet_bill/launcher/bullet_launcher_base.tscn" id="34_meuje"]
@@ -50,6 +50,9 @@ width = 640
 height = 480
 fill_from = Vector2(0, 0.428135)
 fill_to = Vector2(0, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xuqhq"]
+size = Vector2(32, 480)
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_ebjl2"]
 blend_mode = 1
@@ -115,11 +118,9 @@ tangential_accel_max = 10.0
 scale_min = 0.5
 scale_curve = SubResource("CurveTexture_gq12p")
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_xuqhq"]
-size = Vector2(32, 480)
-
 [node name="10-4" type="Node2D" unique_id=1069380799]
 script = ExtResource("1_liiad")
+time = 390
 completion_music = ExtResource("2_q1782")
 jump_to_scene = "uid://dmv1cfedqdjph"
 metadata/_custom_type_script = "uid://dh7ob1sbo8lx7"
@@ -222,6 +223,25 @@ metadata/_edit_lock_ = true
 
 [node name="Objects" type="Node2D" parent="." unique_id=1986599312]
 
+[node name="Checkpoint" parent="Objects" unique_id=1511304278 instance=ExtResource("24_tdkfg")]
+position = Vector2(5168, 384)
+
+[node name="DoorIn" parent="Objects" unique_id=1322703578 instance=ExtResource("25_cjk5q")]
+position = Vector2(10768, 384)
+script = ExtResource("21_xuqhq")
+warp_to_scene = "res://stages/world_10/10-4_boss.tscn"
+use_circle_transition = true
+
+[node name="SakuyaBait" parent="Objects" unique_id=1218497301 instance=ExtResource("26_qnx7y")]
+position = Vector2(11640, 48)
+
+[node name="Area2D" type="Area2D" parent="Objects" unique_id=1836562891]
+position = Vector2(10520, 440)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Objects/Area2D" unique_id=1905317834]
+position = Vector2(136, -144)
+shape = SubResource("RectangleShape2D_xuqhq")
+
 [node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1287738234]
 modulate = Color(0.44, 0.44, 0.44, 1)
 material = SubResource("CanvasItemMaterial_ebjl2")
@@ -233,170 +253,154 @@ visibility_rect = Rect2(-100, 0, 11178, 480)
 process_material = SubResource("ParticleProcessMaterial_tdkfg")
 script = ExtResource("17_nw5wu")
 
-[node name="RobotPiranha" parent="." unique_id=1955509006 instance=ExtResource("17_7xi2v")]
-position = Vector2(800, 288)
+[node name="Enemies" type="Node2D" parent="." unique_id=392800713]
 
-[node name="Checkpoint" parent="." unique_id=1511304278 instance=ExtResource("24_tdkfg")]
-position = Vector2(5168, 384)
-
-[node name="DoorIn" parent="." unique_id=1322703578 instance=ExtResource("25_cjk5q")]
-position = Vector2(10768, 384)
-script = ExtResource("21_xuqhq")
-warp_to_scene = "res://stages/world_10/10-4_boss.tscn"
-use_circle_transition = true
-
-[node name="RobotPiranha2" parent="." unique_id=1010503577 instance=ExtResource("17_7xi2v")]
-position = Vector2(1408, 256)
-rotation = 3.14159
-stay_in_pipe_at_first = false
-
-[node name="RobotPiranha3" parent="." unique_id=245868477 instance=ExtResource("17_7xi2v")]
-position = Vector2(3392, 256)
-rotation = 3.14159
-
-[node name="RobotPiranha4" parent="." unique_id=875923848 instance=ExtResource("17_7xi2v")]
-position = Vector2(3392, 352)
-stay_in_pipe_at_first = false
-
-[node name="RobotPiranha5" parent="." unique_id=564951845 instance=ExtResource("17_7xi2v")]
-position = Vector2(4224, 288)
-stay_in_pipe_at_first = false
-
-[node name="RobotPiranha6" parent="." unique_id=2100519502 instance=ExtResource("17_7xi2v")]
-position = Vector2(5312, 256)
-
-[node name="RobotPiranha7" parent="." unique_id=281153954 instance=ExtResource("17_7xi2v")]
-position = Vector2(6496, 416)
-
-[node name="RobotPiranha8" parent="." unique_id=1485312061 instance=ExtResource("17_7xi2v")]
-position = Vector2(6816, 320)
-stay_in_pipe_at_first = false
-
-[node name="RobotPiranha9" parent="." unique_id=1732598550 instance=ExtResource("17_7xi2v")]
-position = Vector2(7360, 448)
-stay_in_pipe_at_first = false
-
-[node name="RobotPiranha10" parent="." unique_id=1414913595 instance=ExtResource("17_7xi2v")]
-position = Vector2(7712, 256)
-stay_in_pipe_at_first = false
-
-[node name="RobotPiranha11" parent="." unique_id=1142059408 instance=ExtResource("17_7xi2v")]
-position = Vector2(8064, 320)
-
-[node name="RobotPiranha12" parent="." unique_id=734630009 instance=ExtResource("17_7xi2v")]
-position = Vector2(8896, 352)
-
-[node name="RobotPiranha14" parent="." unique_id=1104810986 instance=ExtResource("17_7xi2v")]
-position = Vector2(10016, 352)
-stay_in_pipe_at_first = false
-
-[node name="RobotPiranha15" parent="." unique_id=1488954885 instance=ExtResource("17_7xi2v")]
-position = Vector2(10400, 352)
-
-[node name="RobotPiranha13" parent="." unique_id=561386150 instance=ExtResource("17_7xi2v")]
-position = Vector2(8704, 256)
-stay_in_pipe_at_first = false
-
-[node name="ChainChomp" parent="." unique_id=647295841 instance=ExtResource("16_cjk5q")]
+[node name="ChainChomp" parent="Enemies" unique_id=647295841 instance=ExtResource("16_cjk5q")]
 position = Vector2(2608, 272)
 
-[node name="ChainChompPile2" parent="." unique_id=917289970 instance=ExtResource("32_qdiev")]
+[node name="ChainChompPile2" parent="Enemies" unique_id=917289970 instance=ExtResource("32_qdiev")]
 z_index = -1
 position = Vector2(2608, 304)
 scale = Vector2(1, -1)
 sync_to_physics = false
 
-[node name="BulletLauncher" parent="." unique_id=427260538 instance=ExtResource("33_pfk5w")]
+[node name="BulletLauncher" parent="Enemies" unique_id=427260538 instance=ExtResource("33_pfk5w")]
 position = Vector2(2416, 176)
 metadata/_edit_group_ = true
 
-[node name="BulletBillBase" parent="BulletLauncher" unique_id=171474111 instance=ExtResource("34_meuje")]
+[node name="BulletBillBase" parent="Enemies/BulletLauncher" unique_id=171474111 instance=ExtResource("34_meuje")]
 offset_top = -16.0
 offset_bottom = 48.0
 rotation = -3.14159
 
-[node name="BulletLauncher3" parent="." unique_id=221768448 instance=ExtResource("33_pfk5w")]
+[node name="BulletLauncher3" parent="Enemies" unique_id=221768448 instance=ExtResource("33_pfk5w")]
 position = Vector2(5936, 304)
 metadata/_edit_group_ = true
 
-[node name="BulletBillBase" parent="BulletLauncher3" unique_id=1239166196 instance=ExtResource("34_meuje")]
+[node name="BulletBillBase" parent="Enemies/BulletLauncher3" unique_id=1239166196 instance=ExtResource("34_meuje")]
 offset_top = -16.0
 offset_bottom = 48.0
 rotation = -3.14159
 
-[node name="BulletLauncher4" parent="." unique_id=568116987 instance=ExtResource("33_pfk5w")]
+[node name="BulletLauncher4" parent="Enemies" unique_id=568116987 instance=ExtResource("33_pfk5w")]
 position = Vector2(7952, 176)
 metadata/_edit_group_ = true
 
-[node name="BulletBillBase" parent="BulletLauncher4" unique_id=1668754960 instance=ExtResource("34_meuje")]
+[node name="BulletBillBase" parent="Enemies/BulletLauncher4" unique_id=1668754960 instance=ExtResource("34_meuje")]
 offset_top = -16.0
 offset_bottom = 48.0
 rotation = -3.14159
 
-[node name="BulletLauncher5" parent="." unique_id=1955025493 instance=ExtResource("33_pfk5w")]
+[node name="BulletLauncher5" parent="Enemies" unique_id=1955025493 instance=ExtResource("33_pfk5w")]
 position = Vector2(8624, 336)
 metadata/_edit_group_ = true
 
-[node name="BulletBillBase" parent="BulletLauncher5" unique_id=191891964 instance=ExtResource("34_meuje")]
+[node name="BulletBillBase" parent="Enemies/BulletLauncher5" unique_id=191891964 instance=ExtResource("34_meuje")]
 offset_top = -16.0
 offset_bottom = 16.0
 
-[node name="BulletLauncher2" parent="." unique_id=2042150758 instance=ExtResource("33_pfk5w")]
+[node name="BulletLauncher2" parent="Enemies" unique_id=2042150758 instance=ExtResource("33_pfk5w")]
 position = Vector2(3120, 304)
 shooting_force_dir = 1
 metadata/_edit_group_ = true
 
-[node name="BulletBillBase" parent="BulletLauncher2" unique_id=270720633 instance=ExtResource("34_meuje")]
+[node name="BulletBillBase" parent="Enemies/BulletLauncher2" unique_id=270720633 instance=ExtResource("34_meuje")]
 offset_top = -16.0
 offset_bottom = 48.0
 rotation = -6.28318
 
-[node name="MissileBulletLauncher" parent="." unique_id=742701603 instance=ExtResource("35_meuje")]
+[node name="MissileBulletLauncher" parent="Enemies" unique_id=742701603 instance=ExtResource("35_meuje")]
 position = Vector2(3600, 208)
 shooting_force_dir = 1
 metadata/_edit_group_ = true
 
-[node name="BulletBillBase" parent="MissileBulletLauncher" unique_id=1367775756 instance=ExtResource("34_meuje")]
+[node name="BulletBillBase" parent="Enemies/MissileBulletLauncher" unique_id=1367775756 instance=ExtResource("34_meuje")]
 offset_top = -16.0
 offset_bottom = 48.0
 
-[node name="MissileBulletLauncher2" parent="." unique_id=1601411454 instance=ExtResource("35_meuje")]
+[node name="MissileBulletLauncher2" parent="Enemies" unique_id=1601411454 instance=ExtResource("35_meuje")]
 position = Vector2(7120, 304)
 metadata/_edit_group_ = true
 
-[node name="BulletBillBase" parent="MissileBulletLauncher2" unique_id=318501186 instance=ExtResource("34_meuje")]
+[node name="BulletBillBase" parent="Enemies/MissileBulletLauncher2" unique_id=318501186 instance=ExtResource("34_meuje")]
 offset_top = -16.0
 offset_bottom = 16.0
 
-[node name="SakuyaBait" parent="." unique_id=1218497301 instance=ExtResource("26_qnx7y")]
-position = Vector2(11640, 48)
+[node name="RobotPiranha" parent="Enemies" unique_id=1449907545 instance=ExtResource("28_rl0yc")]
+position = Vector2(3392, 352)
+stay_in_pipe_at_first = false
 
-[node name="Area2D" type="Area2D" parent="." unique_id=1836562891]
-position = Vector2(10520, 440)
+[node name="RobotPiranha3" parent="Enemies" unique_id=1585326319 instance=ExtResource("28_rl0yc")]
+position = Vector2(3392, 256)
+rotation = 3.1415927
+stay_in_pipe_at_first = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1905317834]
-position = Vector2(136, -144)
-shape = SubResource("RectangleShape2D_xuqhq")
+[node name="RobotPiranha2" parent="Enemies" unique_id=206588471 instance=ExtResource("28_rl0yc")]
+position = Vector2(10016, 352)
+stay_in_pipe_at_first = false
+
+[node name="RobotPiranha4" parent="Enemies" unique_id=1986206418 instance=ExtResource("28_rl0yc")]
+position = Vector2(4224, 288)
+stay_in_pipe_at_first = false
+
+[node name="RobotPiranha5" parent="Enemies" unique_id=1342354665 instance=ExtResource("28_rl0yc")]
+position = Vector2(5312, 256)
+
+[node name="RobotPiranha6" parent="Enemies" unique_id=705144556 instance=ExtResource("28_rl0yc")]
+position = Vector2(6496, 416)
+
+[node name="RobotPiranha7" parent="Enemies" unique_id=1861535667 instance=ExtResource("28_rl0yc")]
+position = Vector2(6816, 320)
+stay_in_pipe_at_first = false
+
+[node name="RobotPiranha8" parent="Enemies" unique_id=1842820486 instance=ExtResource("28_rl0yc")]
+position = Vector2(7360, 448)
+stay_in_pipe_at_first = false
+
+[node name="RobotPiranha9" parent="Enemies" unique_id=675032040 instance=ExtResource("28_rl0yc")]
+position = Vector2(7712, 256)
+stay_in_pipe_at_first = false
+
+[node name="RobotPiranha10" parent="Enemies" unique_id=1654498416 instance=ExtResource("28_rl0yc")]
+position = Vector2(8064, 320)
+
+[node name="RobotPiranha11" parent="Enemies" unique_id=279381280 instance=ExtResource("28_rl0yc")]
+position = Vector2(8704, 256)
+stay_in_pipe_at_first = false
+
+[node name="RobotPiranha12" parent="Enemies" unique_id=630844582 instance=ExtResource("28_rl0yc")]
+position = Vector2(8896, 352)
+
+[node name="RobotPiranha13" parent="Enemies" unique_id=345065982 instance=ExtResource("28_rl0yc")]
+position = Vector2(10400, 352)
+
+[node name="RobotPiranha14" parent="Enemies" unique_id=508658428 instance=ExtResource("28_rl0yc")]
+position = Vector2(800, 288)
+
+[node name="RobotPiranha15" parent="Enemies" unique_id=370582978 instance=ExtResource("28_rl0yc")]
+position = Vector2(1408, 256)
+rotation = -3.1415925
+stay_in_pipe_at_first = false
 
 [connection signal="collided_wall" from="TileMapLayer/KoopaRed" to="TileMapLayer/KoopaRed" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@32571" to="TileMapLayer/@CharacterBody2D@32571" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21233" to="TileMapLayer/@CharacterBody2D@21233" method="turn_x"]
 [connection signal="collided_wall" from="TileMapLayer/SpinyIron" to="TileMapLayer/SpinyIron" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@32572" to="TileMapLayer/@CharacterBody2D@32572" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@32573" to="TileMapLayer/@CharacterBody2D@32573" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@32574" to="TileMapLayer/@CharacterBody2D@32574" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@32575" to="TileMapLayer/@CharacterBody2D@32575" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@32576" to="TileMapLayer/@CharacterBody2D@32576" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@32578" to="TileMapLayer/@CharacterBody2D@32578" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@32579" to="TileMapLayer/@CharacterBody2D@32579" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@32580" to="TileMapLayer/@CharacterBody2D@32580" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@32581" to="TileMapLayer/@CharacterBody2D@32581" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@32583" to="TileMapLayer/@CharacterBody2D@32583" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@32584" to="TileMapLayer/@CharacterBody2D@32584" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@32585" to="TileMapLayer/@CharacterBody2D@32585" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@32586" to="TileMapLayer/@CharacterBody2D@32586" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@32587" to="TileMapLayer/@CharacterBody2D@32587" method="turn_x"]
-[connection signal="hide_door" from="SakuyaBait" to="DoorIn" method="teleport_somewhere"]
-[connection signal="reveal_door" from="SakuyaBait" to="DoorIn" method="reset_position"]
-[connection signal="sakuya_does_not_exist" from="SakuyaBait" to="Area2D" method="queue_free"]
-[connection signal="body_entered" from="Area2D" to="SakuyaBait" method="_on_area_2d_body_entered"]
-[connection signal="body_entered" from="Area2D" to="Area2D" method="queue_free"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21234" to="TileMapLayer/@CharacterBody2D@21234" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21235" to="TileMapLayer/@CharacterBody2D@21235" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21236" to="TileMapLayer/@CharacterBody2D@21236" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21237" to="TileMapLayer/@CharacterBody2D@21237" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21238" to="TileMapLayer/@CharacterBody2D@21238" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21240" to="TileMapLayer/@CharacterBody2D@21240" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21241" to="TileMapLayer/@CharacterBody2D@21241" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21242" to="TileMapLayer/@CharacterBody2D@21242" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21243" to="TileMapLayer/@CharacterBody2D@21243" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21245" to="TileMapLayer/@CharacterBody2D@21245" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21246" to="TileMapLayer/@CharacterBody2D@21246" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21247" to="TileMapLayer/@CharacterBody2D@21247" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21248" to="TileMapLayer/@CharacterBody2D@21248" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21249" to="TileMapLayer/@CharacterBody2D@21249" method="turn_x"]
+[connection signal="hide_door" from="Objects/SakuyaBait" to="Objects/DoorIn" method="teleport_somewhere"]
+[connection signal="reveal_door" from="Objects/SakuyaBait" to="Objects/DoorIn" method="reset_position"]
+[connection signal="sakuya_does_not_exist" from="Objects/SakuyaBait" to="Objects/Area2D" method="queue_free"]
+[connection signal="body_entered" from="Objects/Area2D" to="Objects/SakuyaBait" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Objects/Area2D" to="Objects/Area2D" method="queue_free"]
