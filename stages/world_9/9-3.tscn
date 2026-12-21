@@ -237,6 +237,7 @@ text = "DOUBLE
 SPOILER"
 
 [node name="RematchText" parent="HUD" unique_id=1053902883 instance=ExtResource("11_vaiw3")]
+self_modulate = Color(1, 1, 1, 0.39215687)
 anchors_preset = -1
 anchor_left = 0.619
 anchor_right = 0.619
