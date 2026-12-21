@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://d2a6p585jun78" path="res://objects/w8_invis_spike/invis_spike.png" id="2_jxil7"]
 
 [node name="Invisi-Spike" type="Area2D" unique_id=735661935]
-modulate = Color(1, 1, 1, 0.603922)
+modulate = Color(1, 1, 1, 0.25882354)
 collision_layer = 0
 monitorable = false
 script = ExtResource("1_jxil7")
