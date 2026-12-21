@@ -159,6 +159,10 @@ script/source = "extends TileMapLayer
 
 func _delete_layer() -> void:
 	enabled = false
+
+
+func _on_pipe_in_warp_started() -> void:
+	CustomGlobals.reset_needle_death()
 "
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ewu63"]
@@ -896,7 +900,7 @@ position = Vector2(2080, 368)
 collision_layer = 112
 collision_mask = 0
 script = ExtResource("32_dc2yg")
-secrets_conditionals = Array[String](["main clear", "9-2 alt path"])
+secrets_conditionals = Array[String](["main clear", "9-3 photo"])
 achievements_to_unlock = Array[String](["NeedleLevel", "NeedleLives", "NeedleLives30"])
 metadata/_edit_group_ = true
 
@@ -1137,9 +1141,9 @@ offset_bottom = -51.0
 theme_override_colors/font_outline_color = Color(0, 0, 0.368627, 1)
 theme_override_constants/outline_size = 8
 theme_override_fonts/font = ExtResource("22_dbn72")
-theme_override_font_sizes/font_size = 18
-text = "boss rematch
-room"
+theme_override_font_sizes/font_size = 21
+text = "BOSS REMATCH
+AREA"
 horizontal_alignment = 1
 uppercase = true
 
@@ -1287,6 +1291,7 @@ uppercase = true
 [connection signal="player_exit" from="PipeSave3" to="ResetAndSelect" method="_on_pipe_save_player_exit"]
 [connection signal="node_hidden" from="Extras/NeedleUnlock" to="Extras/NeedleUnlock/NeedleLayer" method="_delete_layer"]
 [connection signal="unlock_achievement" from="Extras/NeedleUnlock" to="Extras/AchievementBox2" method="show_achievement"]
+[connection signal="warp_started" from="Extras/NeedleUnlock/PipeIn" to="Extras/NeedleUnlock/NeedleLayer" method="_on_pipe_in_warp_started"]
 [connection signal="node_hidden" from="Extras/MinecraftUnlock" to="Extras/MinecraftUnlock/BlockGameLayerSolid" method="_delete_layer"]
 [connection signal="unlock_achievement" from="Extras/MinecraftUnlock" to="Extras/AchievementBox2" method="show_achievement"]
 [connection signal="unlock_achievement" from="Extras/D271Unlock" to="Extras/AchievementBox2" method="show_achievement"]

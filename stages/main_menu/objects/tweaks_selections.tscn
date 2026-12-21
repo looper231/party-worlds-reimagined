@@ -1118,7 +1118,6 @@ stretch_mode = 2
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "enable_gameover_music"
-default_value = true
 tweak_description = "changes whether the game over screen would play custom music or stay silent.
 
 smw-styled arrange composed by bebn legg;

@@ -8,7 +8,7 @@ script/source = "extends \"res://addons/secrets_manager/secret_unlocker.gd\"
 const GAMEOVER_MUSIC = preload(\"res://addons/game_over_pwr/player_score.opus\")
 
 func play_gameover_music() -> void:
-	if !SettingsManager.get_tweak(\"enable_gameover_music\", true): return
+	if !SettingsManager.get_tweak(\"enable_gameover_music\", false): return
 	Audio.play_music(
 		GAMEOVER_MUSIC,
 		32,
