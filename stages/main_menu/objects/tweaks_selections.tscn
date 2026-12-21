@@ -53,7 +53,22 @@ resource_local_to_scene = true
 atlas = ExtResource("5_fjyvq")
 region = Rect2(0, 0, 16, 16)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_ydww0"]
+resource_local_to_scene = true
+atlas = ExtResource("5_fjyvq")
+region = Rect2(0, 0, 16, 16)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_jklo4"]
+resource_local_to_scene = true
+atlas = ExtResource("5_fjyvq")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bdo3j"]
+resource_local_to_scene = true
+atlas = ExtResource("5_fjyvq")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rp4k8"]
 resource_local_to_scene = true
 atlas = ExtResource("5_fjyvq")
 region = Rect2(0, 0, 16, 16)
@@ -83,7 +98,22 @@ resource_local_to_scene = true
 atlas = ExtResource("5_fjyvq")
 region = Rect2(0, 0, 16, 16)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_mxo6u"]
+resource_local_to_scene = true
+atlas = ExtResource("5_fjyvq")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gkqo3"]
+resource_local_to_scene = true
+atlas = ExtResource("5_fjyvq")
+region = Rect2(0, 0, 16, 16)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_84j8u"]
+resource_local_to_scene = true
+atlas = ExtResource("5_fjyvq")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h1dcq"]
 resource_local_to_scene = true
 atlas = ExtResource("5_fjyvq")
 region = Rect2(0, 0, 16, 16)
@@ -94,11 +124,6 @@ atlas = ExtResource("5_fjyvq")
 region = Rect2(0, 0, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0ifjr"]
-resource_local_to_scene = true
-atlas = ExtResource("5_fjyvq")
-region = Rect2(0, 0, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_gkqo3"]
 resource_local_to_scene = true
 atlas = ExtResource("5_fjyvq")
 region = Rect2(0, 0, 16, 16)
@@ -124,6 +149,27 @@ atlas = ExtResource("5_fjyvq")
 region = Rect2(0, 0, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_p2vnn"]
+resource_local_to_scene = true
+atlas = ExtResource("5_fjyvq")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="GDScript" id="GDScript_1xore"]
+script/source = "extends \"res://stages/main_menu/scripts/tweak_boolean.gd\"
+
+@export var locked_tweak_name: String = \"??????? (Beat the main game to unlock!)\"
+@export_multiline var locked_tweak_description: String = \"this tweak will be available after you complete the main game!\"
+
+func _ready() -> void:
+	super()
+	var lab: Label = $Label as Label
+	lab.add_theme_color_override(\"font_color\", Color.LIGHT_CORAL)
+	if !SecretsManager.is_endgame():
+		is_blocked = true
+		lab.text = locked_tweak_name
+		tweak_description = locked_tweak_description
+"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vcqe5"]
 resource_local_to_scene = true
 atlas = ExtResource("5_fjyvq")
 region = Rect2(0, 0, 16, 16)
@@ -737,6 +783,46 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
+[node name="HBoxContainer15" type="HBoxContainer" parent="Gameplay" unique_id=454323510]
+layout_mode = 2
+script = ExtResource("3_pxu1a")
+tweak_name = "coyote_time"
+default_value = true
+tweak_description = "running off of a ledge will grant a very brief period of additional time to make a jump."
+selected_sound = ExtResource("3_ltw82")
+
+[node name="Label" type="Label" parent="Gameplay/HBoxContainer15" unique_id=1795254729]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
+theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
+theme_override_constants/line_spacing = 1
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_5xeuf")
+theme_override_font_sizes/font_size = 12
+text = "enable coyote time (recommended)"
+uppercase = true
+
+[node name="Toggle" type="TextureRect" parent="Gameplay/HBoxContainer15" unique_id=448995447]
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+texture = SubResource("AtlasTexture_ydww0")
+stretch_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="Gameplay/HBoxContainer15/Toggle" unique_id=1462829871]
+modulate = Color(0, 0, 0, 0.462745)
+z_index = -1
+layout_mode = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 19.0
+offset_bottom = 19.0
+size_flags_horizontal = 10
+texture = SubResource("AtlasTexture_lobhh")
+stretch_mode = 2
+
 [node name="HBoxContainer6" type="HBoxContainer" parent="Gameplay" unique_id=1782802286]
 layout_mode = 2
 script = ExtResource("3_pxu1a")
@@ -767,6 +853,86 @@ texture = SubResource("AtlasTexture_jklo4")
 stretch_mode = 2
 
 [node name="TextureRect2" type="TextureRect" parent="Gameplay/HBoxContainer6/Toggle" unique_id=1042922295]
+modulate = Color(0, 0, 0, 0.462745)
+z_index = -1
+layout_mode = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 19.0
+offset_bottom = 19.0
+size_flags_horizontal = 10
+texture = SubResource("AtlasTexture_lobhh")
+stretch_mode = 2
+
+[node name="HBoxContainer8" type="HBoxContainer" parent="Gameplay" unique_id=1593948329]
+layout_mode = 2
+script = ExtResource("3_pxu1a")
+tweak_name = "autorun"
+tweak_description = "When enabled, it inverts the behavior of the run button: holding it will make you walk instead, and vice versa."
+selected_sound = ExtResource("3_ltw82")
+
+[node name="Label" type="Label" parent="Gameplay/HBoxContainer8" unique_id=1260081481]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
+theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
+theme_override_constants/line_spacing = 1
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_5xeuf")
+theme_override_font_sizes/font_size = 12
+text = "autorun"
+uppercase = true
+
+[node name="Toggle" type="TextureRect" parent="Gameplay/HBoxContainer8" unique_id=1178625288]
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+texture = SubResource("AtlasTexture_bdo3j")
+stretch_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="Gameplay/HBoxContainer8/Toggle" unique_id=43431646]
+modulate = Color(0, 0, 0, 0.462745)
+z_index = -1
+layout_mode = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 19.0
+offset_bottom = 19.0
+size_flags_horizontal = 10
+texture = SubResource("AtlasTexture_lobhh")
+stretch_mode = 2
+
+[node name="HBoxContainer7" type="HBoxContainer" parent="Gameplay" unique_id=445781936]
+layout_mode = 2
+script = ExtResource("3_pxu1a")
+tweak_name = "retro_damage_system"
+tweak_description = "Like in Super Mario Bros. 1, getting hit while powered up causes the player to shrink to the small form instead of going to the super form first.
+
+This challenge is completely optional, and there is no reward for it."
+selected_sound = ExtResource("3_ltw82")
+
+[node name="Label" type="Label" parent="Gameplay/HBoxContainer7" unique_id=1920173650]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
+theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
+theme_override_constants/line_spacing = 1
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_5xeuf")
+theme_override_font_sizes/font_size = 12
+text = "\"SMB1 DAMAGE SYSTEM\" challenge mode"
+uppercase = true
+
+[node name="Toggle" type="TextureRect" parent="Gameplay/HBoxContainer7" unique_id=478552993]
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+texture = SubResource("AtlasTexture_rp4k8")
+stretch_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="Gameplay/HBoxContainer7/Toggle" unique_id=1286924706]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
 layout_mode = 0
@@ -1038,6 +1204,86 @@ size_flags_horizontal = 10
 texture = SubResource("AtlasTexture_lobhh")
 stretch_mode = 2
 
+[node name="HBoxContainer24" type="HBoxContainer" parent="Aesthetic" unique_id=1019172904]
+layout_mode = 2
+script = ExtResource("3_pxu1a")
+tweak_name = "secrets_notification"
+default_value = true
+tweak_description = "each time an achievement gets unlocked or progresses further, a pop-up will appear for a few seconds, and, if unlocked, a sound effect will play."
+selected_sound = ExtResource("3_ltw82")
+
+[node name="Label" type="Label" parent="Aesthetic/HBoxContainer24" unique_id=1735885470]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
+theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
+theme_override_constants/line_spacing = 1
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_5xeuf")
+theme_override_font_sizes/font_size = 12
+text = "enable achievement notifications"
+uppercase = true
+
+[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer24" unique_id=1561993749]
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+texture = SubResource("AtlasTexture_mxo6u")
+stretch_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer24/Toggle" unique_id=427186651]
+modulate = Color(0, 0, 0, 0.462745)
+z_index = -1
+layout_mode = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 19.0
+offset_bottom = 19.0
+size_flags_horizontal = 10
+texture = SubResource("AtlasTexture_lobhh")
+stretch_mode = 2
+
+[node name="HBoxContainer20" type="HBoxContainer" parent="Aesthetic" unique_id=1778361049]
+layout_mode = 2
+script = ExtResource("3_pxu1a")
+tweak_name = "save_icon"
+default_value = true
+tweak_description = "whether the save icon will appear in the top-left corner whenever the game saves your progress."
+selected_sound = ExtResource("3_ltw82")
+
+[node name="Label" type="Label" parent="Aesthetic/HBoxContainer20" unique_id=385639909]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
+theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
+theme_override_constants/line_spacing = 1
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_5xeuf")
+theme_override_font_sizes/font_size = 12
+text = "enable progress save indicator"
+uppercase = true
+
+[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer20" unique_id=543723688]
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+texture = SubResource("AtlasTexture_gkqo3")
+stretch_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer20/Toggle" unique_id=1966390811]
+modulate = Color(0, 0, 0, 0.462745)
+z_index = -1
+layout_mode = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 19.0
+offset_bottom = 19.0
+size_flags_horizontal = 10
+texture = SubResource("AtlasTexture_lobhh")
+stretch_mode = 2
+
 [node name="HBoxContainer26" type="HBoxContainer" parent="Aesthetic" unique_id=1109915664]
 layout_mode = 2
 script = ExtResource("12_w1vvf")
@@ -1066,6 +1312,47 @@ texture = SubResource("AtlasTexture_84j8u")
 stretch_mode = 2
 
 [node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer26/Toggle" unique_id=959024945]
+modulate = Color(0, 0, 0, 0.462745)
+z_index = -1
+layout_mode = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 19.0
+offset_bottom = 19.0
+size_flags_horizontal = 10
+texture = SubResource("AtlasTexture_lobhh")
+stretch_mode = 2
+
+[node name="HBoxContainer21" type="HBoxContainer" parent="Aesthetic" unique_id=1082156305]
+layout_mode = 2
+script = ExtResource("3_pxu1a")
+tweak_name = "mouse_select_sound"
+default_value = true
+tweak_description = "when enabled, selecting menus using the mouse cursor will replace the hover sound with a much less noisy one."
+selected_sound = ExtResource("3_ltw82")
+
+[node name="Label" type="Label" parent="Aesthetic/HBoxContainer21" unique_id=710684245]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
+theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
+theme_override_constants/line_spacing = 1
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_5xeuf")
+theme_override_font_sizes/font_size = 12
+text = "unique sound when hovering over menus
+with mouse"
+uppercase = true
+
+[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer21" unique_id=1224326539]
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+texture = SubResource("AtlasTexture_h1dcq")
+stretch_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer21/Toggle" unique_id=72390417]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
 layout_mode = 0
@@ -1150,46 +1437,6 @@ texture = SubResource("AtlasTexture_0ifjr")
 stretch_mode = 2
 
 [node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer19/Toggle" unique_id=1594772275]
-modulate = Color(0, 0, 0, 0.462745)
-z_index = -1
-layout_mode = 0
-offset_left = 3.0
-offset_top = 3.0
-offset_right = 19.0
-offset_bottom = 19.0
-size_flags_horizontal = 10
-texture = SubResource("AtlasTexture_lobhh")
-stretch_mode = 2
-
-[node name="HBoxContainer20" type="HBoxContainer" parent="Aesthetic" unique_id=1778361049]
-layout_mode = 2
-script = ExtResource("3_pxu1a")
-tweak_name = "save_icon"
-default_value = true
-tweak_description = "whether the save icon will appear in the top-left corner whenever the game saves your progress."
-selected_sound = ExtResource("3_ltw82")
-
-[node name="Label" type="Label" parent="Aesthetic/HBoxContainer20" unique_id=385639909]
-layout_mode = 2
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
-theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
-theme_override_constants/line_spacing = 1
-theme_override_constants/shadow_offset_x = 3
-theme_override_constants/shadow_offset_y = 3
-theme_override_constants/outline_size = 4
-theme_override_fonts/font = ExtResource("2_5xeuf")
-theme_override_font_sizes/font_size = 12
-text = "show save icon"
-uppercase = true
-
-[node name="Toggle" type="TextureRect" parent="Aesthetic/HBoxContainer20" unique_id=543723688]
-layout_mode = 2
-size_flags_horizontal = 10
-size_flags_vertical = 4
-texture = SubResource("AtlasTexture_gkqo3")
-stretch_mode = 2
-
-[node name="TextureRect2" type="TextureRect" parent="Aesthetic/HBoxContainer20/Toggle" unique_id=1966390811]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
 layout_mode = 0
@@ -1452,6 +1699,51 @@ texture = SubResource("AtlasTexture_p2vnn")
 stretch_mode = 2
 
 [node name="TextureRect2" type="TextureRect" parent="Presets/HBoxContainer22/Toggle" unique_id=597024113]
+modulate = Color(0, 0, 0, 0.462745)
+z_index = -1
+layout_mode = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 19.0
+offset_bottom = 19.0
+size_flags_horizontal = 10
+texture = SubResource("AtlasTexture_lobhh")
+stretch_mode = 2
+
+[node name="HBoxContainer23" type="HBoxContainer" parent="Presets" unique_id=655934240]
+layout_mode = 2
+script = SubResource("GDScript_1xore")
+tweak_name = "console_enabled"
+tweak_description = "gives an ability to toggle debug console with the f1 key on keyboard.
+
+please note: console commands are not supported and may result in crash in certain conditions.
+
+warning: enabling this tweak will disable achievement progression and profile saving!
+to enable saving with the console, use \"cv_forcesave\" and \"cv_forcesave_suspended\" commands. note that using these commands will mark your saves as \"cheated\" until you reset them."
+selected_sound = ExtResource("3_ltw82")
+
+[node name="Label" type="Label" parent="Presets/HBoxContainer23" unique_id=1629620527]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.66999996, 0.66999996, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.435294)
+theme_override_colors/font_outline_color = Color(0, 0, 0.329412, 1)
+theme_override_constants/line_spacing = 1
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_5xeuf")
+theme_override_font_sizes/font_size = 12
+text = "enable cheat commands (f1 key)"
+uppercase = true
+
+[node name="Toggle" type="TextureRect" parent="Presets/HBoxContainer23" unique_id=1973748138]
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+texture = SubResource("AtlasTexture_vcqe5")
+stretch_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="Presets/HBoxContainer23/Toggle" unique_id=2066803033]
 modulate = Color(0, 0, 0, 0.462745)
 z_index = -1
 layout_mode = 0

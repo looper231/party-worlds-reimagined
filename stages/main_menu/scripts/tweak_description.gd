@@ -1,6 +1,7 @@
 extends CanvasLayer
 
-const MESSAGE_BLOCK = preload("res://stages/main_menu/sounds/message_block.wav")
+const MESSAGE_BLOCK = preload("res://engine/objects/bumping_blocks/message_block/message_block.wav")
+const SELECT_ENTER = preload("res://engine/components/ui/_sounds/select_enter.wav")
 
 var activated: bool
 
@@ -16,6 +17,8 @@ signal message_hidden
 @onready var color_rect: ColorRect = $ColorRect
 
 func _ready() -> void:
+	reset_physics_interpolation()
+	hide()
 	box.scale = Vector2.ZERO
 	label_2.visible = false
 	tweaks.add_user_signal("_tweak_desc")
@@ -29,6 +32,12 @@ func _ready() -> void:
 			label_2.visible = true
 	)
 	tweaks.connect(&"_show_desc", show_description)
+	SettingsManager.mouse_pressed.connect(func(index: int):
+		if box.scale.x < 0.5: return
+		if index == MOUSE_BUTTON_LEFT && activated:
+			hide_message()
+			activated = false
+	)
 
 
 func _set_invis() -> void:
@@ -50,15 +59,28 @@ func _physics_process(delta: float) -> void:
 
 func show_description(desc: String, title: String) -> void:
 	message_shown.emit()
+	show()
+	reset_physics_interpolation()
 	box.scale = Vector2.ZERO
+	var btexture: TextureRect = $Box/Texture
 	text.text = desc
 	text_2.text = title
+	text.size.y = 0
+	btexture.size.y = text.size.y + 16
+	btexture.position.y = btexture.size.y / -2
+	text.position.y = -2
+	text.size.y = 0
+	text.size.y += 16
+	text.reset_physics_interpolation()
+	btexture.reset_physics_interpolation()
 	#$Box/Texture.size.y = text.get_line_height() * text.get_line_count() + 8
 	process_mode = Node.PROCESS_MODE_ALWAYS
-	Audio.play_1d_sound(MESSAGE_BLOCK)
+	var _sfx = CharacterManager.get_sound_replace(MESSAGE_BLOCK, MESSAGE_BLOCK, "message_box", false)
+	Audio.play_1d_sound(_sfx, true, {ignore_pause = true})
 	get_tree().paused = true
 	
-	box.position = Vector2(320, 240) #как же похуй...
+	box.position = Vector2(320, 240) # hardcoded lmao
+	box.reset_physics_interpolation()
 	
 	var tw2 = get_tree().create_tween().bind_node(color_rect).set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_CUBIC)
 	tw2.tween_property(color_rect, ^"color:a", 0.5, 0.5)
@@ -74,6 +96,8 @@ func show_description(desc: String, title: String) -> void:
 func hide_message() -> void:
 	if !is_instance_valid(box): return
 	message_hidden.emit()
+	var _sfx = CharacterManager.get_sound_replace(SELECT_ENTER, SELECT_ENTER, "menu_enter", false)
+	Audio.play_1d_sound(_sfx, false, {ignore_pause = true})
 	
 	var tw2 = get_tree().create_tween().bind_node(color_rect).set_ease(Tween.EASE_IN).set_trans(Tween.TRANS_CUBIC)
 	tw2.tween_property(color_rect, ^"color:a", 0.0, 0.5)

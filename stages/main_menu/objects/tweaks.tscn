@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://kiw6yxeov3fj" path="res://stages/main_menu/objects/tweaks_selections.tscn" id="5_v0prp"]
 [ext_resource type="Script" uid="uid://4njnxglrb7mw" path="res://stages/main_menu/scripts/label_space_key.gd" id="7_lpv5f"]
 [ext_resource type="FontFile" uid="uid://bgsavu6joui2r" path="res://engine/fonts/junebug.ttf" id="8_i5nl3"]
+[ext_resource type="FontVariation" uid="uid://4h0cbbutybo2" path="res://engine/fonts/font_variations/mister_earl_variation.tres" id="9_0fqf0"]
 [ext_resource type="Script" uid="uid://btpomigrb53gl" path="res://stages/main_menu/scripts/tweak_description.gd" id="12_cheln"]
 [ext_resource type="FontFile" uid="uid://dod5x6pna7fub" path="res://engine/fonts/comix_heavy.ttf" id="13_1g7cx"]
 
@@ -147,9 +148,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -240.0
-offset_top = -100.0
+offset_top = -150.0
 offset_right = 240.0
-offset_bottom = 100.0
+offset_bottom = 150.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = SubResource("GradientTexture1D_vfjrk")
@@ -165,8 +166,8 @@ pivot_offset = Vector2(0, 27)
 size_flags_horizontal = 4
 theme_override_colors/font_outline_color = Color(0, 0, 0.341176, 1)
 theme_override_constants/outline_size = 8
-theme_override_fonts/font = ExtResource("8_i5nl3")
-theme_override_font_sizes/font_size = 12
+theme_override_fonts/font = ExtResource("9_0fqf0")
+theme_override_font_sizes/font_size = 22
 text = "MESSAGE BOX"
 horizontal_alignment = 1
 vertical_alignment = 1

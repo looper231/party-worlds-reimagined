@@ -200,3 +200,7 @@ func set_save_icon():
 
 func is_console_enabled() -> bool:
 	return SettingsManager.get_tweak("console_enabled", false) || Console.command_executed || _has_cheated
+
+
+func is_endgame() -> bool:
+	return SecretsManager.has_secret("main clear")
