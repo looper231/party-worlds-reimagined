@@ -8,3 +8,9 @@ extends GPUParticles2D
 
 func _ready():
 	$Sound.playing = true
+
+func _stop_emitting() -> void:
+	emitting = false
+
+func _start_emitting() -> void:
+	emitting = true

@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_l6hbq"]
 [ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_2tpfk"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="3_6q24b"]
-[ext_resource type="AudioStream" uid="uid://c0l7v145itpkn" path="res://stages/extra/d271/music/1st_floor.it" id="4_qi7ou"]
+[ext_resource type="AudioStream" uid="uid://c0l7v145itpkn" path="res://stages/extra/d271/music/tsu_1st_floor.it" id="4_qi7ou"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_5l3il"]
 [ext_resource type="Script" uid="uid://cugmax5psc2oo" path="res://engine/objects/players/player_camera_2d.gd" id="7_15uxo"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="8_b32ai"]
