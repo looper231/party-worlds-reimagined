@@ -5,6 +5,16 @@
 [ext_resource type="Texture2D" uid="uid://3owec4frni7m" path="res://gfx/world1/hard_block_white.png" id="2_vc8ku"]
 [ext_resource type="Texture2D" uid="uid://cangjx7jtmi6i" path="res://gfx/world1/green_pipe.png" id="3_x145c"]
 [ext_resource type="Texture2D" uid="uid://b1steq3elkspu" path="res://gfx/world1/platformtile.png" id="5_dedlv"]
+[ext_resource type="PackedScene" uid="uid://b8kgbn8f7lvf0" path="res://engine/objects/items/coin/coin.tscn" id="6_30hyd"]
+[ext_resource type="PackedScene" uid="uid://2yepdgrhpmj3" path="res://engine/objects/bumping_blocks/brick/brick.tscn" id="7_rq6px"]
+[ext_resource type="PackedScene" uid="uid://bqjnaf8ggec04" path="res://engine/objects/bumping_blocks/brick/templates/Coin Brick Gray.tscn" id="7_tfk74"]
+[ext_resource type="PackedScene" uid="uid://bhkjyu70f8huu" path="res://objects/colored_bumping_blocks/gray/Gray Flower Question Block.tscn" id="8_beh5l"]
+[ext_resource type="PackedScene" uid="uid://5ssr5jwpsldi" path="res://engine/objects/bumping_blocks/question_block/templates/Coin Question Block.tscn" id="8_bjygi"]
+[ext_resource type="PackedScene" uid="uid://dvmhwh1khygq6" path="res://engine/objects/bumping_blocks/brick/brick_gray.tscn" id="8_e23v3"]
+[ext_resource type="PackedScene" uid="uid://dbpihjuw0gc01" path="res://engine/objects/bumping_blocks/question_block/templates/Beetroot Question Block.tscn" id="9_rphnn"]
+[ext_resource type="PackedScene" uid="uid://b7tkooebfam48" path="res://engine/objects/bumping_blocks/question_block/templates/Fire Flower Question Block.tscn" id="10_j8nim"]
+[ext_resource type="PackedScene" uid="uid://b6e661f0ry38p" path="res://engine/objects/bumping_blocks/brick/templates/Coin Brick.tscn" id="11_2q6v2"]
+[ext_resource type="PackedScene" uid="uid://boprmwc4aw1lr" path="res://engine/objects/bumping_blocks/question_block/templates/gray/Gray Coin Question Block.tscn" id="14_osykh"]
 
 [sub_resource type="TileMapPattern" id="TileMapPattern_5prt4"]
 tile_data = PackedInt32Array(0, 65537, 0, 65536, 1, 0, 1, 1, 0, 65537, 65537, 0)
@@ -402,6 +412,19 @@ texture_region_size = Vector2i(32, 32)
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
 0:0/0/physics_layer_0/polygon_0/one_way = true
 
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_23fdj"]
+resource_name = "Bonus"
+scenes/1/scene = ExtResource("6_30hyd")
+scenes/2/scene = ExtResource("7_rq6px")
+scenes/4/scene = ExtResource("8_bjygi")
+scenes/5/scene = ExtResource("9_rphnn")
+scenes/6/scene = ExtResource("10_j8nim")
+scenes/7/scene = ExtResource("11_2q6v2")
+scenes/8/scene = ExtResource("14_osykh")
+scenes/9/scene = ExtResource("8_e23v3")
+scenes/10/scene = ExtResource("7_tfk74")
+scenes/11/scene = ExtResource("8_beh5l")
+
 [resource]
 tile_size = Vector2i(32, 32)
 uv_clipping = true
@@ -419,6 +442,7 @@ sources/2 = SubResource("TileSetAtlasSource_6qmlm")
 sources/3 = SubResource("TileSetAtlasSource_5nuib")
 sources/1 = SubResource("TileSetAtlasSource_gmdua")
 sources/5 = SubResource("TileSetAtlasSource_c0o6e")
+sources/6 = SubResource("TileSetScenesCollectionSource_23fdj")
 pattern_0 = SubResource("TileMapPattern_5prt4")
 pattern_1 = SubResource("TileMapPattern_f61wv")
 pattern_2 = SubResource("TileMapPattern_ufxqn")
