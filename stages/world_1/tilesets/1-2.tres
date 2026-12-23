@@ -5,6 +5,12 @@
 [ext_resource type="Texture2D" uid="uid://jjgcanm1e3kf" path="res://gfx/world1/under_pipe.png" id="3_8ypat"]
 [ext_resource type="Texture2D" uid="uid://dotboihfiv4iw" path="res://gfx/world1/UndergroundTileset.png" id="4_ps8hn"]
 [ext_resource type="Texture2D" uid="uid://drgad2ej3afcu" path="res://gfx/world2/outline.png" id="5_2qada"]
+[ext_resource type="PackedScene" uid="uid://b8kgbn8f7lvf0" path="res://engine/objects/items/coin/coin.tscn" id="6_im217"]
+[ext_resource type="PackedScene" uid="uid://3tgyqgylcvji" path="res://engine/objects/bumping_blocks/brick/brick_blue.tscn" id="7_g1lj8"]
+[ext_resource type="PackedScene" uid="uid://c1tnw67dn7dmw" path="res://engine/objects/bumping_blocks/brick/templates/Coin Brick Blue.tscn" id="8_ykvj1"]
+[ext_resource type="PackedScene" uid="uid://bvf7eu5tf645m" path="res://engine/objects/bumping_blocks/question_block/templates/blue/Blue Coin Question Block.tscn" id="9_neaw3"]
+[ext_resource type="PackedScene" uid="uid://8ulmklnlkpcp" path="res://objects/colored_bumping_blocks/blue/Blue Flower Question Block.tscn" id="10_nch1k"]
+[ext_resource type="PackedScene" uid="uid://bmn3h8x3rv47u" path="res://objects/colored_bumping_blocks/blue/Blue Beetroot Question Block.tscn" id="11_25edt"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cdoj6"]
 texture = ExtResource("1_f81v6")
@@ -528,6 +534,15 @@ texture_region_size = Vector2i(32, 32)
 2:3/0/terrain = 1
 2:3/0/terrains_peering_bit/left_side = 1
 
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_6m62o"]
+resource_name = "Bonus"
+scenes/1/scene = ExtResource("6_im217")
+scenes/2/scene = ExtResource("7_g1lj8")
+scenes/3/scene = ExtResource("8_ykvj1")
+scenes/4/scene = ExtResource("9_neaw3")
+scenes/5/scene = ExtResource("10_nch1k")
+scenes/6/scene = ExtResource("11_25edt")
+
 [resource]
 tile_size = Vector2i(32, 32)
 physics_layer_0/collision_layer = 112
@@ -542,3 +557,4 @@ sources/1 = SubResource("TileSetAtlasSource_0reja")
 sources/2 = SubResource("TileSetAtlasSource_j4vec")
 sources/3 = SubResource("TileSetAtlasSource_qgn7i")
 sources/4 = SubResource("TileSetAtlasSource_kbfe0")
+sources/5 = SubResource("TileSetScenesCollectionSource_6m62o")
