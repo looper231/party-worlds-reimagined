@@ -3,7 +3,6 @@
 [ext_resource type="Texture2D" uid="uid://djwe62jh83kf" path="res://engine/tilesets/overworld/gfx/hard_block.png" id="1_ggryp"]
 [ext_resource type="Texture2D" uid="uid://beaflvh106ibq" path="res://gfx/world8/8-1.png" id="2_e0y8x"]
 [ext_resource type="Texture2D" uid="uid://uejrjui7n1cg" path="res://engine/tilesets/underground/gfx/blue_hard_block.png" id="3_28di1"]
-[ext_resource type="PackedScene" uid="uid://cgd12vgjptxo6" path="res://objects/jumping_goomba/jumping_goomba.tscn" id="3_67gwm"]
 [ext_resource type="PackedScene" uid="uid://d2t5a68eym8ht" path="res://stages/world_8/additives/goomba_in_bricks_fixeed.tscn" id="4_ggryp"]
 [ext_resource type="Texture2D" uid="uid://bincxpssxusj5" path="res://engine/tilesets/underground/gfx/blue_platform.png" id="4_olm1h"]
 [ext_resource type="Texture2D" uid="uid://bpsekd57ytnfp" path="res://gfx/world1/1-2set1.png" id="5_olm1h"]
@@ -11,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://cno8qn60lpnvv" path="res://engine/objects/enemies/koopas/koopa_green.tscn" id="6_28di1"]
 [ext_resource type="Texture2D" uid="uid://bib0xeipmk16t" path="res://gfx/world9/cave/ground_scenery.png" id="6_m8shi"]
 [ext_resource type="PackedScene" uid="uid://b1ta344iwb83q" path="res://engine/objects/enemies/hammer_bros/koopa_bro.tscn" id="7_olm1h"]
+[ext_resource type="PackedScene" uid="uid://cgd12vgjptxo6" path="res://engine/objects/enemies/goombas/goomba_jumping.tscn" id="7_sb02x"]
 [ext_resource type="PackedScene" uid="uid://c02uktgryh3ku" path="res://engine/objects/enemies/paratroopas/paratroopa_blue.tscn" id="8_m8shi"]
 [ext_resource type="PackedScene" uid="uid://btpaak64kmoey" path="res://stages/world_8/additives/goomba_in_bricks_blue.tscn" id="8_sb02x"]
 [ext_resource type="PackedScene" uid="uid://5ssr5jwpsldi" path="res://engine/objects/bumping_blocks/question_block/templates/Coin Question Block.tscn" id="9_5s13y"]
@@ -313,7 +313,7 @@ texture_region_size = Vector2i(32, 32)
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_7av81"]
 resource_name = "Enemies"
-scenes/1/scene = ExtResource("3_67gwm")
+scenes/1/scene = ExtResource("7_sb02x")
 scenes/2/scene = ExtResource("8_sb02x")
 scenes/3/scene = ExtResource("4_ggryp")
 scenes/4/scene = ExtResource("5_otkkq")

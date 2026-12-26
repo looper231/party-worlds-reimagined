@@ -9,7 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://3wl7ubu5grw7" path="res://gfx/map-labels/W3.png" id="6_081r1"]
 [ext_resource type="Script" uid="uid://dr3vhptgbru6r" path="res://engine/scenes/map/scripts/world_text.gd" id="7_jkafh"]
 [ext_resource type="Texture2D" uid="uid://blumff1vegg4c" path="res://engine/scenes/map/textures/completed.png" id="8_icaqd"]
-[ext_resource type="Texture2D" uid="uid://c3a3dhe58qbr8" path="res://gfx/maps/p3-3and3-4.png" id="10_11lrn"]
+[ext_resource type="Texture2D" uid="uid://c3a3dhe58qbr8" path="res://gfx/maps/3-3and3-4.png" id="10_11lrn"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_uckvt"]
 atlas = ExtResource("8_icaqd")

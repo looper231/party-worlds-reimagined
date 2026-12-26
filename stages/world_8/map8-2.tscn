@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://dc3sb64g14o8s"]
 
 [ext_resource type="Shader" uid="uid://c1yibfdu766i8" path="res://engine/shaders/hsv_global.gdshader" id="1_d5biv"]
-[ext_resource type="Texture2D" uid="uid://bggmpt116re46" path="res://gfx/maps/w8-2_p2.png" id="2_aqgk0"]
-[ext_resource type="Texture2D" uid="uid://doixtnbb5jcfr" path="res://gfx/maps/w8-2_up1.png" id="3_aqgk0"]
-[ext_resource type="Texture2D" uid="uid://b2mvgvdxclkbp" path="res://gfx/maps/w8-2_up2.png" id="3_e4tqw"]
-[ext_resource type="Texture2D" uid="uid://bmqnrema6n7vh" path="res://gfx/maps/w8-2_up3.png" id="4_87e2n"]
+[ext_resource type="Texture2D" uid="uid://bggmpt116re46" path="res://gfx/maps/8-2_p2.png" id="2_aqgk0"]
+[ext_resource type="Texture2D" uid="uid://doixtnbb5jcfr" path="res://gfx/maps/8-2_up1.png" id="3_aqgk0"]
+[ext_resource type="Texture2D" uid="uid://b2mvgvdxclkbp" path="res://gfx/maps/8-2_up2.png" id="3_e4tqw"]
+[ext_resource type="Texture2D" uid="uid://bmqnrema6n7vh" path="res://gfx/maps/8-2_up3.png" id="4_87e2n"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_e4tqw"]
 shader = ExtResource("1_d5biv")

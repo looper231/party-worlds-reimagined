@@ -17,9 +17,9 @@
 [ext_resource type="Texture2D" uid="uid://cyx06gn10n78x" path="res://engine/scenes/map/textures/debug.png" id="15_46r6y"]
 [ext_resource type="Texture2D" uid="uid://co2aqkfsljcf1" path="res://engine/scenes/map/textures/x.png" id="16_l8hig"]
 [ext_resource type="Script" uid="uid://bgm1hm3784ld7" path="res://engine/scenes/map/scripts/map_player_marker.gd" id="17_sqw4n"]
-[ext_resource type="Texture2D" uid="uid://djn6cw2bc5347" path="res://gfx/maps/w5_p1.png" id="18_lrdn5"]
-[ext_resource type="Texture2D" uid="uid://dejkphhhivmws" path="res://gfx/maps/w5_p2.png" id="19_g642y"]
-[ext_resource type="Texture2D" uid="uid://t1ocvax46tla" path="res://gfx/maps/w5_p3.png" id="20_apk6u"]
+[ext_resource type="Texture2D" uid="uid://djn6cw2bc5347" path="res://gfx/maps/5p1.png" id="18_lrdn5"]
+[ext_resource type="Texture2D" uid="uid://dejkphhhivmws" path="res://gfx/maps/5p2.png" id="19_g642y"]
+[ext_resource type="Texture2D" uid="uid://t1ocvax46tla" path="res://gfx/maps/5p3.png" id="20_apk6u"]
 [ext_resource type="Texture2D" uid="uid://dp3eh1lqvl8wj" path="res://FX/fg_fog/mask-shape.png" id="21_g642y"]
 [ext_resource type="PackedScene" uid="uid://nb73iuycaqgi" path="res://FX/snow/snow.tscn" id="22_apk6u"]
 

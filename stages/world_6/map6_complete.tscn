@@ -10,7 +10,7 @@
 [ext_resource type="Script" uid="uid://dr3vhptgbru6r" path="res://engine/scenes/map/scripts/world_text.gd" id="8_8sp7h"]
 [ext_resource type="Texture2D" uid="uid://blumff1vegg4c" path="res://engine/scenes/map/textures/completed.png" id="9_dogfh"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://modules/music_overlay/music_overlay.tscn" id="10_xv67f"]
-[ext_resource type="Texture2D" uid="uid://cto6jscisp1xf" path="res://gfx/maps/PW65.png" id="11_hl2ai"]
+[ext_resource type="Texture2D" uid="uid://cto6jscisp1xf" path="res://gfx/maps/6-5.png" id="11_hl2ai"]
 [ext_resource type="Texture2D" uid="uid://clr8oicjc816y" path="res://FX/particle1.png" id="12_41pg7"]
 [ext_resource type="Material" uid="uid://c1nmysma0hu3o" path="res://gfx/bg-elements/all-round-particles.tres" id="13_omu4d"]
 [ext_resource type="PackedScene" uid="uid://cf0roi324girr" path="res://FX/lava-particles/lava-particles.tscn" id="14_vy4qt"]

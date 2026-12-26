@@ -5,7 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://dcfqd3ecp2m2c" path="res://stages/extra/d271/music/mrgbed.xm" id="3_x1k2f"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://modules/music_overlay/music_overlay.tscn" id="4_3kmqt"]
 [ext_resource type="Texture2D" uid="uid://usm6n80msr7n" path="res://engine/scenes/map/textures/bg.png" id="5_cjy2n"]
-[ext_resource type="Texture2D" uid="uid://bpx00qq4fx807" path="res://gfx/maps/mapd271p1.png" id="6_acay5"]
+[ext_resource type="Texture2D" uid="uid://bpx00qq4fx807" path="res://gfx/maps/d271p1.png" id="6_acay5"]
 [ext_resource type="PackedScene" uid="uid://w4jc7nb1lcsy" path="res://engine/scenes/map/prefabs/player.tscn" id="14_651qg"]
 [ext_resource type="PackedScene" uid="uid://beu6ovtvrvpfc" path="res://engine/scenes/map/prefabs/dot.tscn" id="15_ckfhv"]
 [ext_resource type="Script" uid="uid://w38wmhi8lagh" path="res://engine/scenes/map/scripts/map_camera.gd" id="16_b5pf2"]
