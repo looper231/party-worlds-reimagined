@@ -25,6 +25,7 @@ sources/0 = SubResource("TileSetAtlasSource_f7uvl")
 [node name="D271-5" type="Node2D" unique_id=1990038428]
 script = ExtResource("1_l6hbq")
 completion_music = ExtResource("2_2tpfk")
+jump_to_scene = "uid://cwd4tlvk6fa33"
 metadata/_custom_type_script = "uid://dh7ob1sbo8lx7"
 
 [node name="MusicLoader" parent="." unique_id=1674830763 instance=ExtResource("3_6q24b")]
