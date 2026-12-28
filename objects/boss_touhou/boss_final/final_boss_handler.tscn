@@ -32,4 +32,5 @@ script = ExtResource("3_obxrk")
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1693648240]
 bus = &"Sound"
 
+[connection signal="final_boss_exploded" from="." to="MusicSync" method="_boss_finished"]
 [connection signal="body_entered" from="PlayerDetector" to="." method="_on_player_detector_body_entered"]

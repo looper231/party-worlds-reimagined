@@ -3,8 +3,8 @@ extends BossSpellcardFinal
 const BUBBLE_RED = preload("res://objects/boss_touhou/boss_final/remilia/bullets/bullet_big_bubble_red.tscn")
 const BIG_RED = preload("res://objects/boss_touhou/boss_final/remilia/bullets/bullet_big_red.tscn")
 const RED_RINGED = preload("res://objects/boss_touhou/boss_final/remilia/bullets/bullet_red_circle_ringed.tscn")
+const KUNAI_RED = preload("res://objects/boss_touhou/boss_final/remilia/bullets/bullet_kunai_red.tscn")
 
-@export var sc6_force_no_bounce: bool = false
 @export var sc2_initial_shot_speed: float = 550.0
 @export var sc2_shot_spread: float = 14.0
 @export var sc2_phase_interval: float = 1.9
@@ -12,6 +12,9 @@ const RED_RINGED = preload("res://objects/boss_touhou/boss_final/remilia/bullets
 @export var sc2_subshot1_amount: int = 25
 @export var sc2_subshot2_amount: int = 40
 @export var sc2_is_end_phase: bool = false
+@export var sc6_force_no_bounce: bool = false
+@export var sc6_kunai_amount: int = 9
+@export var sc6_kunai_speed: float = 270.0
 @onready var shot_interval_timer: Timer = $ShotInterval
 var waves_shot: int = 0
 var special_stop_shooting_after: bool = false
@@ -65,16 +68,19 @@ func _physics_process(delta: float) -> void:
 			bullet_screen_clear(false)
 			waves_shot = 0
 		waves_shot += 1
+		var player_angle_offset: float = aim_at_player()
 		if !is_new_spell_card and !sc2_is_end_phase:
 			for i in 5:
 				spawn_scarlet_shot(true, true, deg_to_rad(-90.0 + ((sc2_phase2_cone / 4.0) * (-2 + i))))
 		else:
 			if sc6_force_no_bounce:
+				shoot_circle_kunai(sc6_kunai_speed, sc6_kunai_amount, player_angle_offset)
+				shoot_circle_kunai(sc6_kunai_speed * 0.55, sc6_kunai_amount, player_angle_offset + ((PI*2 / sc6_kunai_amount) / 2.0))
 				for i in 3:
-					var offset_angle: float = aim_at_player() - (deg_to_rad(110.0) * 1) + (deg_to_rad(110.0) * i)
+					var offset_angle: float = player_angle_offset - (deg_to_rad(110.0) * 1) + (deg_to_rad(110.0) * i)
 					spawn_scarlet_shot(true, !sc2_is_end_phase, offset_angle)
 			else:
-				spawn_scarlet_shot(true, !sc2_is_end_phase, aim_at_player())
+				spawn_scarlet_shot(true, !sc2_is_end_phase, player_angle_offset)
 		if special_stop_shooting_after: stop_shooting = true
 		if _boss_attack_interrupt(): return
 		play_sound(boss.bullet_shoot_1, boss, true)
@@ -94,7 +100,7 @@ func move_boss_chase_player() -> void:
 	var lower_bound = Vector2(-300, -200)
 	var wander_style = Wander_Type.RANDOM
 	if !is_new_spell_card and !sc2_is_end_phase:
-			wander_style = Wander_Type.MOVE_TOWARDS_PLAYER
+		wander_style = Wander_Type.MOVE_TOWARDS_PLAYER
 	move_boss_wander(wander_style, boss.boss_handler.global_position, upper_bound, lower_bound, randf_range(90.0, 230.0), 1.2)
 
 func spawn_scarlet_shot(bouncy: bool = false, bounce_once: bool = true, angle: float = 0.0, angle_spread: float = deg_to_rad(sc2_shot_spread), fastest_speed: float = sc2_initial_shot_speed) -> void:
@@ -114,6 +120,15 @@ func spawn_scarlet_shot(bouncy: bool = false, bounce_once: bool = true, angle: f
 		if !is_new_spell_card and !sc2_is_end_phase: subshot_speed = randf_range(fastest_speed * 0.25, fastest_speed * 0.9)
 		var subshot_angle: float = angle + randf_range(-angle_spread_half, angle_spread_half)
 		shoot_simple_bouncy_shot(RED_RINGED, subshot_speed, subshot_angle, bouncy, bounce_once, 0.0)
+
+func shoot_circle_kunai(speed: float = 2.0, amount: int = 1, angle_offset: float = 0.0) -> void:
+	var angle_distance: float = PI*2.0 / float(amount)
+	for i in amount:
+		shoot_simple_normal_shot(
+			KUNAI_RED,
+			speed,
+			angle_offset + (angle_distance * i)
+		)
 
 func shoot_simple_normal_shot(bullet_type: PackedScene, speed: float = 2.0, angle: float = 0.0) -> void:
 	var calc_velocity: Vector2 = Vector2(speed * cos(angle), speed * sin(angle))
@@ -142,5 +157,6 @@ func shoot_bouncy_bullet(bullet_type: PackedScene, init_position: Vector2 = Vect
 	bullet_shot.enable_movement()
 	if !is_new_spell_card and !sc2_is_end_phase:
 		await _set_timer(sc2_phase_interval * 0.9)
-		if is_instance_valid(bullet_shot): bullet_shot.delete_self()
 		if begin_attack: hide_support_platforms()
+		if special_stop_shooting_after: return
+		if is_instance_valid(bullet_shot): bullet_shot.delete_self()

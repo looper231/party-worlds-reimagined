@@ -8,6 +8,7 @@ class_name FinalBossHandler
 signal final_boss_triggered
 signal final_boss_next_phase
 signal allow_continue_dialog
+signal final_boss_exploded
 signal final_boss_defeated
 signal final_boss_damageless
 
@@ -408,6 +409,7 @@ func _set_slow_time_scale() -> void:
 
 func _restore_time_scale() -> void:
 	is_time_slow_active = false
+	_reset_time_scale()
 
 func _play_sound_interruptable(resource: AudioStream, volume: float = 0.0) -> void:
 	if !resource: return
@@ -426,6 +428,7 @@ func _victory_sequence() -> void:
 	Scenes.current_scene.set_meta(&"boss_got_defeated", true)
 	if is_instance_valid(trigger_boss_HUD):
 		trigger_boss_HUD.disappear()
+	final_boss_exploded.emit()
 	stop_music(false)
 	await get_tree().create_timer(2.0, false, false).timeout
 	_restore_time_scale()

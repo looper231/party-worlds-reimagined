@@ -109,6 +109,7 @@ func activate() -> void:
 func failed_boss_fight() -> void:
 	if is_instance_valid(current_spell_used):
 		current_spell_used.force_end_attack()
+	defeated_boss_wander = false
 	move_boss(boss_handler.global_position + Vector2(800.0, -200.0), 5.0)
 	if battle_fail_sound:
 		Audio.play_sound(battle_fail_sound, self)
@@ -308,12 +309,22 @@ func _battle_victory_sequence() -> void:
 	leaf_gather_effect(0.7, 370.0, 150, 0.6, 1, 1, true, false)
 	defeated_boss_wander = true
 	_set_defeat_velocity()
+	if !is_instance_valid(player):
+		request_restore_time.emit()
+		return
 	await get_tree().create_timer(0.7, false).timeout
+	if !is_instance_valid(player):
+		request_restore_time.emit()
+		return
 	Audio.play_sound(boss_defeat, self)
 	leaf_gather_effect(0.8, 400.0, 200, 0.6, 1, 1, true, false)
-	player.completed = true
-	player.ignore_input = true
 	await get_tree().create_timer(0.8, false).timeout
+	if is_instance_valid(player):
+		player.completed = true
+		player.ignore_input = true
+	else:
+		request_restore_time.emit()
+		return
 	if Thunder._current_camera.has_method(&"shock"):
 		Thunder._current_camera.shock(0.5, Vector2.ONE * 40)
 	keep_sc_bg = false

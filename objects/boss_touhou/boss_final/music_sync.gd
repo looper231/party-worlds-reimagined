@@ -14,6 +14,9 @@ signal force_end_battle
 func _boss_show_up() -> void:
 	is_boss_here = true
 
+func _boss_finished() -> void:
+	is_boss_here = false
+
 func _physics_process(delta: float) -> void:
 	if !is_boss_here: return
 	

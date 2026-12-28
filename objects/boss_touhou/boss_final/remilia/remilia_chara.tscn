@@ -227,10 +227,10 @@ player_should_get_pity_afterwards = true
 spellcard_name = "Scarlet Light \"Shoot the Blood Moon\""
 
 [node name="Sc6_Start" parent="." unique_id=897393411 instance=ExtResource("26_bfm0r")]
-sc6_force_no_bounce = true
 sc2_shot_spread = 12.0
 sc2_phase_interval = 2.0
 sc2_is_end_phase = true
+sc6_force_no_bounce = true
 next_attack_will_be_new = true
 player_should_get_pity_afterwards = true
 
