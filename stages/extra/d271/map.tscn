@@ -396,8 +396,6 @@ z_as_relative = false
 position = Vector2(3032, 216)
 rotation = -1.57068
 script = ExtResource("25_i5vsv")
-level = "uid://cwucpswrp1nfr"
-level_override_save = "uid://cwucpswrp1nfr"
 
 [node name="MapPlayerMarker8" type="Marker2D" parent="MarkerSpace" unique_id=738502800]
 show_behind_parent = true
