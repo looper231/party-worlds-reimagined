@@ -439,6 +439,9 @@ mouse_filter = 1
 script = SubResource("GDScript_8y1f5")
 pipe_out = NodePath("../../PipeOut")
 
+[node name="LevelLabel" parent="ProgressContinueLayer/ProgressContinue" index="6" unique_id=1035685326]
+theme_override_constants/line_spacing = -4
+
 [node name="HUD" parent="." unique_id=189887448 instance=ExtResource("9_nq56u")]
 visible = false
 
@@ -1335,3 +1338,5 @@ uppercase = true
 [connection signal="warp_started" from="Boss Rematch Extras/AyaRematch/DoorIn" to="Boss Rematch Extras" method="enable_rematch_bool"]
 [connection signal="node_hidden" from="Boss Rematch Extras/FinalRematch" to="Boss Rematch Extras" method="increment_deleted"]
 [connection signal="warp_started" from="Boss Rematch Extras/FinalRematch/DoorIn" to="Boss Rematch Extras" method="enable_rematch_bool"]
+
+[editable path="ProgressContinueLayer/ProgressContinue"]

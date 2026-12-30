@@ -18,7 +18,8 @@
 [ext_resource type="PackedScene" uid="uid://my2f0v28dykx" path="res://engine/objects/enemies/bullet_bill/launcher/bullet_launcher_neo.tscn" id="14_a5miu"]
 [ext_resource type="Texture2D" uid="uid://cube175uuy8i6" path="res://engine/objects/core/finish_line/textures/finishline.png" id="14_j82ke"]
 [ext_resource type="PackedScene" uid="uid://bvf7eu5tf645m" path="res://engine/objects/bumping_blocks/question_block/templates/blue/Blue Coin Question Block.tscn" id="14_x52lh"]
-[ext_resource type="Texture2D" uid="uid://d071eway0dfcb" path="res://gfx/castle_big.png" id="15_l23lv"]
+[ext_resource type="Texture2D" uid="uid://bp7r826prb78i" path="res://gfx/d271/smb3/smb3_castle_big.png" id="15_63qup"]
+[ext_resource type="Texture2D" uid="uid://qeyiyfil2mgx" path="res://gfx/d271/smb3/smb3_castle_small.png" id="16_0u3gq"]
 [ext_resource type="PackedScene" uid="uid://da16joa30w76a" path="res://engine/objects/enemies/piranha_plants/piranha_green.tscn" id="16_l1jdh"]
 [ext_resource type="PackedScene" uid="uid://bvolo50530iv7" path="res://engine/objects/enemies/bullet_bill/launcher/bullet_launcher.tscn" id="18_4fwe3"]
 [ext_resource type="PackedScene" uid="uid://bkaivnr6tufb" path="res://engine/objects/enemies/bullet_bill/launcher/bullet_launcher_base.tscn" id="19_7mr2l"]
@@ -63,7 +64,7 @@ width = 640
 height = 480
 fill_to = Vector2(0, 0.983257)
 
-[sub_resource type="Resource" id="Resource_63qup"]
+[sub_resource type="Resource" id="Resource_ij0hv"]
 resource_local_to_scene = true
 script = ExtResource("20_dqhfi")
 creation_nodepack = ExtResource("19_cwrko")
@@ -75,7 +76,7 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_0u3gq"]
+[sub_resource type="Resource" id="Resource_1gl7k"]
 resource_local_to_scene = true
 script = ExtResource("20_dqhfi")
 creation_nodepack = ExtResource("19_cwrko")
@@ -86,18 +87,6 @@ _data = {
 "points": PackedVector2Array(0, 0, 0, 0, -128, -112, 0, 0, 0, 0, 0, 0)
 }
 point_count = 2
-
-[sub_resource type="Resource" id="Resource_ij0hv"]
-resource_local_to_scene = true
-script = ExtResource("20_dqhfi")
-creation_nodepack = ExtResource("19_cwrko")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_1gl7k"]
-resource_local_to_scene = true
-script = ExtResource("20_dqhfi")
-creation_nodepack = ExtResource("19_cwrko")
-trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_6rvxw"]
 resource_local_to_scene = true
@@ -270,6 +259,18 @@ trans_inheritances = 7
 [sub_resource type="Resource" id="Resource_utiw7"]
 resource_local_to_scene = true
 script = ExtResource("20_dqhfi")
+creation_nodepack = ExtResource("19_cwrko")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_5jfx6"]
+resource_local_to_scene = true
+script = ExtResource("20_dqhfi")
+creation_nodepack = ExtResource("19_cwrko")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_xtsl4"]
+resource_local_to_scene = true
+script = ExtResource("20_dqhfi")
 creation_fallback_node = ExtResource("22_vh6iy")
 creation_nodepack = ExtResource("23_cwrko")
 trans_inheritances = 7
@@ -286,18 +287,6 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_5jfx6"]
-resource_local_to_scene = true
-script = ExtResource("20_dqhfi")
-creation_nodepack = ExtResource("19_cwrko")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_xtsl4"]
-resource_local_to_scene = true
-script = ExtResource("20_dqhfi")
-creation_nodepack = ExtResource("19_cwrko")
-trans_inheritances = 7
-
 [sub_resource type="Resource" id="Resource_toijh"]
 resource_local_to_scene = true
 script = ExtResource("20_dqhfi")
@@ -305,6 +294,18 @@ creation_nodepack = ExtResource("19_cwrko")
 trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_3ehx7"]
+resource_local_to_scene = true
+script = ExtResource("20_dqhfi")
+creation_nodepack = ExtResource("19_cwrko")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_4hg5e"]
+resource_local_to_scene = true
+script = ExtResource("20_dqhfi")
+creation_nodepack = ExtResource("19_cwrko")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_qlnjr"]
 resource_local_to_scene = true
 script = ExtResource("20_dqhfi")
 creation_nodepack = ExtResource("19_cwrko")
@@ -418,9 +419,13 @@ texture = ExtResource("14_j82ke")
 region_enabled = true
 region_rect = Rect2(224, 256, 31, 32)
 
-[node name="CastleBig" type="Sprite2D" parent="Sceneries" unique_id=13381985]
-position = Vector2(16896, 243)
-texture = ExtResource("15_l23lv")
+[node name="Smb3CastleBig" type="Sprite2D" parent="Sceneries" unique_id=587077179]
+position = Vector2(16888, 322)
+texture = ExtResource("15_63qup")
+
+[node name="Smb3CastleSmall" type="Sprite2D" parent="Sceneries" unique_id=1679695905]
+position = Vector2(16888, 146)
+texture = ExtResource("16_0u3gq")
 
 [node name="HUD" parent="." unique_id=469826780 instance=ExtResource("11_x52lh")]
 
@@ -708,7 +713,7 @@ height_in_tiles = 2.0
 
 [node name="QuestionBlock37" parent="Objects" unique_id=302214053 instance=ExtResource("14_x52lh")]
 position = Vector2(11600, 16)
-result = SubResource("Resource_63qup")
+result = SubResource("Resource_ij0hv")
 initially_visible_and_solid = false
 
 [node name="Springboard" parent="Objects" unique_id=2017934026 instance=ExtResource("35_t2yrt")]
@@ -729,7 +734,7 @@ smooth_enabled = false
 
 [node name="QuestionBlock" parent="Objects" unique_id=904378010 instance=ExtResource("14_x52lh")]
 position = Vector2(528, 48)
-result = SubResource("Resource_0u3gq")
+result = SubResource("Resource_1gl7k")
 initially_visible_and_solid = false
 
 [node name="Path2D" type="Path2D" parent="Objects" unique_id=1210140986]
@@ -743,157 +748,157 @@ smooth_enabled = false
 
 [node name="QuestionBlock2" parent="Objects" unique_id=300293718 instance=ExtResource("14_x52lh")]
 position = Vector2(1584, 208)
-result = SubResource("Resource_ij0hv")
+result = SubResource("Resource_6rvxw")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock3" parent="Objects" unique_id=314829723 instance=ExtResource("14_x52lh")]
 position = Vector2(1616, 208)
-result = SubResource("Resource_1gl7k")
+result = SubResource("Resource_ol10r")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock4" parent="Objects" unique_id=101485364 instance=ExtResource("14_x52lh")]
 position = Vector2(1648, 208)
-result = SubResource("Resource_6rvxw")
+result = SubResource("Resource_kakrv")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock5" parent="Objects" unique_id=678502472 instance=ExtResource("14_x52lh")]
 position = Vector2(1680, 208)
-result = SubResource("Resource_ol10r")
+result = SubResource("Resource_75ips")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock6" parent="Objects" unique_id=317971132 instance=ExtResource("14_x52lh")]
 position = Vector2(1744, 208)
-result = SubResource("Resource_kakrv")
+result = SubResource("Resource_ymdtq")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock7" parent="Objects" unique_id=983781915 instance=ExtResource("14_x52lh")]
 position = Vector2(1776, 208)
-result = SubResource("Resource_75ips")
+result = SubResource("Resource_nglid")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock8" parent="Objects" unique_id=331736014 instance=ExtResource("14_x52lh")]
 position = Vector2(1808, 208)
-result = SubResource("Resource_ymdtq")
+result = SubResource("Resource_c53r5")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock9" parent="Objects" unique_id=2098162688 instance=ExtResource("14_x52lh")]
 position = Vector2(1840, 208)
-result = SubResource("Resource_nglid")
+result = SubResource("Resource_n7ydx")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock13" parent="Objects" unique_id=655662638 instance=ExtResource("14_x52lh")]
 position = Vector2(5264, 304)
-result = SubResource("Resource_c53r5")
+result = SubResource("Resource_dcx0a")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock14" parent="Objects" unique_id=950798826 instance=ExtResource("14_x52lh")]
 position = Vector2(5296, 304)
-result = SubResource("Resource_n7ydx")
+result = SubResource("Resource_qp6er")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock15" parent="Objects" unique_id=608025510 instance=ExtResource("14_x52lh")]
 position = Vector2(5328, 304)
-result = SubResource("Resource_dcx0a")
+result = SubResource("Resource_lvxju")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock16" parent="Objects" unique_id=1126772176 instance=ExtResource("14_x52lh")]
 position = Vector2(5360, 304)
-result = SubResource("Resource_qp6er")
+result = SubResource("Resource_6cics")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock17" parent="Objects" unique_id=387425849 instance=ExtResource("14_x52lh")]
 position = Vector2(5392, 304)
-result = SubResource("Resource_lvxju")
+result = SubResource("Resource_c81b7")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock18" parent="Objects" unique_id=349313717 instance=ExtResource("14_x52lh")]
 position = Vector2(5424, 304)
-result = SubResource("Resource_6cics")
+result = SubResource("Resource_h71ek")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock19" parent="Objects" unique_id=661866270 instance=ExtResource("14_x52lh")]
 position = Vector2(5456, 304)
-result = SubResource("Resource_c81b7")
+result = SubResource("Resource_d6wkm")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock20" parent="Objects" unique_id=1379069848 instance=ExtResource("14_x52lh")]
 position = Vector2(5488, 304)
-result = SubResource("Resource_h71ek")
+result = SubResource("Resource_ubd3t")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock21" parent="Objects" unique_id=1105801096 instance=ExtResource("14_x52lh")]
 position = Vector2(5520, 304)
-result = SubResource("Resource_d6wkm")
+result = SubResource("Resource_n87ec")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock22" parent="Objects" unique_id=656705272 instance=ExtResource("14_x52lh")]
 position = Vector2(5552, 304)
-result = SubResource("Resource_ubd3t")
+result = SubResource("Resource_dyxke")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock23" parent="Objects" unique_id=2101675812 instance=ExtResource("14_x52lh")]
 position = Vector2(5584, 304)
-result = SubResource("Resource_n87ec")
+result = SubResource("Resource_vm3xl")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock24" parent="Objects" unique_id=679019276 instance=ExtResource("14_x52lh")]
 position = Vector2(5616, 304)
-result = SubResource("Resource_dyxke")
+result = SubResource("Resource_ddhmy")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock25" parent="Objects" unique_id=1747660258 instance=ExtResource("14_x52lh")]
 position = Vector2(6096, 304)
-result = SubResource("Resource_vm3xl")
+result = SubResource("Resource_3vuio")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock29" parent="Objects" unique_id=1018835164 instance=ExtResource("14_x52lh")]
 position = Vector2(6288, 336)
-result = SubResource("Resource_ddhmy")
+result = SubResource("Resource_de27c")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock30" parent="Objects" unique_id=1973134614 instance=ExtResource("14_x52lh")]
 position = Vector2(6320, 336)
-result = SubResource("Resource_3vuio")
+result = SubResource("Resource_ihds1")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock31" parent="Objects" unique_id=284361337 instance=ExtResource("14_x52lh")]
 position = Vector2(6288, 176)
-result = SubResource("Resource_de27c")
+result = SubResource("Resource_l0igo")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock32" parent="Objects" unique_id=1896485671 instance=ExtResource("14_x52lh")]
 position = Vector2(6320, 176)
-result = SubResource("Resource_ihds1")
+result = SubResource("Resource_my2s8")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock26" parent="Objects" unique_id=362675703 instance=ExtResource("14_x52lh")]
 position = Vector2(6064, 176)
-result = SubResource("Resource_l0igo")
+result = SubResource("Resource_nilel")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock27" parent="Objects" unique_id=481034178 instance=ExtResource("14_x52lh")]
 position = Vector2(5936, 304)
-result = SubResource("Resource_my2s8")
+result = SubResource("Resource_ejuyr")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock28" parent="Objects" unique_id=1175161958 instance=ExtResource("14_x52lh")]
 position = Vector2(5968, 144)
-result = SubResource("Resource_nilel")
+result = SubResource("Resource_ijdbk")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock11" parent="Objects" unique_id=1668046759 instance=ExtResource("14_x52lh")]
 position = Vector2(1808, 48)
-result = SubResource("Resource_ejuyr")
+result = SubResource("Resource_utiw7")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock12" parent="Objects" unique_id=621412477 instance=ExtResource("14_x52lh")]
 position = Vector2(1840, 48)
-result = SubResource("Resource_ijdbk")
+result = SubResource("Resource_5jfx6")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock10" parent="Objects" unique_id=1287675837 instance=ExtResource("21_c8p2t")]
 position = Vector2(1712, 208)
-result = SubResource("Resource_utiw7")
+result = SubResource("Resource_xtsl4")
 initially_visible_and_solid = false
 
 [node name="PipeIn" parent="Objects" unique_id=1607065405 instance=ExtResource("24_cwrko")]
@@ -941,22 +946,22 @@ smooth_enabled = false
 
 [node name="QuestionBlock33" parent="Objects" unique_id=1126265930 instance=ExtResource("14_x52lh")]
 position = Vector2(8560, 80)
-result = SubResource("Resource_5jfx6")
+result = SubResource("Resource_toijh")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock34" parent="Objects" unique_id=1197692908 instance=ExtResource("14_x52lh")]
 position = Vector2(8592, 80)
-result = SubResource("Resource_xtsl4")
+result = SubResource("Resource_3ehx7")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock35" parent="Objects" unique_id=620493104 instance=ExtResource("14_x52lh")]
 position = Vector2(9328, 208)
-result = SubResource("Resource_toijh")
+result = SubResource("Resource_4hg5e")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock36" parent="Objects" unique_id=1662961527 instance=ExtResource("14_x52lh")]
 position = Vector2(9360, 208)
-result = SubResource("Resource_3ehx7")
+result = SubResource("Resource_qlnjr")
 initially_visible_and_solid = false
 
 [node name="RotoCenter" parent="Objects" unique_id=268505285 instance=ExtResource("26_vmfw7")]
@@ -1025,39 +1030,39 @@ position = Vector2(16480, 416)
 
 [connection signal="collided_wall" from="Main/KoopaGreen" to="Main/KoopaGreen" method="turn_x"]
 [connection signal="collided_wall" from="Main/SpinyRed" to="Main/SpinyRed" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22798" to="Main/@CharacterBody2D@22798" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22799" to="Main/@CharacterBody2D@22799" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52486" to="Main/@CharacterBody2D@52486" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52487" to="Main/@CharacterBody2D@52487" method="turn_x"]
 [connection signal="collided_wall" from="Main/KoopaRed" to="Main/KoopaRed" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22828" to="Main/@CharacterBody2D@22828" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22829" to="Main/@CharacterBody2D@22829" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22830" to="Main/@CharacterBody2D@22830" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22831" to="Main/@CharacterBody2D@22831" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22832" to="Main/@CharacterBody2D@22832" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22833" to="Main/@CharacterBody2D@22833" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22834" to="Main/@CharacterBody2D@22834" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22837" to="Main/@CharacterBody2D@22837" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22838" to="Main/@CharacterBody2D@22838" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52516" to="Main/@CharacterBody2D@52516" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52517" to="Main/@CharacterBody2D@52517" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52518" to="Main/@CharacterBody2D@52518" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52519" to="Main/@CharacterBody2D@52519" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52520" to="Main/@CharacterBody2D@52520" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52521" to="Main/@CharacterBody2D@52521" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52522" to="Main/@CharacterBody2D@52522" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52525" to="Main/@CharacterBody2D@52525" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52526" to="Main/@CharacterBody2D@52526" method="turn_x"]
 [connection signal="collided_wall" from="Main/Goomba" to="Main/Goomba" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22857" to="Main/@CharacterBody2D@22857" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22886" to="Main/@CharacterBody2D@22886" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22887" to="Main/@CharacterBody2D@22887" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22892" to="Main/@CharacterBody2D@22892" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22895" to="Main/@CharacterBody2D@22895" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22915" to="Main/@CharacterBody2D@22915" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22929" to="Main/@CharacterBody2D@22929" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22930" to="Main/@CharacterBody2D@22930" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22949" to="Main/@CharacterBody2D@22949" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22950" to="Main/@CharacterBody2D@22950" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22951" to="Main/@CharacterBody2D@22951" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22957" to="Main/@CharacterBody2D@22957" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22962" to="Main/@CharacterBody2D@22962" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22971" to="Main/@CharacterBody2D@22971" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22972" to="Main/@CharacterBody2D@22972" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22983" to="Main/@CharacterBody2D@22983" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22990" to="Main/@CharacterBody2D@22990" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22991" to="Main/@CharacterBody2D@22991" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@22994" to="Main/@CharacterBody2D@22994" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@23017" to="Main/@CharacterBody2D@23017" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@23018" to="Main/@CharacterBody2D@23018" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@23019" to="Main/@CharacterBody2D@23019" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@23020" to="Main/@CharacterBody2D@23020" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52545" to="Main/@CharacterBody2D@52545" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52574" to="Main/@CharacterBody2D@52574" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52575" to="Main/@CharacterBody2D@52575" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52580" to="Main/@CharacterBody2D@52580" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52583" to="Main/@CharacterBody2D@52583" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52603" to="Main/@CharacterBody2D@52603" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52617" to="Main/@CharacterBody2D@52617" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52618" to="Main/@CharacterBody2D@52618" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52637" to="Main/@CharacterBody2D@52637" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52638" to="Main/@CharacterBody2D@52638" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52639" to="Main/@CharacterBody2D@52639" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52645" to="Main/@CharacterBody2D@52645" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52650" to="Main/@CharacterBody2D@52650" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52659" to="Main/@CharacterBody2D@52659" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52660" to="Main/@CharacterBody2D@52660" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52671" to="Main/@CharacterBody2D@52671" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52678" to="Main/@CharacterBody2D@52678" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52679" to="Main/@CharacterBody2D@52679" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52682" to="Main/@CharacterBody2D@52682" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52705" to="Main/@CharacterBody2D@52705" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52706" to="Main/@CharacterBody2D@52706" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52707" to="Main/@CharacterBody2D@52707" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@52708" to="Main/@CharacterBody2D@52708" method="turn_x"]

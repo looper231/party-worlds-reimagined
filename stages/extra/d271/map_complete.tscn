@@ -133,7 +133,7 @@ animations = [{
 [node name="Map-complete" type="Node2D" unique_id=1792229456]
 script = ExtResource("1_gelx2")
 goto_scene = "res://stages/main/save_game_room_pw.tscn"
-world_name = "1"
+world_name = "D271"
 
 [node name="MusicLoader" parent="." unique_id=1642245819 instance=ExtResource("2_bocsg")]
 music = Array[Resource]([ExtResource("3_u1b2n")])
