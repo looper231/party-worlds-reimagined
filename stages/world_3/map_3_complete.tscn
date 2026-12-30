@@ -173,5 +173,5 @@ autoplay = "default"
 offset = Vector2(0, -35)
 
 [node name="P3-3And3-4" type="Sprite2D" parent="." unique_id=982387667]
-position = Vector2(-432, 256)
+position = Vector2(-376, 256)
 texture = ExtResource("10_11lrn")
