@@ -7,6 +7,9 @@ var check_for_speed: bool = false
 @onready var player: Player = Thunder._current_player
 @onready var grabbable_modifier: Node = $GrabbableModifier
 
+var is_grabbed: bool = false
+var grab_z_index: int = 0
+
 func process_bumping_blocks() -> void:
 	var query := PhysicsShapeQueryParameters2D.new()
 	query.collision_mask = collision_mask
@@ -30,15 +33,18 @@ func process_bumping_blocks() -> void:
 						l.bricks_break.call_deferred()
 
 func _physics_process(delta: float):
-	
 	super(delta)
+	var player_is_warping: bool = false
 	speed.x = move_toward(speed.x, 0, 350 * delta)
 	
-	if is_instance_valid(player) && player.no_movement:
-		speed.x = 0
-		speed.y = 0
-		
-	if is_on_floor() && speed_previous.y > 100 && collision:
+	if is_instance_valid(player):
+		if player.no_movement:
+			speed.x = 0
+			speed.y = 0
+		if player.warp != player.Warp.NONE:
+			player_is_warping = true
+	
+	if is_on_floor() && speed_previous.y > 100 && collision && !player_is_warping && !is_grabbed:
 		speed.y = speed_previous.y * -0.75
 		bounces += 1
 		process_bumping_blocks()
@@ -47,7 +53,7 @@ func _physics_process(delta: float):
 			node.position.y += 12
 		)
 		
-	if is_on_wall() && collision:
+	if is_on_wall() && collision && !player_is_warping && !is_grabbed:
 		speed.x = speed_previous.x * -1
 		bounces +=1
 		process_bumping_blocks()
@@ -71,7 +77,12 @@ func stop_collision() -> void:
 	remove_from_group(&"#top_grabbable")
 	remove_from_group(&"#side_grabbable")
 
+func _grabbed() -> void:
+	is_grabbed = true
+	grab_z_index = z_index
+
 func _ungrabbed() -> void:
+	is_grabbed = false
 	check_for_speed = true
 	bounces = 0
 	set_deferred("collision_layer", 0b1100000)
