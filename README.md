@@ -3,7 +3,8 @@
 </p>
 
 <h3 align=center>
-  Created by<br/> <img width="540" height="100" alt="Meteo_Dream" src="https://github.com/user-attachments/assets/a669d7bf-a038-4cba-ba6e-761aba896a11" />
+  Created by:
+   LooPeR231
 </h3>
 
 ------------
