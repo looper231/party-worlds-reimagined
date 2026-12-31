@@ -39,6 +39,9 @@
 [ext_resource type="PackedScene" uid="uid://ltoqkqmxpt65" path="res://engine/objects/powerups/life_mushroom/life_mushroom.tscn" id="31_fpbjg"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://modules/music_overlay/music_overlay.tscn" id="39_4yjyb"]
 [ext_resource type="Texture2D" uid="uid://bw6tt0msakat6" path="res://engine/tilesets/underground/gfx/underground.png" id="39_6nyyt"]
+[ext_resource type="Texture2D" uid="uid://c0a1iu5ee4txo" path="res://gfx/sign_saveroom.png" id="40_jjt4j"]
+[ext_resource type="FontVariation" uid="uid://4h0cbbutybo2" path="res://engine/fonts/font_variations/mister_earl_variation.tres" id="41_2nys4"]
+[ext_resource type="Texture2D" uid="uid://br8k5ugwee7fo" path="res://gfx/sign_leg.png" id="42_pmmx7"]
 
 [sub_resource type="Gradient" id="Gradient_4yjyb"]
 colors = PackedColorArray(1, 1, 0.894118, 1, 0.827451, 0.458824, 0.180392, 1)
@@ -52,50 +55,50 @@ fill_from = Vector2(0.5, 1)
 fill_to = Vector2(0.5, 0.1)
 metadata/_snap_enabled = true
 
-[sub_resource type="Resource" id="Resource_4yjyb"]
+[sub_resource type="Resource" id="Resource_ex2tq"]
 resource_local_to_scene = true
 script = ExtResource("16_hgfue")
 creation_nodepack = ExtResource("15_3mxbv")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_6nyyt"]
+[sub_resource type="Resource" id="Resource_4xwpt"]
 resource_local_to_scene = true
 script = ExtResource("16_hgfue")
 creation_fallback_node = ExtResource("23_q2ryh")
 creation_nodepack = ExtResource("24_7xm0o")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_3blmr"]
+[sub_resource type="Resource" id="Resource_fvgwq"]
 resource_local_to_scene = true
 script = ExtResource("16_hgfue")
 creation_nodepack = ExtResource("28_ue7ga")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_jjt4j"]
+[sub_resource type="Resource" id="Resource_vbj6k"]
 resource_local_to_scene = true
 script = ExtResource("16_hgfue")
 creation_nodepack = ExtResource("28_ue7ga")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_2nys4"]
+[sub_resource type="Resource" id="Resource_wf8is"]
 resource_local_to_scene = true
 script = ExtResource("16_hgfue")
 creation_nodepack = ExtResource("28_ue7ga")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_pmmx7"]
+[sub_resource type="Resource" id="Resource_3cyj6"]
 resource_local_to_scene = true
 script = ExtResource("16_hgfue")
 creation_nodepack = ExtResource("28_ue7ga")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_ex2tq"]
+[sub_resource type="Resource" id="Resource_foyt5"]
 resource_local_to_scene = true
 script = ExtResource("16_hgfue")
 creation_nodepack = ExtResource("28_ue7ga")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_4xwpt"]
+[sub_resource type="Resource" id="Resource_dgyxo"]
 resource_local_to_scene = true
 script = ExtResource("16_hgfue")
 creation_nodepack = ExtResource("31_fpbjg")
@@ -389,7 +392,7 @@ rotation = -3.14159
 
 [node name="QuestionBlockPoisonous" parent="Objects" unique_id=25444092 instance=ExtResource("14_c4rn0")]
 position = Vector2(6096, 112)
-result = SubResource("Resource_4yjyb")
+result = SubResource("Resource_ex2tq")
 initially_visible_and_solid = false
 exists_once = true
 
@@ -402,7 +405,7 @@ falling_enabled = true
 
 [node name="QuestionBlockFireFlower" parent="Objects" unique_id=2061709106 instance=ExtResource("22_n7ucn")]
 position = Vector2(9040, 880)
-result = SubResource("Resource_6nyyt")
+result = SubResource("Resource_4xwpt")
 initially_visible_and_solid = false
 
 [node name="PipeIn" parent="Objects" unique_id=1594472161 instance=ExtResource("25_b0msr")]
@@ -423,27 +426,27 @@ position = Vector2(10016, 368)
 
 [node name="QuestionBlock" parent="Objects" unique_id=289368372 instance=ExtResource("27_m58q7")]
 position = Vector2(8752, 880)
-result = SubResource("Resource_3blmr")
+result = SubResource("Resource_fvgwq")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock4" parent="Objects" unique_id=1207723025 instance=ExtResource("27_m58q7")]
 position = Vector2(8720, 880)
-result = SubResource("Resource_jjt4j")
+result = SubResource("Resource_vbj6k")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock5" parent="Objects" unique_id=1907635453 instance=ExtResource("27_m58q7")]
 position = Vector2(9072, 880)
-result = SubResource("Resource_2nys4")
+result = SubResource("Resource_wf8is")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock2" parent="Objects" unique_id=335704629 instance=ExtResource("27_m58q7")]
 position = Vector2(8880, 976)
-result = SubResource("Resource_pmmx7")
+result = SubResource("Resource_3cyj6")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock3" parent="Objects" unique_id=2001161152 instance=ExtResource("27_m58q7")]
 position = Vector2(8912, 976)
-result = SubResource("Resource_ex2tq")
+result = SubResource("Resource_foyt5")
 initially_visible_and_solid = false
 
 [node name="PlatformPath2" parent="Objects" unique_id=281966220 instance=ExtResource("18_wvm25")]
@@ -466,7 +469,7 @@ position = Vector2(13760, 416)
 
 [node name="QuestionBlockLife" parent="Objects" unique_id=882710480 instance=ExtResource("30_hbv1c")]
 position = Vector2(13168, 144)
-result = SubResource("Resource_4xwpt")
+result = SubResource("Resource_dgyxo")
 initially_visible_and_solid = false
 exists_once = true
 
@@ -488,30 +491,58 @@ texture = SubResource("GradientTexture2D_jl0ri")
 centered = false
 metadata/_edit_lock_ = true
 
+[node name="SignSmallUpsideDown" type="Sprite2D" parent="." unique_id=750188483]
+position = Vector2(13704, 330)
+texture = ExtResource("40_jjt4j")
+metadata/_edit_group_ = true
+
+[node name="Label6" type="Label" parent="SignSmallUpsideDown" unique_id=2115622695]
+offset_left = -48.0
+offset_top = -16.0
+offset_right = 48.0
+offset_bottom = 13.0
+theme_override_colors/font_outline_color = Color(0, 0, 0.368627, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("41_2nys4")
+theme_override_font_sizes/font_size = 21
+text = "designed by:
+jue13"
+horizontal_alignment = 1
+uppercase = true
+metadata/_edit_use_anchors_ = true
+
+[node name="SignLeg" type="Sprite2D" parent="SignSmallUpsideDown" unique_id=1796310350]
+position = Vector2(-32, 56)
+texture = ExtResource("42_pmmx7")
+
+[node name="SignLeg2" type="Sprite2D" parent="SignSmallUpsideDown" unique_id=1958445340]
+position = Vector2(32, 56)
+texture = ExtResource("42_pmmx7")
+
 [connection signal="view_section_changed" from="CameraArea" to="CanvasModulate" method="hide"]
 [connection signal="view_section_changed" from="CamArea" to="CanvasModulate" method="show"]
 [connection signal="collided_wall" from="TileMapLayer/Goomba" to="TileMapLayer/Goomba" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21566" to="TileMapLayer/@CharacterBody2D@21566" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120379" to="TileMapLayer/@CharacterBody2D@120379" method="turn_x"]
 [connection signal="collided_wall" from="TileMapLayer/KoopaRed" to="TileMapLayer/KoopaRed" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21577" to="TileMapLayer/@CharacterBody2D@21577" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120390" to="TileMapLayer/@CharacterBody2D@120390" method="turn_x"]
 [connection signal="collided_wall" from="TileMapLayer/SpinyRed" to="TileMapLayer/SpinyRed" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21611" to="TileMapLayer/@CharacterBody2D@21611" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21623" to="TileMapLayer/@CharacterBody2D@21623" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21632" to="TileMapLayer/@CharacterBody2D@21632" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21633" to="TileMapLayer/@CharacterBody2D@21633" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21634" to="TileMapLayer/@CharacterBody2D@21634" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21645" to="TileMapLayer/@CharacterBody2D@21645" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21646" to="TileMapLayer/@CharacterBody2D@21646" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21649" to="TileMapLayer/@CharacterBody2D@21649" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21650" to="TileMapLayer/@CharacterBody2D@21650" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21670" to="TileMapLayer/@CharacterBody2D@21670" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21675" to="TileMapLayer/@CharacterBody2D@21675" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21676" to="TileMapLayer/@CharacterBody2D@21676" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21677" to="TileMapLayer/@CharacterBody2D@21677" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21729" to="TileMapLayer/@CharacterBody2D@21729" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21730" to="TileMapLayer/@CharacterBody2D@21730" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21749" to="TileMapLayer/@CharacterBody2D@21749" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21750" to="TileMapLayer/@CharacterBody2D@21750" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@21756" to="TileMapLayer/@CharacterBody2D@21756" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120424" to="TileMapLayer/@CharacterBody2D@120424" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120436" to="TileMapLayer/@CharacterBody2D@120436" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120445" to="TileMapLayer/@CharacterBody2D@120445" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120446" to="TileMapLayer/@CharacterBody2D@120446" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120447" to="TileMapLayer/@CharacterBody2D@120447" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120458" to="TileMapLayer/@CharacterBody2D@120458" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120459" to="TileMapLayer/@CharacterBody2D@120459" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120462" to="TileMapLayer/@CharacterBody2D@120462" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120463" to="TileMapLayer/@CharacterBody2D@120463" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120483" to="TileMapLayer/@CharacterBody2D@120483" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120488" to="TileMapLayer/@CharacterBody2D@120488" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120489" to="TileMapLayer/@CharacterBody2D@120489" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120490" to="TileMapLayer/@CharacterBody2D@120490" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120542" to="TileMapLayer/@CharacterBody2D@120542" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120543" to="TileMapLayer/@CharacterBody2D@120543" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120562" to="TileMapLayer/@CharacterBody2D@120562" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120563" to="TileMapLayer/@CharacterBody2D@120563" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@120569" to="TileMapLayer/@CharacterBody2D@120569" method="turn_x"]
 [connection signal="collided_wall" from="TileMapLayer2/Goomba" to="TileMapLayer2/Goomba" method="turn_x"]
 [connection signal="player_warped_to_pipe_out" from="Objects/PipeIn2" to="MusicOverlay" method="play" binds= [1]]

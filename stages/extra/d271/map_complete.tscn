@@ -6,9 +6,10 @@
 [ext_resource type="Texture2D" uid="uid://usm6n80msr7n" path="res://engine/scenes/map/textures/bg.png" id="4_rhfgy"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://modules/music_overlay/music_overlay.tscn" id="5_mf7vy"]
 [ext_resource type="Texture2D" uid="uid://b6hnnpa1sdewh" path="res://engine/scenes/map/textures/mario_icon.png" id="6_2wn5f"]
-[ext_resource type="Texture2D" uid="uid://dxb61l5k7rd2u" path="res://gfx/map-labels/W1.png" id="7_2jkvc"]
+[ext_resource type="Texture2D" uid="uid://drpdm5etmo45k" path="res://gfx/map-labels/d271.png" id="7_dsewa"]
 [ext_resource type="Script" uid="uid://dr3vhptgbru6r" path="res://engine/scenes/map/scripts/world_text.gd" id="8_jcw3f"]
 [ext_resource type="Texture2D" uid="uid://blumff1vegg4c" path="res://engine/scenes/map/textures/completed.png" id="9_4pv02"]
+[ext_resource type="Texture2D" uid="uid://dkhs88kvh4hgs" path="res://gfx/maps/map_d271.png" id="10_dsewa"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_uckvt"]
 atlas = ExtResource("9_4pv02")
@@ -159,7 +160,7 @@ metadata/_edit_lock_ = true
 
 [node name="WorldText" type="Sprite2D" parent="GUI" unique_id=1479253287]
 position = Vector2(320, -64)
-texture = ExtResource("7_2jkvc")
+texture = ExtResource("7_dsewa")
 script = ExtResource("8_jcw3f")
 
 [node name="BounceMarker" type="Marker2D" parent="GUI/WorldText" unique_id=1833489847]
@@ -170,3 +171,7 @@ position = Vector2(0, 80)
 sprite_frames = SubResource("SpriteFrames_ypd1c")
 autoplay = "default"
 offset = Vector2(0, -35)
+
+[node name="Mapd271p1" type="Sprite2D" parent="." unique_id=804077722]
+position = Vector2(-1146, 224)
+texture = ExtResource("10_dsewa")

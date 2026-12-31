@@ -9,16 +9,21 @@
 [ext_resource type="PackedScene" uid="uid://pfmr33sjl5dk" path="res://stages/extra/d271/obj/smb3_obj/blue_bumping_blocks/coin_question_block.tscn" id="7_ov1te"]
 [ext_resource type="PackedScene" uid="uid://bx1m83p3gneyy" path="res://stages/extra/d271/obj/smb3_obj/blue_bumping_blocks/life_question_block.tscn" id="8_k3lqi"]
 [ext_resource type="PackedScene" uid="uid://6mo8kgdv6j7o" path="res://stages/extra/d271/obj/smb3_obj/smb3_spike.tscn" id="9_vue07"]
+[ext_resource type="PackedScene" uid="uid://c02uktgryh3ku" path="res://engine/objects/enemies/paratroopas/paratroopa_blue.tscn" id="10_0egca"]
 [ext_resource type="PackedScene" uid="uid://e0fc35khrd18" path="res://engine/objects/enemies/buzzle_bettle/buzzle_beetle.tscn" id="10_ov1te"]
 [ext_resource type="PackedScene" uid="uid://vqn6y17pt5mx" path="res://engine/objects/enemies/goombas/goomba.tscn" id="11_k3lqi"]
+[ext_resource type="PackedScene" uid="uid://dp2mvur34jdbv" path="res://engine/objects/enemies/paratroopas/paratroopa_green.tscn" id="11_q43gi"]
 [ext_resource type="PackedScene" uid="uid://crb8jkwa0r1dl" path="res://engine/objects/enemies/spinies/spiny_iron.tscn" id="12_a2urk"]
+[ext_resource type="PackedScene" uid="uid://r3wtvvkcepce" path="res://engine/objects/enemies/paratroopas/paratroopa_red.tscn" id="12_u3nve"]
 [ext_resource type="PackedScene" uid="uid://b4bjvmqtj8nv0" path="res://engine/objects/enemies/dry_bones/dry_bones.tscn" id="13_1ypqu"]
 [ext_resource type="Texture2D" uid="uid://c8xsgh5igrgoq" path="res://gfx/d271/smb3/smb3_purple_pipe.png" id="13_ov1te"]
 [ext_resource type="PackedScene" uid="uid://qm6r6lrjesh4" path="res://stages/extra/d271/obj/smb3_obj/smb3_lamp_castle.tscn" id="14_k3lqi"]
 [ext_resource type="PackedScene" uid="uid://cmt22ua3i8s4c" path="res://engine/objects/enemies/boo/boo.tscn" id="14_ljgdn"]
 [ext_resource type="PackedScene" uid="uid://h3wdek115xb4" path="res://engine/objects/platform/donut_lift.tscn" id="15_a2urk"]
-[ext_resource type="PackedScene" uid="uid://dvuob42k7fykm" path="res://stages/extra/d271/obj/perma_donut_lift.tscn" id="16_k5qpq"]
+[ext_resource type="PackedScene" uid="uid://c7ndajwed1l1n" path="res://engine/objects/enemies/koopas/koopa_blue.tscn" id="18_ddw4k"]
+[ext_resource type="PackedScene" uid="uid://cno8qn60lpnvv" path="res://engine/objects/enemies/koopas/koopa_green.tscn" id="19_ftreu"]
 [ext_resource type="PackedScene" uid="uid://dk7447fm8kyic" path="res://stages/extra/d271/obj/smb3_obj/smb3_lamp_castle_offset.tscn" id="19_ljgdn"]
+[ext_resource type="PackedScene" uid="uid://b24hnsctae1a0" path="res://engine/objects/enemies/koopas/koopa_red.tscn" id="20_ri6t4"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wkgaq"]
 texture = ExtResource("1_x052w")
@@ -85,6 +90,7 @@ texture_region_size = Vector2i(32, 32)
 5:2/0/z_index = -1
 5:3/size_in_atlas = Vector2i(1, 2)
 5:3/0 = 0
+5:3/0/texture_origin = Vector2i(0, -16)
 5:3/0/z_index = -1
 4:3/next_alternative_id = 2
 4:3/0 = 0
@@ -119,6 +125,12 @@ scenes/3/scene = ExtResource("11_k3lqi")
 scenes/4/scene = ExtResource("12_a2urk")
 scenes/5/scene = ExtResource("13_1ypqu")
 scenes/6/scene = ExtResource("14_ljgdn")
+scenes/7/scene = ExtResource("18_ddw4k")
+scenes/8/scene = ExtResource("19_ftreu")
+scenes/9/scene = ExtResource("20_ri6t4")
+scenes/10/scene = ExtResource("10_0egca")
+scenes/11/scene = ExtResource("11_q43gi")
+scenes/12/scene = ExtResource("12_u3nve")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_k3lqi"]
 texture = ExtResource("13_ov1te")
@@ -144,7 +156,6 @@ texture_region_size = Vector2i(32, 32)
 resource_name = "Sceneries"
 scenes/1/scene = ExtResource("14_k3lqi")
 scenes/2/scene = ExtResource("15_a2urk")
-scenes/3/scene = ExtResource("16_k5qpq")
 scenes/4/scene = ExtResource("19_ljgdn")
 
 [resource]

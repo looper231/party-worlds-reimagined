@@ -36,6 +36,9 @@
 [ext_resource type="PackedScene" uid="uid://cb5bu6hsd4l5n" path="res://engine/objects/enemies/hammer_bros/additional_objects/goomba_thrown.tscn" id="34_tr7y5"]
 [ext_resource type="Script" uid="uid://bm81fg3h4j8sj" path="res://engine/scripts/resources/instance_node2d/instance_node2d.gd" id="35_lxl5u"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://modules/music_overlay/music_overlay.tscn" id="36_lxl5u"]
+[ext_resource type="Texture2D" uid="uid://c0a1iu5ee4txo" path="res://gfx/sign_saveroom.png" id="37_n3hfg"]
+[ext_resource type="FontVariation" uid="uid://4h0cbbutybo2" path="res://engine/fonts/font_variations/mister_earl_variation.tres" id="38_c3npu"]
+[ext_resource type="Texture2D" uid="uid://br8k5ugwee7fo" path="res://gfx/sign_leg.png" id="39_65vuk"]
 
 [sub_resource type="Gradient" id="Gradient_csllp"]
 interpolation_mode = 2
@@ -52,13 +55,13 @@ creation_nodepack = ExtResource("34_tr7y5")
 trans_offset = Vector2(0, -28)
 trans_inheritances = 6
 
-[sub_resource type="Resource" id="Resource_tr7y5"]
+[sub_resource type="Resource" id="Resource_syi1c"]
 resource_local_to_scene = true
 script = ExtResource("13_2eg7b")
 creation_nodepack = ExtResource("12_cfonv")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_lxl5u"]
+[sub_resource type="Resource" id="Resource_wptdk"]
 resource_local_to_scene = true
 script = ExtResource("13_2eg7b")
 creation_fallback_node = ExtResource("14_cfonv")
@@ -292,7 +295,7 @@ position = Vector2(16224, 416)
 
 [node name="QuestionBlockPoisonous" parent="Objects" unique_id=1077108751 instance=ExtResource("11_7dnvd")]
 position = Vector2(2224, 112)
-result = SubResource("Resource_tr7y5")
+result = SubResource("Resource_syi1c")
 initially_visible_and_solid = false
 
 [node name="RedMushroom" parent="Objects" unique_id=417575905 instance=ExtResource("14_cfonv")]
@@ -306,7 +309,7 @@ speed = Vector2(0, 0)
 
 [node name="QuestionBlockFireFlower" parent="Objects" unique_id=1928634976 instance=ExtResource("16_f0xxo")]
 position = Vector2(4048, 208)
-result = SubResource("Resource_lxl5u")
+result = SubResource("Resource_wptdk")
 initially_visible_and_solid = false
 
 [node name="PlatformPath" parent="Objects" unique_id=1292152067 instance=ExtResource("19_uyl1h")]
@@ -352,21 +355,49 @@ position = Vector2(12256, 312)
 scale = Vector2(1, 6.5)
 texture = ExtResource("31_8lh2r")
 
+[node name="SignSmallUpsideDown" type="Sprite2D" parent="." unique_id=2020679228]
+position = Vector2(16178, 329)
+texture = ExtResource("37_n3hfg")
+metadata/_edit_group_ = true
+
+[node name="Label6" type="Label" parent="SignSmallUpsideDown" unique_id=2040216485]
+offset_left = -48.0
+offset_top = -16.0
+offset_right = 48.0
+offset_bottom = 13.0
+theme_override_colors/font_outline_color = Color(0, 0, 0.368627, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("38_c3npu")
+theme_override_font_sizes/font_size = 21
+text = "original: jue13
+remake: ylg"
+horizontal_alignment = 1
+uppercase = true
+metadata/_edit_use_anchors_ = true
+
+[node name="SignLeg" type="Sprite2D" parent="SignSmallUpsideDown" unique_id=1514821187]
+position = Vector2(-32, 56)
+texture = ExtResource("39_65vuk")
+
+[node name="SignLeg2" type="Sprite2D" parent="SignSmallUpsideDown" unique_id=1405164825]
+position = Vector2(32, 56)
+texture = ExtResource("39_65vuk")
+
 [connection signal="collided_wall" from="Main/Goomba" to="Main/Goomba" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@44304" to="Main/@CharacterBody2D@44304" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@44305" to="Main/@CharacterBody2D@44305" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@44306" to="Main/@CharacterBody2D@44306" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@44353" to="Main/@CharacterBody2D@44353" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@131583" to="Main/@CharacterBody2D@131583" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@131584" to="Main/@CharacterBody2D@131584" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@131585" to="Main/@CharacterBody2D@131585" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@131632" to="Main/@CharacterBody2D@131632" method="turn_x"]
 [connection signal="collided_wall" from="Main/SpinyRed" to="Main/SpinyRed" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@44393" to="Main/@CharacterBody2D@44393" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@131672" to="Main/@CharacterBody2D@131672" method="turn_x"]
 [connection signal="collided_wall" from="Main/KoopaRed" to="Main/KoopaRed" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@44397" to="Main/@CharacterBody2D@44397" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@44398" to="Main/@CharacterBody2D@44398" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@44496" to="Main/@CharacterBody2D@44496" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@44497" to="Main/@CharacterBody2D@44497" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@44498" to="Main/@CharacterBody2D@44498" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@44499" to="Main/@CharacterBody2D@44499" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@44500" to="Main/@CharacterBody2D@44500" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@44589" to="Main/@CharacterBody2D@44589" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@44590" to="Main/@CharacterBody2D@44590" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@44591" to="Main/@CharacterBody2D@44591" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@131676" to="Main/@CharacterBody2D@131676" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@131677" to="Main/@CharacterBody2D@131677" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@131775" to="Main/@CharacterBody2D@131775" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@131776" to="Main/@CharacterBody2D@131776" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@131777" to="Main/@CharacterBody2D@131777" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@131778" to="Main/@CharacterBody2D@131778" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@131779" to="Main/@CharacterBody2D@131779" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@131868" to="Main/@CharacterBody2D@131868" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@131869" to="Main/@CharacterBody2D@131869" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@131870" to="Main/@CharacterBody2D@131870" method="turn_x"]

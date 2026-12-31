@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://babg3w3mc6upb"]
+
+[ext_resource type="Texture2D" uid="uid://e6khladqiork" path="res://gfx/d271/smb3/smb3_castle_front.png" id="2_y4pnf"]
+[ext_resource type="Texture2D" uid="uid://iloc62uxlbui" path="res://gfx/d271/smb3/smb3_sky.png" id="3_co1p5"]
+[ext_resource type="Texture2D" uid="uid://beyrtv2iu7vwk" path="res://gfx/d271/smb3/smb3_castle_back.png" id="3_xcaul"]
+
+[sub_resource type="GDScript" id="GDScript_co1p5"]
+script/source = "extends Node2D
+
+@onready var castle_front_layer := $BGCastleFront
+@onready var castle_back_layer := $BGCastleBack
+@onready var sky_front_layer := $BGSkyFront
+@onready var sky_back_layer := $BGSkyBack
+@onready var sky_color_layer := $BGSkyColor
+
+func _update_background(to_indoors: bool = true) -> void:
+	if to_indoors:
+		# Show the indoors background
+		castle_front_layer.show()
+		castle_back_layer.show()
+		castle_front_layer.process_mode = Node.PROCESS_MODE_INHERIT
+		castle_back_layer.process_mode = Node.PROCESS_MODE_INHERIT
+		
+		# Hide the sky
+		sky_front_layer.hide()
+		sky_back_layer.hide()
+		sky_color_layer.hide()
+		sky_front_layer.process_mode = Node.PROCESS_MODE_DISABLED
+		sky_back_layer.process_mode = Node.PROCESS_MODE_DISABLED
+	else:
+		# Show the sky
+		sky_front_layer.show()
+		sky_back_layer.show()
+		sky_color_layer.show()
+		sky_front_layer.process_mode = Node.PROCESS_MODE_INHERIT
+		sky_back_layer.process_mode = Node.PROCESS_MODE_INHERIT
+		
+		# Hide the indoors background
+		castle_front_layer.hide()
+		castle_back_layer.hide()
+		castle_front_layer.process_mode = Node.PROCESS_MODE_DISABLED
+		castle_back_layer.process_mode = Node.PROCESS_MODE_DISABLED
+"
+
+[sub_resource type="Gradient" id="Gradient_co1p5"]
+offsets = PackedFloat32Array(1)
+colors = PackedColorArray(0.21960784, 0.4392157, 0.972549, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_bqyxc"]
+gradient = SubResource("Gradient_co1p5")
+
+[node name="Smb3CastleBg" type="Node2D" unique_id=42978910]
+script = SubResource("GDScript_co1p5")
+
+[node name="BGCastleFront" type="Parallax2D" parent="." unique_id=389521705]
+z_index = -100
+scroll_scale = Vector2(0.5, 0)
+repeat_size = Vector2(1023, 0)
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="BGCastleFront" unique_id=1567619236]
+position = Vector2(511, 240)
+texture = ExtResource("2_y4pnf")
+
+[node name="BGCastleBack" type="Parallax2D" parent="." unique_id=1636568704]
+z_index = -101
+scroll_scale = Vector2(0.2, 0)
+repeat_size = Vector2(1022, 0)
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="BGCastleBack" unique_id=827090953]
+position = Vector2(255, 302)
+texture = ExtResource("3_xcaul")
+
+[node name="Sprite2D2" type="Sprite2D" parent="BGCastleBack" unique_id=1339421791]
+position = Vector2(766, 302)
+texture = ExtResource("3_xcaul")
+
+[node name="BGSkyFront" type="Parallax2D" parent="." unique_id=733200848]
+visible = false
+z_index = -100
+repeat_size = Vector2(1023, 1024)
+autoscroll = Vector2(-40, 25)
+
+[node name="Smb3Sky" type="Sprite2D" parent="BGSkyFront" unique_id=1335597721]
+position = Vector2(511, 512)
+texture = ExtResource("3_co1p5")
+
+[node name="BGSkyBack" type="Parallax2D" parent="." unique_id=443833667]
+visible = false
+modulate = Color(1, 1, 1, 0.34901962)
+z_index = -101
+scale = Vector2(0.5, 0.5)
+repeat_size = Vector2(2048, 1024)
+autoscroll = Vector2(25, -15)
+
+[node name="TextureRect" type="TextureRect" parent="BGSkyBack" unique_id=819407112]
+offset_right = 2048.0
+offset_bottom = 1024.0
+texture = ExtResource("3_co1p5")
+stretch_mode = 1
+
+[node name="BGSkyColor" type="Parallax2D" parent="." unique_id=1399005099]
+visible = false
+scroll_scale = Vector2(0, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="BGSkyColor" unique_id=801715198]
+z_index = -105
+position = Vector2(320, 240)
+scale = Vector2(10, 7.4999995)
+texture = SubResource("GradientTexture2D_bqyxc")
