@@ -203,9 +203,9 @@ func _update_reset_labels() -> void:
 		
 		var _arr: PackedStringArray = ["warpless", "no continues"]
 		if "warped" in _prof:
-			_arr.remove_at(0)
+			_arr.remove_at(_arr.find("warpless"))
 		if "gameover" in _prof:
-			_arr.remove_at(1)
+			_arr.remove_at(_arr.find("no continues"))
 		if _arr.is_empty():
 			return
 		reset_node.secrets.text = tr("applicable for %s") % ", ".join(_arr)

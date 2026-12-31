@@ -165,14 +165,14 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="NeedleLives" type="HBoxContainer" parent="." unique_id=2133748759]
+[node name="NeedleLives30" type="HBoxContainer" parent="." unique_id=2133748759]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_2ckv0")
-secret_id = "needle lives 0"
+secret_id = "needle lives 30"
 hidden_on_init = true
 
-[node name="Label" type="Label" parent="NeedleLives" unique_id=1329957353]
+[node name="Label" type="Label" parent="NeedleLives30" unique_id=1329957353]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -180,12 +180,12 @@ theme_override_colors/font_outline_color = Color(0, 0, 0.368627, 1)
 theme_override_constants/outline_size = 6
 theme_override_fonts/font = SubResource("FontVariation_m1ut6")
 theme_override_font_sizes/font_size = 20
-text = "needle with at least 0 lives"
+text = "needle with at least -30 lives"
 vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="NeedleLives" unique_id=741487824]
+[node name="Toggle" type="Label" parent="NeedleLives30" unique_id=741487824]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -200,14 +200,14 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="NeedleLives30" type="HBoxContainer" parent="." unique_id=761416312]
+[node name="NeedleLives100" type="HBoxContainer" parent="." unique_id=761416312]
 layout_mode = 2
 theme_override_constants/separation = 0
 script = ExtResource("2_2ckv0")
-secret_id = "needle lives 30"
+secret_id = "needle lives 100"
 hidden_on_init = true
 
-[node name="Label" type="Label" parent="NeedleLives30" unique_id=323840016]
+[node name="Label" type="Label" parent="NeedleLives100" unique_id=323840016]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8
@@ -215,12 +215,12 @@ theme_override_colors/font_outline_color = Color(0, 0, 0.368627, 1)
 theme_override_constants/outline_size = 6
 theme_override_fonts/font = SubResource("FontVariation_m1ut6")
 theme_override_font_sizes/font_size = 20
-text = "needle with at least -30 lives"
+text = "needle with at least -100 lives"
 vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="Toggle" type="Label" parent="NeedleLives30" unique_id=955798220]
+[node name="Toggle" type="Label" parent="NeedleLives100" unique_id=955798220]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 8

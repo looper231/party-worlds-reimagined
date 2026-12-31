@@ -937,7 +937,7 @@ collision_layer = 112
 collision_mask = 0
 script = ExtResource("32_dc2yg")
 secrets_conditionals = Array[String](["main clear", "9-3 photo"])
-achievements_to_unlock = Array[String](["NeedleLevel", "NeedleLives", "NeedleLives30"])
+achievements_to_unlock = Array[String](["NeedleLevel", "NeedleLives30", "NeedleLives100"])
 metadata/_edit_group_ = true
 
 [node name="Label" type="Label" parent="Extras/NeedleUnlock" unique_id=1385185856]

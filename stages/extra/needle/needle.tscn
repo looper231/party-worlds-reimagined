@@ -24,9 +24,9 @@ script/source = "extends \"res://addons/secrets_manager/secret_unlocker.gd\"
 
 func needle_level_secret() -> void:
 	unlock_secret(0)
-	if Data.values.lives >= -30:
+	if Data.values.lives >= -100:
 		unlock_secret(2)
-		if Data.values.lives >= 0: unlock_secret(1)
+		if Data.values.lives >= -30: unlock_secret(1)
 
 
 func _on_player_died() -> void:
@@ -90,8 +90,8 @@ play_globally = 1
 
 [node name="Secret Unlocker" type="Node" parent="." unique_id=1070241618]
 script = SubResource("GDScript_aumoq")
-secrets = Array[String](["needle extra", "needle lives 0", "needle lives 30"])
-toast_text_overrides = Array[String](["needle level completed", "needle level with more than 0 lives", "needle level with more than -30 lives"])
+secrets = Array[String](["needle extra", "needle lives 30", "needle lives 100"])
+toast_text_overrides = Array[String](["needle level completed", "needle level with at least -30 lives", "needle level with at least -100 lives"])
 
 [node name="MusicOverlay" parent="." unique_id=790598960 instance=ExtResource("5_dup25")]
 script = SubResource("GDScript_jwvs4")
