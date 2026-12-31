@@ -45,8 +45,6 @@ const FINAL_BOSS_HUD = preload("res://objects/boss_touhou/boss_final/final_boss_
 @export var phase_change_in_music_list: Array[float]
 @export_group("Spellcard Background Settings", "settings_scbg_")
 @export var settings_scbg_remilia_opacity = 0.3
-@export var settings_scbg_marisa_layer_1_opacity = 0.65
-@export var settings_scbg_marisa_layer_2_opacity = 0.45
 
 @onready var original_time_scale = Engine.time_scale
 @onready var music_sync_node: MusicSync = $MusicSync
@@ -102,8 +100,7 @@ func _ready() -> void:
 		if "musicoverlay" in children_list[i].name.to_lower():
 			music_overlay = children_list[i]
 	if trigger_spellcard_background:
-		trigger_spellcard_background.bg_1.modulate.a = 0.0
-		trigger_spellcard_background.bg_2.modulate.a = 0.0
+		trigger_spellcard_background.the_bg.modulate.a = 0.0
 	
 	trigger_boss_HUD.boss_entity = boss
 	trigger_boss_HUD.y_offset = trigger_boss_HUD_Y_offset
@@ -374,24 +371,20 @@ func end_spell_card() -> void:
 func start_spell_card_bg() -> void:
 	if !is_instance_valid(trigger_spellcard_background) or spellcard_background_enabled or force_end_due_to_player_death: return
 	spellcard_background_enabled = true
-	trigger_spellcard_background.bg_1.modulate.a = 0.0
-	trigger_spellcard_background.bg_2.modulate.a = 0.0
+	trigger_spellcard_background.the_bg.modulate.a = 0.0
 	if tween_spellcard_bg:
 		tween_spellcard_bg.kill()
 	tween_spellcard_bg = get_tree().create_tween()
-	tween_spellcard_bg.tween_property(trigger_spellcard_background.bg_1, "modulate:a", settings_scbg_marisa_layer_1_opacity, 0.6)
-	tween_spellcard_bg.parallel().tween_property(trigger_spellcard_background.bg_2, "modulate:a", settings_scbg_marisa_layer_2_opacity, 0.6)
+	tween_spellcard_bg.tween_property(trigger_spellcard_background.the_bg, "modulate:a", settings_scbg_remilia_opacity, 0.6)
 
 func end_spell_card_bg() -> void:
 	if !trigger_spellcard_background or !spellcard_background_enabled: return
 	spellcard_background_enabled = false
-	trigger_spellcard_background.bg_1.modulate.a = settings_scbg_marisa_layer_1_opacity
-	trigger_spellcard_background.bg_2.modulate.a = settings_scbg_marisa_layer_2_opacity
+	trigger_spellcard_background.the_bg.modulate.a = settings_scbg_remilia_opacity
 	if tween_spellcard_bg:
 		tween_spellcard_bg.kill()
 	tween_spellcard_bg = get_tree().create_tween()
-	tween_spellcard_bg.tween_property(trigger_spellcard_background.bg_1, "modulate:a", 0.0, 0.3)
-	tween_spellcard_bg.parallel().tween_property(trigger_spellcard_background.bg_2, "modulate:a", 0.0, 0.3)
+	tween_spellcard_bg.tween_property(trigger_spellcard_background.the_bg, "modulate:a", 0.0, 0.3)
 
 # Time scale is only used when the bosses are defeated.
 func _time_scale_process() -> void:

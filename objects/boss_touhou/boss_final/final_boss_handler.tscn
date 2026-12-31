@@ -3,13 +3,15 @@
 [ext_resource type="Script" uid="uid://dmy4lh815rcmn" path="res://objects/boss_touhou/boss_final/final_boss_handler.gd" id="1_8nnx5"]
 [ext_resource type="PackedScene" uid="uid://rkt3mgg0nu41" path="res://objects/boss_touhou/common/components/boss_borders.tscn" id="2_n7bgy"]
 [ext_resource type="Script" uid="uid://dpsqu70img5mm" path="res://objects/boss_touhou/boss_final/music_sync.gd" id="3_obxrk"]
+[ext_resource type="PackedScene" uid="uid://n7fdo00pu74k" path="res://objects/boss_touhou/boss_final/spellcard_background.tscn" id="4_r48p4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_n7bgy"]
 size = Vector2(304, 480)
 
-[node name="FinalBossHandler" type="Node2D" unique_id=694144130 node_paths=PackedStringArray("trigger_boss_borders")]
+[node name="FinalBossHandler" type="Node2D" unique_id=694144130 node_paths=PackedStringArray("trigger_boss_borders", "trigger_spellcard_background")]
 script = ExtResource("1_8nnx5")
 trigger_boss_borders = NodePath("BossBorders")
+trigger_spellcard_background = NodePath("SpellcardBackground")
 boss_music_excluded_positions = Array[int]([0, 6, 8, 10, 11, 12, 14, 16, 18, 20, 32, 34, 36, 28, 30, 38, 40])
 phase_change_in_music_list = Array[float]([27.029, 51.019, 99.019, 123.019, 129.013, 141.045, 147.008, 153.003, 165.013, 177.003, 201.013, 213.013, 225.003, 231.008, 234.016])
 
@@ -31,6 +33,8 @@ script = ExtResource("3_obxrk")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1693648240]
 bus = &"Sound"
+
+[node name="SpellcardBackground" parent="." unique_id=1997544376 instance=ExtResource("4_r48p4")]
 
 [connection signal="final_boss_exploded" from="." to="MusicSync" method="_boss_finished"]
 [connection signal="body_entered" from="PlayerDetector" to="." method="_on_player_detector_body_entered"]

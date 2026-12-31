@@ -16,11 +16,19 @@ var current_section_id: int
 @onready var skip_label: Label = $SkipLabel
 @onready var end_label: Label = $EndLabel
 @onready var the_end_label: Label = $TheEnd
+@onready var credits_section_timer: Timer = $Timer
 var credits_started: bool = false
 var credits_finished: bool = false
 var curtain_tween: Tween
 
+var can_skip_section: bool = false
+
 func _ready() -> void:
+	credits_section_timer.timeout.connect(func() -> void:
+		current_section_id += 1
+		_load_credits_section(current_section_id)
+	)
+	
 	super()
 	skip_label.modulate.a = 0.0
 	skip_label.show()
@@ -62,6 +70,7 @@ func start_credits() -> void:
 	_load_credits_section(current_section_id)
 
 func _load_credits_section(index: int = 0) -> void:
+	can_skip_section = false
 	# If true, credits has ended, should close curtains and stop.
 	if index > credits_section_list.size() - 1:
 		_end_credits()
@@ -69,9 +78,20 @@ func _load_credits_section(index: int = 0) -> void:
 	# If not, see more credits.
 	credits_section_list[index]._do_appear_animation()
 	var total_wait_time: float = credits_section_list[index].appear_time_sec + credits_section_list[index].life_time_sec + credits_section_list[index].disappear_time_sec
-	await _set_timer(total_wait_time + 0.05)
-	current_section_id += 1
-	_load_credits_section(current_section_id)
+	credits_section_timer.start(total_wait_time + 0.05)
+	await _set_timer(credits_section_list[index].appear_time_sec)
+	can_skip_section = true
+
+func _skip_section() -> void:
+	if !can_skip_section: return
+	can_skip_section = false
+	if !is_instance_valid(credits_section_timer): return
+	var disappear_time: float = credits_section_list[current_section_id].disappear_time_sec
+	if credits_section_timer.time_left <= disappear_time + 0.5: return
+	credits_section_list[current_section_id]._do_disappear_animation()
+	await _set_timer(disappear_time)
+	credits_section_timer.stop()
+	credits_section_timer.timeout.emit()
 
 func _end_credits() -> void:
 	if credits_finished: return
@@ -151,5 +171,8 @@ func scene_exit() -> void:
 func _input(event: InputEvent) -> void:
 	if Data.technical_values.get("credits_cooldown", 0.0) > Time.get_ticks_msec():
 		return
-	if _are_actions_pressed(event, [&"ui_accept"]):
+	if _are_actions_pressed(event, [&"ui_accept", &"ui_right", &"ui_down"]):
+		pass
+		_skip_section()
+	if _are_actions_pressed(event, [&"ui_cancel"]):
 		scene_exit()

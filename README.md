@@ -3,15 +3,14 @@
 </p>
 
 <h3 align=center>
-  Created by:
-   LooPeR231
+  Created by<br/> <img width="540" height="100" alt="Meteo_Dream" src="https://github.com/user-attachments/assets/a669d7bf-a038-4cba-ba6e-761aba896a11" />
 </h3>
 
 ------------
 
 <div align=center>
   
-Mario Forever: Party Worlds Reimagined is a remake of Mario Forever: Party Worlds created by LooPeR231 Featuring 10 worlds of varying design and interesting new mechanics. This is a public repository that not only contains the entire `.godot` project of the game, but also features all `.rdw` (RealDraw Pro) files for maps for analyzing and understanding how the game was made.
+Mario Forever: Party Worlds Reimagined is a remake of Mario Forever: Party Worlds created by LooPeR231, featuring 10 worlds of varying design and interesting new mechanics. This is a public repository that not only contains the entire `.godot` project of the game, but also features all `.rdw` (RealDraw Pro) files for maps for analyzing and understanding how the game was made.
 
 </div>
 
@@ -23,7 +22,7 @@ Mario Forever: Party Worlds Reimagined is a remake of Mario Forever: Party World
 
 <div align=center>
   
-  When you first launch the `.godot` project, some parsing errors might appear. **This is normal** You have to reload your project again and it will be ready to go.
+  When you first launch the `.godot` project, some parsing errors might appear. **This is normal**. You will have to reload your project again, and it will be ready to go.
   
 </div>
 
@@ -45,7 +44,7 @@ Mario Forever: Party Worlds Reimagined is a remake of Mario Forever: Party World
 ------------
 
 <h3 align=center>
-  Powered by:<br/> <img width="130" height="130" alt="engine_icon" src="https://github.com/user-attachments/assets/6cb19226-8237-4860-9ce4-429505530b07" />
+  Powered by:<br/> <img width="640" height="160" alt="Thunder Engine Logo" src="https://github.com/user-attachments/assets/aaa59e7b-01fe-4e36-9723-8c1048087599" />
 </h3>
 
 <div align=center>

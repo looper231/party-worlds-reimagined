@@ -429,6 +429,7 @@ trigger_boss_HUD = NodePath("../FinalBossHUD")
 boss_music_song = ExtResource("20_6nvcv")
 boss_music_volume = -5.0
 boss_music_jump_to_position = Array[int]([])
+settings_scbg_remilia_opacity = 0.45
 metadata/_edit_lock_ = true
 
 [node name="MusicOverlay" parent="." unique_id=1073180019 instance=ExtResource("17_1m34i")]

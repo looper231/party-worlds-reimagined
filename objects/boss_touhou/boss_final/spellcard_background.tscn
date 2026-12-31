@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://n7fdo00pu74k"]
+
+[sub_resource type="GDScript" id="GDScript_04qoq"]
+script/source = "extends ParallaxBackground
+
+@onready var quality: SettingsManager.QUALITY = SettingsManager.settings.quality
+@onready var QUALITY = SettingsManager.QUALITY
+@onready var the_bg: Sprite2D = $Sprite2D
+
+func _ready() -> void:
+	SettingsManager.settings_updated.connect(_update_visibility)
+	_update_visibility.call_deferred()
+
+func _update_visibility() -> void:
+	quality = SettingsManager.settings.quality
+	visible = !(quality == QUALITY.MIN)
+"
+
+[sub_resource type="Gradient" id="Gradient_8nmog"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_aqj7y"]
+gradient = SubResource("Gradient_8nmog")
+
+[node name="SpellcardBackground" type="ParallaxBackground" unique_id=1997544376]
+layer = -50
+script = SubResource("GDScript_04qoq")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1186049818]
+position = Vector2(320, 240.00003)
+scale = Vector2(12, 9.500001)
+texture = SubResource("GradientTexture2D_aqj7y")

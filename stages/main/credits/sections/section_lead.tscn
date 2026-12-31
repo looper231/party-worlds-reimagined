@@ -2,24 +2,41 @@
 
 [ext_resource type="PackedScene" uid="uid://p23jgidr27o5" path="res://stages/main/credits/sections/template/credits_section.tscn" id="1_w704k"]
 [ext_resource type="Texture2D" uid="uid://dey5eaopp8b8o" path="res://stages/main/credits/textures/looper_pfp.png" id="2_w704k"]
+[ext_resource type="Texture2D" uid="uid://cbef8q6cutvdd" path="res://stages/main/credits/textures/logo_meteo_dream.png" id="3_i761e"]
 [ext_resource type="FontFile" uid="uid://dam7p4rtnpfd7" path="res://addons/fonts/special_fonts/ComixHeavy_Telexified+Cyr.otf" id="4_y17lv"]
 
 [node name="SectionLead" unique_id=1490958870 instance=ExtResource("1_w704k")]
 life_time_sec = 4.0
 
-[node name="Sprite2D" type="Sprite2D" parent="." index="0" unique_id=1904988530]
-position = Vector2(472, 206.40001)
-scale = Vector2(0.1, 0.1)
-texture = ExtResource("2_w704k")
-
-[node name="Label" type="Label" parent="." index="1" unique_id=1070588575]
+[node name="Label" type="Label" parent="." index="0" unique_id=1070588575]
 offset_left = 64.0
-offset_top = 158.4
+offset_top = 232.0
 offset_right = 352.0
-offset_bottom = 254.4
+offset_bottom = 321.0
 theme_override_colors/font_outline_color = Color(0, 0, 0.466667, 1)
 theme_override_constants/outline_size = 15
 theme_override_fonts/font = ExtResource("4_y17lv")
 theme_override_font_sizes/font_size = 37
-text = "project lead:
-     looper231"
+text = "Project Lead:
+     LooPeR231"
+
+[node name="Label2" type="Label" parent="." index="1" unique_id=977359395]
+offset_left = 176.0
+offset_top = 48.0
+offset_right = 464.0
+offset_bottom = 144.0
+theme_override_colors/font_outline_color = Color(0, 0, 0.466667, 1)
+theme_override_constants/outline_size = 15
+theme_override_fonts/font = ExtResource("4_y17lv")
+theme_override_font_sizes/font_size = 37
+text = "Presented by:"
+
+[node name="LogoMeteoDream" type="Sprite2D" parent="." index="2" unique_id=1614714924]
+position = Vector2(320, 128)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("3_i761e")
+
+[node name="LooperPfp" type="Sprite2D" parent="." index="3" unique_id=1557920741]
+position = Vector2(472, 280)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_w704k")

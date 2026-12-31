@@ -39,7 +39,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 script = ExtResource("1_enqoa")
-credits_section_list = [NodePath("Section0"), NodePath("SectionLead"), NodePath("SectionLevel"), NodePath("SectionFinalBoss"), NodePath("SectionMap"), NodePath("SectionGraphics1"), NodePath("SectionGraphics2"), NodePath("SectionGraphics3"), NodePath("SectionGraphics4"), NodePath("SectionMusic"), NodePath("SectionSounds"), NodePath("SectionEngine"), NodePath("SectionSpecialThanks"), NodePath("SectionDev1"), NodePath("SectionDev1Part2"), NodePath("SectionDev2"), NodePath("SectionDev2P2")]
+credits_section_list = [NodePath("Section0"), NodePath("SectionLead"), NodePath("SectionLevel"), NodePath("SectionFinalBoss"), NodePath("SectionMap"), NodePath("SectionGraphics1"), NodePath("SectionGraphics2"), NodePath("SectionGraphics3"), NodePath("SectionGraphics4"), NodePath("SectionMusic"), NodePath("SectionSounds"), NodePath("SectionEngine"), NodePath("SectionSpecialThanks")]
 metadata/_edit_lock_ = true
 
 [node name="MusicLoader" parent="." unique_id=628874277 instance=ExtResource("2_x2rqg")]
@@ -47,6 +47,9 @@ music = Array[Resource]([ExtResource("3_6ntgv"), ExtResource("4_gsx12")])
 channel_id = -7
 play_immediately = false
 play_globally = 2
+
+[node name="Timer" type="Timer" parent="." unique_id=1600482767]
+process_mode = 1
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=85513021]
 self_modulate = Color(0.325441, 0.325441, 0.325441, 1)
@@ -83,7 +86,7 @@ text = "Press the %s to skip"
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("18_6ntgv")
-action = "ui_accept"
+action = "ui_cancel"
 
 [node name="EndLabel" type="Label" parent="." unique_id=192057775]
 visible = false
@@ -98,11 +101,11 @@ theme_override_fonts/font = ExtResource("17_x2rqg")
 theme_override_font_sizes/font_size = 25
 text = "Thank you for playing!
 
-Press the %s to continue..."
+Press the %s to continue."
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("18_6ntgv")
-action = "ui_accept"
+action = "ui_cancel"
 
 [node name="TheEnd" type="Label" parent="." unique_id=1631911847]
 visible = false

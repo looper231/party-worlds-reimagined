@@ -5,13 +5,13 @@
 [ext_resource type="AudioStream" uid="uid://bdi7r63yg63jb" path="res://stages/main/credits/music/k_jose_-_a_light_waltz.it" id="3_td670"]
 [ext_resource type="Texture2D" uid="uid://gck1i1ncrdk4" path="res://engine/scenes/credits/textures/credits_bg.png" id="4_s27vk"]
 [ext_resource type="Script" uid="uid://dbcfigd04ap1h" path="res://engine/scenes/credits/credits_text.gd" id="5_e2cam"]
+[ext_resource type="Texture2D" uid="uid://cbef8q6cutvdd" path="res://stages/main/credits/textures/logo_meteo_dream.png" id="6_f0t52"]
 [ext_resource type="FontFile" uid="uid://dod5x6pna7fub" path="res://engine/fonts/comix_heavy.ttf" id="6_mvgfi"]
 [ext_resource type="Texture2D" uid="uid://80bqar8bvl72" path="res://stages/main/credits/textures/title.png" id="8_owpsj"]
 [ext_resource type="Texture2D" uid="uid://c4q3ah31qbju3" path="res://stages/main/credits/textures/mrs_w.png" id="8_td670"]
 [ext_resource type="Texture2D" uid="uid://byvkxvvmxmcmn" path="res://stages/main/credits/textures/rm_w.png" id="9_f0t52"]
 [ext_resource type="Texture2D" uid="uid://b1oopgjbmg11a" path="res://stages/main/credits/textures/tails_w.png" id="10_bg184"]
 [ext_resource type="Texture2D" uid="uid://cktlxdmmnamwx" path="res://stages/main/credits/textures/thunder_engine_logo.png" id="11_f0t52"]
-[ext_resource type="Texture2D" uid="uid://dey5eaopp8b8o" path="res://stages/main/credits/textures/looper_pfp.png" id="12_f0t52"]
 
 [node name="CreditsTemplate" type="Control" unique_id=1472037769]
 physics_interpolation_mode = 0
@@ -44,9 +44,14 @@ physics_interpolation_mode = 0
 anchors_preset = 0
 offset_top = 480.0
 offset_right = 640.0
-offset_bottom = 3136.0
+offset_bottom = 3048.0
 script = ExtResource("5_e2cam")
 speed = 35.0
+
+[node name="LogoMeteoDream" type="Sprite2D" parent="Text" unique_id=158412002]
+position = Vector2(320, 408)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("6_f0t52")
 
 [node name="Title" type="Sprite2D" parent="Text" unique_id=1867628098]
 position = Vector2(320, 148)
@@ -54,19 +59,19 @@ scale = Vector2(0.8, 0.8)
 texture = ExtResource("8_owpsj")
 
 [node name="MrsW" type="Sprite2D" parent="Text" unique_id=980312903]
-position = Vector2(320, 2063)
+position = Vector2(320, 1744)
 texture = ExtResource("8_td670")
 
 [node name="RmW" type="Sprite2D" parent="Text" unique_id=777659672]
-position = Vector2(320, 2254)
+position = Vector2(320, 1936)
 texture = ExtResource("9_f0t52")
 
 [node name="TailsW" type="Sprite2D" parent="Text" unique_id=1498703453]
-position = Vector2(320, 2444)
+position = Vector2(320, 2128)
 texture = ExtResource("10_bg184")
 
 [node name="ThunderEngineLogo" type="Sprite2D" parent="Text" unique_id=1061490317]
-position = Vector2(320, 1781)
+position = Vector2(320, 1469)
 scale = Vector2(0.7, 0.7)
 texture = ExtResource("11_f0t52")
 
@@ -90,18 +95,11 @@ theme_override_font_sizes/normal_font_size = 18
 bbcode_enabled = true
 text = "[center]
 
+
 version 1.1.0
 
-Created by:
-LOOPER231
 
-
-
-
-
-
-
-
+Presented by:
 
 
 
@@ -139,21 +137,13 @@ NINTENDO
 
 --AUDIO CREDITS--
 
-MUSIC SOURCES:
-REMIX.KWED.ORG
-MODARCHIVE.ORG
-SMWCENTRAL.NET
-DEMOSCENE
-NEWGROUNDS
-NINTENDO
-TEAM SHANGHAI ALICE
 
-SOUND EFFECT SOURCES:
-THE SOUNDS RESOURCE
-NINTENDO
-TEAM SHANGHAI ALICE
-PUBLIC DOMAIN
-TRICK NOSTALGIE
+
+
+
+
+
+
 
 
 --ENGINE CREDITS--
@@ -227,10 +217,10 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 104.0
-offset_top = 809.0
-offset_right = -288.0
-offset_bottom = -1607.0
+offset_left = 88.0
+offset_top = 664.0
+offset_right = -304.0
+offset_bottom = -1253.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 8
@@ -250,7 +240,27 @@ SEDNAIUR
 CRAFINK
 SHIKATERNIA
 EVAN.F
-HELLFIRE"
+HELLFIRE
+
+
+
+
+
+
+
+
+
+
+
+
+MUSIC SOURCES:
+REMIX.KWED.ORG
+MODARCHIVE.ORG
+SMWCENTRAL.NET
+DEMOSCENE
+NEWGROUNDS
+NINTENDO
+TEAM SHANGHAI ALICE"
 fit_content = true
 scroll_active = false
 autowrap_mode = 0
@@ -263,10 +273,10 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 288.0
-offset_top = 809.0
-offset_right = -104.0
-offset_bottom = -1615.0
+offset_left = 304.0
+offset_top = 664.0
+offset_right = -88.0
+offset_bottom = -1295.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 8
@@ -285,14 +295,28 @@ EEVEE
 [color=light_green]SMUGLUTENA[/color]
 NITROX
 NICELIFE
-CORESHINOBI129"
+CORESHINOBI129
+
+
+
+
+
+
+
+
+
+
+
+
+
+SOUND EFFECT SOURCES:
+THE SOUNDS RESOURCE
+NINTENDO
+TEAM SHANGHAI ALICE
+PUBLIC DOMAIN
+TRICK NOSTALGIE"
 fit_content = true
 scroll_active = false
 autowrap_mode = 0
 shortcut_keys_enabled = false
 horizontal_alignment = 2
-
-[node name="LooperPfp" type="Sprite2D" parent="." unique_id=38800625]
-position = Vector2(320, 952)
-scale = Vector2(0.1, 0.1)
-texture = ExtResource("12_f0t52")
