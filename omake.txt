@@ -1,0 +1,40 @@
+-------------------------------------------------------------------
+○Mario Forever: Party Worlds Reimagined
+ v1.1.0 "+DLC! More Party" Update
+
+　Extras: Developer Commentary
+
+　　　　　　　　　　　　　　　　　　　　　　　        31/12/2026
+-------------------------------------------------------------------
+
+■ LooPeR231
+
+  This project started on March 30, 2024. It took me more than a year to finish this (with the help of my pal, Yaolinggui later on). I redid most of the levels from scratch to balance out the difficulty the best I could. It was way too late for me to realize, that the original Party Worlds were much harder than I had expected.
+
+  So, I hope you enjoyed this completely new touch on my world series! Once again, the worlds try to follow their own structure, not related to any "standard" ways. And there is a bit of lore now, but it was thought of way later on :P
+
+  This project wouldn't have been finished without Yaolinggui. He's carried it at the most important time ever, so big thanks to him, seriously. This project took more than a year to finish and thus might be the first and last MF project I release this year. I'm not done however, so expect more from Meteo Dream very soon!
+
+(25/10/2025)
+
+
+■ Yaolinggui
+
+  I honestly had not expected to do this much. At the outset, I figured LooPeR only asked me to make a few levels to just push things along a little. But then I asked for what more I could do in the meantime, and then I asked more, and so on. It didn't take long before I took charge of designing a whole world and the final boss.
+
+  This is the second project I've been working on since my return from a hiatus as well. The first one being a port of one of my older projects to get me up to speed with Godot. By all accounts, I was not that well-equipped to handle something as large as Party Worlds Reimagined.
+
+  Still saw the project through to the end anyways :P I can at least say that this has given me invaluable experience on how to work with Godot and Thunder Engine from now on. It's bound to be much, much easier for me to start my own projects after this.
+
+  I would like to thank LooPeR immensely, not only for being there always, but also being a decisive pillar of support. Were it not for him and his year-long project, I likely would have stopped at the port of my old, dusty project. From now on, however, expect more from me in the (near) future.
+
+(25/10/2025)
+
+
+  It's been a while, hasn't it? Things have more or less shifted around behind the scenes. I consider this update to be a sort of "final send-off" for the project before I move forward. It's a neat project, with plenty of stuff to fix after it was released, but unless we're doing an engine change, I doubt there's much left to be done for it.
+
+  Since this is essentially a send-off update, I'd like to use this opportunity to send my thanks to several people who have helped contribute to the updates. Chiefly JUE13, SerafimGWS, Bullex, miyameon, Zoyune, as well as a few other people I have not mentioned. Shoutouts to LooPeR231 for giving me directions, even though he's busy at work as this is being written.
+
+  Happy holidays, and Happy New Years, then.
+
+(31/12/2026)
