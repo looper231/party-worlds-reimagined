@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dsu3sit1o8qsd"]
 
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="1_t2ybe"]
+[ext_resource type="Script" uid="uid://bgstdrrsechxl" path="res://stages/main_menu/zoom_camera_transition.gd" id="1_wb5qn"]
 [ext_resource type="AudioStream" uid="uid://u8hlpf6s04db" path="res://stages/main_menu/trancynew112.ogg" id="2_ucha4"]
 [ext_resource type="Texture2D" uid="uid://usm6n80msr7n" path="res://engine/scenes/map/textures/bg.png" id="3_b1pty"]
 [ext_resource type="Script" uid="uid://cl31gyhukew6s" path="res://engine/components/ui/generic/menu_selector.gd" id="4_frmaf"]
@@ -26,8 +27,9 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Camera" type="Camera2D" parent="." unique_id=913178501]
-anchor_mode = 0
+offset = Vector2(320, 240)
 position_smoothing_speed = 20.0
+script = ExtResource("1_wb5qn")
 
 [node name="Menu" type="Control" parent="." unique_id=507211062]
 physics_interpolation_mode = 1
