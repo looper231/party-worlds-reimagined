@@ -75,16 +75,16 @@ func _physics_process(delta: float) -> void:
 			sc2_shoot_total_timer.start(sc2_boss_shoot_time)
 			var upper_bound = Vector2(300, 20)
 			var lower_bound = Vector2(-300, -100)
-			move_boss_wander(Wander_Type.MOVE_TOWARDS_PLAYER, boss.boss_handler.global_position, upper_bound, lower_bound, randf_range(90.0, 250.0), sc2_boss_shoot_time + 0.5)
+			move_boss_wander(Wander_Type.MOVE_TOWARDS_PLAYER, boss.boss_handler.global_position, upper_bound, lower_bound, Thunder.rng.randf_range(90.0, 250.0), sc2_boss_shoot_time + 0.5)
 		if sc2_shoot_interval_timer.is_stopped():
 			sc2_shoot_interval_timer.start(sc2_boss_shoot_interval)
 			play_sound(boss.bullet_twinkle, null, true)
 			for i in sc2_arrow_per_shooting:
 				var shoot_range_min = aim_at_player() + (sc2_arrow_range / 2)
 				var shoot_range_max = aim_at_player() + ((PI*2) - (sc2_arrow_range / 2))
-				var rand_angle = randf_range(shoot_range_min, shoot_range_max)
-				var rand_speed = randf_range(sc2_shoot_init_speed_min, sc2_shoot_init_speed_max)
-				var rand_later_speed = randf_range(sc2_shoot_after_speed_min, sc2_shoot_after_speed_max)
+				var rand_angle = Thunder.rng.randf_range(shoot_range_min, shoot_range_max)
+				var rand_speed = Thunder.rng.randf_range(sc2_shoot_init_speed_min, sc2_shoot_init_speed_max)
+				var rand_later_speed = Thunder.rng.randf_range(sc2_shoot_after_speed_min, sc2_shoot_after_speed_max)
 				shoot_decel_bullet(BULLET_ARROW_BLUE, boss.global_position, sc2_shoot_distance, rand_speed, rand_later_speed, rand_angle, rand_angle, sc2_shoot_decel_time)
 	# Photoshoot step
 	if photo_wave:
@@ -115,7 +115,7 @@ func _physics_process(delta: float) -> void:
 			sc2_cooldown_timer.start(sc2_boss_postshoot_wander_time)
 			var upper_bound = Vector2(300, 80)
 			var lower_bound = Vector2(-300, -100)
-			move_boss_wander(Wander_Type.RANDOM, boss.boss_handler.global_position, upper_bound, lower_bound, randf_range(80.0, 180.0), sc2_boss_postshoot_wander_time)
+			move_boss_wander(Wander_Type.RANDOM, boss.boss_handler.global_position, upper_bound, lower_bound, Thunder.rng.randf_range(80.0, 180.0), sc2_boss_postshoot_wander_time)
 
 func prep_before_loop() -> void:
 	if _boss_attack_interrupt(): return

@@ -41,7 +41,7 @@ func _physics_process(delta: float) -> void:
 		sc0_boss_move_interval_timer.start(sc0_boss_move_time + boss_move_interval)
 		var upper_bound = Vector2(300, -90)
 		var lower_bound = Vector2(-300, -200)
-		move_boss_wander(Wander_Type.MOVE_X_TOWARDS_PLAYER, boss.boss_handler.global_position, upper_bound, lower_bound, randf_range(90.0, 200.0), sc0_boss_move_time)
+		move_boss_wander(Wander_Type.MOVE_X_TOWARDS_PLAYER, boss.boss_handler.global_position, upper_bound, lower_bound, Thunder.rng.randf_range(90.0, 200.0), sc0_boss_move_time)
 		boss_nice_aura()
 	if attacking_phase:
 		if sc0_wave_timer.is_stopped():
@@ -53,8 +53,8 @@ func _physics_process(delta: float) -> void:
 			allow_random_move = true
 		if sc0_interval_timer.is_stopped():
 			sc0_interval_timer.start(sc0_shoot_interval)
-			sc0_ring_shooting(BULLET_RED_RINGED_CIRCLE, sc0_ring_radius, sc0_amount_red_in_ring, sc0_red_speed_init, sc0_wave_shoot_offset, randf_range(0, (PI*2)/sc0_amount_red_in_ring), 2, 1.0, sc0_red_speed)
-			sc0_ring_shooting(BULLET_BLUE_RINGED_CIRCLE, sc0_ring_radius / 2, sc0_amount_blue_in_ring, sc0_blue_speed_init, sc0_wave_shoot_offset, randf_range(0, (PI*2)/sc0_amount_red_in_ring), 2, 1.0, sc0_blue_speed)
+			sc0_ring_shooting(BULLET_RED_RINGED_CIRCLE, sc0_ring_radius, sc0_amount_red_in_ring, sc0_red_speed_init, sc0_wave_shoot_offset, Thunder.rng.randf_range(0, (PI*2)/sc0_amount_red_in_ring), 2, 1.0, sc0_red_speed)
+			sc0_ring_shooting(BULLET_BLUE_RINGED_CIRCLE, sc0_ring_radius / 2, sc0_amount_blue_in_ring, sc0_blue_speed_init, sc0_wave_shoot_offset, Thunder.rng.randf_range(0, (PI*2)/sc0_amount_red_in_ring), 2, 1.0, sc0_blue_speed)
 			sc0_wave_shoot_offset += (((PI*2) / sc0_amount_in_loop) + (PI*2) / 9)
 			play_sound(boss.bullet_shoot_1)
 	elif !attacking_phase:

@@ -69,7 +69,7 @@ func end_attack_global() -> void:
 func move_boss_wander_predefined(wander_type = Wander_Type.RANDOM) -> void:
 	var upper_bound = Vector2(300, -50)
 	var lower_bound = Vector2(-300, -200)
-	move_boss_wander(wander_type, boss.boss_handler.global_position, upper_bound, lower_bound, randf_range(90.0, 230.0), 1.2)
+	move_boss_wander(wander_type, boss.boss_handler.global_position, upper_bound, lower_bound, Thunder.rng.randf_range(90.0, 230.0), 1.2)
 
 func spawn_bullet(bullet_type: PackedScene, speed: float = 2.0, angle: float = 0.0) -> void:
 	shoot_spawner_bullet(bullet_type, boss.global_position, Vector2(speed * cos(angle), speed * sin(angle)), angle)

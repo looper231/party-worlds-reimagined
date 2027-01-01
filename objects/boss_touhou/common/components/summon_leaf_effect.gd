@@ -53,12 +53,12 @@ func _physics_process(delta: float) -> void:
 	internal_timer += 1
 
 func spawn_leaf() -> void:
-	var random_angle = randf_range(0, 360)
+	var random_angle = Thunder.rng.randf_range(0, 360)
 	var distance_calc = distance_from_center
-	var duration_calc = randf_range(effect_travel_time / 3, effect_travel_time)
+	var duration_calc = Thunder.rng.randf_range(effect_travel_time / 3, effect_travel_time)
 	if spawn_all_at_once:
-		distance_calc += randf_range(-(distance_from_center / 2), distance_from_center * 3)
-		duration_calc = randf_range(effect_travel_time, effect_travel_time * 3)
+		distance_calc += Thunder.rng.randf_range(-(distance_from_center / 2), distance_from_center * 3)
+		duration_calc = Thunder.rng.randf_range(effect_travel_time, effect_travel_time * 3)
 	var random_vector = Vector2(distance_calc * cos(random_angle), distance_calc * sin(random_angle))
 	var random_position = self.global_position + random_vector
 	var leaf_effect = LEAF_EFFECT.instantiate()
@@ -74,7 +74,7 @@ func spawn_leaf() -> void:
 	leaf_effect.reset_physics_interpolation()
 	leaf_effect.duration = duration_calc
 	if randomize_scale:
-		var random_float = randf_range(-0.2, 2.3)
+		var random_float = Thunder.rng.randf_range(-0.2, 2.3)
 		leaf_effect.scale += Vector2(random_float, random_float)
 	leaf_effect.effect_type = effect_type
 	leaf_effect.do_movement()

@@ -112,7 +112,7 @@ func move_boss_chase_player() -> void:
 	var wander_style = Wander_Type.RANDOM
 	if !is_new_spell_card and !sc2_is_end_phase:
 		wander_style = Wander_Type.MOVE_TOWARDS_PLAYER
-	move_boss_wander(wander_style, boss.boss_handler.global_position, upper_bound, lower_bound, randf_range(90.0, 230.0), 1.2)
+	move_boss_wander(wander_style, boss.boss_handler.global_position, upper_bound, lower_bound, Thunder.rng.randf_range(90.0, 230.0), 1.2)
 
 func spawn_scarlet_shot(bouncy: bool = false, bounce_once: bool = true, angle: float = 0.0, angle_spread: float = deg_to_rad(sc2_shot_spread), fastest_speed: float = sc2_initial_shot_speed) -> void:
 	if _boss_attack_interrupt(): return
@@ -122,14 +122,14 @@ func spawn_scarlet_shot(bouncy: bool = false, bounce_once: bool = true, angle: f
 	shoot_simple_bouncy_shot(BUBBLE_RED, fastest_speed, angle, bouncy, bounce_once, 0.0)
 	# Trail shot 1
 	for i in sc2_subshot1_amount:
-		var subshot_speed: float = randf_range(fastest_speed * 0.55, fastest_speed * 0.95)
-		var subshot_angle: float = angle + randf_range(-angle_spread_subshot1, angle_spread_subshot1)
+		var subshot_speed: float = Thunder.rng.randf_range(fastest_speed * 0.55, fastest_speed * 0.95)
+		var subshot_angle: float = angle + Thunder.rng.randf_range(-angle_spread_subshot1, angle_spread_subshot1)
 		shoot_simple_bouncy_shot(BIG_RED, subshot_speed, subshot_angle, bouncy, bounce_once, 0.0)
 	# Trail shot 2
 	for k in sc2_subshot2_amount:
-		var subshot_speed: float = randf_range(fastest_speed * 0.1, fastest_speed * 0.8)
-		if !is_new_spell_card and !sc2_is_end_phase: subshot_speed = randf_range(fastest_speed * 0.25, fastest_speed * 0.9)
-		var subshot_angle: float = angle + randf_range(-angle_spread_half, angle_spread_half)
+		var subshot_speed: float = Thunder.rng.randf_range(fastest_speed * 0.1, fastest_speed * 0.8)
+		if !is_new_spell_card and !sc2_is_end_phase: subshot_speed = Thunder.rng.randf_range(fastest_speed * 0.25, fastest_speed * 0.9)
+		var subshot_angle: float = angle + Thunder.rng.randf_range(-angle_spread_half, angle_spread_half)
 		shoot_simple_bouncy_shot(RED_RINGED, subshot_speed, subshot_angle, bouncy, bounce_once, 0.0)
 
 func shoot_circle_kunai(speed: float = 2.0, amount: int = 1, angle_offset: float = 0.0) -> void:

@@ -76,7 +76,7 @@ func _physics_process(delta: float) -> void:
 		var upper_bound = Vector2(300, -50)
 		var lower_bound = Vector2(-300, -200)
 		var wander_style = Wander_Type.RANDOM
-		move_boss_wander(wander_style, boss.boss_handler.global_position, upper_bound, lower_bound, randf_range(90.0, 160.0), sc3_cooldown_time)
+		move_boss_wander(wander_style, boss.boss_handler.global_position, upper_bound, lower_bound, Thunder.rng.randf_range(90.0, 160.0), sc3_cooldown_time)
 		await _set_timer(sc3_cooldown_time)
 		if _boss_attack_interrupt(): return
 		#bullet_screen_clear(false)
@@ -138,7 +138,7 @@ func shoot_scatter_amulets(bullet_type: PackedScene, init_veloc: float = 15.0, n
 			var player_angle: float = 0.0
 			var player_homing = Thunder._current_player
 			if player_homing: player_angle = viewfinder_bullet.AmuletCrutch.global_position.angle_to_point(player_homing.global_position)
-			var rand_angle_offset = randf_range((sc3_amulet_player_cone / 2), (PI*2) - (sc3_amulet_player_cone / 2))
+			var rand_angle_offset = Thunder.rng.randf_range((sc3_amulet_player_cone / 2), (PI*2) - (sc3_amulet_player_cone / 2))
 			var rand_angle = player_angle + rand_angle_offset
 			if bullets_fired % sc3_amulet_homing_frequency == 0:
 				rand_angle = player_angle

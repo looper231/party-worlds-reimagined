@@ -339,7 +339,7 @@ func _battle_victory_sequence() -> void:
 	defeated_boss_wander = true
 	player.completed = true
 	player.ignore_input = true
-	var rand_angle: float = randf_range(0, PI*2)
+	var rand_angle: float = Thunder.rng.randf_range(0, PI*2)
 	defeated_velocity = Vector2(_defeat_wander_speed * cos(rand_angle), _defeat_wander_speed * sin(rand_angle))
 	await get_tree().create_timer(1.5, false).timeout
 	if Thunder._current_camera.has_method(&"shock"):

@@ -139,7 +139,7 @@ func _physics_process(delta: float) -> void:
 					Audio.play_sound(SOUND_DASH, self)
 					do_screen_shake(0.7, 50)
 				for i in 4:
-					shoot_newspaper(reporter_node, randf_range(800.0, 1300.0), randf_range(0.0, 360.0))
+					shoot_newspaper(reporter_node, Thunder.rng.randf_range(800.0, 1300.0), Thunder.rng.randf_range(0.0, 360.0))
 			if !start_detecting_targeted_news and is_instance_valid(newspaper_target):
 				if reporter_node.global_position.x < newspaper_target.global_position.x:
 					shoot_targeted_newspaper(0.58, newspaper_target)

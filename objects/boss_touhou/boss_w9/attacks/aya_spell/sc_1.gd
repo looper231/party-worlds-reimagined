@@ -69,7 +69,7 @@ func _physics_process(delta: float) -> void:
 		boss_nice_aura()
 		var upper_bound = Vector2(300, 130)
 		var lower_bound = Vector2(-300, -200)
-		move_boss_wander(Wander_Type.MOVE_TOWARDS_PLAYER, boss.boss_handler.global_position, upper_bound, lower_bound, randf_range(250.0, 300.0), clamp(1.7, sc1_arrow_shooting_time / 2, 1.7))
+		move_boss_wander(Wander_Type.MOVE_TOWARDS_PLAYER, boss.boss_handler.global_position, upper_bound, lower_bound, Thunder.rng.randf_range(250.0, 300.0), clamp(1.7, sc1_arrow_shooting_time / 2, 1.7))
 		arrow_wave_enabled = false
 		delete_aim_eff()
 		leaf_gather_effect(sc1_arrow_shooting_time / 2)

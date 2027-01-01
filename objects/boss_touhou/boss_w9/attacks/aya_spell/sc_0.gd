@@ -42,7 +42,7 @@ func _physics_process(delta: float) -> void:
 			boss_nice_aura()
 			var upper_bound = Vector2(300, -90)
 			var lower_bound = Vector2(-300, -200)
-			move_boss_wander(Wander_Type.MOVE_X_TOWARDS_PLAYER, boss.boss_handler.global_position, upper_bound, lower_bound, randf_range(180.0, 300.0), 1.7)
+			move_boss_wander(Wander_Type.MOVE_X_TOWARDS_PLAYER, boss.boss_handler.global_position, upper_bound, lower_bound, Thunder.rng.randf_range(180.0, 300.0), 1.7)
 		if sc0_interval_timer.is_stopped():
 			sc0_interval_timer.start(sc0_shoot_interval)
 			sc0_ring_shooting(BULLET_RED_RINGED_CIRCLE, sc0_red_speed, sc0_wave_shoot_offset)

@@ -103,7 +103,7 @@ func _physics_process(delta: float) -> void:
 		var noise_angle_diff_inside: float = 360.0 / noise_count_inside
 		for j in noise_count_inside:
 			var start_angle: float = -(noise_angle_diff_inside * noise_count_inside)
-			var shoot_angle: float = randf_range(0.0, PI*2) + deg_to_rad(start_angle + noise_angle_diff_inside * j)
+			var shoot_angle: float = Thunder.rng.randf_range(0.0, PI*2) + deg_to_rad(start_angle + noise_angle_diff_inside * j)
 			shoot_star_bullet(noise_type, used_speed, shoot_angle, noise_color, false)
 
 func end_attack() -> void:
@@ -177,7 +177,7 @@ func delete_warning_line() -> void:
 func shoot_spark(speed: float, angle: float, variation_angle: float, scale: float) -> void:
 	var used_angle: float = angle
 	if variation_angle != 0.0:
-		used_angle += randf_range(-variation_angle, variation_angle)
+		used_angle += Thunder.rng.randf_range(-variation_angle, variation_angle)
 	var final_velocity: Vector2 = Vector2(speed * cos(used_angle), speed * sin(used_angle))
 	var distance: Vector2 = Vector2(spark_distance_from_boss * cos(used_angle), spark_distance_from_boss * sin(used_angle))
 	var spark_bullet = MASTER_SPARK.instantiate()

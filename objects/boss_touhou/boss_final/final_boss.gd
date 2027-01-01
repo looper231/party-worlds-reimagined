@@ -340,5 +340,5 @@ func _bonus_effect_post_defeat() -> void:
 	leaf_gather_effect(0.1, 400.0, 140, 0.6, 1, 1, true, true)
 
 func _set_defeat_velocity() -> void:
-	var rand_angle: float = randf_range(0, PI*2)
+	var rand_angle: float = Thunder.rng.randf_range(0, PI*2)
 	defeated_velocity = Vector2(_defeat_wander_speed * cos(rand_angle), _defeat_wander_speed * sin(rand_angle))

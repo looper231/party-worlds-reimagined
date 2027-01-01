@@ -79,7 +79,7 @@ func move_boss_chase_player() -> void:
 	var upper_bound = Vector2(300, -100)
 	var lower_bound = Vector2(-300, -200)
 	var anchor: Vector2 = boss.boss_handler.global_position
-	move_boss_wander(Wander_Type.RANDOM, anchor, upper_bound, lower_bound, randf_range(90.0, 230.0), 1.2)
+	move_boss_wander(Wander_Type.RANDOM, anchor, upper_bound, lower_bound, Thunder.rng.randf_range(90.0, 230.0), 1.2)
 
 func summon_magic_circles() -> void:
 	if _boss_attack_interrupt(): return

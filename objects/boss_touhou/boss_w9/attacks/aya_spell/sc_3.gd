@@ -105,7 +105,7 @@ func update_leap_time() -> void:
 func screen_border_jump(origin_point: Vector2, min_y: float, max_y: float, duration: float = 0.5) -> void:
 	if _boss_attack_interrupt(): return
 	boss_nice_aura()
-	var random_height: float = randf_range(100.0, 110.0)
+	var random_height: float = Thunder.rng.randf_range(100.0, 110.0)
 	if going_up: random_height = -(random_height)
 	var new_y = origin_point.y + random_height
 	if new_y > max_y:
@@ -124,8 +124,8 @@ func shoot_wave(bullet_type: PackedScene, distance: float, bullet_number: int, a
 	play_sound(boss.bullet_shoot_1)
 	if _boss_attack_interrupt(): return
 	for i in bullet_number:
-		var final_angle = randf_range(angle_range_min, angle_range_max)
-		shoot_at_distance(bullet_type, randf_range(sc3_arrow_speed_min, sc3_arrow_speed_max), distance, final_angle, final_angle)
+		var final_angle = Thunder.rng.randf_range(angle_range_min, angle_range_max)
+		shoot_at_distance(bullet_type, Thunder.rng.randf_range(sc3_arrow_speed_min, sc3_arrow_speed_max), distance, final_angle, final_angle)
 
 func shoot_instant_viewfinder(scale: float, angle: float, rotation: float, rotation_offset: float) -> void:
 	var distance_from_boss: Vector2 = Vector2(sc3_viewfinder_distance_from_boss * cos(angle), sc3_viewfinder_distance_from_boss * sin(angle))

@@ -13,7 +13,7 @@ func spawn_enemy() -> void:
 	var enemy
 	
 	if spawn_table:
-		enemy = spawn_table[randi_range(1, spawn_table.size() - 1)]
+		enemy = spawn_table[Thunder.rng.randi_range(1, spawn_table.size() - 1)]
 		NodeCreator.prepare_ins_2d(enemy, self).create_2d().execute_instance_script()
 	NodeCreator.prepare_ins_2d(spawn_table[0], self).create_2d().execute_instance_script()
 	Audio.play_sound(sounds, self)

@@ -71,7 +71,7 @@ func _physics_process(delta: float) -> void:
 		var wander_style = Wander_Type.RANDOM
 		if times_moved >= 2:
 			wander_style = Wander_Type.MOVE_TOWARDS_PLAYER
-		move_boss_wander(wander_style, boss.boss_handler.global_position, upper_bound, lower_bound, randf_range(90.0, 160.0), sc1_boss_move_time)
+		move_boss_wander(wander_style, boss.boss_handler.global_position, upper_bound, lower_bound, Thunder.rng.randf_range(90.0, 160.0), sc1_boss_move_time)
 		times_moved += 1
 		if times_moved >= 3: spawn_aim_eff(85.0, 0.0, 1.2)
 	# Hatate can wander around as a treat

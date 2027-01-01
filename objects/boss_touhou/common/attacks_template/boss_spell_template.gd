@@ -120,7 +120,7 @@ func move_boss(destination: Vector2, duration: float = 1.0, tween_style: Tween.T
 # Not recommended to use the boss as the origin point.
 func move_boss_wander(wander_style: Wander_Type, origin_point: Vector2, upper_bound: Vector2, lower_bound: Vector2, distance: float = 100.0, duration: float = 2.5, tween_style: Tween.TransitionType = Tween.TRANS_CIRC, ease_style: Tween.EaseType = Tween.EASE_OUT) -> void:
 	if !boss: return
-	var rand_angle: float = randf_range(0, PI*2)
+	var rand_angle: float = Thunder.rng.randf_range(0, PI*2)
 	var player_angle: float = aim_at_player()
 	var destination: Vector2
 	var move_vector: Vector2
@@ -131,19 +131,19 @@ func move_boss_wander(wander_style: Wander_Type, origin_point: Vector2, upper_bo
 			if player:
 				if boss.global_position.x > player.global_position.x:
 					player_angle = deg_to_rad(-180)
-					rand_angle = -randf_range(0, PI)
+					rand_angle = -Thunder.rng.randf_range(0, PI)
 				if boss.global_position.x < player.global_position.x:
 					player_angle = deg_to_rad(0)
-					rand_angle = randf_range(0, PI)
+					rand_angle = Thunder.rng.randf_range(0, PI)
 			move_vector = Vector2(distance * cos(player_angle), distance * sin(rand_angle))
 		Wander_Type.MOVE_Y_TOWARDS_PLAYER:
 			if player:
 				if boss.global_position.y > player.global_position.y:
 					player_angle = deg_to_rad(-90)
-					rand_angle = randf_range(-(PI / 2), (PI / 2))
+					rand_angle = Thunder.rng.randf_range(-(PI / 2), (PI / 2))
 				if boss.global_position.y < player.global_position.y:
 					player_angle = deg_to_rad(90)
-					rand_angle = randf_range((PI/2), (PI/2)*3)
+					rand_angle = Thunder.rng.randf_range((PI/2), (PI/2)*3)
 			move_vector = Vector2(distance * cos(rand_angle), distance * sin(player_angle))
 		Wander_Type.MOVE_TOWARDS_PLAYER:
 			move_vector = Vector2(distance * cos(player_angle), distance * sin(player_angle))

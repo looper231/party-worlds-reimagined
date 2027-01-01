@@ -19,7 +19,7 @@
 [ext_resource type="Texture2D" uid="uid://co2aqkfsljcf1" path="res://engine/scenes/map/textures/x.png" id="16_5c41c"]
 [ext_resource type="Script" uid="uid://bgm1hm3784ld7" path="res://engine/scenes/map/scripts/map_player_marker.gd" id="17_t78sc"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://modules/music_overlay/music_overlay.tscn" id="18_3gcdc"]
-[ext_resource type="Texture2D" uid="uid://rdv23b372sai" path="res://gfx/maps/Remit.png" id="20_3cpwd"]
+[ext_resource type="Texture2D" uid="uid://rdv23b372sai" path="res://gfx/maps/remit.png" id="20_3cpwd"]
 
 [sub_resource type="GDScript" id="GDScript_qt3n5"]
 script/source = "extends Sprite2D

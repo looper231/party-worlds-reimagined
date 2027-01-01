@@ -75,4 +75,4 @@ func move_boss_chase_narrow(init_pos: Vector2, flare_aura: bool = false) -> void
 		anchor.x -= 160.0
 	else:
 		anchor.x += 160.0
-	move_boss_wander(Wander_Type.RANDOM, anchor, upper_bound, lower_bound, randf_range(90.0, 230.0), 1.2)
+	move_boss_wander(Wander_Type.RANDOM, anchor, upper_bound, lower_bound, Thunder.rng.randf_range(90.0, 230.0), 1.2)

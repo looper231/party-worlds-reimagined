@@ -52,14 +52,14 @@ func _physics_process(delta: float) -> void:
 		rain_enabled = false
 		if !remilia_start_shooting:
 			for i in 2:
-				spawn_droplet_random(DROPLET_RED, anchor_point, randf_range(40.0, droplet_speed))
+				spawn_droplet_random(DROPLET_RED, anchor_point, Thunder.rng.randf_range(40.0, droplet_speed))
 		else:
-			var new_angle: float = deg_to_rad(90) + (randi_range(-1, 1) * randf_range(deg_to_rad(30), deg_to_rad(80)))
-			spawn_droplet_random(DROPLET_RED, anchor_point, randf_range(40.0, droplet_speed), new_angle, true)
+			var new_angle: float = deg_to_rad(90) + (Thunder.rng.randi_range(-1, 1) * Thunder.rng.randf_range(deg_to_rad(30), deg_to_rad(80)))
+			spawn_droplet_random(DROPLET_RED, anchor_point, Thunder.rng.randf_range(40.0, droplet_speed), new_angle, true)
 	if remi_shoot:
 		remi_interval_timer.start(remilia_shoot_interval)
 		remi_shoot = false
-		move_boss_wander(Wander_Type.RANDOM, anchor_point, Vector2(200, -80), Vector2(-200, 100), randf_range(50.0, 100.0), remilia_shoot_interval / 2.0)
+		move_boss_wander(Wander_Type.RANDOM, anchor_point, Vector2(200, -80), Vector2(-200, 100), Thunder.rng.randf_range(50.0, 100.0), remilia_shoot_interval / 2.0)
 		if remilia_start_shooting:
 			var player_angle: float = aim_at_player()
 			play_sound(boss.bullet_shoot_1, boss)
@@ -91,8 +91,8 @@ func spawn_knife(bullet_type: PackedScene, speed: float = 2.0, angle: float = 0.
 
 func spawn_droplet_random(bullet_type: PackedScene, anchor: Vector2, speed: float = 2.0, angle: float = deg_to_rad(90), homing: bool = false) -> void:
 	var calc_velocity: Vector2 = Vector2(speed * cos(angle), speed * sin(angle))
-	var start_pos: Vector2 = Vector2(anchor.x + randf_range(-310.0, 310.0), 0.0)
+	var start_pos: Vector2 = Vector2(anchor.x + Thunder.rng.randf_range(-310.0, 310.0), 0.0)
 	if homing and is_instance_valid(Thunder._current_player):
-		start_pos = Vector2(Thunder._current_player.global_position.x + randf_range(-100.0, 100.0), 0.0)
+		start_pos = Vector2(Thunder._current_player.global_position.x + Thunder.rng.randf_range(-100.0, 100.0), 0.0)
 	#play_sound(boss.bullet_shoot_dimmed_sfx, boss, true)
 	shoot_simple_bullet(bullet_type, start_pos, calc_velocity, angle)

@@ -77,7 +77,7 @@ func move_boss_chase_player() -> void:
 	#boss_nice_aura()
 	var upper_bound = Vector2(300, -100)
 	var lower_bound = Vector2(-300, -200)
-	move_boss_wander(Wander_Type.MOVE_X_TOWARDS_PLAYER, boss.boss_handler.global_position, upper_bound, lower_bound, randf_range(90.0, 300.0), 1.2)
+	move_boss_wander(Wander_Type.MOVE_X_TOWARDS_PLAYER, boss.boss_handler.global_position, upper_bound, lower_bound, Thunder.rng.randf_range(90.0, 300.0), 1.2)
 
 func summon_magic_circle(iteration_count: int = 0, total: int = spawner_count) -> void:
 	if _boss_attack_interrupt(): return
@@ -94,7 +94,7 @@ func summon_magic_circle(iteration_count: int = 0, total: int = spawner_count) -
 		used_laser_color = laser_alt_color
 	var used_angle: float = deg_to_rad(0)
 	if deg_to_rad(laser_angular_variation) > 0.0:
-		used_angle = randf_range(-(deg_to_rad(laser_angular_variation) / 2), (deg_to_rad(laser_angular_variation) / 2))
+		used_angle = Thunder.rng.randf_range(-(deg_to_rad(laser_angular_variation) / 2), (deg_to_rad(laser_angular_variation) / 2))
 	var shoot_properties: Array = [BULLET_LASER, used_laser_color, used_angle, spawner_shoot_delay_sec]
 	spawn_minion(circle_properties, laser_properties, shoot_properties)
 

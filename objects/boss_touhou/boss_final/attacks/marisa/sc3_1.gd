@@ -167,7 +167,7 @@ func delete_warning_line() -> void:
 func shoot_spark(speed: float, angle: float, variation_angle: float, scale: float) -> void:
 	var used_angle: float = angle
 	if variation_angle != 0.0:
-		used_angle += randf_range(-variation_angle, variation_angle)
+		used_angle += Thunder.rng.randf_range(-variation_angle, variation_angle)
 	var final_velocity: Vector2 = Vector2(speed * cos(used_angle), speed * sin(used_angle))
 	var distance: Vector2 = Vector2(spark_distance_from_boss * cos(used_angle), spark_distance_from_boss * sin(used_angle))
 	var spark_bullet = MASTER_SPARK.instantiate()

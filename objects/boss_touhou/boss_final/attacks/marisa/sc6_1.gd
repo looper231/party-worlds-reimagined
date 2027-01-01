@@ -117,7 +117,7 @@ func summon_magic_circles() -> void:
 	play_sound(boss.summon_minion)
 	for i in magic_circle_count:
 		var circle_property_array: Array = [orbit_divide_unit * i, magic_circle_radius, magic_circle_radius_growth_time_sec, magic_circle_orbit_speed, magic_circle_orbit_acceleration_time_sec]
-		var bullet_property_array: Array = [shooting_bullet_type, i, randf_range(shooting_speed * 0.85, shooting_speed * 2.0), randf_range(shooting_interval_sec * 0.5, shooting_interval_sec * 0.7)]
+		var bullet_property_array: Array = [shooting_bullet_type, i, Thunder.rng.randf_range(shooting_speed * 0.85, shooting_speed * 2.0), Thunder.rng.randf_range(shooting_interval_sec * 0.5, shooting_interval_sec * 0.7)]
 		spawn_minion(circle_property_array, bullet_property_array)
 
 func spawn_minion(circle_properties: Array, bullet_properties: Array) -> void:
