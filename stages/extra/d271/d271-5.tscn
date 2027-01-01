@@ -1,10 +1,11 @@
 [gd_scene format=4 uid="uid://byur8vvlb0hey"]
 
 [ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_l6hbq"]
-[ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_2tpfk"]
+[ext_resource type="AudioStream" uid="uid://1cbvfviehbeh" path="res://stages/extra/d271/music/smb3_fortress_end.wav" id="2_j4w47"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="3_6q24b"]
 [ext_resource type="AudioStream" uid="uid://cq1a4dglj1nx4" path="res://stages/extra/d271/music/karsten_obarski_-_7.mod" id="4_c0sro"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_5l3il"]
+[ext_resource type="PackedScene" uid="uid://duxyqsiv46rhs" path="res://addons/secrets_manager/secret_unlocker.tscn" id="5_j4w47"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://modules/music_overlay/music_overlay.tscn" id="5_lbmqc"]
 [ext_resource type="Script" uid="uid://cugmax5psc2oo" path="res://engine/objects/players/player_camera_2d.gd" id="7_15uxo"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="8_b32ai"]
@@ -33,6 +34,20 @@
 [ext_resource type="Texture2D" uid="uid://c8xsgh5igrgoq" path="res://gfx/d271/smb3/smb3_purple_pipe.png" id="32_j4w47"]
 [ext_resource type="PackedScene" uid="uid://u383towqhd0i" path="res://engine/objects/warps/pipe_out.tscn" id="32_rgquv"]
 
+[sub_resource type="GDScript" id="GDScript_j4w47"]
+script/source = "extends \"res://addons/secrets_manager/secret_unlocker.gd\"
+
+func end_world_function() -> void:
+	unlock_if([\"gameover\"], 1)
+	unlock_secret(0)
+	if Thunder.autosplitter.can_split_on(\"world_complete\"):
+		Thunder.autosplitter.split(\"World D271 Completed\")
+	if ProfileManager.current_profile.has_completed_world(\"d271\"): return
+	ProfileManager.current_profile.complete_world(\"d271\")
+	ProfileManager.current_profile.data.star_world = true
+	ProfileManager.save_current_profile()
+"
+
 [sub_resource type="GDScript" id="GDScript_nv6hs"]
 script/source = "extends CanvasModulate
 
@@ -58,12 +73,18 @@ fill_to = Vector2(0, 0)
 
 [node name="D271-5" type="Node2D" unique_id=494355318]
 script = ExtResource("1_l6hbq")
-completion_music = ExtResource("2_2tpfk")
+completion_music = ExtResource("2_j4w47")
 jump_to_scene = "uid://dhu0lnlnayfku"
+completion_music_delay_sec = 6.5
 metadata/_custom_type_script = "uid://dh7ob1sbo8lx7"
 
 [node name="MusicLoader" parent="." unique_id=1674830763 instance=ExtResource("3_6q24b")]
 music = Array[Resource]([ExtResource("4_c0sro")])
+
+[node name="SecretUnlocker" parent="." unique_id=2095630824 instance=ExtResource("5_j4w47")]
+script = SubResource("GDScript_j4w47")
+secrets = Array[String](["d271 clear", "d271 1cc"])
+toast_text_overrides = Array[String](["World D271 Completed", "World D271 Completed without Continues"])
 
 [node name="MusicOverlay" parent="." unique_id=1782424024 instance=ExtResource("5_lbmqc")]
 text = Array[String](["KARSTEN OBARSKI - 7"])
@@ -619,6 +640,7 @@ jumping_height = 300.0
 position = Vector2(4448, -800)
 jumping_height = 180.0
 
+[connection signal="level_completed" from="." to="SecretUnlocker" method="end_world_function"]
 [connection signal="view_section_changed" from="CameraArea" to="CanvasModulate" method="_show_modulate"]
 [connection signal="view_section_changed" from="CameraArea" to="Smb3CastleBg" method="_update_background" binds= [true]]
 [connection signal="view_section_changed" from="CameraArea2" to="CanvasModulate" method="_hide_modulate"]
@@ -629,24 +651,24 @@ jumping_height = 180.0
 [connection signal="view_section_changed" from="CameraArea3" to="HUD/DarknessTop" method="_disable_bg"]
 [connection signal="view_section_changed" from="CameraArea3" to="Smb3CastleBg" method="_update_background" binds= [false]]
 [connection signal="collided_wall" from="Main/SpinyIron" to="Main/SpinyIron" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@181583" to="Main/@CharacterBody2D@181583" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@181617" to="Main/@CharacterBody2D@181617" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@181618" to="Main/@CharacterBody2D@181618" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@181619" to="Main/@CharacterBody2D@181619" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@290588" to="Main/@CharacterBody2D@290588" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@290622" to="Main/@CharacterBody2D@290622" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@290623" to="Main/@CharacterBody2D@290623" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@290624" to="Main/@CharacterBody2D@290624" method="turn_x"]
 [connection signal="collided_wall" from="Main/DryBones" to="Main/DryBones" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@181672" to="Main/@CharacterBody2D@181672" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@181673" to="Main/@CharacterBody2D@181673" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@181674" to="Main/@CharacterBody2D@181674" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@181675" to="Main/@CharacterBody2D@181675" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@181676" to="Main/@CharacterBody2D@181676" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@181708" to="Main/@CharacterBody2D@181708" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@181709" to="Main/@CharacterBody2D@181709" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@181716" to="Main/@CharacterBody2D@181716" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@181720" to="Main/@CharacterBody2D@181720" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@181721" to="Main/@CharacterBody2D@181721" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@290677" to="Main/@CharacterBody2D@290677" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@290678" to="Main/@CharacterBody2D@290678" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@290679" to="Main/@CharacterBody2D@290679" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@290680" to="Main/@CharacterBody2D@290680" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@290681" to="Main/@CharacterBody2D@290681" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@290713" to="Main/@CharacterBody2D@290713" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@290714" to="Main/@CharacterBody2D@290714" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@290721" to="Main/@CharacterBody2D@290721" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@290725" to="Main/@CharacterBody2D@290725" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@290726" to="Main/@CharacterBody2D@290726" method="turn_x"]
 [connection signal="collided_wall" from="Main/Goomba" to="Main/Goomba" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@181726" to="Main/@CharacterBody2D@181726" method="turn_x"]
-[connection signal="collided_wall" from="Main/@CharacterBody2D@181727" to="Main/@CharacterBody2D@181727" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@290731" to="Main/@CharacterBody2D@290731" method="turn_x"]
+[connection signal="collided_wall" from="Main/@CharacterBody2D@290732" to="Main/@CharacterBody2D@290732" method="turn_x"]
 [connection signal="collided_wall" from="Background/DryBones" to="Background/DryBones" method="turn_x"]
 [connection signal="player_warped_to_pipe_out" from="Objects/PipeIn" to="Smb3CastleBg" method="_update_background" binds= [false]]
 [connection signal="respawned" from="Objects/Checkpoint2" to="Smb3CastleBg" method="_update_background" binds= [false]]

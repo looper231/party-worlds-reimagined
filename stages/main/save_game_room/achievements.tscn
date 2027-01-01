@@ -440,40 +440,6 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="10-4Secret" type="HBoxContainer" parent="." unique_id=1673302473]
-layout_mode = 2
-theme_override_constants/separation = 0
-script = ExtResource("2_jrqni")
-secret_id = "sakuya izayoi defeated"
-
-[node name="Label" type="Label" parent="10-4Secret" unique_id=1522703372]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 8
-theme_override_colors/font_outline_color = Color(0, 0, 0.368627, 1)
-theme_override_constants/outline_size = 6
-theme_override_fonts/font = SubResource("FontVariation_m1ut6")
-theme_override_font_sizes/font_size = 20
-text = "world 10-4 secret enemy defeated"
-vertical_alignment = 1
-uppercase = true
-metadata/_edit_lock_ = true
-
-[node name="Toggle" type="Label" parent="10-4Secret" unique_id=412395871]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 8
-theme_override_colors/font_color = Color(0.972549, 0.533333, 0.439216, 1)
-theme_override_colors/font_outline_color = Color(0, 0, 0.368627, 1)
-theme_override_constants/outline_size = 6
-theme_override_fonts/font = SubResource("FontVariation_jrqni")
-theme_override_font_sizes/font_size = 28
-text = "no"
-horizontal_alignment = 2
-vertical_alignment = 1
-uppercase = true
-metadata/_edit_lock_ = true
-
 [node name="FinalNoHit" type="HBoxContainer" parent="." unique_id=1601297613]
 layout_mode = 2
 theme_override_constants/separation = 0

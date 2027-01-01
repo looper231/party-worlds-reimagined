@@ -44,6 +44,7 @@ var level_scene_template: String = "res://stages/world_{0}/{0}-{1}.tscn"
 @export var allow_selecting_worlds: bool = false
 @export var allow_selecting_completed_levels: bool = false
 @export var no_applicable_text: bool = false
+@export var no_applicable_array: Array[String]
 
 var deletion_progress: float
 var is_empty: bool
@@ -258,9 +259,9 @@ func _update_reset_labels() -> void:
 		return
 	
 	var _arr: PackedStringArray = ["warpless", "no continues"]
-	if "warped" in _prof:
+	if "warped" in _prof or no_applicable_array.has("warped"):
 		_arr.remove_at(_arr.find("warpless"))
-	if "gameover" in _prof:
+	if "gameover" in _prof or no_applicable_array.has("gameover"):
 		_arr.remove_at(_arr.find("no continues"))
 	
 	if _star_world:
