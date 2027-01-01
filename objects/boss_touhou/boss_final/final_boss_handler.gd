@@ -423,8 +423,9 @@ func _victory_sequence() -> void:
 		trigger_boss_HUD.disappear()
 	final_boss_exploded.emit()
 	stop_music(false)
-	await get_tree().create_timer(2.0, false, false).timeout
 	_restore_time_scale()
+	end_spell_card_bg()
+	await get_tree().create_timer(2.0, false, false).timeout
 	var wait_time: float = 2.8
 	if show_victory_screen:
 		_custom_victory_screen()
@@ -451,14 +452,6 @@ func _signal_force_boss_defeat() -> void:
 	if boss.defeated_boss_wander or (side_boss.defeated_boss_wander and enable_secondary_boss): return
 	boss._battle_victory_sequence()
 	side_boss._battle_victory_sequence()
-
-func hide_photo_counter() -> void:
-	trigger_boss_HUD.boss_photo_counter.disappear()
-	trigger_boss_HUD.boss_photo_label.disappear()
-
-func show_photo_counter() -> void:
-	trigger_boss_HUD.boss_photo_counter.appear()
-	trigger_boss_HUD.boss_photo_label.appear()
 
 func _fail_battle_auto() -> void:
 	if triggered:

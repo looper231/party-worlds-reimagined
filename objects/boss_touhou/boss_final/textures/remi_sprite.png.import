@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://t6ga65kmc1at"
-path="res://.godot/imported/remi_boss.png-e0c2604543fa066913b4ed00fbc3d959.ctex"
+uid="uid://cojxu0x16kyeo"
+path="res://.godot/imported/remi_sprite.png-967480a393094b978604b561b7f99bd2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://objects/boss_touhou/boss_final/textures/remi_boss.png"
-dest_files=["res://.godot/imported/remi_boss.png-e0c2604543fa066913b4ed00fbc3d959.ctex"]
+source_file="res://objects/boss_touhou/boss_final/textures/remi_sprite.png"
+dest_files=["res://.godot/imported/remi_sprite.png-967480a393094b978604b561b7f99bd2.ctex"]
 
 [params]
 

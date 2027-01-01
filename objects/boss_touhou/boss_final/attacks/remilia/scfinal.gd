@@ -9,6 +9,7 @@ const final_shoot_range: float = 330.0
 const final_shoot_speed: float = 200.0
 const final_shoot_interval: float = 0.1
 @onready var interval_timer: Timer = $Interval
+var did_attack_anim: bool = false
 
 func middle_attack() -> void:
 	var anchor: Vector2 = boss.boss_handler.global_position
@@ -24,6 +25,9 @@ func _physics_process(delta: float) -> void:
 		interval_timer.start(final_shoot_interval)
 		play_sound(boss.bullet_twinkle, boss, true)
 		do_spread_attack()
+		if !did_attack_anim:
+			did_attack_anim = true
+			boss_play_attack_anim()
 
 func do_spread_attack() -> void:
 	var final_shoot_offset: float = ((PI*2) - deg_to_rad(final_shoot_range)) / 2

@@ -33,10 +33,12 @@
 [ext_resource type="PackedScene" uid="uid://coaujkfk2lcc4" path="res://stages/world_10/Additives/weird_layer.tscn" id="29_oylyn"]
 
 [sub_resource type="GDScript" id="GDScript_w8w0w"]
-script/source = "extends Level
+script/source = "@tool
+extends Level
 
 func _ready() -> void:
 	super()
+	if Engine.is_editor_hint(): return
 	if CustomGlobals.is_easy_mode_enabled():
 		completion_music = DEFAULT_COMPLETION
 	if CustomGlobals.is_boss_rematch or CustomGlobals.is_easy_mode_enabled():
@@ -441,7 +443,7 @@ position = Vector2(2120, -184)
 phases = [NodePath("EnterBattle"), NodePath("Sc0_Start"), NodePath("Sc0_Blue"), NodePath("Sc0_Start"), NodePath("Sc0_End"), NodePath("Sc1_Start"), NodePath("Sc1_Middle"), NodePath("Sc2_Start"), NodePath("Sc2_Middle"), NodePath("Sc2_End"), NodePath("Sc3_Start"), NodePath("Sc3_Middle"), NodePath("SummonPatchouli"), null, null, null, null, null, null, NodePath("TransitionToDual"), NodePath("Sc4_Start"), NodePath("Sc5_Start"), NodePath("Sc5_End"), NodePath("Sc6_Start"), NodePath("DoNothing"), NodePath("TransitionToDual"), NodePath("Sc7_Start"), NodePath("ScFinal_Start")]
 
 [node name="KevinMarisa" parent="." unique_id=453790776 node_paths=PackedStringArray("phases") groups=["#finalboss"] instance=ExtResource("22_jv3qh")]
-position = Vector2(2544, -80)
+position = Vector2(2480, -128)
 phases = [NodePath("ActivateBoss"), NodePath("Sc0_Start"), NodePath("Sc0_Middle"), NodePath("Sc0_End"), NodePath("Sc1_Start"), NodePath("Sc2_Start"), NodePath("Sc3_Start"), NodePath("TransitionToDual"), NodePath("Sc4_Start"), NodePath("Sc5_Start"), NodePath("Sc5_End"), NodePath("Sc6_Start"), NodePath("Sc7_Start"), NodePath("TransitionToDual"), NodePath("Sc8_Start"), NodePath("ScFinal_Start"), null, null, null, null, null, null, null, null, null, null, null, null]
 
 [node name="FinalBossHUD" parent="." unique_id=1475828678 instance=ExtResource("23_k6vjy")]

@@ -1,4 +1,4 @@
-extends Sprite2D
+extends AnimatedSprite2D
 
 @export var amplitude: Vector2 = Vector2(0, 5)
 @export_range(0, 360, 0.01, "suffix: °") var phase: float

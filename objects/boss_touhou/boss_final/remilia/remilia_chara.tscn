@@ -97,7 +97,7 @@ nice_aura = ExtResource("14_05vnv")
 phases = [NodePath("EnterBattle"), NodePath("Sc0_Start"), NodePath("Sc0_Blue"), NodePath("Sc0_Start"), NodePath("Sc0_End"), NodePath("Sc1_Start"), NodePath("Sc1_Middle"), NodePath("Sc2_Start"), NodePath("Sc2_Middle"), NodePath("Sc2_End"), NodePath("Sc3_Start"), NodePath("Sc3_Middle"), NodePath("SummonPatchouli"), null, null, null, null, null, null, NodePath("TransitionToDual"), NodePath("Sc4_Start"), NodePath("Sc5_Start"), NodePath("Sc5_End"), NodePath("Sc6_Start"), NodePath("DoNothing"), NodePath("TransitionToDual"), NodePath("Sc7_Start"), NodePath("ScFinal_Start")]
 
 [node name="BossSprite" type="AnimatedSprite2D" parent="." unique_id=1067294646]
-scale = Vector2(1.3, 1.3)
+scale = Vector2(0.7, 0.7)
 sprite_frames = ExtResource("1_nvc1h")
 autoplay = "default"
 script = ExtResource("14_ms1ey")
@@ -172,10 +172,13 @@ end_spell_card_afterwards = true
 player_should_get_pity_afterwards = true
 
 [node name="Sc2_Start" parent="." unique_id=1849707930 instance=ExtResource("26_bfm0r")]
-sc2_phase_interval = 1.0
+sc2_phase_interval = 1.8
+sc6_kunai_amount = 5
+sc6_kunai_speed = 310.0
 next_attack_will_be_new = true
 
 [node name="Sc2_Middle" parent="." unique_id=1135633487 instance=ExtResource("26_bfm0r")]
+do_hide_platforms_on_start = true
 is_new_spell_card = false
 next_attack_will_be_new = true
 

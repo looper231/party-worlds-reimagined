@@ -5,6 +5,7 @@ const BIG_RED = preload("res://objects/boss_touhou/boss_final/remilia/bullets/bu
 const RED_RINGED = preload("res://objects/boss_touhou/boss_final/remilia/bullets/bullet_red_circle_ringed.tscn")
 const KUNAI_RED = preload("res://objects/boss_touhou/boss_final/remilia/bullets/bullet_kunai_red.tscn")
 
+@export var do_hide_platforms_on_start: bool = false
 @export var sc2_initial_shot_speed: float = 550.0
 @export var sc2_shot_spread: float = 14.0
 @export var sc2_phase_interval: float = 1.9
@@ -19,13 +20,16 @@ const KUNAI_RED = preload("res://objects/boss_touhou/boss_final/remilia/bullets/
 var waves_shot: int = 0
 var special_stop_shooting_after: bool = false
 var stop_shooting: bool = false
+var sc2_is_first_variant: bool = false
 
 func _ready() -> void:
+	sc2_is_first_variant = is_new_spell_card && next_attack_will_be_new && !sc2_is_end_phase && !sc6_force_no_bounce
 	shot_interval_timer.timeout.connect(func() -> void:
 		if !is_new_spell_card and !sc2_is_end_phase and waves_shot > 2:
 			move_boss(boss.boss_handler.global_position + Vector2(0.0, -50.0), 1.2)
 			waves_shot = 0
 			if Engine.time_scale > 1.0:
+				boss.platform_deployed_early = true
 				add_support_platforms()
 			special_stop_shooting_after = true
 			return
@@ -44,7 +48,8 @@ func middle_attack() -> void:
 		await _set_timer(0.8)
 	else:
 		move_boss_chase_player()
-		hide_support_platforms()
+		if do_hide_platforms_on_start:
+			hide_support_platforms()
 	begin_attack = true
 	super()
 
@@ -59,7 +64,7 @@ func _physics_process(delta: float) -> void:
 		var waiting_time = sc2_phase_interval + 1.2
 		if is_new_spell_card and waves_shot > 1 and !sc2_is_end_phase:
 			waves_shot = -1
-			waiting_time += 2.5
+			waiting_time += 0.5
 		shot_interval_timer.start(waiting_time)
 		leaf_gather_effect()
 		play_sound(boss.short_charge_up)
@@ -80,17 +85,23 @@ func _physics_process(delta: float) -> void:
 					var offset_angle: float = player_angle_offset - (deg_to_rad(110.0) * 1) + (deg_to_rad(110.0) * i)
 					spawn_scarlet_shot(true, !sc2_is_end_phase, offset_angle)
 			else:
+				if sc2_is_first_variant:
+					shoot_circle_kunai(sc6_kunai_speed, sc6_kunai_amount, player_angle_offset)
+					shoot_circle_kunai(sc6_kunai_speed * 0.7, sc6_kunai_amount + 2, player_angle_offset + ((PI*2 / (sc6_kunai_amount + 2)) / 2.0))
+					shoot_circle_kunai(sc6_kunai_speed * 0.55, sc6_kunai_amount + 4, player_angle_offset + (PI*2 / (sc6_kunai_amount + 4)))
 				spawn_scarlet_shot(true, !sc2_is_end_phase, player_angle_offset)
 		if special_stop_shooting_after: stop_shooting = true
 		if _boss_attack_interrupt(): return
 		play_sound(boss.bullet_shoot_1, boss, true)
 
 func end_attack_global() -> void:
+	sc2_is_first_variant = false
 	begin_attack = false
 	waves_shot = 0
 	shot_interval_timer.stop()
-	if sc2_is_end_phase:
+	if !boss.platform_deployed_early:
 		hide_support_platforms()
+		boss.platform_deployed_early = false
 	special_stop_shooting_after = false
 	super()
 
@@ -157,6 +168,5 @@ func shoot_bouncy_bullet(bullet_type: PackedScene, init_position: Vector2 = Vect
 	bullet_shot.enable_movement()
 	if !is_new_spell_card and !sc2_is_end_phase:
 		await _set_timer(sc2_phase_interval * 0.9)
-		if begin_attack: hide_support_platforms()
 		if special_stop_shooting_after: return
 		if is_instance_valid(bullet_shot): bullet_shot.delete_self()

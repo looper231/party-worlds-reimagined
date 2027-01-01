@@ -12,8 +12,12 @@ const KNIFE_BLUE_SPAWNER = preload("res://objects/boss_touhou/boss_final/remilia
 @onready var remi_interval_timer: Timer = $RemiInterval
 var start_angle: float = (bullet_spread_cone / 2.0) * -1.0
 var should_increase_next: bool = false
+var did_attack_animation: bool = false
 
 func middle_attack() -> void:
+	hide_support_platforms()
+	boss.platform_deployed_early = false
+	
 	var anchor = boss.boss_handler.global_position
 	var new_destination: Vector2 = Vector2(anchor.x - 200.0, anchor.y - 90.0)
 	var the_player = Thunder._current_player
@@ -37,6 +41,9 @@ func _physics_process(delta: float) -> void:
 		var bullet_to_spawn = KNIFE_BLUE_SPAWNER
 		if use_bigger_bullet: bullet_to_spawn = BUBBLE_PURPLE_SPAWNER
 		if !begin_attack: return
+		if !did_attack_animation:
+			did_attack_animation = true
+			boss_play_attack_anim()
 		play_sound(boss.bullet_twinkle, boss, true)
 		var shot_count: int = bullet_amount
 		if should_increase_next: shot_count += 1
@@ -53,6 +60,7 @@ func end_attack() -> void:
 	super()
 
 func end_attack_global() -> void:
+	did_attack_animation = false
 	begin_attack = false
 	remi_interval_timer.stop()
 	should_increase_next = false

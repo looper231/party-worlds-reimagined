@@ -1,12 +1,61 @@
 [gd_scene format=3 uid="uid://drhbi6o26ua1b"]
 
-[ext_resource type="Texture2D" uid="uid://t6ga65kmc1at" path="res://objects/boss_touhou/boss_final/textures/remi_boss.png" id="1_ymuqf"]
+[ext_resource type="Texture2D" uid="uid://cojxu0x16kyeo" path="res://objects/boss_touhou/boss_final/textures/remi_sprite.png" id="1_7toxk"]
 [ext_resource type="Script" uid="uid://cuguv5sff2ukm" path="res://stages/world_9/Additives/cutscene/remi_sprite.gd" id="2_7toxk"]
 
-[node name="RemiSprite" type="Sprite2D" unique_id=2055333515]
+[sub_resource type="AtlasTexture" id="AtlasTexture_n7hvp"]
+atlas = ExtResource("1_7toxk")
+region = Rect2(0, 0, 166, 164)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j8mjk"]
+atlas = ExtResource("1_7toxk")
+region = Rect2(166, 0, 166, 164)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_utrp4"]
+atlas = ExtResource("1_7toxk")
+region = Rect2(332, 0, 166, 164)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_54tnu"]
+atlas = ExtResource("1_7toxk")
+region = Rect2(498, 0, 166, 164)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_52xfl"]
+atlas = ExtResource("1_7toxk")
+region = Rect2(664, 0, 166, 164)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u0251"]
+atlas = ExtResource("1_7toxk")
+region = Rect2(830, 0, 166, 164)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aqj7y"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n7hvp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j8mjk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_utrp4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_54tnu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_52xfl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u0251")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 10.0
+}]
+
+[node name="RemiSprite" type="AnimatedSprite2D" unique_id=156844795]
 z_index = 2
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("1_ymuqf")
-region_enabled = true
-region_rect = Rect2(0, 0, 64, 80)
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_aqj7y")
+autoplay = "default"
 script = ExtResource("2_7toxk")
