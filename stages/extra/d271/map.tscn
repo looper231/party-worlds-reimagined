@@ -377,7 +377,7 @@ z_as_relative = false
 position = Vector2(2788.0002, 213.00003)
 rotation = -1.57068
 script = ExtResource("25_i5vsv")
-level = "uid://dsq3641nijyon"
+level = "uid://f48xl7ifieqb"
 level_override_save = "uid://dsq3641nijyon"
 
 [node name="MapPlayerMarker45" type="Marker2D" parent="MarkerSpace" unique_id=972352988]

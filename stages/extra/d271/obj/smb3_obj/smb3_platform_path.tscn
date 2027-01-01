@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dhktqke4nhatc"]
+
+[ext_resource type="PackedScene" uid="uid://rhrex2vth7at" path="res://engine/objects/platform/platform_path.tscn" id="1_5b8og"]
+[ext_resource type="Texture2D" uid="uid://bhv7vr4ece6wr" path="res://gfx/d271/smb3/smb3_platform.png" id="2_1v5kk"]
+
+[node name="SMB3PlatformPath" unique_id=1976199190 instance=ExtResource("1_5b8og")]
+
+[node name="Sprite2D" parent="Block" parent_id_path=PackedInt32Array(878541733) index="1" unique_id=166578107]
+position = Vector2(0, 16)
+texture = ExtResource("2_1v5kk")

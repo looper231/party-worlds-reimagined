@@ -3,8 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://h3mavfvsswcf" path="res://gfx/d271/smb3/fortress_smb3.png" id="1_x052w"]
 [ext_resource type="PackedScene" uid="uid://cajclcsr1dy38" path="res://stages/extra/d271/obj/smb3_obj/blue_bumping_blocks/poisonous_question_block.tscn" id="2_vr8pj"]
 [ext_resource type="PackedScene" uid="uid://dnjmqael82mb5" path="res://stages/extra/d271/obj/smb3_obj/coin.tscn" id="3_0oeg0"]
-[ext_resource type="PackedScene" uid="uid://di72i88f7ujbl" path="res://stages/extra/d271/obj/smb3_obj/blue_brick.tscn" id="4_owohf"]
-[ext_resource type="PackedScene" uid="uid://cv8tsfwfykp3t" path="res://stages/extra/d271/obj/smb3_obj/blue_coin_brick.tscn" id="5_afk6k"]
+[ext_resource type="PackedScene" uid="uid://di72i88f7ujbl" path="res://stages/extra/d271/obj/smb3_obj/blue_bumping_blocks/blue_brick.tscn" id="4_ddw4k"]
+[ext_resource type="PackedScene" uid="uid://cv8tsfwfykp3t" path="res://stages/extra/d271/obj/smb3_obj/blue_bumping_blocks/blue_coin_brick.tscn" id="5_ftreu"]
 [ext_resource type="PackedScene" uid="uid://byrdjlwkwy4u0" path="res://stages/extra/d271/obj/smb3_obj/blue_bumping_blocks/fire_flower_question_block.tscn" id="6_vue07"]
 [ext_resource type="PackedScene" uid="uid://pfmr33sjl5dk" path="res://stages/extra/d271/obj/smb3_obj/blue_bumping_blocks/coin_question_block.tscn" id="7_ov1te"]
 [ext_resource type="PackedScene" uid="uid://bx1m83p3gneyy" path="res://stages/extra/d271/obj/smb3_obj/blue_bumping_blocks/life_question_block.tscn" id="8_k3lqi"]
@@ -17,13 +17,15 @@
 [ext_resource type="PackedScene" uid="uid://r3wtvvkcepce" path="res://engine/objects/enemies/paratroopas/paratroopa_red.tscn" id="12_u3nve"]
 [ext_resource type="PackedScene" uid="uid://b4bjvmqtj8nv0" path="res://engine/objects/enemies/dry_bones/dry_bones.tscn" id="13_1ypqu"]
 [ext_resource type="Texture2D" uid="uid://c8xsgh5igrgoq" path="res://gfx/d271/smb3/smb3_purple_pipe.png" id="13_ov1te"]
-[ext_resource type="PackedScene" uid="uid://qm6r6lrjesh4" path="res://stages/extra/d271/obj/smb3_obj/smb3_lamp_castle.tscn" id="14_k3lqi"]
 [ext_resource type="PackedScene" uid="uid://cmt22ua3i8s4c" path="res://engine/objects/enemies/boo/boo.tscn" id="14_ljgdn"]
 [ext_resource type="PackedScene" uid="uid://h3wdek115xb4" path="res://engine/objects/platform/donut_lift.tscn" id="15_a2urk"]
 [ext_resource type="PackedScene" uid="uid://c7ndajwed1l1n" path="res://engine/objects/enemies/koopas/koopa_blue.tscn" id="18_ddw4k"]
 [ext_resource type="PackedScene" uid="uid://cno8qn60lpnvv" path="res://engine/objects/enemies/koopas/koopa_green.tscn" id="19_ftreu"]
-[ext_resource type="PackedScene" uid="uid://dk7447fm8kyic" path="res://stages/extra/d271/obj/smb3_obj/smb3_lamp_castle_offset.tscn" id="19_ljgdn"]
 [ext_resource type="PackedScene" uid="uid://b24hnsctae1a0" path="res://engine/objects/enemies/koopas/koopa_red.tscn" id="20_ri6t4"]
+[ext_resource type="PackedScene" uid="uid://qm6r6lrjesh4" path="res://stages/extra/d271/obj/smb3_obj/lamp/smb3_lamp_castle.tscn" id="23_1g4u6"]
+[ext_resource type="PackedScene" uid="uid://dgcgfl28trox0" path="res://engine/objects/springboard/springboard.tscn" id="24_u3nve"]
+[ext_resource type="PackedScene" uid="uid://b2v6tmf2fdim4" path="res://engine/objects/springboard/springboard_green.tscn" id="26_ddw4k"]
+[ext_resource type="PackedScene" uid="uid://dk7447fm8kyic" path="res://stages/extra/d271/obj/smb3_obj/lamp/smb3_lamp_castle_offset.tscn" id="26_nep4c"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wkgaq"]
 texture = ExtResource("1_x052w")
@@ -106,12 +108,22 @@ texture_region_size = Vector2i(32, 32)
 1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
 0:4/0 = 0
 0:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+3:4/0 = 0
+3:4/0/z_index = -1
+4:4/0 = 0
+4:4/0/z_index = -1
+6:3/0 = 0
+6:3/0/z_index = -1
+6:4/0 = 0
+6:4/0/z_index = -1
+6:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 0, -16, 0)
+6:4/0/physics_layer_0/polygon_0/one_way = true
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_dmlqb"]
 resource_name = "Bonus"
 scenes/4/scene = ExtResource("3_0oeg0")
-scenes/5/scene = ExtResource("4_owohf")
-scenes/6/scene = ExtResource("5_afk6k")
+scenes/5/scene = ExtResource("4_ddw4k")
+scenes/6/scene = ExtResource("5_ftreu")
 scenes/7/scene = ExtResource("6_vue07")
 scenes/8/scene = ExtResource("7_ov1te")
 scenes/9/scene = ExtResource("8_k3lqi")
@@ -154,9 +166,11 @@ texture_region_size = Vector2i(32, 32)
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_ov1te"]
 resource_name = "Sceneries"
-scenes/1/scene = ExtResource("14_k3lqi")
+scenes/1/scene = ExtResource("23_1g4u6")
 scenes/2/scene = ExtResource("15_a2urk")
-scenes/4/scene = ExtResource("19_ljgdn")
+scenes/3/scene = ExtResource("24_u3nve")
+scenes/4/scene = ExtResource("26_nep4c")
+scenes/5/scene = ExtResource("26_ddw4k")
 
 [resource]
 tile_size = Vector2i(32, 32)

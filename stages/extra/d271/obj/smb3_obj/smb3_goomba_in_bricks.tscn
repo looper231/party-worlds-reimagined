@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bbp6b370hl33h"]
+
+[ext_resource type="PackedScene" uid="uid://dhw4anf23ecng" path="res://engine/objects/enemies/goomba_in_bricks/goomba_in_bricks.tscn" id="1_5nku3"]
+[ext_resource type="PackedScene" uid="uid://c1q6x5rlqt71n" path="res://engine/objects/effects/brick_debris/brick_debris_blue.tscn" id="2_3qmb2"]
+[ext_resource type="PackedScene" uid="uid://oe7i3cief0g" path="res://engine/objects/enemies/_dead/enemy_killed.tscn" id="2_y35ww"]
+[ext_resource type="Script" uid="uid://du32vchaulqj6" path="res://engine/objects/enemies/_dead/prefabs/do_killed.gd" id="3_3qmb2"]
+[ext_resource type="Script" uid="uid://bm81fg3h4j8sj" path="res://engine/scripts/resources/instance_node2d/instance_node2d.gd" id="4_cwnmo"]
+[ext_resource type="Texture2D" uid="uid://bbxokrp0ky47b" path="res://gfx/d271/smb3/smb3_brick_blue.png" id="5_y35ww"]
+
+[sub_resource type="Resource" id="Resource_6og2a"]
+resource_local_to_scene = true
+script = ExtResource("4_cwnmo")
+creation_nodepack = ExtResource("2_y35ww")
+trans_inheritances = 7
+custom_vars = {
+"death": NodePath("../../SpriteGoomba"),
+"death_speed": Vector2(0, -250)
+}
+custom_script = ExtResource("3_3qmb2")
+
+[node name="GoombaInBricks" unique_id=245355321 instance=ExtResource("1_5nku3")]
+effect_debris = ExtResource("2_3qmb2")
+
+[node name="EnemyAttacked" parent="Hitbox" parent_id_path=PackedInt32Array(1354373604) index="1" unique_id=116589429]
+stomping_creation = SubResource("Resource_6og2a")
+killing_creation = SubResource("Resource_6og2a")
+
+[node name="SpriteBricks" parent="." index="3" unique_id=1039748526]
+texture = ExtResource("5_y35ww")

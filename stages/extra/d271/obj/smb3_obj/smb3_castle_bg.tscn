@@ -7,39 +7,54 @@
 [sub_resource type="GDScript" id="GDScript_co1p5"]
 script/source = "extends Node2D
 
+@export_enum(\"Indoors: 0\", \"Sky: 1\", \"Indoors with Sky: 2\") var current_background: int = 0
+
 @onready var castle_front_layer := $BGCastleFront
 @onready var castle_back_layer := $BGCastleBack
 @onready var sky_front_layer := $BGSkyFront
 @onready var sky_back_layer := $BGSkyBack
 @onready var sky_color_layer := $BGSkyColor
 
-func _update_background(to_indoors: bool = true) -> void:
-	if to_indoors:
-		# Show the indoors background
-		castle_front_layer.show()
-		castle_back_layer.show()
-		castle_front_layer.process_mode = Node.PROCESS_MODE_INHERIT
-		castle_back_layer.process_mode = Node.PROCESS_MODE_INHERIT
+func _switch_background(new_id: int = 0) -> void:
+	current_background = clampi(new_id, 0, 2)
+	_update_background()
+
+func _update_background() -> void:
+	match current_background:
+		0: # Indoors castle background
+			castle_front_layer.show()
+			castle_back_layer.show()
+			castle_front_layer.process_mode = Node.PROCESS_MODE_INHERIT
+			castle_back_layer.process_mode = Node.PROCESS_MODE_INHERIT
+			
+			sky_front_layer.hide()
+			sky_back_layer.hide()
+			sky_color_layer.hide()
+			sky_front_layer.process_mode = Node.PROCESS_MODE_DISABLED
+			sky_back_layer.process_mode = Node.PROCESS_MODE_DISABLED
+		1: # Sky background
+			sky_front_layer.show()
+			sky_back_layer.show()
+			sky_color_layer.show()
+			sky_front_layer.process_mode = Node.PROCESS_MODE_INHERIT
+			sky_back_layer.process_mode = Node.PROCESS_MODE_INHERIT
 		
-		# Hide the sky
-		sky_front_layer.hide()
-		sky_back_layer.hide()
-		sky_color_layer.hide()
-		sky_front_layer.process_mode = Node.PROCESS_MODE_DISABLED
-		sky_back_layer.process_mode = Node.PROCESS_MODE_DISABLED
-	else:
-		# Show the sky
-		sky_front_layer.show()
-		sky_back_layer.show()
-		sky_color_layer.show()
-		sky_front_layer.process_mode = Node.PROCESS_MODE_INHERIT
-		sky_back_layer.process_mode = Node.PROCESS_MODE_INHERIT
-		
-		# Hide the indoors background
-		castle_front_layer.hide()
-		castle_back_layer.hide()
-		castle_front_layer.process_mode = Node.PROCESS_MODE_DISABLED
-		castle_back_layer.process_mode = Node.PROCESS_MODE_DISABLED
+			castle_front_layer.hide()
+			castle_back_layer.hide()
+			castle_front_layer.process_mode = Node.PROCESS_MODE_DISABLED
+			castle_back_layer.process_mode = Node.PROCESS_MODE_DISABLED
+		2: # Indoors castle with sky
+			castle_front_layer.show()
+			castle_back_layer.show()
+			castle_front_layer.process_mode = Node.PROCESS_MODE_INHERIT
+			castle_back_layer.process_mode = Node.PROCESS_MODE_INHERIT
+			sky_front_layer.show()
+			sky_back_layer.show()
+			sky_color_layer.show()
+			sky_front_layer.process_mode = Node.PROCESS_MODE_INHERIT
+			sky_back_layer.process_mode = Node.PROCESS_MODE_INHERIT
+		_:
+			pass
 "
 
 [sub_resource type="Gradient" id="Gradient_co1p5"]
@@ -80,7 +95,7 @@ texture = ExtResource("3_xcaul")
 
 [node name="BGSkyFront" type="Parallax2D" parent="." unique_id=733200848]
 visible = false
-z_index = -100
+z_index = -102
 repeat_size = Vector2(1023, 1024)
 autoscroll = Vector2(-40, 25)
 
@@ -91,7 +106,7 @@ texture = ExtResource("3_co1p5")
 [node name="BGSkyBack" type="Parallax2D" parent="." unique_id=443833667]
 visible = false
 modulate = Color(1, 1, 1, 0.34901962)
-z_index = -101
+z_index = -103
 scale = Vector2(0.5, 0.5)
 repeat_size = Vector2(2048, 1024)
 autoscroll = Vector2(25, -15)
@@ -104,10 +119,10 @@ stretch_mode = 1
 
 [node name="BGSkyColor" type="Parallax2D" parent="." unique_id=1399005099]
 visible = false
+z_index = -200
 scroll_scale = Vector2(0, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="BGSkyColor" unique_id=801715198]
-z_index = -105
 position = Vector2(320, 240)
 scale = Vector2(10, 7.4999995)
 texture = SubResource("GradientTexture2D_bqyxc")
