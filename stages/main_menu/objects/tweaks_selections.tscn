@@ -404,9 +404,7 @@ left_side = false
 [node name="HBoxContainer2" type="HBoxContainer" parent="Tweaks" unique_id=36918680]
 layout_mode = 2
 script = ExtResource("6_n68nh")
-tweak_description = "set a modern skin for mario or luigi, or make your own character! you can also download custom skins of other players or share yours in our discord server! a guide on how to make your own skins is located there too.
-
-this list is expanded automatically if skins are detected in a skins folder, and applied on exit from this menu."
+tweak_description = "Set a skin for your player character. You can also make your own skins if you wish! If skins are detected in the \"skins\" folder in the game's directory, the list of available skins will be automatically updated."
 
 [node name="Label" type="Label" parent="Tweaks/HBoxContainer2" unique_id=405189270]
 layout_mode = 2
@@ -480,7 +478,7 @@ layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "mouse_in_menus"
 default_value = true
-tweak_description = "you will be able to select and interact with menu controls such as this one using your mouse cursor."
+tweak_description = "Enables the ability to select and interact with menu options and buttons using the mouse cursor, such as this option here."
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Tweaks/HBoxContainer25" unique_id=504338824]
@@ -579,9 +577,7 @@ layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "progress_continue"
 default_value = true
-tweak_description = "each time you complete a level, a one-time save is made with your entire progress, including your power state, lives, and the level you were on. You can access it at any time.
-
-"
+tweak_description = "Any time you complete a level, a one-time save will be created with your entire progress. This includes your power state, your lives, and the level you were on. You may access this save whenever you return to the Save Game Room."
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Gameplay/HBoxContainer24" unique_id=677407812]
@@ -621,9 +617,9 @@ stretch_mode = 2
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "bowser_stomping"
-tweak_description = "mimics the behavior from the original, where the player receives a push forwards each time bowser is stomped, and cannot bounce as high.
+tweak_description = "This tweak mimics behavior from the original Mario Forever: The player will receive a push forwards each time they stomp on Bowser, and cannot bounce as high.
 
-disabling this tweak makes stomping on bowser identical to other enemies."
+Disabling this Tweak makes stomping on Bowser identical to stomping on other enemies."
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Gameplay/HBoxContainer4" unique_id=1019266142]
@@ -637,7 +633,7 @@ theme_override_constants/outline_size = 4
 theme_override_fonts/font = ExtResource("2_5xeuf")
 theme_override_font_sizes/font_size = 12
 text = "less bouncy bowser stomping 
-(as in the original)"
+(original mario forever behavior)"
 uppercase = true
 
 [node name="Toggle" type="TextureRect" parent="Gameplay/HBoxContainer4" unique_id=851328184]
@@ -664,7 +660,7 @@ layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "checkpoints"
 default_value = true
-tweak_description = "disabling this tweak removes all checkpoints, making the game more challenging."
+tweak_description = "disabling this tweak removes all checkpoints, making the game more difficult."
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Gameplay/HBoxContainer10" unique_id=1197793952]
@@ -703,8 +699,7 @@ stretch_mode = 2
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "stomping_combo"
-tweak_description = "stomping combos were not a thing in the original mario forever. the stomping combo goes like this:
-
+tweak_description = "Stomping combos did not exist in the original Mario Forever. The combo goes as follows:
 100 > 200 > 400 > 500 > 800 > 1000 > 2000 > 4000 > 5000 > 8000 > 1up > back to 100."
 selected_sound = ExtResource("3_ltw82")
 
@@ -744,11 +739,11 @@ stretch_mode = 2
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "crouch_jumping"
-tweak_description = "allows the player to jump while crouching in super or better forms.
+tweak_description = "Allows jumping while crouching in super or better power states.
 
-if jumped while crouching, you wouldn't be able to accelerate more than the walking speed limit, but you will keep previous speed. in this state, there is no passive deceleration when no buttons are pressed.
+If jumping while crouching, you would not accelerate faster than the walking speed limit. However, you will retain your previous speed. In this state, there is no passive deceleration when no buttons are pressed.
 
-if disabled, bricks above your head will break automatically while crouching. if enabled, you will have to jump to break bricks or activate bonus blocks."
+If disabled, bricks above your head will automatically break while crouching. Otherwise, you will need to jump in order to break bricks and activate bonus blocks."
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Gameplay/HBoxContainer14" unique_id=53266817]
@@ -827,9 +822,9 @@ stretch_mode = 2
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "better_springboards"
-tweak_description = "while disabled, springboards require the user to press the jump button up to 1/10 of a second in advance before touching the springboard to bounce higher.
+tweak_description = "If disabled, springboards will require the player to press the Jump button up to 1/10th of a second in advance before touching the springboard in order to bounce higher.
 
-enabling this tweak makes the player always jump at the maximum height as long as you hold the jump button, making springboards a little easier to control."
+Enabling this tweak makes it so that the player will always jump at the maximum height as long as the Jump button is held. This makes springboards slightly easier to use."
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Gameplay/HBoxContainer6" unique_id=782851292]
@@ -907,9 +902,9 @@ stretch_mode = 2
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "retro_damage_system"
-tweak_description = "Like in Super Mario Bros. 1, getting hit while powered up causes the player to shrink to the small form instead of going to the super form first.
+tweak_description = "In Super Mario Bros. 1, getting hit while powered up shrinks the player down to their small power state instead of going to their super power state first.
 
-This challenge is completely optional, and there is no reward for it."
+This is a completely optional challenge Tweak. There is no reward for beating the game like this."
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Gameplay/HBoxContainer7" unique_id=1920173650]
@@ -1049,7 +1044,7 @@ layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "enable_smooth_cam_transitions"
 default_value = true
-tweak_description = "smoothes out camera movement between certain areas, such as save game room."
+tweak_description = "Smoothens out camera movement between certain areas (e.g. the Save Game Room)."
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Aesthetic/HBoxContainer22" unique_id=1992911246]
@@ -1089,7 +1084,7 @@ layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "enable_blur_transitions"
 default_value = true
-tweak_description = "adds a blur transition each time the player warps into a new area. disable this to make the new area load immediately."
+tweak_description = "Adds a blur transition any time the player warps into a new area. Disable this in order to make the new area load instantly."
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Aesthetic/HBoxContainer23" unique_id=123891083]
@@ -1128,7 +1123,7 @@ stretch_mode = 2
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "pause_on_suit_change"
-tweak_description = "each time the player receives a damage or dies, the world around them halts for a second, giving more time for the user to react."
+tweak_description = "Halts the entire game for a second whenever the player takes damage or dies. This gives slightly more time for the player to react."
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Aesthetic/HBoxContainer16" unique_id=1673743302]
@@ -1167,9 +1162,9 @@ stretch_mode = 2
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "player_skid_animation"
-tweak_description = "enables the skidding animation and particles, similar to something you would see in other mario games.
+tweak_description = "Enables skidding animations and particles, akin to something other Mario games do.
 
-note: this does not affect gameplay in any way!"
+Note: This Tweak does not affect gameplay in any way!"
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Aesthetic/HBoxContainer17" unique_id=1861921336]
@@ -1209,7 +1204,7 @@ layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "secrets_notification"
 default_value = true
-tweak_description = "each time an achievement gets unlocked or progresses further, a pop-up will appear for a few seconds, and, if unlocked, a sound effect will play."
+tweak_description = "Each time an achievement is unlocked or is progressed further, a pop-up will appear for a few seconds. If the achievement in question was unlocked, an accompanying jingle will play."
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Aesthetic/HBoxContainer24" unique_id=1735885470]
@@ -1328,7 +1323,7 @@ layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "mouse_select_sound"
 default_value = true
-tweak_description = "when enabled, selecting menus using the mouse cursor will replace the hover sound with a much less noisy one."
+tweak_description = "when enabled, selecting menu options using the mouse cursor will replace the hover sound with a much less noisy one."
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Aesthetic/HBoxContainer21" unique_id=710684245]
@@ -1513,9 +1508,9 @@ theme_override_styles/separator = SubResource("StyleBoxLine_4hroi")
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "load_save_from_world_start"
-tweak_description = "copies the behavior over from the original game, where save pipes ignore the level you were on.
+tweak_description = "Copies behavior from the original Mario Forever, where save pipes ignore the last level the player was on.
 
-notice: enabling this tweak will not reset your save pipe until you enter it."
+Note: Enabling this tweak will not affect save data until a file is chosen."
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Presets/HBoxContainer20" unique_id=1170495509]
@@ -1632,9 +1627,9 @@ stretch_mode = 2
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "revamp_item_shop"
-tweak_description = "if disabled, touching a power-up in save room item shop will immediately buy an item.
+tweak_description = "If disabled, touching a Power-up in the Save Game Room's item shop will result in an immediate purchase.
 
-if enabled, it also requires the player to press the moving up key in order to buy an item."
+If enabled, the player must press the \"Moving Up\" key while touching a Power-up in the shop in order to purchase it."
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Presets/HBoxContainer21" unique_id=1589631585]
@@ -1673,9 +1668,9 @@ stretch_mode = 2
 layout_mode = 2
 script = ExtResource("3_pxu1a")
 tweak_name = "faster_save_deletion"
-tweak_description = "if disabled, deleting saves in the save game room takes 3 seconds (or 2.5s in 1.2x game speed).
+tweak_description = "If disabled, deleting saves in the Save Game Room will take 3 seconds (or 2.5 seconds at 1.2x game speed).
 
-if enabled, the time is reduced to 0.6 seconds (0.5s in 1.2x game speed)."
+Otherwise, it will take 0.6 seconds (or 0.5 seconds at 1.2x game speed)."
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Presets/HBoxContainer22" unique_id=1356666330]
@@ -1714,12 +1709,11 @@ stretch_mode = 2
 layout_mode = 2
 script = SubResource("GDScript_1xore")
 tweak_name = "console_enabled"
-tweak_description = "gives an ability to toggle debug console with the f1 key on keyboard.
+tweak_description = "Enables the ability to use the Debug Console with the F1 key on the keyboard.
+Console commands are not guaranteed to be bug-free, and may result in crashes under certain conditions.
 
-please note: console commands are not supported and may result in crash in certain conditions.
-
-warning: enabling this tweak will disable achievement progression and profile saving!
-to enable saving with the console, use \"cv_forcesave\" and \"cv_forcesave_suspended\" commands. note that using these commands will mark your saves as \"cheated\" until you reset them."
+Caution: Enabling this Tweak will disable achievement progression and profile saving!
+Save protection can be bypassed with the \"cv_forcesave\" and \"cv_forcesave_suspended\" commands. However, using these commands will render your saves ineligible for achievements until they are reset."
 selected_sound = ExtResource("3_ltw82")
 
 [node name="Label" type="Label" parent="Presets/HBoxContainer23" unique_id=1629620527]
@@ -1733,7 +1727,8 @@ theme_override_constants/shadow_offset_y = 3
 theme_override_constants/outline_size = 4
 theme_override_fonts/font = ExtResource("2_5xeuf")
 theme_override_font_sizes/font_size = 12
-text = "enable cheat commands (f1 key)"
+text = "enable cheat commands / debug console
+(f1 key)"
 uppercase = true
 
 [node name="Toggle" type="TextureRect" parent="Presets/HBoxContainer23" unique_id=1973748138]

@@ -14,6 +14,18 @@
 [ext_resource type="PackedScene" uid="uid://cpme7ixwwuc2p" path="res://engine/scenes/main_menu/controls.tscn" id="8_iq8be"]
 [ext_resource type="PackedScene" uid="uid://c2mch7wqmlcgp" path="res://stages/main_menu/objects/tweaks.tscn" id="12_4lap8"]
 
+[sub_resource type="GDScript" id="GDScript_mjuj4"]
+script/source = "extends Control
+
+@onready var menu_control = $MainMenuControls
+
+func _ready() -> void:
+	menu_control.focused = false
+
+func _finish_transition() -> void:
+	menu_control.focused = true
+"
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_v54by"]
 atlas = ExtResource("3_b1pty")
 region = Rect2(0, 0, 1920, 480)
@@ -40,6 +52,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = SubResource("GDScript_mjuj4")
 metadata/_edit_lock_ = true
 
 [node name="MusicLoader" parent="Menu" unique_id=425957192 instance=ExtResource("1_t2ybe")]
@@ -127,4 +140,5 @@ offset_right = -640.0
 offset_bottom = 480.0
 metadata/_edit_lock_ = true
 
+[connection signal="menu_initiated" from="Camera" to="Menu" method="_finish_transition"]
 [connection signal="selected" from="Menu/MainMenuControls" to="Menu/Selector" method="handle_selection"]
