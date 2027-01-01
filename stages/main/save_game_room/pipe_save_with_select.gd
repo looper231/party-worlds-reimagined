@@ -3,6 +3,19 @@
 extends "res://engine/objects/warps/pipe_in.gd"
 
 const SCORING = preload("res://engine/components/hud/sounds/scoring.wav")
+const message_warning_from_save: String = """< WARNING !>
+
+This save has previously recorded console use, rendering it ineligible for achievements until it is reset.
+Try warping again to proceed."""
+const message_warning_forced_save: String = """< WARNING !>
+
+One or more console cheat commands or the console tweak has been activated.
+
+The "cv_forcesave" command is currently active. If you enter this save, it will be rendered permanently ineligible for achievements until it is reset.
+Try warping again to proceed.
+If you believe this is a mistake, please restart the game.
+
+"""
 
 @export
 var profile_name: String
@@ -35,6 +48,7 @@ var level_scene_template: String = "res://stages/world_{0}/{0}-{1}.tscn"
 var deletion_progress: float
 var is_empty: bool
 var _tweak: bool
+var cheat_warned: bool
 
 var _star_world: bool
 var _star_sel_world: int
@@ -42,6 +56,8 @@ var _star_sel_level: int
 
 @onready var label: Label = $Label
 @onready var reset_node: Node2D = get_node_or_null(reset_node_path)
+@export var msg_block_cheat: AnimatableBody2D = get_node_or_null("%MessageBlockCheat")
+@onready var message_warning: String = msg_block_cheat.message
 var faster_deletion_tw: bool
 
 signal save_deleted
@@ -50,6 +66,10 @@ func _ready() -> void:
 	super()
 	if Engine.is_editor_hint(): return
 	player_exit.connect(func(): deletion_progress = 0)
+	Console.executed.connect(func(cmd: String, args: Array):
+		if cmd == "cv_forcesave":
+			cheat_warned = false
+	)
 	_tweak = SettingsManager.get_tweak("load_save_from_world_start", false)
 	faster_deletion_tw = SettingsManager.get_tweak("faster_save_deletion", false)
 	
@@ -91,7 +111,28 @@ func _physics_process(delta: float) -> void:
 	var prof = ProfileManager.profiles.get(profile_name)
 	var save_is_cheated: bool = prof && prof.data.get("executed")
 	
-	_warp_initiator()
+	if cheat_warned || (!console_enabled && !save_is_cheated):
+		_warp_initiator()
+	elif player.up_down > 0 && warp_direction == Player.WarpDir.DOWN:
+		player.up_down = 0
+		if !cheat_warned && (console_enabled || save_is_cheated):
+			msg_block_cheat.message = (
+				message_warning_from_save if save_is_cheated \
+				else message_warning if !Console.cv.can_save_with_console \
+				else message_warning_forced_save
+			)
+			if save_is_cheated:
+				var addition: String = ""
+				if Console.cv.can_save_with_console:
+					addition = "\nThe game will continue saving to this file."
+				else:
+					addition = '\nUnless the "cv_forcesave" command is active, the game will not save data to this file as a protective measure.\n\n'
+				msg_block_cheat.message += addition
+			msg_block_cheat.show_message()
+			cheat_warned = true
+		else:
+			Scenes.current_scene.get_node(^"MessageBlock").show_message.call_deferred()
+	
 	if !_on_warp: return
 	_warping_process(delta)
 
@@ -113,7 +154,9 @@ func _input(event: InputEvent) -> void:
 
 func _update_save() -> void:
 	_star_world = false
+	cheat_warned = false
 	label.remove_theme_color_override(&"font_color")
+	label._tweak = _tweak
 	
 	var prof = ProfileManager.profiles.get(profile_name)
 	if prof && prof.data.get("star_world"):
@@ -133,6 +176,9 @@ func _update_save() -> void:
 		if !world_numbers.is_empty():
 			label._tweak = true
 			label.set_world_numbers(world_numbers)
+	
+	if prof && prof.data.get("executed"):
+		label.add_theme_color_override(&"font_color", "#ff6060")
 
 
 func delete_save() -> void:
@@ -145,6 +191,7 @@ func delete_save() -> void:
 	_star_world = false
 	label.remove_theme_color_override(&"font_color")
 	_update_reset_labels()
+	cheat_warned = false
 
 
 func pass_warp() -> void:
@@ -153,6 +200,9 @@ func pass_warp() -> void:
 	print("Entering profile: %s" % profile_name)
 	if SecretsManager.is_console_enabled():
 		ProfileManager.current_profile.data.executed = true
+	if ProfileManager.current_profile.data.get("executed"):
+		SecretsManager._has_cheated = true
+		print("Console enabled, profile marked as cheated.")
 	
 	if _tweak || (force_disable_level_save && !_star_world):
 		ProfileManager.current_profile.data.completed_levels = []
@@ -194,19 +244,31 @@ func _update_reset_labels() -> void:
 	reset_node.unlock2.visible = _star_world
 	reset_node.secrets.visible = false
 	
-	if profile_name in ProfileManager.profiles:
-		var _prof = ProfileManager.profiles[profile_name].data
-		
-		if _star_world:
-			return
-		if no_applicable_text: return
-		
-		var _arr: PackedStringArray = ["warpless", "no continues"]
-		if "warped" in _prof:
-			_arr.remove_at(_arr.find("warpless"))
-		if "gameover" in _prof:
-			_arr.remove_at(_arr.find("no continues"))
-		if _arr.is_empty():
-			return
-		reset_node.secrets.text = tr("applicable for %s") % ", ".join(_arr)
+	if !profile_name in ProfileManager.profiles:
+		return
+	
+	var _prof: Dictionary = ProfileManager.profiles[profile_name].data
+	if !_prof: return
+	if _star_world: return
+	if no_applicable_text: return
+	
+	if _prof.get("executed"):
+		reset_node.secrets.text = "not applicable for any achievement, please reset"
 		reset_node.secrets.visible = true
+		return
+	
+	var _arr: PackedStringArray = ["warpless", "no continues"]
+	if "warped" in _prof:
+		_arr.remove_at(_arr.find("warpless"))
+	if "gameover" in _prof:
+		_arr.remove_at(_arr.find("no continues"))
+	
+	if _star_world:
+		if _arr.is_empty(): return
+		reset_node.secrets.text = "cleared %s" % ", ".join(_arr)
+		reset_node.secrets.visible = true
+		return
+	
+	if _arr.is_empty(): return
+	reset_node.secrets.text = tr("applicable for %s") % ", ".join(_arr)
+	reset_node.secrets.visible = true
