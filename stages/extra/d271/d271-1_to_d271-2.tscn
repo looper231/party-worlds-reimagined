@@ -10,7 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="11_lc57q"]
 [ext_resource type="Texture2D" uid="uid://b3eo7fllhc7uy" path="res://gfx/d271/9-2_bg.png" id="12_1eidi"]
 [ext_resource type="Script" uid="uid://pw7svhovnfmq" path="res://stages/extra/d271/obj/wide_clouds_moving/parallax_layer_offset.gd" id="13_kiur8"]
-[ext_resource type="Texture2D" uid="uid://dboyy56p5qal4" path="res://stages/extra/d271/obj/wide_clouds_moving/texture_alpha.png" id="14_exl6r"]
+[ext_resource type="Texture2D" uid="uid://dboyy56p5qal4" path="res://engine/objects/effects/wide_clouds_moving/texture_alpha.png" id="14_exl6r"]
 [ext_resource type="Texture2D" uid="uid://cv02pgqxmcho" path="res://stages/extra/d271/obj/wide_clouds_moving/texture_cloud.png" id="15_otopf"]
 [ext_resource type="Script" uid="uid://bq7icuvs1dilb" path="res://engine/scripts/classes/effecters/point_light_2d_appear.gd" id="33_oee15"]
 [ext_resource type="PackedScene" uid="uid://dh4kf1w7jyseo" path="res://engine/objects/warps/pipe_in.tscn" id="37_1lq68"]
