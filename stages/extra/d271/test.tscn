@@ -1,0 +1,83 @@
+[gd_scene format=4 uid="uid://dr2moet6f8pdr"]
+
+[ext_resource type="Script" uid="uid://bgn8xvsw8o6gk" path="res://stages/extra/d271/obj/d271-5_level.gd" id="1_dya5k"]
+[ext_resource type="AudioStream" uid="uid://d2ddhu5mg07qs" path="res://stages/extra/d271/music/smb3_warp_whistle.wav" id="2_13q3q"]
+[ext_resource type="PackedScene" uid="uid://dpx7ulwjosph4" path="res://stages/extra/d271/obj/cutscene/flute_cutscene.tscn" id="3_m1k5p"]
+[ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="3_mb1kx"]
+[ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_1iui8"]
+[ext_resource type="Script" uid="uid://cugmax5psc2oo" path="res://engine/objects/players/player_camera_2d.gd" id="7_uoe8o"]
+[ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="8_ln8j4"]
+[ext_resource type="Texture2D" uid="uid://djwe62jh83kf" path="res://engine/tilesets/overworld/gfx/hard_block.png" id="10_eeehm"]
+[ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="11_fijbw"]
+[ext_resource type="PackedScene" uid="uid://cvgyo2smrix2m" path="res://stages/extra/d271/obj/cutscene/parallax_wind.tscn" id="12_m1k5p"]
+[ext_resource type="AudioStream" uid="uid://dvxf7l05s504j" path="res://stages/extra/d271/music/wind.ogg" id="13_mb1kx"]
+[ext_resource type="PackedScene" uid="uid://d10fo2sh7n46v" path="res://stages/extra/d271/obj/flute_end_level/flute.tscn" id="13_xykyn"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_oxwv1"]
+texture = ExtResource("10_eeehm")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[sub_resource type="TileSet" id="TileSet_raow5"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 112
+physics_layer_0/collision_mask = 0
+sources/0 = SubResource("TileSetAtlasSource_oxwv1")
+
+[sub_resource type="Gradient" id="Gradient_m1k5p"]
+offsets = PackedFloat32Array(1)
+colors = PackedColorArray(1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_aqj7y"]
+gradient = SubResource("Gradient_m1k5p")
+
+[node name="Test" type="Node2D" unique_id=461791464 node_paths=PackedStringArray("end_level_flute", "wind_effect", "white_cover", "audio_stream_player")]
+script = ExtResource("1_dya5k")
+end_level_flute = NodePath("Flute")
+warp_flute_sfx = ExtResource("2_13q3q")
+warp_whistle_sprite = ExtResource("3_m1k5p")
+wind_effect = NodePath("ParallaxWind")
+white_cover = NodePath("Sprite2D")
+audio_stream_player = NodePath("AudioStreamPlayer")
+total_cutscene_time_sec = 21.0
+metadata/_custom_type_script = "uid://dh7ob1sbo8lx7"
+
+[node name="MusicLoader" parent="." unique_id=1674830763 instance=ExtResource("3_mb1kx")]
+
+[node name="Player" parent="." unique_id=169935397 instance=ExtResource("5_1iui8")]
+position = Vector2(80, 400)
+
+[node name="PlayerCamera2D" type="Camera2D" parent="." unique_id=1956361707]
+editor_draw_screen = false
+script = ExtResource("7_uoe8o")
+metadata/_edit_lock_ = true
+
+[node name="CameraArea" parent="." unique_id=1790766850 instance=ExtResource("8_ln8j4")]
+offset_right = 640.0
+offset_bottom = 480.0
+metadata/_edit_lock_ = true
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=681267044]
+tile_map_data = PackedByteArray("AAACAA0AAAAAAAAAAAAAAA0AAAAAAAAAAAABAA0AAAAAAAAAAAADAA0AAAAAAAAAAAAEAA0AAAAAAAAAAAAFAA0AAAAAAAAAAAAGAA0AAAAAAAAAAAAHAA0AAAAAAAAAAAAIAA0AAAAAAAAAAAAJAA0AAAAAAAAAAAAKAA0AAAAAAAAAAAALAA0AAAAAAAAAAAAMAA0AAAAAAAAAAAANAA0AAAAAAAAAAAAOAA0AAAAAAAAAAAAPAA0AAAAAAAAAAAAQAA0AAAAAAAAAAAARAA0AAAAAAAAAAAASAA0AAAAAAAAAAAATAA0AAAAAAAAAAAATAA4AAAAAAAAAAAASAA4AAAAAAAAAAAARAA4AAAAAAAAAAAAQAA4AAAAAAAAAAAAPAA4AAAAAAAAAAAAOAA4AAAAAAAAAAAANAA4AAAAAAAAAAAAMAA4AAAAAAAAAAAALAA4AAAAAAAAAAAAKAA4AAAAAAAAAAAAJAA4AAAAAAAAAAAAIAA4AAAAAAAAAAAAHAA4AAAAAAAAAAAAGAA4AAAAAAAAAAAAFAA4AAAAAAAAAAAAEAA4AAAAAAAAAAAADAA4AAAAAAAAAAAACAA4AAAAAAAAAAAABAA4AAAAAAAAAAAAAAA4AAAAAAAAAAAA=")
+tile_set = SubResource("TileSet_raow5")
+navigation_enabled = false
+
+[node name="HUD" parent="." unique_id=469826780 instance=ExtResource("11_fijbw")]
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=786971766]
+z_index = -100
+metadata/_edit_lock_ = true
+
+[node name="Flute" parent="." unique_id=829951400 instance=ExtResource("13_xykyn")]
+position = Vector2(304, 304)
+
+[node name="ParallaxWind" parent="." unique_id=164678197 instance=ExtResource("12_m1k5p")]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1907930748]
+stream = ExtResource("13_mb1kx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1813073573]
+position = Vector2(320, 240)
+scale = Vector2(10, 7.5)
+texture = SubResource("GradientTexture2D_aqj7y")

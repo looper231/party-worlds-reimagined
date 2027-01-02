@@ -16,6 +16,7 @@
 [ext_resource type="PackedScene" uid="uid://crb8jkwa0r1dl" path="res://engine/objects/enemies/spinies/spiny_iron.tscn" id="12_a2urk"]
 [ext_resource type="PackedScene" uid="uid://r3wtvvkcepce" path="res://engine/objects/enemies/paratroopas/paratroopa_red.tscn" id="12_u3nve"]
 [ext_resource type="PackedScene" uid="uid://b4bjvmqtj8nv0" path="res://engine/objects/enemies/dry_bones/dry_bones.tscn" id="13_1ypqu"]
+[ext_resource type="PackedScene" uid="uid://dufrhv4r1vqhv" path="res://stages/extra/d271/obj/red_buzzy_beetle/red_buzzle_bettle.tscn" id="13_ftreu"]
 [ext_resource type="Texture2D" uid="uid://c8xsgh5igrgoq" path="res://gfx/d271/smb3/smb3_purple_pipe.png" id="13_ov1te"]
 [ext_resource type="PackedScene" uid="uid://cmt22ua3i8s4c" path="res://engine/objects/enemies/boo/boo.tscn" id="14_ljgdn"]
 [ext_resource type="PackedScene" uid="uid://h3wdek115xb4" path="res://engine/objects/platform/donut_lift.tscn" id="15_a2urk"]
@@ -26,6 +27,7 @@
 [ext_resource type="PackedScene" uid="uid://dgcgfl28trox0" path="res://engine/objects/springboard/springboard.tscn" id="24_u3nve"]
 [ext_resource type="PackedScene" uid="uid://b2v6tmf2fdim4" path="res://engine/objects/springboard/springboard_green.tscn" id="26_ddw4k"]
 [ext_resource type="PackedScene" uid="uid://dk7447fm8kyic" path="res://stages/extra/d271/obj/smb3_obj/lamp/smb3_lamp_castle_offset.tscn" id="26_nep4c"]
+[ext_resource type="PackedScene" uid="uid://dvuob42k7fykm" path="res://stages/extra/d271/obj/perma_donut_lift.tscn" id="28_ri6t4"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wkgaq"]
 texture = ExtResource("1_x052w")
@@ -143,6 +145,7 @@ scenes/9/scene = ExtResource("20_ri6t4")
 scenes/10/scene = ExtResource("10_0egca")
 scenes/11/scene = ExtResource("11_q43gi")
 scenes/12/scene = ExtResource("12_u3nve")
+scenes/14/scene = ExtResource("13_ftreu")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_k3lqi"]
 texture = ExtResource("13_ov1te")
@@ -171,6 +174,7 @@ scenes/2/scene = ExtResource("15_a2urk")
 scenes/3/scene = ExtResource("24_u3nve")
 scenes/4/scene = ExtResource("26_nep4c")
 scenes/5/scene = ExtResource("26_ddw4k")
+scenes/6/scene = ExtResource("28_ri6t4")
 
 [resource]
 tile_size = Vector2i(32, 32)

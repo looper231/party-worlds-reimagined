@@ -266,7 +266,7 @@ func toggle_boss() -> void:
 	update_text()
 "
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_mjuj4"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fm1v6"]
 resource_local_to_scene = true
 shader = ExtResource("29_mjuj4")
 shader_parameter/hue = 0.12
@@ -1429,7 +1429,7 @@ box_size = Vector2(510, 310)
 metadata/_edit_group_ = true
 
 [node name="AnimatedSprite2D" parent="MessageBlockCheat/Sprites" parent_id_path=PackedInt32Array(1139954452, 294550689) index="1" unique_id=1604913855]
-material = SubResource("ShaderMaterial_mjuj4")
+material = SubResource("ShaderMaterial_fm1v6")
 
 [node name="Text" parent="MessageBlockCheat/CanvasLayer/Box/Texture" parent_id_path=PackedInt32Array(1139954452, 1552683647) index="0" unique_id=619646087]
 theme_override_fonts/font = ExtResource("22_dbn72")

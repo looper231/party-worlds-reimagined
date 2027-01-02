@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://d10fo2sh7n46v"]
+
+[ext_resource type="Script" uid="uid://cj4kr3m2e6cmd" path="res://stages/extra/d271/obj/flute_end_level/flute.gd" id="1_mur50"]
+[ext_resource type="Texture2D" uid="uid://dnmyndwvx2xxx" path="res://gfx/d271/smb3/smb3_warp_whistle.png" id="2_bgebe"]
+[ext_resource type="Texture2D" uid="uid://bc1wcisjbs7kl" path="res://gfx/world9/waterfall/sparkle.png" id="3_0pw00"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xcllp"]
+size = Vector2(16, 32)
+
+[sub_resource type="Curve" id="Curve_0a1pl"]
+_data = [Vector2(0, 0), 0.0, 8.20688, 0, 0, Vector2(0.256329, 1), 0.0, 0.0, 0, 0, Vector2(0.661392, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), -4.284, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_vavrs"]
+curve = SubResource("Curve_0a1pl")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_kvtgh"]
+particle_flag_disable_z = true
+emission_shape_scale = Vector3(10, 20, 1)
+emission_shape = 3
+emission_box_extents = Vector3(1, 1, 1)
+gravity = Vector3(0, 0, 0)
+scale_min = 0.5
+scale_curve = SubResource("CurveTexture_vavrs")
+
+[node name="Flute" type="Area2D" unique_id=829951400 groups=["coin"]]
+collision_layer = 4
+collision_mask = 5
+script = ExtResource("1_mur50")
+amplitude = Vector2(0, 12)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2122456629]
+visible = false
+shape = SubResource("RectangleShape2D_xcllp")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1357944958]
+process_mode = 1
+texture = ExtResource("2_bgebe")
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=2005140679]
+self_modulate = Color(1, 1, 1, 0)
+rect = Rect2(-20, -20, 40, 40)
+metadata/_edit_lock_ = true
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1662042578]
+amount = 2
+texture = ExtResource("3_0pw00")
+lifetime = 0.3
+visibility_rect = Rect2(-32, -32, 64, 64)
+process_material = SubResource("ParticleProcessMaterial_kvtgh")

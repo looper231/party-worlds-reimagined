@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dpx7ulwjosph4"]
+
+[ext_resource type="Texture2D" uid="uid://dnmyndwvx2xxx" path="res://gfx/d271/smb3/smb3_warp_whistle.png" id="1_1p5sg"]
+
+[node name="FluteCutscene" type="Sprite2D" unique_id=1439595764]
+texture = ExtResource("1_1p5sg")

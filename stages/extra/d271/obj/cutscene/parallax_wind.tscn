@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cvgyo2smrix2m"]
+
+[ext_resource type="Texture2D" uid="uid://bfjlxlcwptl4w" path="res://gfx/d271/wind_eff.png" id="1_h18a6"]
+
+[sub_resource type="GDScript" id="GDScript_h18a6"]
+script/source = "extends Parallax2D
+
+@onready var wind_effect_sprite := $Sprite2D
+
+func _ready() -> void:
+	hide()
+"
+
+[node name="ParallaxWind" type="Parallax2D" unique_id=164678197]
+scroll_scale = Vector2(0, 0)
+repeat_size = Vector2(640, 0)
+script = SubResource("GDScript_h18a6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1172139633]
+texture_repeat = 3
+texture = ExtResource("1_h18a6")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 640, 480)
